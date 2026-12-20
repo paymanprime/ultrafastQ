@@ -1,0 +1,19 @@
+# Ideas and model requests before they become issues (the GitHub Discussions category "Ideas").
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a model, a question for the question layer, a dataset to compare with, or a change to the library. An
+        idea with an analytic limit or a published benchmark to test it against can become a model request.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would test it
+      description: A closed form, an independent code, published data or a prediction to register.

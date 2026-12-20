@@ -1,0 +1,49 @@
+{
+ "library": "3.2.0",
+ "control_adk_800nm": {
+  "intensities": [
+   20776847305170.152,
+   186345363807315.75,
+   1671312018731538.5
+  ],
+  "max_rel_difference": 0.0,
+  "compared_above": 1e-12,
+  "eta_end_difference": 0.0
+ },
+ "argon_grid_800nm.npz": {
+  "rate_model": "ppt_p",
+  "points": 40,
+  "seconds": 35.2,
+  "I_sat_new": 313769165309303.1,
+  "I_sat_old": 316336911378109.9,
+  "median_spectrum_ratio_H11_60": {
+   "min": 0.8790704362820202,
+   "max": 1.0000000005795517
+  },
+  "eta_end_max_change": 0.01074589442812579
+ },
+ "argon_grid_1600nm.npz": {
+  "rate_model": "ppt_p",
+  "points": 47,
+  "seconds": 1377.6,
+  "I_sat_new": 255036443502279.0,
+  "I_sat_old": 256645525358955.62,
+  "median_spectrum_ratio_H11_200": {
+   "min": 0.9371635941351404,
+   "max": 1.0000019885294127
+  },
+  "eta_end_max_change": 0.009732650897114836,
+  "against_r7_14_cep0": {
+   "rows": [
+    10,
+    18,
+    20,
+    25,
+    35,
+    46
+   ],
+   "max_rel_difference_above_1e-12_of_peak": 2.2691166031515615e-06,
+   "ionization_max_difference": 0.0
+  }
+ }
+}

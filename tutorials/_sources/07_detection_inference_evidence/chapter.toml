@@ -1,0 +1,139 @@
+number = 7
+title = "Detection, inference and evidence"
+summary = "How quantum light and electrons are measured (detectors as POVMs, their realism, heralding, witnesses), how states and parameters are inferred from finite data with honest error bars (tomography, bootstrap, Bayes, certification tests, experiment design, uncertainty budgets and emulators), what detection buys in metrology, imaging and communication, and how the library builds evidence for its own claims."
+
+[[notebooks]]
+file = "01_detectors_as_povms"
+title = "Detectors as POVMs: homodyne, photon counting and clicks"
+summary = "The POVM object with ordered pre-channels; homodyne, heterodyne, photon-number-resolving and multiplexed click detectors; loss as thinning, dark counts, EMCCD, Hong-Ou-Mandel; the Fisher information of a measurement."
+budget_s = 40
+figures = [
+    "card:POVM@1",
+    "mechanism:phase_space@1",
+    "mechanism:povm_elements@4",
+    "mechanism:click_statistics@4",
+    "card:EMCCDCamera@6",
+]
+
+[[notebooks]]
+file = "02_detector_realism"
+title = "Detector realism: crosstalk, saturation, resolution, mode mismatch and noise"
+summary = "The detector chain: crosstalk and saturation that fake or hide nonclassicality, finite resolution and confusion-matrix unfolding with its refusal, EMCCD gain noise, homodyne mode mismatch and electronic noise."
+budget_s = 40
+figures = [
+    "card:POVM@0",
+    "mechanism:povm_elements@2",
+    "mechanism:povm_elements@3",
+    "result:unfolding@4",
+    "card:TESResponse@4",
+    "card:SPADResponse@6",
+    "card:SNSPDResponse@6",
+]
+
+[[notebooks]]
+file = "03_spectrometers_and_calibration"
+title = "Spectrometers, detector calibration and detector tomography"
+summary = "The electron and XUV spectrometers as detector models, absolute efficiency by the Klyshko and noise-reduction routes, and a click detector's POVM reconstructed from coherent probes."
+budget_s = 40
+figures = [
+    "card:ElectronSpectrometer@1",
+    "card:SpectrometerDetector@2",
+    "result:detector_model@4",
+    "result:detector_reconstruction@4",
+]
+
+[[notebooks]]
+file = "04_heralding_and_conditional_states"
+title = "Heralding and conditional states"
+summary = "A two-mode squeezed vacuum conditioned on a photon count, a click or a quadrature of one mode: Fock states, Wigner negativity, the Schur complement, and heralding through a realistic counter checked against QuTiP."
+budget_s = 60
+figures = ["setup:two_mode_squeezed_vacuum>pnr_detector>pnr_detector_2@2", "mechanism:phase_space@3"]
+
+[[notebooks]]
+file = "05_nonclassicality_witnesses"
+title = "Nonclassicality and entanglement witnesses"
+summary = "Mandel Q, g2 and the sub-binomial parameter, Klyshko's criterion, the moment-matrix criterion, Cauchy-Schwarz, Duan-Simon and the PPT test: which witness sees which state, and how each survives loss and noise."
+budget_s = 40
+figures = [
+    "mechanism:photon_ladder@1",
+    "result:observable_result@1",
+    "mechanism:click_statistics@2",
+    "mechanism:phase_space@4",
+]
+
+[[notebooks]]
+file = "06_homodyne_tomography"
+title = "Maximum-likelihood homodyne tomography"
+summary = "Reconstructing squeezed and cat states from quadrature samples by the R-rho-R iteration, rank truncation chosen by cross-validation, and the two-mode Gaussian covariance with error bars on its entanglement."
+budget_s = 90
+figures = ["setup:squeezed_vacuum>local_oscillator>homodyne@1", "mechanism:phase_space@2"]
+
+[[notebooks]]
+file = "07_bootstrap_photon_statistics"
+title = "Error bars for photon statistics: the bootstrap and its coverage"
+summary = "Bootstrap intervals for g2, Mandel Q and the Cauchy-Schwarz ratio from shot records, their 1/sqrt(N) shrinking, and their coverage measured on synthetic experiments with a known truth."
+budget_s = 60
+figures = ["mechanism:photon_ladder@1"]
+
+[[notebooks]]
+file = "08_bayesian_inference"
+title = "Bayesian inference, likelihood intervals and Bayes factors"
+summary = "Grid posteriors against forward models, the Laplace approximation and Metropolis sampling, Fisher and profile-likelihood intervals, and the Bayes factor of squeezing against the classical family by three routes."
+budget_s = 60
+figures = [
+    "setup:squeezed_vacuum>loss>homodyne_0_rad@1",
+    "result:inverse_problem@3",
+    "mechanism:inference_chain@4",
+]
+
+[[notebooks]]
+file = "09_lab_data_to_certified_claim"
+title = "From lab data to a certified claim"
+summary = "Files to the standard trace and click dicts, weighted moment fits with error bars, certification as a hypothesis test whose size is measured, a measured shot-noise reference, blind analysis and click witnesses with confidence."
+budget_s = 120
+figures = ["mechanism:inference_chain@1", "mechanism:streaking_map@1", "result:certification@3"]
+
+[[notebooks]]
+file = "10_experiment_design"
+title = "Designing an experiment: how many shots or electrons"
+summary = "Electrons per delay to certify squeezing at a stated confidence and power, confirmed by simulation; Fisher-information budgets of a measurement plan; shot budgets of an entanglement witness; sequential and anytime-valid tests."
+budget_s = 60
+figures = ["mechanism:streaking_map@1", "card:POVM@3"]
+
+[[notebooks]]
+file = "11_uncertainty_and_emulators"
+title = "Uncertainty budgets, propagation and emulators"
+summary = "Contributions by kind, budgets and convergence certificates, linear and sampling propagation, and emulators: polynomial chaos and Sobol indices, Gaussian processes, co-kriging, certified emulated averages."
+budget_s = 60
+figures = ["card:POVM@1"]
+
+[[notebooks]]
+file = "12_metrology_and_sensing"
+title = "Quantum metrology and sensing"
+summary = "Quantum Fisher information and the Cramer-Rao bound for phase and transmission, squeezed interferometry under loss, twin-beam absorption, dose-limited probes and a measurement's Fisher information against the quantum bound."
+budget_s = 40
+figures = [
+    "setup:carrier_100>squeezed_vacuum_r_1_15>beam_splitter>delay>beam_splitter_2>photodiode>photodiode_2@0",
+    "mechanism:phase_space@1",
+]
+
+[[notebooks]]
+file = "13_imaging_spectroscopy_communication"
+title = "Ghost imaging, entangled-photon spectroscopy and CV-QKD"
+summary = "Correlation imaging with photon pairs against thermal light, entangled two-photon absorption and its detectability, and continuous-variable key rates: protocols, finite size, trusted noise and the repeaterless bound."
+budget_s = 40
+figures = ["setup:photon_pairs>pixel_grid>object_t_x>click_detector>correlation_g_x@0", "mechanism:pair_generation@2"]
+
+[[notebooks]]
+file = "14_validation_suite_and_claims"
+title = "The validation suite: records, checks, claims and failure classes"
+summary = "The stored suite of the release, its records and check kinds, evidence classes, one record recomputed and compared, the claims of the papers read from their sources, and the classes of every recorded failure."
+budget_s = 60
+figures = ["mechanism:evidence_graph@1", "mechanism:evidence_graph@5"]
+
+[[notebooks]]
+file = "15_evidence_gates_and_reproduction"
+title = "Evidence gates, registered predictions and reproduction levels"
+summary = "The evidence gates of the research directions, the prediction registry with a prediction registered and scored in a local registry, multiplicity control across the suite, and the four reproduction levels with their rules."
+budget_s = 60
+figures = ["mechanism:evidence_graph@1", "scenario:argon-bsv@3", "mechanism:rabbitt_paths@3"]

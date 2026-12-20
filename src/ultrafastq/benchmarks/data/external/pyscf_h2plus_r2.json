@@ -1,0 +1,29 @@
+{
+ "pyscf_version": "2.14.0",
+ "method": "rohf",
+ "R_bohr": 2.0,
+ "rounded_decimals": 11,
+ "threads": 1,
+ "energies": {
+  "cc-pvdz": {
+   "e_electronic": -1.10026466669,
+   "e_tot": -0.60026466669,
+   "homo_energy": -1.10026466669
+  },
+  "aug-cc-pvtz": {
+   "e_electronic": -1.10230170767,
+   "e_tot": -0.60230170767,
+   "homo_energy": -1.10230170767
+  },
+  "aug-cc-pvqz": {
+   "e_electronic": -1.10253533174,
+   "e_tot": -0.60253533174,
+   "homo_energy": -1.10253533174
+  },
+  "aug-cc-pv5z": {
+   "e_electronic": -1.10262227148,
+   "e_tot": -0.60262227148,
+   "homo_energy": -1.10262227148
+  }
+ }
+}

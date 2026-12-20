@@ -1,0 +1,148 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrafastq"
+version = "3.3.2"
+description = "Composable research toolkit for extreme quantum optics: quantum-light-driven HHG, QED conditioning, and non-classical state analysis"
+readme = "README.pypi.md"        # README.md with absolute links: tools/gen_pypi_readme.py
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ultrafastQ developers" }]
+keywords = [
+    "quantum optics",
+    "high harmonic generation",
+    "attosecond",
+    "squeezed light",
+    "strong-field physics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=2.0", "scipy>=1.10", "tomli>=2.0; python_version < '3.11'"]
+
+[project.scripts]
+ultrafastq = "ultrafastq.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/paymanprime/ultrafastQ"
+Documentation = "https://github.com/paymanprime/ultrafastQ/tree/main/docs"
+Changelog = "https://github.com/paymanprime/ultrafastQ/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+validation = ["thewalrus>=0.21", "qutip>=5.0", "sympy>=1.12", "mpmath>=1.3"]
+test = ["pytest>=7.0", "pytest-cov>=4.0", "hypothesis>=6.0", "tomli>=2.0; python_version < '3.11'"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0", "hypothesis>=6.0", "ruff>=0.6", "mypy>=1.10", "numpydoc>=1.7", "pre-commit>=3.0",
+       "build>=1.2", "twine>=5.0", "tomli>=2.0; python_version < '3.11'", "import-linter>=2.0", "vulture>=2.10",
+       "packaging>=23.0"]
+qutip = ["qutip>=5.0"]
+viz = ["matplotlib>=3.5", "pillow>=8.0"]
+notebooks = ["matplotlib>=3.5", "jupyter", "ipython>=8.0", "ipywidgets>=8"]
+perf = ["numba>=0.59", "joblib>=1.3", "threadpoolctl>=3.1"]
+jax = ["jax>=0.4"]
+gpu = ["cupy>=13.0"]
+torch = ["torch>=2.2"]
+dask = ["dask>=2024.1"]
+nested = ["dynesty>=2.1"]
+chemistry = ["pyscf>=2.5"]
+io = ["h5py>=3.9", "pyyaml>=6.0"]
+lab = ["pint>=0.24"]
+interop = ["thewalrus>=0.21", "strawberryfields>=0.23"]
+workflows = ["snakemake>=9.0", "snakemake-executor-plugin-slurm>=1.0"]
+docs = ["sphinx>=7.0", "numpydoc>=1.7", "nbsphinx>=0.9", "myst-parser>=3.0", "furo", "matplotlib>=3.5", "nbmake>=1.5", "pytest>=7.0", "pyyaml>=6.0"]
+
+[project.entry-points."ultrafastq.plugins"]
+# third-party packages declare `name = "module:object"`: an object with `plugin_kind` (one of the fifteen kinds of
+# plugin API 1.0, ultrafastq.plugins.PROTOCOLS) or a function that registers what the plugin provides; discovered by
+# ultrafastq.plugins.discover_entry_points; their manifests are [tool.ultrafastq.plugin] (docs/plugin_api.md)
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ultrafastq" = ["py.typed", "plugin_template/*.tmpl", "plugin_template/*/*.tmpl", "plugin_template/*/*/*.tmpl"]
+"ultrafastq.benchmarks" = ["data/*.csv", "data/*.json", "data/predictions/*.json", "data/predictions/outcomes/*.json", "data/electron_clamp/*.json", "data/tip/*.json", "data/certificates/*.json", "data/uqdata/*/*.json", "data/uqdata/*/data/*.json", "data/protocols/*.json", "data/electron_clamp/*.npz", "data/solid_saturation/*.json", "data/topology/*.json", "data/h2plus/*.npz", "data/engines/*.json", "data/long_runs/*.json", "data/rasputnyi2024/*.csv", "data/external/*.json"]
+"ultrafastq.strong_field" = ["data/rate_calibrations/*.json"]
+"ultrafastq.propagation" = ["data/henke/*.nff", "data/henke/read.me", "data/henke/README.md"]
+"ultrafastq.data" = ["deposits.json", "renamed.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not convergence and not crosscheck'"        # no -q here: a second -q on the command line silences the summary
+markers = [
+    "convergence: slow convergence/stability tier (run with -m convergence)",
+    "property: property-based tests (hypothesis when installed, seeded sampling otherwise)",
+    "crosscheck: cross-engine consistency tier (run with -m crosscheck)",
+    "validators: recomputes every validator of the validation suite (level 2 of the reproduction; left out of level 0)",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "NPY"]
+ignore = ["E501", "E741"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = false
+
+# The cores typed strictly (tools/typing_gate.py runs mypy --strict on them, the CI job quality.yml enforces it), with
+# the Gaussian core (gaussian_multimode), tdse3d, the infrastructure of benchmarks (claims, bindings, evidence,
+# evidence_gates, protocols, independent_codes) and the visual layer's modules (its adapters, optics, sources, setups,
+# scenario drawings and compositions, the mechanism views and their renderer; the result plots and schematics of viz are
+# typed gradually); the rest of the package, the record validators of benchmarks included, is typed gradually.
+[[tool.mypy.overrides]]
+module = ["ultrafastq.conventions", "ultrafastq.units", "ultrafastq.results", "ultrafastq.citation", "ultrafastq.uq",
+          "ultrafastq.uq.*", "ultrafastq.qo_core", "ultrafastq.qo_core.*",
+          "ultrafastq.gaussian_multimode", "ultrafastq.gaussian_multimode.*", "ultrafastq.tdse3d", "ultrafastq.tdse3d.*",
+          "ultrafastq.manybody", "ultrafastq.manybody.*",
+          "ultrafastq.benchmarks.claims", "ultrafastq.benchmarks.bindings", "ultrafastq.benchmarks.evidence",
+          "ultrafastq.benchmarks.evidence_gates", "ultrafastq.benchmarks.protocols", "ultrafastq.benchmarks.independent_codes",
+          "ultrafastq.viz.style", "ultrafastq.viz.scene", "ultrafastq.viz.layout", "ultrafastq.viz.glyphs",
+          "ultrafastq.viz.glyphs.*", "ultrafastq.viz.adapters", "ultrafastq.viz.adapters.*", "ultrafastq.viz.cards",
+          "ultrafastq.viz.render", "ultrafastq.viz.testing", "ultrafastq.viz.optics", "ultrafastq.viz.sources",
+          "ultrafastq.viz.setup", "ultrafastq.viz.scenario", "ultrafastq.viz.schematic_setups", "ultrafastq.viz.mechanism_render",
+          "ultrafastq.viz.mechanisms", "ultrafastq.viz.mechanisms.*"]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+disallow_untyped_calls = true
+disallow_any_generics = true
+disallow_untyped_decorators = true
+disallow_subclassing_any = true
+check_untyped_defs = true
+warn_return_any = true
+no_implicit_reexport = true
+strict_equality = true
+
+[tool.ultrafastq.typing]
+strict = ["conventions", "units", "results", "citation", "uq", "qo_core", "gaussian_multimode", "tdse3d", "manybody",
+          "benchmarks/claims", "benchmarks/bindings", "benchmarks/evidence", "benchmarks/evidence_gates", "benchmarks/protocols",
+          "benchmarks/independent_codes", "viz/style", "viz/scene", "viz/layout", "viz/glyphs", "viz/adapters", "viz/cards",
+          "viz/render", "viz/testing", "viz/optics", "viz/sources", "viz/setup", "viz/scenario", "viz/schematic_setups",
+          "viz/mechanism_render", "viz/mechanisms"]
+
+# The floors of the line coverage of the fast tier (tools/coverage_report.py), set from the release's measurement
+# (docs/data/coverage.json) a point below it; the targets are 90 % for the cores and 80 % overall.
+[tool.ultrafastq.coverage]
+overall = 79
+namespaces = {conventions = 99, units = 97, results = 99, uq = 92, citation = 99, qo_core = 93, states = 99, gaussian_multimode = 93, nongaussian = 95}
+
+[tool.numpydoc_validation]
+checks = ["GL08", "SS01", "PR01"]
+exclude = ['\\._', '\\.__']
+
+[tool.coverage.run]
+source = ["ultrafastq"]

@@ -1,0 +1,67 @@
+{
+ "format_checks": {
+  "kick_cross_section_closed_form": 3.124869462685655e-07,
+  "kick_cross_section_quadrature_order": 0.00020833333333333337,
+  "octopus_round_trip": 4.5323152638350925e-13,
+  "salmon_dm_is_minus_ddm_e": 0.0,
+  "salmon_round_trip": 4.835176160531014e-13
+ },
+ "inputs": {
+  "Ar_kick_octopus": {
+   "output": "td.general/multipoles",
+   "stages": [
+    "gs",
+    "td"
+   ]
+  },
+  "Ar_kick_salmon": {
+   "output": "Ar_kick_rt.data",
+   "stages": [
+    "dft",
+    "tddft"
+   ]
+  },
+  "Ar_pulse_octopus": {
+   "output": "td.general/multipoles",
+   "stages": [
+    "gs",
+    "td"
+   ]
+  },
+  "Ar_pulse_salmon": {
+   "output": "Ar_pulse_rt.data",
+   "stages": [
+    "dft",
+    "tddft"
+   ]
+  },
+  "Ne_kick_octopus": {
+   "output": "td.general/multipoles",
+   "stages": [
+    "gs",
+    "td"
+   ]
+  },
+  "Ne_kick_salmon": {
+   "output": "Ne_kick_rt.data",
+   "stages": [
+    "dft",
+    "tddft"
+   ]
+  },
+  "Ne_pulse_octopus": {
+   "output": "td.general/multipoles",
+   "stages": [
+    "gs",
+    "td"
+   ]
+  },
+  "Ne_pulse_salmon": {
+   "output": "Ne_pulse_rt.data",
+   "stages": [
+    "dft",
+    "tddft"
+   ]
+  }
+ }
+}

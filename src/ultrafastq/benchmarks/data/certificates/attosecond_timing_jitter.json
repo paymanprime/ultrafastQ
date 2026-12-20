@@ -1,0 +1,38 @@
+{
+ "question": "attosecond_timing_jitter",
+ "scenario_label": "argon-bsv",
+ "scenario_fingerprint": "d5adcdd5f1a363dcdda266118b8628a42c050bf18d456357849d7e25c133ab4a",
+ "inputs": {},
+ "value": 138.38199159378826,
+ "value_at": {
+  "n_shots": 768
+ },
+ "value_at_inputs": 137.08875859033265,
+ "interval": [
+  138.38199159378826,
+  138.38199159378826
+ ],
+ "units": "as",
+ "route": "short-trajectory-train",
+ "model": "atom/sfa",
+ "verdict": "valid",
+ "certificates": [
+  {
+   "parameter": "n_shots",
+   "schedule": [
+    384,
+    768
+   ],
+   "observable": [
+    137.08875859033265,
+    138.38199159378826
+   ],
+   "tolerance": 2.0,
+   "converged": true,
+   "note": ""
+  }
+ ],
+ "library_version": "3.1.3",
+ "created_utc": "2026-11-20T03:10:30Z",
+ "runtime_s": 0.9
+}

@@ -1,0 +1,129 @@
+{
+ "atoms": {
+  "Ar": {
+   "coulomb_tail_at_the_end": 1.658628963951969e-05,
+   "file": "Ar.psp8",
+   "generation_record": {
+    "file": "Ar.out",
+    "iexc": -1012,
+    "p": {
+     "all_electron": -0.3816265,
+     "pseudopotential": -0.38162935
+    },
+    "s": {
+     "all_electron": -0.89165373,
+     "pseudopotential": -0.89165759
+    }
+   },
+   "model_core_density": true,
+   "projectors": [
+    2,
+    2,
+    2
+   ],
+   "pspxc": -1012,
+   "pw": {
+    "coulomb_tail": {
+     "electrons": 8.000000000000002,
+     "electrons_beyond_the_table": 0.06719232767760427,
+     "iterations": 42,
+     "p": -0.3816290352214392,
+     "s": -0.8916572509254918
+    },
+    "cut_at_the_table": {
+     "electrons": 8.0,
+     "electrons_beyond_the_table": 0.010400813752393039,
+     "iterations": 40,
+     "p": -0.338083438362793,
+     "s": -0.8501087536193392
+    }
+   },
+   "pz": {
+    "coulomb_tail": {
+     "electrons": 7.999999999999999,
+     "electrons_beyond_the_table": 0.06726252613607012,
+     "iterations": 42,
+     "p": -0.3817015789742648,
+     "s": -0.8916533529173504
+    },
+    "cut_at_the_table": {
+     "electrons": 8.0,
+     "electrons_beyond_the_table": 0.010412479067843618,
+     "iterations": 41,
+     "p": -0.3381150660536042,
+     "s": -0.85006580049969
+    }
+   },
+   "sha256": "bcc3ffc8d0d7d7fd816ced4ae82c934b0f9792770906d9bd561fd87d4a3ba3dc",
+   "table_ends_at": 3.99,
+   "zion": 8.0
+  },
+  "Ne": {
+   "coulomb_tail_at_the_end": 1.1504639079618073e-05,
+   "file": "Ne.psp8",
+   "generation_record": {
+    "file": "Ne.out",
+    "iexc": -1012,
+    "p": {
+     "all_electron": -0.49736582,
+     "pseudopotential": -0.49736788
+    },
+    "s": {
+     "all_electron": -1.32722338,
+     "pseudopotential": -1.32722269
+    }
+   },
+   "model_core_density": false,
+   "projectors": [
+    2,
+    2
+   ],
+   "pspxc": -1012,
+   "pw": {
+    "coulomb_tail": {
+     "electrons": 7.9999999999999964,
+     "electrons_beyond_the_table": 0.00689622814683701,
+     "iterations": 38,
+     "p": -0.4973655069667521,
+     "s": -1.327222618393814
+    },
+    "cut_at_the_table": {
+     "electrons": 7.999999999999999,
+     "electrons_beyond_the_table": 0.0013256018964915909,
+     "iterations": 38,
+     "p": -0.48719919471484485,
+     "s": -1.3171898280610437
+    }
+   },
+   "pz": {
+    "coulomb_tail": {
+     "electrons": 8.0,
+     "electrons_beyond_the_table": 0.006907656292160522,
+     "iterations": 38,
+     "p": -0.49726477916388545,
+     "s": -1.3271074728654013
+    },
+    "cut_at_the_table": {
+     "electrons": 7.999999999999999,
+     "electrons_beyond_the_table": 0.0013275763968601884,
+     "iterations": 38,
+     "p": -0.48708367604744995,
+     "s": -1.3170598707778773
+    }
+   },
+   "sha256": "5d2c087d2b2bdc0e1fc47b6301cb1d4817976c0949abf7acfec967516681a621",
+   "table_ends_at": 3.99,
+   "zion": 8.0
+  }
+ },
+ "grid": {
+  "r_max": 20.0,
+  "step": 0.01
+ },
+ "source": "PseudoDojo ONCVPSP-LDA-PDv0.4 (https://github.com/PseudoDojo/ONCVPSP-LDA-PDv0.4)",
+ "stencil_check": {
+  "gaussian_charge": 1.5095484862115427e-09,
+  "oscillator_l0": 7.296065973605437e-10,
+  "oscillator_l1": 1.354679479703691e-09
+ }
+}

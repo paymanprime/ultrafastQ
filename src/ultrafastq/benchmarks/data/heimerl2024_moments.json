@@ -1,0 +1,146 @@
+{
+ "source": "moments of the Source Data of Heimerl et al., Nat. Phys. 20, 945 (2024), Figs. 2a and 3a (derived; the histograms are not redistributed)",
+ "n_shots_note": "number of recorded pulses, determined: every probability of a histogram is an integer multiple of 1/N",
+ "rows": [
+  {
+   "kind": "coherent",
+   "E_p_nJ": 6.8,
+   "mean": 1.28742,
+   "mean_se": 0.011422301622702845,
+   "var_over_mean": 1.0134142265927204,
+   "var_over_mean_se": 0.014639654634480767,
+   "p_ge_30": 0.0,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 7.5,
+   "mean": 1.9029200000000002,
+   "mean_se": 0.006244125997447522,
+   "var_over_mean": 1.0244547714039476,
+   "var_over_mean_se": 0.006432288033716615,
+   "p_ge_30": 0.0,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 8.2,
+   "mean": 2.6701800000000007,
+   "mean_se": 0.010494186519402066,
+   "var_over_mean": 1.0310910753582156,
+   "var_over_mean_se": 0.009364872791973402,
+   "p_ge_30": 0.0,
+   "n_shots_est": 24999.999999999996
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 8.9,
+   "mean": 3.61896,
+   "mean_se": 0.008639917266270551,
+   "var_over_mean": 1.031348375886995,
+   "var_over_mean_se": 0.006537687574890333,
+   "p_ge_30": 0.0,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 9.7,
+   "mean": 5.7754,
+   "mean_se": 0.01091926264909861,
+   "var_over_mean": 1.0322254458565638,
+   "var_over_mean_se": 0.006601433590498767,
+   "p_ge_30": 0.0,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 10.5,
+   "mean": 9.257019999999997,
+   "mean_se": 0.013886252712377086,
+   "var_over_mean": 1.0415231596777363,
+   "var_over_mean_se": 0.006569016123693243,
+   "p_ge_30": 0.0,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 11.5,
+   "mean": 13.1321,
+   "mean_se": 0.016710840547381214,
+   "var_over_mean": 1.0632427098483868,
+   "var_over_mean_se": 0.006777313057630907,
+   "p_ge_30": 0.00012,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "coherent",
+   "E_p_nJ": 12.5,
+   "mean": 16.2984,
+   "mean_se": 0.01875110526875683,
+   "var_over_mean": 1.078645599568056,
+   "var_over_mean_se": 0.0086144185384125,
+   "p_ge_30": 0.0021,
+   "n_shots_est": 49999.99999999999
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 10.4,
+   "mean": 0.2709999999999999,
+   "mean_se": 0.009025292239035808,
+   "var_over_mean": 3.005752767527676,
+   "var_over_mean_se": 0.1631436941155908,
+   "p_ge_30": 0.0,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 12.1,
+   "mean": 0.42750000000000005,
+   "mean_se": 0.01375334050331046,
+   "var_over_mean": 4.424663742690059,
+   "var_over_mean_se": 0.4480046440168937,
+   "p_ge_30": 0.0003000000000000001,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 13.4,
+   "mean": 0.6203000000000002,
+   "mean_se": 0.017742400936739088,
+   "var_over_mean": 5.074847509269708,
+   "var_over_mean_se": 0.36052407520653834,
+   "p_ge_30": 0.00030000000000000003,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 14.9,
+   "mean": 0.9462999999999999,
+   "mean_se": 0.024090695942624817,
+   "var_over_mean": 6.132956049878473,
+   "var_over_mean_se": 0.3452896042936731,
+   "p_ge_30": 0.0005,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 16.5,
+   "mean": 1.596,
+   "mean_se": 0.038401020819764674,
+   "var_over_mean": 9.239588972431077,
+   "var_over_mean_se": 1.1420064634876599,
+   "p_ge_30": 0.0023,
+   "n_shots_est": 10000.0
+  },
+  {
+   "kind": "bsv",
+   "E_p_nJ": 18.2,
+   "mean": 2.4217000000000004,
+   "mean_se": 0.05800574894784137,
+   "var_over_mean": 13.89382215385886,
+   "var_over_mean_se": 1.1321906178815042,
+   "p_ge_30": 0.007500000000000003,
+   "n_shots_est": 10000.0
+  }
+ ]
+}

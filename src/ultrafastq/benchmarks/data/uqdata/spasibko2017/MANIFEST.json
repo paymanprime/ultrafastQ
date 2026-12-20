@@ -1,0 +1,15 @@
+{
+ "content_hash": "8969fde37197a6d38c64d6befa0012bf2595ea24b2c9c0aa0bd6e6da4af23ff7",
+ "files": {
+  "data/bsv_g_n.json": "6b58b1522544e3fbfd786f502117524a85999148879ce7b6903507f3f45fbebf",
+  "data/bsv_g_n_used.json": "1a8fedb77d5d6432ac131b26614aa15661a86f5e8fcd4aa009b4f106f4cf5fd9",
+  "data/enhancement.json": "8885f6e07588f03ab35f7d23bf5cb5bd44415163f9658bce78917caa94800e37",
+  "data/pseudocoherent_g_n.json": "66dfeb957b86ea321a5ec23b7f3941b81ce9f2bacb07c4a128ccb4e530148495",
+  "detector.json": "290e8ef46e2c3f6d29cce8bee3eb03e60bd38741da11721457c91c6c115636ce",
+  "experiment.json": "b19e61deb523486f37dba8d6353b86dc95cef038d91c820ae05354b5c9a79ab9",
+  "licence.json": "b839abd7b7df327be27aa8aa9e032738b40550c1d34ff302662d1490914c0ec4",
+  "provenance.json": "e7e98dd8363bec1c0944a746e32a8221fabbefdb981248c520d77e63784136f7"
+ },
+ "key": "spasibko2017",
+ "schema_version": "1.0"
+}

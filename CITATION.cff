@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use ultrafastq, please cite the software."
+title: "ultrafastQ: an open-source Python library for strong-field and attosecond quantum optics"
+type: software
+version: 3.3.2
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: "Kazemikhah"
+    given-names: "Payman"
+  - family-names: "Zhang"
+    given-names: "Ruolun"
+  - family-names: "Kim"
+    given-names: "Byunghoon"
+  - family-names: "Luo"
+    given-names: "Xiangyu"
+  - family-names: "Ducorsky"
+    given-names: "Zachary"
+  - family-names: "Zhu"
+    given-names: "Yu-Peng"
+  - family-names: "Hossain"
+    given-names: "Md. Shafayat"
+  - family-names: "Hasan"
+    given-names: "M. Zahid"
+abstract: >
+  Layered Python library for the quantum optics of strong-field and attosecond
+  physics: quantum-light-driven high-harmonic generation, non-Gaussian state
+  engineering, entangled-comb sources, quantum streaking certification, and
+  calibrated inference, with a peer-review-tracking provenance registry.
+repository-code: "https://github.com/paymanprime/ultrafastQ"
+keywords:
+  - quantum optics
+  - high-harmonic generation
+  - attosecond
+  - squeezed light
+  - strong-field physics
+doi: 10.5281/zenodo.25430084
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25430084
+    description: "Zenodo concept DOI: every release of ultrafastQ, resolving to the latest"
+  - type: doi
+    value: 10.5281/zenodo.25430085
+    description: "Zenodo DOI of release 3.3.2"

@@ -1,0 +1,23 @@
+# Read the Docs: the site of every release and of the main branch, from the locked environment of
+# the documentation, with warnings as errors.  docs/conf.py writes the generated pages first (docs/gen_site.py).
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.12"
+  # the PDF converts the SVG figures to PNG (sphinx.ext.imgconverter): ImageMagick, with rsvg for SVG
+  apt_packages:
+    - imagemagick
+    - librsvg2-bin
+  jobs:
+    post_install:
+      - python -m pip install --require-hashes --no-deps -r requirements/docs.txt
+      - python -m pip install --no-deps -e .
+
+sphinx:
+  configuration: docs/conf.py
+  fail_on_warning: true
+
+formats:
+  - pdf

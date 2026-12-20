@@ -1,0 +1,163 @@
+{
+ "rows": [
+  {
+   "result": "R1",
+   "quantity": "clamp level, SFA with ADK (0.35--0.7\\,$I_{\\rm sat}$)",
+   "central": "H69--71",
+   "node_quadrature": "$\\pm2$--4 (12--48 nodes)",
+   "measure": "$-4/+2$ ($-20$/$-30$~dB)",
+   "numerical": "$<0.3$ (440/660 samples per cycle, window, band)",
+   "model_form": "levels H52--H116 across models"
+  },
+  {
+   "result": "R1",
+   "quantity": "clamp level, SFA with exact rates + PPT",
+   "central": "H97--116",
+   "node_quadrature": "$\\pm5$--8",
+   "measure": "as above",
+   "numerical": "as above",
+   "model_form": "not fully clamped at $0.7I_{\\rm sat}$"
+  },
+  {
+   "result": "R1",
+   "quantity": "clamp level, 1D TDSE",
+   "central": "H52--55",
+   "node_quadrature": "$\\pm1.8$ (16/24 nodes)",
+   "measure": "---",
+   "numerical": "$<0.1$ (200/400 samples per cycle)",
+   "model_form": "1D model atom"
+  },
+  {
+   "result": "R1",
+   "quantity": "clamp factor $c$",
+   "central": "1.30--1.55",
+   "node_quadrature": "$\\pm0.1$ ($\\pm0.2$ exact rates)",
+   "measure": "three-step form: 1.46--1.73",
+   "numerical": "grid interpolation $\\pm0.02$",
+   "model_form": "saturation by norm loss: 1.10 (TDSE)"
+  },
+  {
+   "result": "R1",
+   "quantity": "recorded end, argon jet, 1~mm, 10~mbar",
+   "central": "H60--64",
+   "node_quadrature": "$\\pm2$--4",
+   "measure": "20--40~dB: $-4/+13$",
+   "numerical": "plasma at peak or end: $-4$",
+   "model_form": "driver reshaping neglected; 3~mm: $-6$"
+  },
+  {
+   "result": "R1",
+   "quantity": "experiment-matched $c$ (1600~nm, 25~fs, argon)",
+   "central": "1.41",
+   "node_quadrature": "$\\pm0.1$",
+   "measure": "---",
+   "numerical": "$\\pm0.02$ (grid)",
+   "model_form": "$s$-state ADK; 800~nm gas dispersion"
+  },
+  {
+   "result": "R2",
+   "quantity": "averaging error without depletion ($2\\times10^{14}$~W/cm$^2$)",
+   "central": "$\\ge41$ (41, 69, 102 at 12, 24, 48 nodes)",
+   "node_quadrature": "unconverged: grows with the nodes",
+   "measure": "$\\pm2$",
+   "numerical": "---",
+   "model_form": "a lower bound"
+  },
+  {
+   "result": "R2",
+   "quantity": "model difference, SFA--ADK minus 1D TDSE",
+   "central": "23",
+   "node_quadrature": "$\\pm4.7$",
+   "measure": "$\\pm3$",
+   "numerical": "---",
+   "model_form": "two atoms, not an error of averaging"
+  },
+  {
+   "result": "R2",
+   "quantity": "fluctuation share, two-level emitter (H3/H5)",
+   "central": "31\\%/86\\%",
+   "node_quadrature": "branches: $\\pm0.2$/0.5 points",
+   "measure": "---",
+   "numerical": "modes, cutoff converged",
+   "model_form": "5--99\\% over gap, drive, pulse"
+  },
+  {
+   "result": "R2",
+   "quantity": "fluctuation share, 1D atom under BSV",
+   "central": "64\\%/57\\%",
+   "node_quadrature": "branches 8/16: $\\pm0$/1 points",
+   "measure": "---",
+   "numerical": "---",
+   "model_form": "light left in the box; the stationary start of release 2.28.0 (docs/atom_fluctuation_share.py)"
+  },
+  {
+   "result": "R3",
+   "quantity": "certification budget, Eq.~(5)",
+   "central": "closed form",
+   "node_quadrature": "---",
+   "measure": "---",
+   "numerical": "Monte Carlo within 9\\% (500 trials)",
+   "model_form": "variance-based, additive noise"
+  },
+  {
+   "result": "R3",
+   "quantity": "free-space streaking, $\\rho$",
+   "central": "$10^{-12}$",
+   "node_quadrature": "---",
+   "measure": "---",
+   "numerical": "---",
+   "model_form": "mode-volume definition: factor 2"
+  }
+ ],
+ "node_runs": {
+  "adk|5.00e+13|12": 41.98806818181818,
+  "adk|5.00e+13|48": 54.484517045454545,
+  "adk|7.50e+13|12": 54.23458806818182,
+  "adk|7.50e+13|48": 68.60550426136363,
+  "adk|1.00e+14|12": 64.48167613636365,
+  "adk|1.00e+14|48": 71.22975852272728,
+  "adk|1.50e+14|12": 71.35472301136363,
+  "adk|1.50e+14|48": 74.60379971590909,
+  "adk|2.00e+14|12": 68.85543323863637,
+  "adk|2.00e+14|48": 71.60465198863636,
+  "adk|2.50e+14|12": 77.60294744318182,
+  "adk|2.50e+14|48": 74.85372869318181,
+  "ppt_exact|5.00e+13|12": 41.98806818181818,
+  "ppt_exact|5.00e+13|48": 56.23401988636364,
+  "ppt_exact|7.50e+13|12": 54.484517045454545,
+  "ppt_exact|7.50e+13|48": 74.47883522727273,
+  "ppt_exact|1.00e+14|12": 66.73103693181818,
+  "ppt_exact|1.00e+14|48": 89.22464488636362,
+  "ppt_exact|1.50e+14|12": 89.09968039772728,
+  "ppt_exact|1.50e+14|48": 100.47144886363637,
+  "ppt_exact|2.00e+14|12": 105.71995738636363,
+  "ppt_exact|2.00e+14|48": 98.59698153409092,
+  "ppt_exact|2.50e+14|12": 109.21896306818181,
+  "ppt_exact|2.50e+14|48": 112.59300426136363
+ },
+ "no_depletion_2e14": {
+  "12": {
+   "20.0": 115.84208096590908,
+   "25.0": 117.84151278409091,
+   "30.0": 119.59101562499998
+  },
+  "24": {
+   "20.0": 144.08405539772724,
+   "25.0": 146.3334161931818,
+   "30.0": 148.33284801136364
+  },
+  "48": {
+   "20.0": 171.0763849431818,
+   "25.0": 173.70063920454544,
+   "30.0": 176.44985795454545
+  }
+ },
+ "sources": [
+  "docs/data/node_scan.json (12/48-node runs)",
+  "docs/data/clamp_universality.json (robustness)",
+  "docs/data/dipole_fluctuations.json",
+  "docs/data/certification_mc.json",
+  "docs/data/observability.json",
+  "docs/data/experiment_set.json"
+ ]
+}

@@ -1,0 +1,8 @@
+# The scan of the trajectory-level runs: numbers of modes, rate models, means (x I_sat), seeds, waveforms per
+# ensemble; and the runs that accept_all reruns against the stored runs.
+modes: [2, 4, 10]
+rates: ["adk", "ppt_exact"]
+means: [0.2, 0.35, 0.5, 0.7]
+seeds: [0, 1, 2, 3]
+n: 384
+accept: ["M4_adk_x0.35_n384_s0"]

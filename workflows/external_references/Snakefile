@@ -1,0 +1,38 @@
+"""The external references as a workflow: every comparison with an independent code in its own job,
+every stored output of an external program verified against its hashes, and the report.
+
+    snakemake -s workflows/external_references/Snakefile --profile profiles/local --directory RUN
+    snakemake -s workflows/external_references/Snakefile --profile profiles/della --directory RUN
+
+Every job runs a step of ultrafastq.workflows.external; `report` (report.json) accepts the run when every available
+comparison passes and every reference verifies (a comparison whose code is not installed is listed as skipped)."""
+from pathlib import Path
+
+from ultrafastq.workflows import external as X
+
+configfile: str(Path(workflow.basedir) / "config.yaml")
+CHECKS = list(config.get("checks") or X.comparisons())
+REFS = list(config.get("references") or X.references())
+PY = "python -m ultrafastq.workflows.external"
+
+
+rule all:
+    input: "report.json"
+
+
+rule compare:
+    output: "comparisons/{check}.json"
+    resources: runtime=30
+    shell: PY + " compare --check {wildcards.check} --out {output}"
+
+
+rule verify:
+    output: "references/{ref}.json"
+    resources: runtime=5
+    shell: PY + " verify --reference {wildcards.ref} --out {output}"
+
+
+rule report:
+    input: expand("comparisons/{check}.json", check=CHECKS) + expand("references/{ref}.json", ref=REFS)
+    output: "report.json"
+    shell: PY + " report --inputs {input} --out {output}"

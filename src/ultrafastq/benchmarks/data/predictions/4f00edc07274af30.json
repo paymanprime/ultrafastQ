@@ -1,0 +1,78 @@
+{
+ "id": "4f00edc07274af30",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.2950102469552367,
+     "kind": "definition",
+     "low": 0.11774956535231951,
+     "name": "detected H19 yield (ten times fewer or more photons at the mean)",
+     "note": "1.66 at 1000 detected photons, 2.07 at 10"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.10.5",
+  "model": null,
+  "notes": "selection of strong shots raises the conditioned driver; the photons paid for the harmonics (-q per photon) are about 1e-12 of it; depletion 0.36 % (fixed driver valid) with 1e9 atoms",
+  "quantity": "E[u | click] (driver photon number given an H19 click, over its mean)",
+  "question": "conditional_driver_photon_number",
+  "registered_utc": "2026-10-05T03:41:33+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "atoms_in_focus": 1000000000.0,
+    "detected_H19_photons_at_mean_intensity": 100.0,
+    "photons_per_pulse": 2000000000000.0,
+    "quantity": "E[u | click]: driver photon number given an H19 click, over its mean"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 150000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, single-mode BSV of 2e12 photons at <I> = 1.5e14 W/cm^2: the driver conditioned on H19",
+   "medium": {
+    "kind": "gas_jet",
+    "params": {
+     "length_mm": 1.0,
+     "position_zR": 0.0,
+     "pressure_mbar": 10.0,
+     "waist_um": 30.0
+    }
+   },
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "bdf1132efdb91550b61801b84906ffe41bad726fc818dbec31acdbfdb967547a",
+  "schema": 1,
+  "target_experiment": "photon-number measurement of a single-mode BSV driver conditioned on detecting H19 from an argon jet (the Tsatrafyllis et al. 2017 scheme with a quantum driver)",
+  "units": "",
+  "validity": null,
+  "value": 1.7728734244414812,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

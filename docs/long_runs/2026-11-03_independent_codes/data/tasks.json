@@ -1,0 +1,50 @@
+{
+ "tasks/held_pc9_mode5.txt": [
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q -2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-2.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q -1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-1.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q 1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+1.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q 2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+2.json"
+ ],
+ "tasks/task_costs_tasks_phase_c.tsv": {
+  "lines": 574
+ },
+ "tasks/tasks_phase_c_all.txt": {
+  "lines": 573
+ },
+ "tasks/tasks_phase_c_p1_big.txt": {
+  "lines": 6
+ },
+ "tasks/tasks_phase_c_p1_long.txt": {
+  "lines": 1
+ },
+ "tasks/tasks_phase_c_p1_medium.txt": {
+  "lines": 10
+ },
+ "tasks/tasks_phase_c_p1_short.txt": {
+  "lines": 18
+ },
+ "tasks/tasks_phase_c_p1_short.txt.orig": {
+  "lines": 22
+ },
+ "tasks/tasks_phase_c_p2_long.txt": {
+  "lines": 5
+ },
+ "tasks/tasks_phase_c_p2_medium.txt": {
+  "lines": 3
+ },
+ "tasks/tasks_phase_c_p2_short.txt": {
+  "lines": 526
+ },
+ "tasks/tasks_phase_c_pc9_mode8.txt": [
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q -2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-2.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q -1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-1.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q 1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+1.json",
+  "python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q 2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+2.json"
+ ],
+ "tasks/tasks_phase_c_rerun_casscf_n9.txt": [
+  "python phase_c_workers.py pc4_casscf --orbitals 9 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n9_s10.npz"
+ ],
+ "tasks/tasks_phase_c_tddft.txt": {
+  "lines": 6
+ }
+}

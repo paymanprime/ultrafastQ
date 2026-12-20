@@ -1,0 +1,76 @@
+{
+ "id": "63b5ae36277a3ba0",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 40.5356520434391,
+     "name": "harmonic amplitudes (flat plateau against the single-atom SFA spectrum)",
+     "note": "70 as with SFA amplitudes"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.10.3",
+  "model": null,
+  "notes": "classical short-trajectory emission times per shot; burst-energy weighted; four modes give 71 as; 39 % of the shots do not reach H13",
+  "quantity": "std of the burst timing",
+  "question": "attosecond_timing_jitter",
+  "registered_utc": "2026-10-05T02:49:26+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "std of the attosecond burst timing (short trajectories, H13-H25)"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 150000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, single-mode BSV, <I> = 1.5e14 W/cm^2: attosecond timing jitter",
+   "medium": {
+    "kind": "gas_jet",
+    "params": {
+     "length_mm": 1.0,
+     "position_zR": 0.0,
+     "pressure_mbar": 10.0,
+     "waist_um": 30.0
+    }
+   },
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "6b758f32dc1e9597133856eb563dd93ca41f3ee7f02d21ed92160426381e0e6c",
+  "schema": 1,
+  "target_experiment": "shot-resolved attosecond streaking or RABBITT of argon harmonics H13-H25 driven by single-mode BSV",
+  "units": "as",
+  "validity": null,
+  "value": 110.62901591350979,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

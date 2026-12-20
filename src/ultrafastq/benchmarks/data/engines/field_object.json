@@ -1,0 +1,33 @@
+{
+ "drivers": {
+  "bsv": {
+   "field": 3.7314005250781946e-16,
+   "state": 0.0
+  },
+  "coherent": {
+   "field": 2.780132729726354e-16,
+   "state": 0.0
+  },
+  "thermal": {
+   "field": 2.528681010913626e-16,
+   "state": 0.0
+  }
+ },
+ "multimode": {
+  "state": 0.0,
+  "vacuum_share": 3.902840080122999e-12
+ },
+ "propagation": {
+  "covariance": 2.5757232696067073e-15,
+  "tangent_vs_linear": 2.438191689172864e-12
+ },
+ "spectra_units_modes": {
+  "mode_spec": 0.0,
+  "si": 1.2154125346547675e-16,
+  "spectrum": 2.430825069309535e-16
+ },
+ "uppe": {
+  "energy": 2.0946013223888116e-06,
+  "tangent_vs_linear": 2.624894087691818e-12
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "note": "Large run stores kept outside the repository. A staged deposit has its files' sizes and SHA-256 digests; the authors deposit it at publication and add its DOI and URLs here. ultrafastq.data.fetch verifies every file against these digests. A staged deposit is listed as the cluster returned it, with the directories of the computing account and the names of its hosts in its files; before the upload its files are passed through tools/scrub_identifiers.py and their sizes and digests are recorded again, and the files the repository derives from it are those the extractor writes from the files as uploaded.",
+ "deposits": {
+  "long-runs-2026-10-09-native-tdse3d": {
+   "title": "ultrafastq long runs: the native 3D TDSE runs of 2026-10-09, every run in compact form",
+   "description": "All 2,083 run outputs of the native 3D TDSE runs (3D hydrogen node and importance-shot ensembles, argon and xenon saturation scans and ensembles, the windowed-kernel, ten-mode and CEP runs): runs_meta/ holds every JSON with its metadata and short arrays exactly; runs_arrays_float32.npz holds the arrays of 200 or more entries in float32 (agreeing with the originals to 6e-8 relative), each referenced from the JSON as npz:<hash>.",
+   "files": [{"name": "round7_runs_compact.tar.xz", "size": 18158316, "sha256": "787bdc1731bc9dbdcfa9095faa9aba29e478684963cedcfdecfa4528f0298183"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-09_native_tdse3d/data/raw"],
+   "derived_by": "docs/long_runs/2026-10-09_native_tdse3d/extract.py",
+   "notes": "Returned by the cluster operator on 2026-10-09. The full-precision original (68 MB) is kept on the cluster (docs/long_runs/2026-10-09_native_tdse3d/data/cluster_results_round7.md). Licence proposed; the authors confirm it at deposit."
+  },
+  "long-runs-2026-10-10-bunching-photoelectrons": {
+   "title": "ultrafastq long runs: the photoelectron and bunching runs of 2026-10-10, every run in compact form",
+   "description": "All 371 run outputs of the photoelectron and bunching runs in one NumPy archive, keys <run>::<array>; arrays of 200 or more elements in float32 or complex64 (agreeing with the originals to 6e-8 relative), scalars and short arrays exact; for R8-3a the two angular views that the merge evaluates.",
+   "files": [{"name": "results_round8_compact.npz.xz", "size": 16879392, "sha256": "5697793e8eddbbd55fcdd207e077c514f4d10adc598ae96f79213d907bbb0348"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-10_bunching_photoelectrons/data/raw"],
+   "derived_by": "docs/long_runs/2026-10-10_bunching_photoelectrons/extract.py",
+   "notes": "Returned by the cluster operator on 2026-10-10. The full-precision returns with all angles (169 MB) are kept on the cluster. Licence proposed; the authors confirm it at deposit."
+  },
+  "long-runs-2026-10-15-headroom-replicas": {
+   "title": "ultrafastq long runs: the headroom and replica runs of 2026-10-15, the returned results",
+   "description": "The members of the returned archive ultrafastQ_round9_results.zip (Princeton Della, library 2.15.1, 1,198 runs) that docs/long_runs/2026-10-15_headroom_replicas/extract.py reads: every result file of R9-1 to R9-8 and R8-7 to R8-9 packed losslessly by the operator (results_round9_packed.tar.xz: one NumPy archive per family with its JSON skeleton), the outputs of the commands of R8-9 to R8-13 (results_round9_commands.tar.xz), the merge summary_round9.json, the operator's report, the calibration map of R9-6 and the measured task costs.",
+   "files": [{"name": "results_round9_packed.tar.xz", "size": 22720520, "sha256": "7b8a1632416a55aa1c40223df5b49dda2d9e3e743f469959b22de7af9b141a93"}, {"name": "results_round9_commands.tar.xz", "size": 39688, "sha256": "cd98dfcbbd308350043c9cfe8891461b3e87b52f670c818399df99cfec23510d"}, {"name": "summary_round9.json", "size": 90079, "sha256": "bf4f9f93207224d765774d459e6b62def469221ac462002a640d5a94a3a11517"}, {"name": "cluster_results_ultrafastQ_round9.md", "size": 27693, "sha256": "9b4db31cc8f7d1f6177ab3a27e8e9b4945789322e74f5b03b5f364b9466fb7d3"}, {"name": "ar_1600nm_13c_ppt_p_3d.json", "size": 2002, "sha256": "eea46f18bd0f93471fcd72603eca30aa4b077eea34d135df93ee017e88c9a01c"}, {"name": "task_costs_round9_measured.tsv", "size": 383167, "sha256": "4dd5909a08497531a779e262a0b85b7a08e65ab2020c2d5afda07af0a514a83a"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-15_headroom_replicas/data/raw", "docs/long_runs/2026-10-15_headroom_replicas/data/summary_round9.json", "docs/long_runs/2026-10-15_headroom_replicas/data/cluster_results_round9.md", "docs/long_runs/2026-10-15_headroom_replicas/data/ar_1600nm_13c_ppt_p_3d.json", "docs/long_runs/2026-10-15_headroom_replicas/data/task_costs_round9_measured.tsv"],
+   "derived_by": "docs/long_runs/2026-10-15_headroom_replicas/extract.py",
+   "notes": "Returned by the cluster on 2026-10-15; the archive also holds the operator's scripts, task lists and logs, which the repository does not use. The extractor reads the archive or a directory of these files and runs none of their code."
+  },
+  "long-runs-2026-10-15-bunching-400-samples": {
+   "title": "ultrafastq long runs: the 400-sample bunching runs of 2026-10-15, the returned results",
+   "description": "The members of the returned archive ultrafastQ_round10_results.zip (Princeton Della, library 2.16.0, stage A: 119 runs, and the 21 shots of stage B's B3 returned by the partial delivery) that docs/long_runs/2026-10-15_bunching_400_samples/extract.py reads: every .npz and .json output (results_round10.tar.xz, without R10-2's surface records, which stay on the cluster), the merge summary_round10.json, the operator's report and its reading of R10-3b's axis spectra, stage B's report and the measured task costs.",
+   "files": [{"name": "results_round10.tar.xz", "size": 11253956, "sha256": "caa3aff9085e78006429e0bc67627cc4fd1c2d6b7fc1914a6b077482b32a392d"}, {"name": "summary_round10.json", "size": 35284, "sha256": "708e972b78cc2c8f3ed97487c48b73407af676bc01ac03fe462a5b5511103362"}, {"name": "cluster_results_ultrafastQ_round10.md", "size": 24931, "sha256": "b1349ab743a33c8d8ce450349ee74b7429e38182ce44385b8e2e2a12919f6fd7"}, {"name": "ops_r10_3b_axis.json", "size": 8048, "sha256": "9c7f061335f6827687eb3a59597140354c61bd12329568b58097dd0b55b7c3f0"}, {"name": "stage_b_report.json", "size": 45332, "sha256": "4c74d01cf2a052a9ef5263ae6fdd7fe6249021dd0f88b811e30331f90873524d"}, {"name": "task_costs_round10_measured.tsv", "size": 457551, "sha256": "4b9004f037a56d1ef5cd6d7a94f1d29ff97e2299499156cfe1b73a95e41502f1"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-15_bunching_400_samples/data/raw", "docs/long_runs/2026-10-15_bunching_400_samples/data/summary_round10.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/cluster_results_round10.md", "docs/long_runs/2026-10-15_bunching_400_samples/data/ops_r10_3b_axis.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/stage_b_report.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/task_costs_round10_measured.tsv", "docs/long_runs/2026-10-15_bunching_400_samples/data/outputs.json"],
+   "derived_by": "docs/long_runs/2026-10-15_bunching_400_samples/extract.py",
+   "notes": "Returned by the cluster on 2026-10-15 (a partial delivery: stage B was still running). R10-2's surface records (1.25 GB) and R10-3b's split records stay on the cluster for the converged-plateau runs."
+  },
+  "long-runs-2026-10-14-qrs-scid-gpu": {
+   "title": "ultrafastq long runs: the QRS, SCID and GPU runs of 2026-10-14, the returned results",
+   "description": "The members of the returned archive ultrafastQ_phaseA_results.zip (Princeton Della, library 2.20.0, 187.5 core-h: PA-1 the engine harness on a GPU, PA-2 harmonics of He and Ar in 3D with Qprop 3.2, PA-3 argon's photoelectron plateau with the Coulomb tail kept and cut, PA-4 SCID-TDSE against the native solver) that docs/long_runs/2026-10-14_qrs_scid_gpu/extract.py reads: every output without PA-3's surface records (results_phase_a.tar.gz), the merge summary_phase_a.json, the operator's report, the measured task costs and Qprop's time-step study.",
+   "files": [{"name": "results_phase_a.tar.gz", "size": 9883851, "sha256": "e18bbc0a735e2d8dee203be65fc5de2467e5bfaa5903a736c593f3613ed6d4cd"}, {"name": "summary_phase_a.json", "size": 32693, "sha256": "a9cd4b9c8fa4c6a6734b44a045abba5eebc37f465f2a93024cc2473ab407cc57"}, {"name": "report_phase_a.md", "size": 14506, "sha256": "4c6e5c483424f23317b4299d19d2e56bba45b18cfe70ae7ebeb880593c0716ba"}, {"name": "task_costs_phase_a_measured.tsv", "size": 6935, "sha256": "f31edcbf776cf03f98fb8a7d66ab65f0a551dc36b71a64648bb6ed60a375c953"}, {"name": "qprop_dt_convergence.json", "size": 919, "sha256": "0bed9f90a116787323e7d878c24149237581b4aa494f80133ab2d9b9f8048c93"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-14_qrs_scid_gpu/data/raw", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/summary_phase_a.json", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/cluster_results_phase_a.md", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/task_costs_phase_a_measured.tsv", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/qprop_dt_convergence.json", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/outputs.json"],
+   "derived_by": "docs/long_runs/2026-10-14_qrs_scid_gpu/extract.py",
+   "notes": "Returned by the cluster on 2026-10-14 and delivered on 2026-10-18. PA-3's surface records stay on the cluster; the converged-plateau runs completed PA-2 and repeated PA-3 on a corrected grid."
+  },
+  "long-runs-2026-10-22-converged-plateau": {
+   "title": "ultrafastq long runs: the converged-plateau runs of 2026-10-22, the returned results",
+   "description": "The members of the returned archive ultrafastQ_round10_supp_results.zip (Princeton Della, library 2.22.0, 291 tasks, 796.1 core-h: S1-S8 and the 400-sample bunching runs) that docs/long_runs/2026-10-22_converged_plateau/extract.py reads: every result file (results_round10_supp.tar.xz), the merge summary_round10_supp.json and its version without S7's Qprop runs, the operator's report, the measured task costs and the records of S1's shots.",
+   "files": [{"name": "results_round10_supp.tar.xz", "size": 17053500, "sha256": "44850dd11319de62a7943dd4c1e01b11ee7f01161637ea3b812247ed8f39df78"}, {"name": "summary_round10_supp.json", "size": 52959, "sha256": "a47fb0d7350e0b49072876e1c198dd89d6163447e0aee17d0fd7b1f642cacba8"}, {"name": "summary_round10_supp_without_qprop.json", "size": 52483, "sha256": "57aa6478bc27928a3838a6df77912b92be60728a3018be00323a2a08134f4919"}, {"name": "cluster_results_ultrafastQ_round10_supp.md", "size": 22454, "sha256": "39979664568696c60920f0eb053678f9dc2c5c38e57b8f6f03324db08744a1bd"}, {"name": "task_costs_round10_supp_measured.tsv", "size": 74277, "sha256": "d77b0553b8b856c00f149097f7caa781aaac0cbe4c6b1cd4f16b5b6dff52c2ab"}, {"name": "s1_records.json", "size": 615, "sha256": "2708cde4811ec9e9b5bb32f44dcbc5e156d2a3f2eece9be4d42677e3ec23ab09"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-22_converged_plateau/data/raw", "docs/long_runs/2026-10-22_converged_plateau/data/summary_round10_supp.json", "docs/long_runs/2026-10-22_converged_plateau/data/summary_round10_supp_without_qprop.json", "docs/long_runs/2026-10-22_converged_plateau/data/cluster_results_round10_supp.md", "docs/long_runs/2026-10-22_converged_plateau/data/task_costs_round10_supp_measured.tsv", "docs/long_runs/2026-10-22_converged_plateau/data/s1_records.json", "docs/long_runs/2026-10-22_converged_plateau/data/outputs.json"],
+   "derived_by": "docs/long_runs/2026-10-22_converged_plateau/extract.py",
+   "notes": "Returned by the cluster on 2026-10-22. S1's split records and S2's surface records stay on the cluster."
+  },
+  "long-runs-2026-10-22-tdcis-uppe-orbits": {
+   "title": "ultrafastq long runs: the TDCIS, UPPE and orbit runs of 2026-10-22, the returned results",
+   "description": "The compact archive ultrafastQ_phaseB_results.zip (Princeton Della, library 2.22.0 with the engines of ultrafastq 2.21.0, 340 library tasks and the independent codes RMT, Luna.jl and eTraj.jl, 1520.6 core-h) as returned: the outputs of PB-1 to PB-8, the merge summary_phase_b.json and its first version, the operator's report, the measured task costs and the independent codes' run metadata; docs/long_runs/2026-10-22_tdcis_uppe_orbits/extract.py reads it.",
+   "files": [{"name": "ultrafastQ_phaseB_results.zip", "size": 25180006, "sha256": "6ef7187ed3228c8df91a1dcb5e89ff0dd578888773f0bd470cefcbbcbbd3cc11"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/raw", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/summary_phase_b.json", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/summary_phase_b_merge15890669.json", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/cluster_results_phase_b.md", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/task_costs_phase_b_measured.tsv", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/core_hours_phase_b.tsv"],
+   "derived_by": "docs/long_runs/2026-10-22_tdcis_uppe_orbits/extract.py",
+   "notes": "Returned by the cluster on 2026-10-22. The full outputs (the RMT runs' time series among them) stay on the cluster; the merge of the cells tdcis-single-orbital and tdcis-xenon-giant-resonance against RMT is rerun there with the reader of ultrafastq 2.23.0."
+  },
+  "long-runs-2026-10-31-xenon-rmt-absorbers": {
+   "title": "ultrafastq long runs: the xenon, RMT and absorber runs of 2026-10-31, the returned results",
+   "description": "The compact archive ultrafastQ_round11_results.zip (Princeton Della, library 2.24.0: 903 array tasks, R11-1's seven TDCIS tasks in the directory of the TDCIS, UPPE and orbit runs, RMT's diagnosis and strong-field run, nine Luna.jl runs, a Qprop run and the commands of R11-9; 1,523 core-h) as returned: the outputs of R11-1 to R11-10 without the surface records, the merges summary_round11.json and summary_phase_b_round11.json, the operator's report, the measured task costs, the commands' outputs and the independent codes' run metadata; docs/long_runs/2026-10-31_xenon_rmt_absorbers/extract.py reads it and runs none of its code.",
+   "files": [{"name": "ultrafastQ_round11_results.zip", "size": 22000408, "sha256": "363a56ad1b9de358ed6285070beb34e8caf99b93f4b438d539a07d0b7497e51c"}],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": ["docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/raw", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_round11.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_round11_oct25.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_phase_b_round11.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/cluster_results_round11.md", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/task_costs_round11_measured.tsv", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/sacct_round11_jobs.txt", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/commands_round11.log", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/outputs.json"],
+   "derived_by": "docs/long_runs/2026-10-31_xenon_rmt_absorbers/extract.py",
+   "notes": "Returned by the cluster on 2026-10-31. R11-4's surface records (3.3 GB), the RMT production directory (3.7 GB of time series), R11-1's argon record (191 MB) and the full tarball stay on the cluster until the authors confirm the integration. The trajectory scan's rerun (raw/traj_r11.json) is ingested into docs/long_runs/2026-09-26_trajectory_level/data by docs/long_runs/2026-10-31_xenon_rmt_absorbers/ingest.py."
+  },
+  "long-runs-2026-11-03-independent-codes": {
+   "title": "ultrafastq long runs: the independent-code runs of 2026-11-03, the returned results",
+   "description": "The compact archive ultrafastQ_phase_c_results.zip (Princeton Della, library 2.25.0: 573 task lines of the nine families PC-1 to PC-9, the builds of tRecX, Octopus and SALMON, the six TDDFT lines; 415.4 core-h) as returned: the merge summary_phase_c.json, the operator's report, the measured task costs, results_phase_c.tar.gz (every output), logs.tar.gz (the array logs) and the independent codes' run directories, inputs, build logs and wrappers without their sources and binaries; docs/long_runs/2026-11-03_independent_codes/extract.py reads it and runs none of its code.",
+   "files": [
+    {
+     "name": "ultrafastQ_phase_c_results.zip",
+     "size": 13513910,
+     "sha256": "27aae4ae5d4431c64b2eb56b622320b9754e0311c561a14b3f3f2ccc480f8ea4"
+    }
+   ],
+   "licence": "CC-BY-4.0",
+   "status": "staged",
+   "doi": null,
+   "urls": {},
+   "derived": [
+    "docs/long_runs/2026-11-03_independent_codes/data/raw",
+    "docs/long_runs/2026-11-03_independent_codes/data/summary_phase_c.json",
+    "docs/long_runs/2026-11-03_independent_codes/data/cluster_results_phase_c.md",
+    "docs/long_runs/2026-11-03_independent_codes/data/task_costs_phase_c_measured.tsv",
+    "docs/long_runs/2026-11-03_independent_codes/data/sacct_phase_c_jobs.txt",
+    "docs/long_runs/2026-11-03_independent_codes/data/commands_phase_c.log",
+    "docs/long_runs/2026-11-03_independent_codes/data/tasks.json",
+    "docs/long_runs/2026-11-03_independent_codes/data/outputs.json"
+   ],
+   "derived_by": "docs/long_runs/2026-11-03_independent_codes/extract.py",
+   "notes": "Returned by the cluster on 2026-11-03. The codes' sources and installs (Octopus, SALMON, libxc: about 1.5 GB; tRecX's source and build: 313 MB) were left out by the operator; the archive holds every output of the runs."
+  }
+ }
+}

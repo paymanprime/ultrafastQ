@@ -1,0 +1,17 @@
+# A template for any SLURM cluster: copy it to profiles/<site>/, fill in the account and partition, and set the limits
+# of the site (jobs at a time, the minimum run time of a job that is not throttled, the size of job groups).
+executor: slurm
+jobs: 500
+latency-wait: 60
+keep-going: true
+rerun-incomplete: true
+retries: 1
+printshellcmds: true
+default-resources:
+  - slurm_account=ACCOUNT
+  - slurm_partition=PARTITION
+  - runtime=60
+  - mem_mb_per_cpu=4000
+  - cpus_per_task=1
+group-components:
+  - nodes=1                      # one SLURM job per node job: the executor plugin sums a group's resources (the headroom and replica runs)

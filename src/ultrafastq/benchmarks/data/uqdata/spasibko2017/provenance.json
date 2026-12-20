@@ -1,0 +1,19 @@
+{
+ "converted_by": "ultrafastq.expdata.uqdata",
+ "date": "2026-10-11",
+ "script": "ultrafastq.expdata.uqdata.from_spasibko_table",
+ "source_files": [
+  {
+   "name": "spasibko2017_enhancement.csv",
+   "sha256": "95c77aeb45373dd220fd6720b0cf718b5e46b3fd9272e7ed3d1ff44ee91a273a"
+  },
+  {
+   "name": "spasibko2017_gn.csv",
+   "sha256": "76f94da95fdf48456ef2552763a1d515477cebbf71c1ec9f073981133eaf8a7e"
+  },
+  {
+   "name": "spasibko2017_pseudocoherent.csv",
+   "sha256": "3a72b4ea3aa4ca49cde3c4626434df521600cad25817f15cc042bc6a2db94fd5"
+  }
+ ]
+}

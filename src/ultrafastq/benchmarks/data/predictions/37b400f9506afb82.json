@@ -1,0 +1,89 @@
+{
+ "id": "37b400f9506afb82",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "definition",
+     "low": 2.34952064225112,
+     "name": "end measure (fixed reference energy)",
+     "note": "c_e level 3.95 with the end 2.5 decades below the level at 3 Up(<I>)"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.3782402375304998,
+     "kind": "model",
+     "low": 0.3782402375304998,
+     "name": "orbit model against the SFA",
+     "note": "the model term of the photoelectron predictions, 6 % of the level, which the SFA at the registered configuration tests (record photoelectrons)"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "3.1.3",
+  "model": null,
+  "notes": "orbit model with depletion weights; I_sat 3.137e+14 W/cm^2 (ppt_p, 90 % depletion); c_e = 5.53 and 7.08 at x = 0.35 and 0.5. The harmonic c of R1 (1.2-1.7) is lower under either end measure. SFA ensemble and 3D: cluster round 8 (R8-3)",
+  "quantity": "electron clamp factor c_e (level)",
+  "question": "electron_clamp_factor",
+  "registered_utc": "2026-11-20T02:48:20+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "end_measure": "scale-free (2.5 decades below the spectrum at half the energy)",
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "electron clamp factor c_e",
+    "x_range": [
+     0.35,
+     0.5
+    ]
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 109788327654230.81,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, 8 cycles, single-mode BSV, 0.35-0.5 I_sat",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "ppt_p"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "fe011552a72046f2d595c52bdcb068b5f56df02b9bbaaf7685da1e9cb98a0be9",
+  "schema": 1,
+  "scoring": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "supersedes": {
+   "id": "f5244571303aceae",
+   "reason": "computed with the amplitude tail exp(-(2/3) xi^1.5) on the probability weights of the orbit model and with the returns of the cutoff orbits read at the time samples (5.894); the weights take the squared Airy tail exp(-(4/3) xi^1.5) and the returns are interpolated between the samples (6.304)"
+  },
+  "target_experiment": "the high-energy end of the rescattered photoelectron spectrum of a Ar target driven by single-mode BSV at 800 nm (velocity-map imaging), against the single-atom end curve, at 0.35-0.5 I_sat",
+  "units": "",
+  "validity": null,
+  "value": 6.304003958841664,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

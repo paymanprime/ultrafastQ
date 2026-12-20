@@ -1,0 +1,115 @@
+{
+ "name": "ar_800nm_8c_ppt_p_3d",
+ "base_model": "ppt_p",
+ "ionization_potential": 0.5792,
+ "omega": 0.057,
+ "n_cycles": 8.0,
+ "envelope": "sin2 (field)",
+ "log_knots": [
+  -3.88026801267907,
+  -3.534532328813381,
+  -3.1887966449476917,
+  -2.843060961082003,
+  -2.497325277216314,
+  -2.151589593350625
+ ],
+ "log_k": [
+  0.729934445740387,
+  0.3476489169196318,
+  -0.04801810035874222,
+  -0.3854435398617719,
+  -0.7753216410648868,
+  -1.1919241139294239
+ ],
+ "domain": {
+  "F_env_au": [
+   0.020645291240346957,
+   0.11629914241939353
+  ],
+  "omega_au": 0.057,
+  "wavelength_nm": 799.3578947368421,
+  "n_cycles": 8.0,
+  "pulse": "sin^2 field envelope",
+  "intensity_wcm2": [
+   59833000000000.0,
+   474670000000000.0
+  ]
+ },
+ "parent": "atoms/3d-sae",
+ "metrics": {
+  "rms_lnY": 0.04164062672615533,
+  "n_points": 10,
+  "max_rel_depletion_error_0p5_2_Isat": 0.029281584664106908,
+  "I_sat_model": 410552666872989.9,
+  "I_sat_parent": 411994171016308.9,
+  "I_sat_rel_error": -0.0034988459661045024,
+  "I_sat_base": 313770215859855.0,
+  "I_sat_base_rel_error": -0.2384110311904526,
+  "K_range": [
+   0.3036364704800486,
+   2.074944581759837
+  ],
+  "cv_max_rel_depletion_error_0p5_2_Isat": 0.025976063961623774
+ },
+ "residuals": [
+  {
+   "I": 59833000000000.0,
+   "D_parent": 0.0002831329176282704,
+   "D_model": 0.00027240689865282164
+  },
+  {
+   "I": 75315000000000.0,
+   "D_parent": 0.0010487685794300372,
+   "D_model": 0.0011324629011577603
+  },
+  {
+   "I": 94802000000000.0,
+   "D_parent": 0.0043282189408681004,
+   "D_model": 0.004324396537553232
+  },
+  {
+   "I": 119330000000000.0,
+   "D_parent": 0.016160519349757818,
+   "D_model": 0.01498342849229728
+  },
+  {
+   "I": 150210000000000.0,
+   "D_parent": 0.044350615856145414,
+   "D_model": 0.04641782987845611
+  },
+  {
+   "I": 189080000000000.0,
+   "D_parent": 0.1252181447613545,
+   "D_model": 0.12640583793931326
+  },
+  {
+   "I": 238000000000000.0,
+   "D_parent": 0.3031330789652068,
+   "D_model": 0.2942568620489957
+  },
+  {
+   "I": 299580000000000.0,
+   "D_parent": 0.5582133504904119,
+   "D_model": 0.5595492219402913
+  },
+  {
+   "I": 377100000000000.0,
+   "D_parent": 0.8227614532436353,
+   "D_model": 0.8295878765535265
+  },
+  {
+   "I": 474670000000000.0,
+   "D_parent": 0.9712903117365855,
+   "D_model": 0.9704357642041911
+  }
+ ],
+ "provenance": {
+  "source": "the native 3D TDSE runs (Princeton Della; ultrafastq 2.8.2; returned 2026-10-09)",
+  "parent": "the native 3D TDSE (ultrafastq.tdse3d, FE-DVR, length gauge), Tong-Lin potential, closed p shell from the m = 0 and m = 1 channels",
+  "parent_data": "docs/long_runs/2026-10-09_native_tdse3d/data/summary_round7.json",
+  "sha256": "1d383862d175f87387adcb8e9126fda42009f31c709ca1a1d36fd3be9e7c147e",
+  "fit": "strong_field.calibrate_rates (docs/long_runs/2026-10-09_native_tdse3d/analysis.py); I_sat of the parent curve from strong_field.calibration.saturation_from_curve",
+  "library": "2.15.0",
+  "date": "2026-10-10"
+ }
+}

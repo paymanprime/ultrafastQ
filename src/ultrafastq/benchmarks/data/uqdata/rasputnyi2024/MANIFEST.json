@@ -1,0 +1,19 @@
+{
+ "content_hash": "c73189fd57d4333880610662c05569e8a487ae7a9921ffb25f6d4a57eb79a5b4",
+ "files": {
+  "data/bsv_H4_yield.json": "77ecbb3df82095d80c828cfa830af2e99f1156c133242f8eba642a568eab6475",
+  "data/bsv_H5_yield.json": "183c0eaa5ab2a9f92d4d345064cb588a9c013ad2e2d41a693ac9d5b695882217",
+  "data/bsv_H6_yield.json": "185e57175f24aa4c80d97c9b819b00ff3715b53c25fe922bcb0aea48893f3bfd",
+  "data/bsv_H7_yield.json": "42c3b11d0f3452d4b4b0979fbc86d57cead1c54f04e3a1b3e8c78c5188977550",
+  "data/coherent_H4_yield.json": "13f43beda2acd067e421bb66245b9ee15cfe71ed55cb8fe168c3574fd897a867",
+  "data/coherent_H5_yield.json": "676ca431c30b4d891ae5410c5c19de164904e4c781de66012f442f200aad5f4f",
+  "data/coherent_H6_yield.json": "66695cf45d8d54d391c3c339147384d646ef43a4badaf730b46fd6bd59ac5003",
+  "data/coherent_H7_yield.json": "04a5545d5dea91fe07e78944d8f8b662e3a78cb16ae90106b59fd07fdc1ccc59",
+  "detector.json": "fc047f43732a6af7f02f48d8064397adda7dea5eaf481796c52b45c7cf0d28da",
+  "experiment.json": "529e6a310451201287dd0ce6e1e07b1f95f0b5024f0627ae842b638eb7836136",
+  "licence.json": "2d4c262c910fc02454e19f2c9551901e06bd9c41a93b2037b83044e098fe0164",
+  "provenance.json": "77aa509c9ab08cf28d0741f02bed3e6deab66eab788e9e4edb387a36cf2b4133"
+ },
+ "key": "rasputnyi2024",
+ "schema_version": "1.0"
+}

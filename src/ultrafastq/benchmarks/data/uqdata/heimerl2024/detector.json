@@ -1,0 +1,8 @@
+{
+ "adapter": "povm.adapters.from_electron_counter",
+ "calibration": {
+  "nuisance": "detection efficiency and multi-hit loss",
+  "route": "not stated in the source"
+ },
+ "model": "electron counter"
+}

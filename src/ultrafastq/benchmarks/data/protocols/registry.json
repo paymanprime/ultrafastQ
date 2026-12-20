@@ -1,0 +1,20 @@
+{
+ "heimerl2024": {
+  "hash": "8c0788e1abceb51092d52b2b73d662e3edfad3d7e335c320a52c758e59538655",
+  "amendments": 3,
+  "registered": "2026-10-06",
+  "registered_before_data": false
+ },
+ "rasputnyi2024": {
+  "hash": "b26752f7cc316c13c4fee07ba5b048e1d714aa3bba63dbe7dcd55193ab453e82",
+  "amendments": 1,
+  "registered": "2026-10-06",
+  "registered_before_data": false
+ },
+ "spasibko2017": {
+  "hash": "a6ed5e68aabe424426a2b971ab8cfbee7e81ced3136d6f2e790d064975324d06",
+  "amendments": 2,
+  "registered": "2026-10-06",
+  "registered_before_data": false
+ }
+}

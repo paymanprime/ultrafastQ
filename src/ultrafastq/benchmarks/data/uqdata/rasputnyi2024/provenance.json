@@ -1,0 +1,39 @@
+{
+ "converted_by": "ultrafastq.expdata.uqdata",
+ "date": "2026-10-11",
+ "script": "ultrafastq.expdata.uqdata.from_rasputnyi_source_data",
+ "source_files": [
+  {
+   "name": "fig3a_coherent_H4_yield_vs_intensity.csv",
+   "sha256": "b85c9312af423a07eaddc4503f9a3469209ee4b95683e752199021578e464010"
+  },
+  {
+   "name": "fig3b_coherent_H5_yield_vs_intensity.csv",
+   "sha256": "28180d3777cd9764e8ec2c0a5078bbc05d75a0413dc5b3ae154a5491d7a333bc"
+  },
+  {
+   "name": "fig3c_coherent_H6_yield_vs_intensity.csv",
+   "sha256": "f08a22ab65e9e191e3a6acbc878f8217ece50dc54d721cff23a2cf1419840a84"
+  },
+  {
+   "name": "fig3d_coherent_H7_yield_vs_intensity.csv",
+   "sha256": "db69fcd63f78e3a29152d2eeb04da85a2c5aa2464d0fa6d1d11eab7c80a7b4eb"
+  },
+  {
+   "name": "fig3e_bsv_H4_yield_vs_intensity.csv",
+   "sha256": "d04a690ef461cfb048a23d5ba6bf3e3b09eaa73503321729e7fea123f12a3d2a"
+  },
+  {
+   "name": "fig3f_bsv_H5_yield_vs_intensity.csv",
+   "sha256": "de373ddc19417bb6a6e336f7ed0b9b4555d2f9be77db04a16634316cfbab7e94"
+  },
+  {
+   "name": "fig3g_bsv_H6_yield_vs_intensity.csv",
+   "sha256": "0468d0987ab4be5ef9bb703714ef8f1454582e0914d6a1700ea9dc832c16f378"
+  },
+  {
+   "name": "fig3h_bsv_H7_yield_vs_intensity.csv",
+   "sha256": "622dd4407ce90ffc5ad98e3430dcbc4478bcedd678af3f1e233eb0a927e9652c"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "d8b921b08121c142",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": []
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.8.2",
+  "model": null,
+  "notes": "The plan file was revised after the results (its modification time is later); its M6 text says the runs were running. The values are reproduced with the current library in 'reproduced_now'. reproduced_now: I_sat 1.4069e+14, c 1.4330; qualitative: c falls slowly beyond 32 cycles",
+  "quantity": "c from the depletion-time argument",
+  "question": "clamp_factor",
+  "registered_utc": "2026-10-04T06:42:35+00:00",
+  "retroactive": {
+   "justification": "the registry did not exist; the Pillar C scope plan names the long-pulse clamp test as the prediction made before its results",
+   "made_on": "2026-09-25, while round-2 tasks B1 and B2 were running, before their results",
+   "source": "cluster_round3.md, section M6 (predictions recorded before the round-2 results); the round-3 operator prompt (1000 cycles, exact + PPT: I_sat about 1.05e14, c about 1.48); CHANGELOG 2.4.37 and 2.4.38"
+  },
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "depletion_threshold": 0.9,
+    "level_definition": "level over 0.35-0.7 I_sat (in use when registered)",
+    "quantity": "c from the depletion-time argument",
+    "survival": 0.1
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 70550000000000.0,
+    "n_cycles": 300.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "hydrogen, 800 nm, 300 cycles, one-mode BSV, adk",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "H"
+   }
+  },
+  "scenario_fingerprint": "77d45fa4f7e8b22d44ca6a3700ce61fe245da6cbd8f8bc8d2f059d1c694729a7",
+  "schema": 1,
+  "target_experiment": "round-2 cluster task B1",
+  "units": "",
+  "validity": null,
+  "value": 1.43,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": [
+  {
+   "allowed_with_ranges": 0.4217468646035336,
+   "difference": -0.04320755105154328,
+   "evidence_class": "MI",
+   "k": 2.0,
+   "library_version": "2.8.2",
+   "measurement": {
+    "definition": "level over 0.35-0.7 I_sat; the range is c over the individual means",
+    "high": 0.0,
+    "independent_code": false,
+    "kind": "simulation",
+    "low": 0.0,
+    "range_high": 0.4217468646035336,
+    "range_low": 0.07742589952546441,
+    "source": "clamp_long_pulses.json, H_800_300c_M1_adk (round-2 cluster task B1)",
+    "value": 1.3867924489484567
+   },
+   "notes": "scored with the stored simulation results",
+   "outcome": "consistent within the systematic ranges",
+   "pull": -Infinity,
+   "registration_id": "d8b921b08121c142",
+   "relative_difference": -0.030215070665414883,
+   "scored_utc": "2026-10-04T06:42:35+00:00",
+   "sigma": 0.0,
+   "within_systematic_band": true
+  }
+ ]
+}

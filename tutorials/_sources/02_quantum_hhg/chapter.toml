@@ -1,0 +1,141 @@
+number = 2
+title = "Quantum high-harmonic generation"
+summary = "HHG driven by quantum light and the quantum state of the light it emits: ensemble spectra and the BSV cutoff, the displacement picture, cats and Wigner negativity, the exact electron-photon solvers and the matrix-product chain of modes, the multimode Gaussian comb, emission sources, click statistics, entangled combs from resonant media and seeded sidebands, the fluctuation-operator expansion, and the showcases of the quantum state of the harmonics and of the back-action on the driver."
+
+[[notebooks]]
+file = "01_quantum_driven_spectra"
+title = "HHG with classical and quantum drivers: ensemble spectra"
+summary = "The intensity ensemble S = int P(I) S_cl(I) dI of coherent, thermal and bright-squeezed-vacuum drivers, the Schmidt-mode number, the clamp by depletion, convergence in the number of shots, and a TDSE atom in the same ensemble."
+budget_s = 120
+figures = [
+    "setup:bsv_driver>gas_jet@0",
+    "mechanism:intensity_law@1",
+    "mechanism:three_step@2",
+    "result:experiment@3",
+    "mechanism:depletion@4",
+    "result:experiment@4",
+    "result:experiment@6",
+]
+
+[[notebooks]]
+file = "02_bsv_cutoff_and_force"
+title = "BSV-driven HHG: cutoff extension, cutoff fluctuations and the photon-statistics force"
+summary = "How far the BSV tail pushes the cutoff (with the saturation cap), shot-to-shot cutoff fluctuations as a Fano-factor witness, and the photon-statistics force on electron trajectories."
+budget_s = 30
+figures = [
+    "setup:bsv_driver>gas_jet@0",
+    "mechanism:intensity_ensemble@1",
+    "mechanism:depletion@2",
+    "result:design_estimate@4",
+    "result:trajectories@5",
+    "result:force_panels@5",
+]
+
+[[notebooks]]
+file = "03_displacement_and_conditioning"
+title = "The quantum state of the harmonics: displacement picture and conditioning"
+summary = "Mode displacements from a dipole, the conditioned driver as a coherent-state superposition, driver-harmonic entanglement, conditioning a Gaussian joint state on a harmonic photon, and the washout by a fluctuating driver."
+budget_s = 30
+figures = [
+    "setup:coherent_driver>gas_jet>dichroic>conditioned_driver_end>click_detector@0",
+    "mechanism:conditioning@2",
+    "mechanism:phase_space@4",
+]
+
+[[notebooks]]
+file = "04_cats_kittens_negativity"
+title = "Non-Gaussian harmonic states: cats, kittens and Wigner negativity"
+summary = "Exact sum-of-Gaussians cats and kittens, photon-subtracted and photon-added squeezed vacuum, negativity volume, stellar rank, quantum non-Gaussianity, loss, and the Gaussian-breakdown diagnostic."
+budget_s = 30
+figures = [
+    "mechanism:conditioning@1",
+    "mechanism:phase_space@1",
+    "mechanism:phase_space@2",
+    "mechanism:phase_space@4",
+]
+
+[[notebooks]]
+file = "05_single_mode_qed"
+title = "The exact electron-photon wavefunction and multitrajectory Ehrenfest"
+summary = "SingleModeQED (de-la-Pena et al. 2025): the quantized driving mode on a joint grid, the semiclassical limit, electron-photon entanglement, squeezed initial states, and Ehrenfest trajectories against the exact yields."
+budget_s = 150
+figures = ["card:SingleModeQED@1"]
+
+[[notebooks]]
+file = "06_quantized_harmonic_modes"
+title = "Two quantized harmonic modes: inter-harmonic correlations from the exact wavefunction"
+summary = "HarmonicModeQED (de-la-Pena et al. 2026, preprint) from the stationary ground state: photon numbers, inter-harmonic g2, the Cauchy-Schwarz ratio and its Fock convergence, the focal average, and the cylindrical 3D atom."
+budget_s = 150
+figures = ["card:HarmonicModeQED@1", "card:CylindricalAtom@6"]
+
+[[notebooks]]
+file = "07_mode_chain_mps"
+title = "Many quantized modes as one matrix-product state"
+summary = "MultimodeQEDChain: the star of modes mapped exactly to a chain, two-site TDVP on tensornet, agreement with the grid propagator, the classical current at weak coupling, and convergence in the bond dimension."
+budget_s = 180
+figures = ["mechanism:mode_chain@1", "card:MultimodeQEDChain@2"]
+
+[[notebooks]]
+file = "08_gaussian_comb"
+title = "The harmonic comb as a multimode Gaussian state"
+summary = "The joint Gaussian state of the comb from a TDSE atom's connected dipole kernel, Williamson and Bloch-Messiah, supermode squeezing, multimode entanglement, intensity covariances and loss."
+budget_s = 30
+figures = ["card:KernelSource@1", "card:TDSEAtom1D@1", "mechanism:comb_graph@4"]
+
+[[notebooks]]
+file = "09_sources_and_cumulants"
+title = "Emission sources and the cumulant ladder"
+summary = "Every medium as an EmissionSource, the protocol checks, the cumulant ladder and the representation each order reaches, the route a source supports, N-emitter scaling, and the agreement of three routes for one atom."
+budget_s = 60
+figures = [
+    "card:KernelSource@1",
+    "card:KernelSource@1",
+    "card:_LindbladSource@1",
+    "card:KernelSource@1",
+    "card:KernelSource@1",
+    "card:KernelSource@1",
+]
+
+[[notebooks]]
+file = "10_click_statistics"
+title = "Click statistics and quantum non-Gaussianity"
+summary = "Multiplexed click detection, the sub-binomial witness, interorder heralding, the Gaussian-mixture boundary and the QNG depth, Duan-Simon, and anti-bunching with its emitter-number dilution."
+budget_s = 20
+figures = ["setup:gaussian_state>8_click_detectors@0", "mechanism:click_statistics@1", "mechanism:povm_elements@1"]
+
+[[notebooks]]
+file = "11_resonant_entangler"
+title = "Resonant media and massively entangled harmonics"
+summary = "The dressed-state bridge channel of Yi et al. (PRX 15, 011023 (2025)): squeezed, entangled combs from a classical pump, pump control, Mollow twin beams that violate Cauchy-Schwarz, and multipath pair ranks."
+budget_s = 20
+figures = ["mechanism:resonant_entangler@0", "mechanism:comb_graph@2", "mechanism:resonant_entangler@3"]
+
+[[notebooks]]
+file = "12_sideband_entanglement"
+title = "Quantum-seeded HHG: sideband entanglement"
+summary = "Seed and sideband channels (Boroumand, preprint; Lemieux et al., Nat. Photonics 19, 767 (2025)): two-mode squeezing against beam-splitter conversion, multimode networks, projective state engineering and the super-bunching cascade."
+budget_s = 20
+figures = ["scenario:lemieux2025@0", "mechanism:comb_graph@2", "mechanism:phase_space@3"]
+
+[[notebooks]]
+file = "13_fluctuation_operator"
+title = "The fluctuation-operator expansion: inherited statistics and conditioning"
+summary = "Liu et al. (PRR 8, 023326 (2026)): response derivatives, the vacuum term of a coherent driver, inherited bunching and its Isserlis form, moment ordering, the validity edge against the ensemble, and the joint driver-harmonic state conditioned on a click."
+budget_s = 30
+figures = ["setup:amplitude_squeezed_driver>gas_jet@0"]
+
+[[notebooks]]
+file = "14_showcase_harmonic_statistics"
+title = "Showcase: the photon statistics of a harmonic of BSV-driven argon"
+summary = "The harmonic-state direction from a preset scenario to a certified answer: g2 of H19 of argon under single-mode bright squeezed vacuum, against the coherent driver and the stored certificate."
+budget_s = 300
+showcase = "harmonic_state"
+figures = ["scenario:argon-bsv@1", "explain:argon-bsv@2", "explain:argon-bsv, driver changed@3"]
+
+[[notebooks]]
+file = "15_showcase_conditional_driver"
+title = "Showcase: the driver conditioned on a harmonic click"
+summary = "The driver back-action direction from a preset scenario to a certified answer: the driver's photon number given a click on H19, the selection against the paid photons, BSV against coherent light."
+budget_s = 120
+showcase = "driver_back_action"
+figures = ["scenario:argon-bsv@1", "explain:argon-bsv@2", "explain:argon-bsv, driver changed@3"]

@@ -1,0 +1,19 @@
+{
+ "case": "h800",
+ "rates": "adk",
+ "weights": "pdc:2",
+ "K_eff": 1.9997737200725592,
+ "n_modes": 9,
+ "shapes": "envelope",
+ "x": 0.2,
+ "isat": 331100000000000.0,
+ "seed": 1,
+ "n": 384,
+ "mean_wcm2": 66220000000000.0,
+ "pts_per_cycle": 305,
+ "n_cycles": 8,
+ "legacy_envelope": false,
+ "end": 65.47315573770493,
+ "ionization": 0.04740701217398007,
+ "secs": 104.16320443153381
+}

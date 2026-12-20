@@ -1,0 +1,28 @@
+{
+ "axes": {
+  "harmonic_order": {
+   "unit": "",
+   "values": [
+    2.0,
+    3.0,
+    4.0
+   ]
+  }
+ },
+ "counting": [
+  0.08,
+  0.8,
+  6.0
+ ],
+ "description": "A_BSV^(n)/A_ps^(n), the n-th harmonic yield from BSV over the post-selected pseudo-coherent source",
+ "digitization": null,
+ "kind": "derived",
+ "name": "enhancement",
+ "systematic": null,
+ "unit": "",
+ "values": [
+  2.86,
+  13.6,
+  71.0
+ ]
+}

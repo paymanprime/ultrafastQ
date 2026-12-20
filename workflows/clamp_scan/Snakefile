@@ -1,0 +1,90 @@
+"""The clamp scan as a workflow: the clamp factor c of the points of the scan,
+one job per intensity of the saturation curve and per node of the BSV ensembles.
+
+    snakemake -s workflows/clamp_scan/Snakefile --profile profiles/local --directory RUN
+    snakemake -s workflows/clamp_scan/Snakefile --profile profiles/della --directory RUN accept_all
+
+Every job runs a step of ultrafastq.workflows.clamp (the library's code, with tests): the responses go to the
+content-keyed store (store/), the steps to runs/<point>/, the points to results/<point>.json, each with its provenance
+(<file>.prov.json).  accept_all compares every point with the stored one (docs/data/clamp_universality); a point computed
+in jobs equals, bit for bit, the one computed in one process."""
+import json
+from pathlib import Path
+
+from ultrafastq.workflows import clamp as C
+
+ROOT = Path(workflow.basedir).resolve().parents[1]           # the checkout
+configfile: str(Path(workflow.basedir) / "config.yaml")
+POINTS = config["points"]
+STORE = config.get("store", "store")
+REFERENCE = config.get("reference") or str(ROOT / "docs" / "data" / "clamp_universality")
+PY = "python -m ultrafastq.workflows.clamp"
+
+wildcard_constraints:
+    point="|".join(C.POINTS),
+    i=r"\d+",
+    k=r"\d+",
+    x=r"[0-9.]+",
+
+
+rule all:
+    input: expand("results/{point}.json", point=POINTS)
+
+
+rule accept_all:
+    input: expand("results/{point}.accepted.json", point=POINTS)
+
+
+rule grid:
+    output: "runs/{point}/grid_{i}.json"
+    resources: runtime=lambda w: C.cost_minutes(w.point, "grid")
+    shell: PY + " grid --point {wildcards.point} --index {wildcards.i} --store " + STORE + " --out {output}"
+
+
+checkpoint stage:
+    input: lambda w: expand("runs/{point}/grid_{i}.json", point=w.point, i=range(C.GRID_POINTS))
+    output: "runs/{point}/stage.json"
+    resources: runtime=lambda w: C.cost_minutes(w.point, "stage")
+    shell: PY + " stage --point {wildcards.point} --rows {input} --out {output}"
+
+
+def _means(w):
+    return json.loads(Path(checkpoints.stage.get(point=w.point).output[0]).read_text())["means"]
+
+
+def _nodes(w):
+    return [f"runs/{w.point}/node_x{m['x']}_{k}.json" for m in _means(w) for k in range(len(m["nodes"]))]
+
+
+def _coherent(w):
+    return [f"runs/{w.point}/coherent_x{m['x']}.json" for m in _means(w)]
+
+
+rule node:
+    input: "runs/{point}/stage.json"
+    output: "runs/{point}/node_x{x}_{k}.json"
+    group: "nodes"
+    resources: runtime=lambda w: C.cost_minutes(w.point, "node")
+    shell: PY + " node --point {wildcards.point} --stage {input} --x {wildcards.x} --k {wildcards.k} --store " + STORE + " --out {output}"
+
+
+rule coherent:
+    input: "runs/{point}/stage.json"
+    output: "runs/{point}/coherent_x{x}.json"
+    group: "nodes"
+    resources: runtime=lambda w: C.cost_minutes(w.point, "coherent")
+    shell: PY + " coherent --point {wildcards.point} --stage {input} --x {wildcards.x} --store " + STORE + " --out {output}"
+
+
+rule collect:
+    input: stage="runs/{point}/stage.json", nodes=_nodes, coherent=_coherent
+    output: "results/{point}.json"
+    resources: runtime=lambda w: C.cost_minutes(w.point, "collect")
+    shell: PY + " collect --point {wildcards.point} --stage {input.stage} --coherent {input.coherent} --store " + STORE + " --out {output}"
+
+
+rule accept:
+    input: "results/{point}.json"
+    output: "results/{point}.accepted.json"
+    params: reference=lambda w: str(Path(REFERENCE) / f"{w.point}.json")
+    shell: PY + " accept --point {wildcards.point} --result {input} --reference {params.reference} --out {output}"

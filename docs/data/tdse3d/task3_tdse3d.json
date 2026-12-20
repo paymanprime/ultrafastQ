@@ -1,0 +1,170 @@
+{
+ "provenance": {
+  "ultrafastq": "2.4.19",
+  "params": "/home/user/cluster_bundle_v2_38/config/params.json"
+ },
+ "rows": [
+  {
+   "I": 100000000000000.0,
+   "backend": "qprop",
+   "grid": {
+    "l_max": 60,
+    "dr": 0.1,
+    "r_abs": 100.0,
+    "absorber_width": 100.0,
+    "r_max": 200.0,
+    "absorber": "Qprop r^16, amplitude 100.0",
+    "dt_requested": 0.05,
+    "samples_per_cycle_requested": 400,
+    "qprop_log": "qprop 3.2 real_prop_uq\nE0 5.338025204887e-02 omega 5.700000000000e-02 n_cycles 8 tau 8.818505694287e+02\ndelta_r 1.000000e-01 ngps_x 2000 r_max 2.000000e+02 ell_grid_size 61 r_abs 1.000000e+02 imag_width 1.000000e+02 imag_ampl 1.000000e+02\ndt_requested 5.000000e-02 dt 4.999152887918e-02 nsteps 17640 stride 5 samples 3529 samples_per_cycle 441.000\ninitial norm 9.999999999999991e-01\n"
+   },
+   "end": 27.3664453125,
+   "end_dipole_route": 27.3664453125,
+   "plateau_db": -16.2338660736029,
+   "N_c": 20.965642125916776,
+   "ground_depletion": 0.016168579115886317,
+   "ionization_r20": 0.015693927269798347,
+   "ionization_bound": 0.014347366871898859,
+   "library": {
+    "sfa_adk": {
+     "end": 27.617151988636365,
+     "ionization": 0.008689061815501331,
+     "peak_rms_db_vs_3d": 9.988086175390366
+    },
+    "sfa_ppt_exact": {
+     "end": 27.617151988636365,
+     "ionization": 0.014810349177837634,
+     "peak_rms_db_vs_3d": 10.004710166904257
+    },
+    "tdse1d": {
+     "end": 27.625000000000004,
+     "ionization": 0.1947412303459682,
+     "peak_rms_db_vs_3d": 6.232172855705745
+    }
+   },
+   "ati": {
+    "E_1e-3_au": 1.035,
+    "E_over_Up": 4.720508807591879,
+    "peak_spacing_au": 2.0,
+    "omega": 0.057
+   }
+  },
+  {
+   "I": 150000000000000.0,
+   "backend": "qprop",
+   "grid": {
+    "l_max": 60,
+    "dr": 0.1,
+    "r_abs": 100.0,
+    "absorber_width": 100.0,
+    "r_max": 200.0,
+    "absorber": "Qprop r^16, amplitude 100.0",
+    "dt_requested": 0.05,
+    "samples_per_cycle_requested": 400,
+    "qprop_log": "qprop 3.2 real_prop_uq\nE0 6.537718993045e-02 omega 5.700000000000e-02 n_cycles 8 tau 8.818505694287e+02\ndelta_r 1.000000e-01 ngps_x 2000 r_max 2.000000e+02 ell_grid_size 61 r_abs 1.000000e+02 imag_width 1.000000e+02 imag_ampl 1.000000e+02\ndt_requested 5.000000e-02 dt 4.999152887918e-02 nsteps 17640 stride 5 samples 3529 samples_per_cycle 441.000\ninitial norm 9.999999999999991e-01\n"
+   },
+   "end": 34.1143359375,
+   "end_dipole_route": 34.1143359375,
+   "plateau_db": -20.09838619058307,
+   "N_c": 27.062498276594457,
+   "ground_depletion": 0.08510175210012427,
+   "ionization_r20": 0.08318242751640581,
+   "ionization_bound": 0.07210608959002729,
+   "library": {
+    "sfa_adk": {
+     "end": 34.490198863636365,
+     "ionization": 0.0822527900109623,
+     "peak_rms_db_vs_3d": 8.35786828804672
+    },
+    "sfa_ppt_exact": {
+     "end": 34.490198863636365,
+     "ionization": 0.07972813781395505,
+     "peak_rms_db_vs_3d": 8.359861600182295
+    },
+    "tdse1d": {
+     "end": 34.25,
+     "ionization": 0.43225694679590426,
+     "peak_rms_db_vs_3d": 5.3739030800208125
+    }
+   }
+  },
+  {
+   "I": 200000000000000.0,
+   "backend": "qprop",
+   "grid": {
+    "l_max": 60,
+    "dr": 0.1,
+    "r_abs": 100.0,
+    "absorber_width": 100.0,
+    "r_max": 200.0,
+    "absorber": "Qprop r^16, amplitude 100.0",
+    "dt_requested": 0.05,
+    "samples_per_cycle_requested": 400,
+    "qprop_log": "qprop 3.2 real_prop_uq\nE0 7.549107641041e-02 omega 5.700000000000e-02 n_cycles 8 tau 8.818505694287e+02\ndelta_r 1.000000e-01 ngps_x 2000 r_max 2.000000e+02 ell_grid_size 61 r_abs 1.000000e+02 imag_width 1.000000e+02 imag_ampl 1.000000e+02\ndt_requested 5.000000e-02 dt 4.999152887918e-02 nsteps 17640 stride 5 samples 3529 samples_per_cycle 441.000\ninitial norm 9.999999999999991e-01\n"
+   },
+   "end": 40.6123046875,
+   "end_dipole_route": 40.48734375000001,
+   "plateau_db": -19.399286896219227,
+   "N_c": 33.15935442727214,
+   "ground_depletion": 0.20664284285787904,
+   "ionization_r20": 0.203045567635613,
+   "ionization_bound": 0.19037426122645162,
+   "library": {
+    "sfa_adk": {
+     "end": 40.98835227272727,
+     "ionization": 0.28458510306831786,
+     "peak_rms_db_vs_3d": 8.444099530236278
+    },
+    "sfa_ppt_exact": {
+     "end": 40.98835227272727,
+     "ionization": 0.20798548757802549,
+     "peak_rms_db_vs_3d": 8.42600181323423
+    },
+    "tdse1d": {
+     "end": 40.37499999999999,
+     "ionization": 0.7019994598413681,
+     "peak_rms_db_vs_3d": 5.054712340813891
+    }
+   }
+  },
+  {
+   "I": 250000000000000.0,
+   "backend": "qprop",
+   "grid": {
+    "l_max": 100,
+    "dr": 0.1,
+    "r_abs": 100.0,
+    "absorber_width": 150.0,
+    "r_max": 250.0,
+    "absorber": "Qprop r^16, amplitude 100.0",
+    "dt_requested": 0.03,
+    "samples_per_cycle_requested": 400,
+    "qprop_log": "qprop 3.2 real_prop_uq\nE0 8.440158927415e-02 omega 5.700000000000e-02 n_cycles 8 tau 8.818505694287e+02\ndelta_r 1.000000e-01 ngps_x 2500 r_max 2.500000e+02 ell_grid_size 101 r_abs 1.000000e+02 imag_width 1.500000e+02 imag_ampl 1.000000e+02\ndt_requested 3.000000e-02 dt 2.999185693394e-02 nsteps 29403 stride 9 samples 3268 samples_per_cycle 408.375\ninitial norm 9.999999999999991e-01\n"
+   },
+   "end": 47.73507812500001,
+   "end_dipole_route": 47.6101171875,
+   "plateau_db": -20.67709082698218,
+   "N_c": 39.25621057794982,
+   "ground_depletion": 0.3584673749072709,
+   "ionization_r20": 0.3565593002781836,
+   "ionization_bound": 0.35052269554756876,
+   "library": {
+    "sfa_adk": {
+     "end": 47.86139914772727,
+     "ionization": 0.5714153160362263,
+     "peak_rms_db_vs_3d": 7.58370278944546
+    },
+    "sfa_ppt_exact": {
+     "end": 47.86139914772727,
+     "ionization": 0.37730946202466087,
+     "peak_rms_db_vs_3d": 7.433015376554933
+    },
+    "tdse1d": {
+     "end": 48.0,
+     "ionization": 0.815512449897368,
+     "peak_rms_db_vs_3d": 4.853004119805931
+    }
+   }
+  }
+ ]
+}

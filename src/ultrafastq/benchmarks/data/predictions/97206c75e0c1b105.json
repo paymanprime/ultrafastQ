@@ -1,0 +1,81 @@
+{
+ "id": "97206c75e0c1b105",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "definition",
+     "low": 2.148207894814389,
+     "name": "end measure (fixed reference energy)",
+     "note": "c_e level 3.32 with the end 2.5 decades below the level at 3 Up(<I>)"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.32836355622788277,
+     "kind": "model",
+     "low": 0.32836355622788277,
+     "name": "orbit model against the SFA",
+     "note": "growth of the depleted single-shot end from 0.35 to 2.8 I_sat, orbit model against SFA: 5.3 % (hydrogen, ADK)"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.9.2",
+  "model": null,
+  "notes": "orbit model with depletion weights; I_sat 4.555e+14 W/cm^2 (ppt_exact, 90 % depletion); c_e = 4.32 and 6.63 at x = 0.35 and 0.5. The harmonic c of R1 (1.2-1.7) is lower under either end measure. SFA ensemble and 3D: cluster round 8 (R8-3)",
+  "quantity": "electron clamp factor c_e (level)",
+  "question": "electron_clamp_factor",
+  "registered_utc": "2026-10-04T20:29:05+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "end_measure": "scale-free (2.5 decades below the spectrum at half the energy)",
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "electron clamp factor c_e",
+    "x_range": [
+     0.35,
+     0.5
+    ]
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 159412346124624.3,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "H, 800 nm, 8 cycles, single-mode BSV, 0.35-0.5 I_sat",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "ppt_exact"
+    },
+    "species": "H"
+   }
+  },
+  "scenario_fingerprint": "abe2d97fee1b8acf8723864bd3b529b64fa5540bcda7674bfed1bb4e1d8ee984",
+  "schema": 1,
+  "target_experiment": "the high-energy end of the rescattered photoelectron spectrum of a H target driven by single-mode BSV at 800 nm (velocity-map imaging), against the single-atom end curve, at 0.35-0.5 I_sat",
+  "units": "",
+  "validity": null,
+  "value": 5.472725937131379,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

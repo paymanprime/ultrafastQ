@@ -1,0 +1,584 @@
+priority	class	est_hours	command	measured_hours	status	attempts	log
+1	short	0.65	python phase_c_workers.py pc1_channels --system He --l_max 4 --r_max 60 --e_cut 8 --out results_phase_c/pc1/library_He_l4.npz	0.044	complete	1	logs/uq_pc_16160629_0.out
+1	short	1.95	python phase_c_workers.py pc1_channels --system He --l_max 8 --r_max 60 --e_cut 8 --out results_phase_c/pc1/library_He_l8.npz	0.169	complete	1	logs/uq_pc_16160629_1.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 3 --q -2 --nroots 40 --out results_phase_c/pc9/eom_e_bend_q-2.json	0.064	complete	1	logs/uq_pc_16160629_10.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 3 --q -1 --nroots 40 --out results_phase_c/pc9/eom_e_bend_q-1.json	0.061	complete	1	logs/uq_pc_16160629_11.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 3 --q 1 --nroots 40 --out results_phase_c/pc9/eom_e_bend_q+1.json	0.060	complete	1	logs/uq_pc_16160629_12.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 3 --q 2 --nroots 40 --out results_phase_c/pc9/eom_e_bend_q+2.json	0.068	complete	1	logs/uq_pc_16160629_13.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 6 --q -2 --nroots 40 --out results_phase_c/pc9/eom_t2_stretch_q-2.json	0.066	complete	1	logs/uq_pc_16160629_14.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 6 --q -1 --nroots 40 --out results_phase_c/pc9/eom_t2_stretch_q-1.json	0.057	complete	1	logs/uq_pc_16160629_15.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 6 --q 1 --nroots 40 --out results_phase_c/pc9/eom_t2_stretch_q+1.json	0.065	complete	1	logs/uq_pc_16160629_16.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 6 --q 2 --nroots 40 --out results_phase_c/pc9/eom_t2_stretch_q+2.json	0.064	complete	1	logs/uq_pc_16160629_17.out
+1	short	1.30	python phase_c_workers.py pc2_library --atom Ne --kind kick --out results_phase_c/pc2/library_Ne_kick.json	0.556	complete	1	logs/uq_pc_16160629_2.out
+1	short	1.30	python phase_c_workers.py pc2_library --atom Ar --kind kick --out results_phase_c/pc2/library_Ar_kick.json	0.558	complete	1	logs/uq_pc_16160629_3.out
+1	short	1.61	python phase_c_workers.py pc3_nondipole --intensity 1.0000e+14 --wavelength 800 --cycles 4 --l_max 40 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.00e+14_l40_m1.json	1.471	complete	1	logs/uq_pc_16160629_4.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q 0 --nroots 40 --out results_phase_c/pc9/eom_q0.json	0.001	complete	1	logs/uq_pc_16160629_5.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 0 --q -2 --nroots 40 --out results_phase_c/pc9/eom_t2_bend_q-2.json	0.064	complete	1	logs/uq_pc_16160629_6.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 0 --q -1 --nroots 40 --out results_phase_c/pc9/eom_t2_bend_q-1.json	0.063	complete	1	logs/uq_pc_16160629_7.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 0 --q 1 --nroots 40 --out results_phase_c/pc9/eom_t2_bend_q+1.json	0.069	complete	1	logs/uq_pc_16160629_8.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 0 --q 2 --nroots 40 --out results_phase_c/pc9/eom_t2_bend_q+2.json	0.062	complete	1	logs/uq_pc_16160629_9.out
+1	medium	7.80	python phase_c_workers.py pc2_library --atom Ne --kind pulse --out results_phase_c/pc2/library_Ne_pulse.json	1.009	complete	1	logs/uq_pc_16160630_0.out
+1	medium	7.80	python phase_c_workers.py pc2_library --atom Ar --kind pulse --out results_phase_c/pc2/library_Ar_pulse.json	1.086	complete	1	logs/uq_pc_16160630_1.out
+1	medium	2.84	python phase_c_workers.py pc3_nondipole --intensity 1.0000e+14 --wavelength 800 --cycles 4 --l_max 60 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.00e+14_l60_m1.json	2.206	complete	1	logs/uq_pc_16160630_2.out
+1	medium	4.34	python phase_c_workers.py pc3_nondipole --intensity 1.0000e+14 --wavelength 800 --cycles 4 --l_max 80 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.00e+14_l80_m1.json	3.026	complete	1	logs/uq_pc_16160630_3.out
+1	medium	5.86	python phase_c_workers.py pc3_nondipole --intensity 1.0000e+14 --wavelength 800 --cycles 4 --l_max 60 --m_max 2 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.00e+14_l60_m2.json	3.659	complete	1	logs/uq_pc_16160630_4.out
+1	medium	2.84	python phase_c_workers.py pc3_nondipole --intensity 5.0000e+13 --wavelength 800 --cycles 4 --l_max 60 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_5.00e+13_l60_m1.json	2.323	complete	1	logs/uq_pc_16160630_5.out
+1	medium	2.84	python phase_c_workers.py pc3_nondipole --intensity 1.5000e+14 --wavelength 800 --cycles 4 --l_max 60 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.50e+14_l60_m1.json	2.294	complete	1	logs/uq_pc_16160630_6.out
+1	medium	2.84	python phase_c_workers.py pc3_nondipole --intensity 2.0000e+14 --wavelength 800 --cycles 4 --l_max 60 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_2.00e+14_l60_m1.json	2.321	complete	1	logs/uq_pc_16160630_7.out
+1	medium	4.34	python phase_c_workers.py pc3_nondipole --intensity 2.0000e+14 --wavelength 800 --cycles 4 --l_max 80 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_2.00e+14_l80_m1.json	3.080	complete	1	logs/uq_pc_16160630_8.out
+1	medium	5.20	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q 0 --nroots 40 --basis aug-cc-pvtz --out results_phase_c/pc9/eom_q0_avtz.json	0.899	complete	1	logs/uq_pc_16160630_9.out
+1	long	14.34	python phase_c_workers.py pc3_nondipole --intensity 5.0000e+13 --wavelength 1600 --cycles 4 --l_max 100 --m_max 1 --box 1500 --post 450 --out results_phase_c/pc3/nd_1600nm_5.00e+13_l100_m1.json	10.172	complete	1	logs/uq_pc_16160631_0.out
+1	big	10.40	python phase_c_workers.py pc1_channels --system N2 --l_max 12 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_N2_l12.npz	2.496	complete	1	logs/uq_pc_16160632_0.out
+1	big	20.80	python phase_c_workers.py pc1_channels --system N2 --l_max 16 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_N2_l16.npz	5.246	complete	1	logs/uq_pc_16160632_1.out
+1	big	39.00	python phase_c_workers.py pc1_channels --system N2 --l_max 20 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_N2_l20.npz	8.557	complete	1	logs/uq_pc_16160632_2.out
+1	big	10.40	python phase_c_workers.py pc1_channels --system CO --l_max 12 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_CO_l12.npz	2.847	complete	1	logs/uq_pc_16160632_3.out
+1	big	20.80	python phase_c_workers.py pc1_channels --system CO --l_max 16 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_CO_l16.npz	5.603	complete	1	logs/uq_pc_16160632_4.out
+1	big	39.00	python phase_c_workers.py pc1_channels --system CO --l_max 20 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_CO_l20.npz	10.017	complete	1	logs/uq_pc_16160632_5.out
+2	short	0.60	python phase_c_workers.py pc4_casscf --orbitals 1 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n1_s10.npz	1.303	complete	1	logs/uq_pc_16160634_0.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.05261432e+14 --cep 1.8541241354 --out results_phase_c/pc5/design16_k0.json	0.001	complete	1	logs/uq_pc_16160634_1.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.96669531e+13 --cep 5.1990882225 --out results_phase_c/pc5/design16_k9.json	0.028	complete	1	logs/uq_pc_16160634_10.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.65307321e+13 --cep 6.0238519121 --out results_phase_c/pc5/design64_k51.json	0.029	complete	1	logs/uq_pc_16160634_100.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.31641620e+13 --cep 6.1016345322 --out results_phase_c/pc5/design64_k52.json	0.030	complete	1	logs/uq_pc_16160634_101.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.04124249e+14 --cep 2.3191734002 --out results_phase_c/pc5/design64_k53.json	0.030	complete	1	logs/uq_pc_16160634_102.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10268019e+14 --cep 0.1220855306 --out results_phase_c/pc5/design64_k54.json	0.030	complete	1	logs/uq_pc_16160634_103.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.00599960e+14 --cep 5.0485832566 --out results_phase_c/pc5/design64_k55.json	0.030	complete	1	logs/uq_pc_16160634_104.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.02673537e+14 --cep 5.0003029114 --out results_phase_c/pc5/design64_k56.json	0.030	complete	1	logs/uq_pc_16160634_105.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.97470034e+13 --cep 3.9903284206 --out results_phase_c/pc5/design64_k57.json	0.030	complete	1	logs/uq_pc_16160634_106.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.61465048e+13 --cep 1.8594202754 --out results_phase_c/pc5/design64_k58.json	0.030	complete	1	logs/uq_pc_16160634_107.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03501905e+14 --cep 0.7028083862 --out results_phase_c/pc5/design64_k59.json	0.029	complete	1	logs/uq_pc_16160634_108.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.09441162e+14 --cep 4.0407902357 --out results_phase_c/pc5/design64_k60.json	0.029	complete	1	logs/uq_pc_16160634_109.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.15883553e+14 --cep 2.3791941037 --out results_phase_c/pc5/design16_k10.json	0.029	complete	1	logs/uq_pc_16160634_11.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.73321726e+13 --cep 1.2082171524 --out results_phase_c/pc5/design64_k61.json	0.030	complete	1	logs/uq_pc_16160634_110.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.38516208e+13 --cep 5.3463092459 --out results_phase_c/pc5/design64_k62.json	0.028	complete	1	logs/uq_pc_16160634_111.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.11595676e+14 --cep 2.5936867075 --out results_phase_c/pc5/design64_k63.json	0.028	complete	1	logs/uq_pc_16160634_112.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i0_j0.json	0.029	complete	1	logs/uq_pc_16160634_113.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i0_j1.json	0.029	complete	1	logs/uq_pc_16160634_114.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i0_j2.json	0.030	complete	1	logs/uq_pc_16160634_115.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i0_j3.json	0.030	complete	1	logs/uq_pc_16160634_116.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i0_j4.json	0.033	complete	1	logs/uq_pc_16160634_117.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i0_j5.json	0.033	complete	1	logs/uq_pc_16160634_118.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i0_j6.json	0.033	complete	1	logs/uq_pc_16160634_119.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.40844944e+13 --cep 4.7714035890 --out results_phase_c/pc5/design16_k11.json	0.031	complete	1	logs/uq_pc_16160634_12.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i0_j7.json	0.029	complete	1	logs/uq_pc_16160634_120.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i0_j8.json	0.029	complete	1	logs/uq_pc_16160634_121.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i0_j9.json	0.030	complete	1	logs/uq_pc_16160634_122.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i0_j10.json	0.028	complete	1	logs/uq_pc_16160634_123.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i0_j11.json	0.028	complete	1	logs/uq_pc_16160634_124.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i0_j12.json	0.029	complete	1	logs/uq_pc_16160634_125.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i0_j13.json	0.030	complete	1	logs/uq_pc_16160634_126.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i0_j14.json	0.030	complete	1	logs/uq_pc_16160634_127.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.27081528e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i0_j15.json	0.030	complete	1	logs/uq_pc_16160634_128.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i1_j0.json	0.030	complete	1	logs/uq_pc_16160634_129.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.04016865e+14 --cep 5.8105029535 --out results_phase_c/pc5/design16_k12.json	0.030	complete	1	logs/uq_pc_16160634_13.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i1_j1.json	0.030	complete	1	logs/uq_pc_16160634_130.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i1_j2.json	0.030	complete	1	logs/uq_pc_16160634_131.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i1_j3.json	0.029	complete	1	logs/uq_pc_16160634_132.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i1_j4.json	0.029	complete	1	logs/uq_pc_16160634_133.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i1_j5.json	0.030	complete	1	logs/uq_pc_16160634_134.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i1_j6.json	0.029	complete	1	logs/uq_pc_16160634_135.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i1_j7.json	0.028	complete	1	logs/uq_pc_16160634_136.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i1_j8.json	0.029	complete	1	logs/uq_pc_16160634_137.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i1_j9.json	0.029	complete	1	logs/uq_pc_16160634_138.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i1_j10.json	0.031	complete	1	logs/uq_pc_16160634_139.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.07471737e+14 --cep 0.0204287172 --out results_phase_c/pc5/design16_k13.json	0.031	complete	1	logs/uq_pc_16160634_14.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i1_j11.json	0.031	complete	1	logs/uq_pc_16160634_140.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i1_j12.json	0.030	complete	1	logs/uq_pc_16160634_141.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i1_j13.json	0.030	complete	1	logs/uq_pc_16160634_142.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i1_j14.json	0.030	complete	1	logs/uq_pc_16160634_143.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 4.75309520e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i1_j15.json	0.029	complete	1	logs/uq_pc_16160634_144.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i2_j0.json	0.029	complete	1	logs/uq_pc_16160634_145.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i2_j1.json	0.030	complete	1	logs/uq_pc_16160634_146.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i2_j2.json	0.030	complete	1	logs/uq_pc_16160634_147.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i2_j3.json	0.029	complete	1	logs/uq_pc_16160634_148.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i2_j4.json	0.028	complete	1	logs/uq_pc_16160634_149.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.59011968e+13 --cep 4.3976457890 --out results_phase_c/pc5/design16_k14.json	0.031	complete	1	logs/uq_pc_16160634_15.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i2_j5.json	0.029	complete	1	logs/uq_pc_16160634_150.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i2_j6.json	0.030	complete	1	logs/uq_pc_16160634_151.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i2_j7.json	0.030	complete	1	logs/uq_pc_16160634_152.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i2_j8.json	0.030	complete	1	logs/uq_pc_16160634_153.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i2_j9.json	0.030	complete	1	logs/uq_pc_16160634_154.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i2_j10.json	0.030	complete	1	logs/uq_pc_16160634_155.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i2_j11.json	0.029	complete	1	logs/uq_pc_16160634_156.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i2_j12.json	0.029	complete	1	logs/uq_pc_16160634_157.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i2_j13.json	0.030	complete	1	logs/uq_pc_16160634_158.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i2_j14.json	0.030	complete	1	logs/uq_pc_16160634_159.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.01732052e+14 --cep 4.1548868120 --out results_phase_c/pc5/design16_k15.json	0.030	complete	1	logs/uq_pc_16160634_16.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.19874678e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i2_j15.json	0.030	complete	1	logs/uq_pc_16160634_160.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i3_j0.json	0.029	complete	1	logs/uq_pc_16160634_161.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i3_j1.json	0.029	complete	1	logs/uq_pc_16160634_162.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i3_j2.json	0.031	complete	1	logs/uq_pc_16160634_163.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i3_j3.json	0.031	complete	1	logs/uq_pc_16160634_164.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i3_j4.json	0.030	complete	1	logs/uq_pc_16160634_165.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i3_j5.json	0.031	complete	1	logs/uq_pc_16160634_166.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i3_j6.json	0.031	complete	1	logs/uq_pc_16160634_167.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i3_j7.json	0.029	complete	1	logs/uq_pc_16160634_168.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i3_j8.json	0.029	complete	1	logs/uq_pc_16160634_169.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.50911473e+13 --cep 5.7494832666 --out results_phase_c/pc5/design32_k0.json	0.029	complete	1	logs/uq_pc_16160634_17.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i3_j9.json	0.029	complete	1	logs/uq_pc_16160634_170.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i3_j10.json	0.030	complete	1	logs/uq_pc_16160634_171.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i3_j11.json	0.030	complete	1	logs/uq_pc_16160634_172.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i3_j12.json	0.029	complete	1	logs/uq_pc_16160634_173.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i3_j13.json	0.029	complete	1	logs/uq_pc_16160634_174.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i3_j14.json	0.031	complete	1	logs/uq_pc_16160634_175.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 5.63676532e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i3_j15.json	0.031	complete	1	logs/uq_pc_16160634_176.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i4_j0.json	0.029	complete	1	logs/uq_pc_16160634_177.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i4_j1.json	0.029	complete	1	logs/uq_pc_16160634_178.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i4_j2.json	0.030	complete	1	logs/uq_pc_16160634_179.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.21752081e+14 --cep 0.9109305863 --out results_phase_c/pc5/design32_k1.json	0.030	complete	1	logs/uq_pc_16160634_18.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i4_j3.json	0.030	complete	1	logs/uq_pc_16160634_180.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i4_j4.json	0.030	complete	1	logs/uq_pc_16160634_181.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i4_j5.json	0.029	complete	1	logs/uq_pc_16160634_182.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i4_j6.json	0.029	complete	1	logs/uq_pc_16160634_183.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i4_j7.json	0.030	complete	1	logs/uq_pc_16160634_184.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i4_j8.json	0.030	complete	1	logs/uq_pc_16160634_185.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i4_j9.json	0.030	complete	1	logs/uq_pc_16160634_186.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i4_j10.json	0.030	complete	1	logs/uq_pc_16160634_187.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i4_j11.json	0.028	complete	1	logs/uq_pc_16160634_188.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i4_j12.json	0.029	complete	1	logs/uq_pc_16160634_189.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.00633030e+14 --cep 1.5636631194 --out results_phase_c/pc5/design32_k2.json	0.029	complete	1	logs/uq_pc_16160634_19.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i4_j13.json	0.029	complete	1	logs/uq_pc_16160634_190.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i4_j14.json	0.030	complete	1	logs/uq_pc_16160634_191.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.07863981e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i4_j15.json	0.030	complete	1	logs/uq_pc_16160634_192.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i5_j0.json	0.030	complete	1	logs/uq_pc_16160634_193.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i5_j1.json	0.029	complete	1	logs/uq_pc_16160634_194.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i5_j2.json	0.029	complete	1	logs/uq_pc_16160634_195.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i5_j3.json	0.030	complete	1	logs/uq_pc_16160634_196.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i5_j4.json	0.030	complete	1	logs/uq_pc_16160634_197.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i5_j5.json	0.029	complete	1	logs/uq_pc_16160634_198.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i5_j6.json	0.030	complete	1	logs/uq_pc_16160634_199.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.25791390e+13 --cep 2.0853271081 --out results_phase_c/pc5/design16_k1.json	0.031	complete	1	logs/uq_pc_16160634_2.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.60971040e+13 --cep 4.6107216206 --out results_phase_c/pc5/design32_k3.json	0.029	complete	1	logs/uq_pc_16160634_20.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i5_j7.json	0.028	complete	1	logs/uq_pc_16160634_200.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i5_j8.json	0.029	complete	1	logs/uq_pc_16160634_201.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i5_j9.json	0.029	complete	1	logs/uq_pc_16160634_202.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i5_j10.json	0.030	complete	1	logs/uq_pc_16160634_203.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i5_j11.json	0.030	complete	1	logs/uq_pc_16160634_204.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i5_j12.json	0.030	complete	1	logs/uq_pc_16160634_205.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i5_j13.json	0.029	complete	1	logs/uq_pc_16160634_206.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i5_j14.json	0.029	complete	1	logs/uq_pc_16160634_207.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.53091289e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i5_j15.json	0.030	complete	1	logs/uq_pc_16160634_208.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i6_j0.json	0.030	complete	1	logs/uq_pc_16160634_209.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.13866928e+14 --cep 3.2245929242 --out results_phase_c/pc5/design32_k4.json	0.029	complete	1	logs/uq_pc_16160634_21.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i6_j1.json	0.029	complete	1	logs/uq_pc_16160634_210.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i6_j2.json	0.030	complete	1	logs/uq_pc_16160634_211.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i6_j3.json	0.028	complete	1	logs/uq_pc_16160634_212.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i6_j4.json	0.029	complete	1	logs/uq_pc_16160634_213.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i6_j5.json	0.029	complete	1	logs/uq_pc_16160634_214.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i6_j6.json	0.030	complete	1	logs/uq_pc_16160634_215.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i6_j7.json	0.030	complete	1	logs/uq_pc_16160634_216.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i6_j8.json	0.030	complete	1	logs/uq_pc_16160634_217.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i6_j9.json	0.029	complete	1	logs/uq_pc_16160634_218.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i6_j10.json	0.029	complete	1	logs/uq_pc_16160634_219.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.02063528e+14 --cep 4.3244986320 --out results_phase_c/pc5/design32_k5.json	0.028	complete	1	logs/uq_pc_16160634_22.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i6_j11.json	0.030	complete	1	logs/uq_pc_16160634_220.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i6_j12.json	0.029	complete	1	logs/uq_pc_16160634_221.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i6_j13.json	0.029	complete	1	logs/uq_pc_16160634_222.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i6_j14.json	0.029	complete	1	logs/uq_pc_16160634_223.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 6.99821010e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i6_j15.json	0.028	complete	1	logs/uq_pc_16160634_224.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i7_j0.json	0.029	complete	1	logs/uq_pc_16160634_225.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i7_j1.json	0.030	complete	1	logs/uq_pc_16160634_226.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i7_j2.json	0.028	complete	1	logs/uq_pc_16160634_227.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i7_j3.json	0.030	complete	1	logs/uq_pc_16160634_228.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i7_j4.json	0.030	complete	1	logs/uq_pc_16160634_229.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.02961405e+14 --cep 4.1074534455 --out results_phase_c/pc5/design32_k6.json	0.027	complete	1	logs/uq_pc_16160634_23.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i7_j5.json	0.029	complete	1	logs/uq_pc_16160634_230.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i7_j6.json	0.031	complete	1	logs/uq_pc_16160634_231.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i7_j7.json	0.031	complete	1	logs/uq_pc_16160634_232.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i7_j8.json	0.031	complete	1	logs/uq_pc_16160634_233.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i7_j9.json	0.029	complete	1	logs/uq_pc_16160634_234.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i7_j10.json	0.030	complete	1	logs/uq_pc_16160634_235.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i7_j11.json	0.028	complete	1	logs/uq_pc_16160634_236.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i7_j12.json	0.030	complete	1	logs/uq_pc_16160634_237.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i7_j13.json	0.030	complete	1	logs/uq_pc_16160634_238.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i7_j14.json	0.029	complete	1	logs/uq_pc_16160634_239.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.11901038e+14 --cep 2.3337164471 --out results_phase_c/pc5/design32_k7.json	0.030	complete	1	logs/uq_pc_16160634_24.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.48433544e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i7_j15.json	0.029	complete	1	logs/uq_pc_16160634_240.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i8_j0.json	0.030	complete	1	logs/uq_pc_16160634_241.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i8_j1.json	0.030	complete	1	logs/uq_pc_16160634_242.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i8_j2.json	0.029	complete	1	logs/uq_pc_16160634_243.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i8_j3.json	0.031	complete	1	logs/uq_pc_16160634_244.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i8_j4.json	0.031	complete	1	logs/uq_pc_16160634_245.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i8_j5.json	0.030	complete	1	logs/uq_pc_16160634_246.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i8_j6.json	0.030	complete	1	logs/uq_pc_16160634_247.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i8_j7.json	0.030	complete	1	logs/uq_pc_16160634_248.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i8_j8.json	0.029	complete	1	logs/uq_pc_16160634_249.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.04697064e+14 --cep 5.5460012187 --out results_phase_c/pc5/design32_k8.json	0.030	complete	1	logs/uq_pc_16160634_25.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i8_j9.json	0.029	complete	1	logs/uq_pc_16160634_250.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i8_j10.json	0.030	complete	1	logs/uq_pc_16160634_251.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i8_j11.json	0.030	complete	1	logs/uq_pc_16160634_252.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i8_j12.json	0.030	complete	1	logs/uq_pc_16160634_253.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i8_j13.json	0.031	complete	1	logs/uq_pc_16160634_254.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i8_j14.json	0.030	complete	1	logs/uq_pc_16160634_255.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.99277739e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i8_j15.json	0.030	complete	1	logs/uq_pc_16160634_256.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i9_j0.json	0.030	complete	1	logs/uq_pc_16160634_257.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i9_j1.json	0.030	complete	1	logs/uq_pc_16160634_258.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i9_j2.json	0.030	complete	1	logs/uq_pc_16160634_259.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.90385043e+13 --cep 1.2196594836 --out results_phase_c/pc5/design32_k9.json	0.030	complete	1	logs/uq_pc_16160634_26.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i9_j3.json	0.029	complete	1	logs/uq_pc_16160634_260.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i9_j4.json	0.030	complete	1	logs/uq_pc_16160634_261.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i9_j5.json	0.029	complete	1	logs/uq_pc_16160634_262.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i9_j6.json	0.029	complete	1	logs/uq_pc_16160634_263.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i9_j7.json	0.029	complete	1	logs/uq_pc_16160634_264.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i9_j8.json	0.030	complete	1	logs/uq_pc_16160634_265.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i9_j9.json	0.029	complete	1	logs/uq_pc_16160634_266.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i9_j10.json	0.030	complete	1	logs/uq_pc_16160634_267.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i9_j11.json	0.031	complete	1	logs/uq_pc_16160634_268.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i9_j12.json	0.030	complete	1	logs/uq_pc_16160634_269.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.01923952e+13 --cep 5.3137522382 --out results_phase_c/pc5/design32_k10.json	0.030	complete	1	logs/uq_pc_16160634_27.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i9_j13.json	0.030	complete	1	logs/uq_pc_16160634_270.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i9_j14.json	0.030	complete	1	logs/uq_pc_16160634_271.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.52699531e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i9_j15.json	0.029	complete	1	logs/uq_pc_16160634_272.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i10_j0.json	0.030	complete	1	logs/uq_pc_16160634_273.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i10_j1.json	0.029	complete	1	logs/uq_pc_16160634_274.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i10_j2.json	0.029	complete	1	logs/uq_pc_16160634_275.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i10_j3.json	0.030	complete	1	logs/uq_pc_16160634_276.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i10_j4.json	0.030	complete	1	logs/uq_pc_16160634_277.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i10_j5.json	0.030	complete	1	logs/uq_pc_16160634_278.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i10_j6.json	0.030	complete	1	logs/uq_pc_16160634_279.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.75184494e+13 --cep 2.5848449573 --out results_phase_c/pc5/design32_k11.json	0.030	complete	1	logs/uq_pc_16160634_28.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i10_j7.json	0.030	complete	1	logs/uq_pc_16160634_280.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i10_j8.json	0.030	complete	1	logs/uq_pc_16160634_281.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i10_j9.json	0.030	complete	1	logs/uq_pc_16160634_282.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i10_j10.json	0.030	complete	1	logs/uq_pc_16160634_283.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i10_j11.json	0.029	complete	1	logs/uq_pc_16160634_284.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i10_j12.json	0.030	complete	1	logs/uq_pc_16160634_285.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i10_j13.json	0.029	complete	1	logs/uq_pc_16160634_286.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i10_j14.json	0.029	complete	1	logs/uq_pc_16160634_287.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.09061807e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i10_j15.json	0.029	complete	1	logs/uq_pc_16160634_288.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 0.0000000000 --out results_phase_c/pc5/direct_i11_j0.json	0.030	complete	1	logs/uq_pc_16160634_289.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.01085119e+14 --cep 2.8110849655 --out results_phase_c/pc5/design32_k12.json	0.029	complete	1	logs/uq_pc_16160634_29.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 0.3926990817 --out results_phase_c/pc5/direct_i11_j1.json	0.030	complete	1	logs/uq_pc_16160634_290.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 0.7853981634 --out results_phase_c/pc5/direct_i11_j2.json	0.030	complete	1	logs/uq_pc_16160634_291.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 1.1780972451 --out results_phase_c/pc5/direct_i11_j3.json	0.030	complete	1	logs/uq_pc_16160634_292.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 1.5707963268 --out results_phase_c/pc5/direct_i11_j4.json	0.030	complete	1	logs/uq_pc_16160634_293.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 1.9634954085 --out results_phase_c/pc5/direct_i11_j5.json	0.029	complete	1	logs/uq_pc_16160634_294.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 2.3561944902 --out results_phase_c/pc5/direct_i11_j6.json	0.030	complete	1	logs/uq_pc_16160634_295.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 2.7488935719 --out results_phase_c/pc5/direct_i11_j7.json	0.030	complete	1	logs/uq_pc_16160634_296.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 3.1415926536 --out results_phase_c/pc5/direct_i11_j8.json	0.030	complete	1	logs/uq_pc_16160634_297.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 3.5342917353 --out results_phase_c/pc5/direct_i11_j9.json	0.029	complete	1	logs/uq_pc_16160634_298.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 3.9269908170 --out results_phase_c/pc5/direct_i11_j10.json	0.029	complete	1	logs/uq_pc_16160634_299.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10586756e+14 --cep 1.1346992191 --out results_phase_c/pc5/design16_k2.json	0.029	complete	1	logs/uq_pc_16160634_3.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.31912513e+13 --cep 1.0168102105 --out results_phase_c/pc5/design32_k13.json	0.029	complete	1	logs/uq_pc_16160634_30.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 4.3196898987 --out results_phase_c/pc5/direct_i11_j11.json	0.030	complete	1	logs/uq_pc_16160634_300.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 4.7123889804 --out results_phase_c/pc5/direct_i11_j12.json	0.029	complete	1	logs/uq_pc_16160634_301.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 5.1050880621 --out results_phase_c/pc5/direct_i11_j13.json	0.030	complete	1	logs/uq_pc_16160634_302.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 5.4977871438 --out results_phase_c/pc5/direct_i11_j14.json	0.030	complete	1	logs/uq_pc_16160634_303.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.68761323e+13 --cep 5.8904862255 --out results_phase_c/pc5/direct_i11_j15.json	0.030	complete	1	logs/uq_pc_16160634_304.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i12_j0.json	0.030	complete	1	logs/uq_pc_16160634_305.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i12_j1.json	0.029	complete	1	logs/uq_pc_16160634_306.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i12_j2.json	0.030	complete	1	logs/uq_pc_16160634_307.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i12_j3.json	0.030	complete	1	logs/uq_pc_16160634_308.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i12_j4.json	0.030	complete	1	logs/uq_pc_16160634_309.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.08502059e+13 --cep 1.9646390651 --out results_phase_c/pc5/design32_k14.json	0.031	complete	1	logs/uq_pc_16160634_31.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i12_j5.json	0.029	complete	1	logs/uq_pc_16160634_310.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i12_j6.json	0.029	complete	1	logs/uq_pc_16160634_311.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i12_j7.json	0.029	complete	1	logs/uq_pc_16160634_312.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i12_j8.json	0.029	complete	1	logs/uq_pc_16160634_313.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i12_j9.json	0.030	complete	1	logs/uq_pc_16160634_314.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i12_j10.json	0.030	complete	1	logs/uq_pc_16160634_315.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i12_j11.json	0.030	complete	1	logs/uq_pc_16160634_316.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i12_j12.json	0.030	complete	1	logs/uq_pc_16160634_317.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i12_j13.json	0.029	complete	1	logs/uq_pc_16160634_318.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i12_j14.json	0.030	complete	1	logs/uq_pc_16160634_319.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.94236420e+13 --cep 0.4753993120 --out results_phase_c/pc5/design32_k15.json	0.030	complete	1	logs/uq_pc_16160634_32.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03224600e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i12_j15.json	0.030	complete	1	logs/uq_pc_16160634_320.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i13_j0.json	0.029	complete	1	logs/uq_pc_16160634_321.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i13_j1.json	0.029	complete	1	logs/uq_pc_16160634_322.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i13_j2.json	0.029	complete	1	logs/uq_pc_16160634_323.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i13_j3.json	0.030	complete	1	logs/uq_pc_16160634_324.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i13_j4.json	0.030	complete	1	logs/uq_pc_16160634_325.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i13_j5.json	0.030	complete	1	logs/uq_pc_16160634_326.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i13_j6.json	0.030	complete	1	logs/uq_pc_16160634_327.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i13_j7.json	0.031	complete	1	logs/uq_pc_16160634_328.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i13_j8.json	0.030	complete	1	logs/uq_pc_16160634_329.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.05107639e+14 --cep 0.1243206647 --out results_phase_c/pc5/design32_k16.json	0.029	complete	1	logs/uq_pc_16160634_33.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i13_j9.json	0.029	complete	1	logs/uq_pc_16160634_330.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i13_j10.json	0.029	complete	1	logs/uq_pc_16160634_331.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i13_j11.json	0.030	complete	1	logs/uq_pc_16160634_332.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i13_j12.json	0.029	complete	1	logs/uq_pc_16160634_333.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i13_j13.json	0.029	complete	1	logs/uq_pc_16160634_334.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i13_j14.json	0.029	complete	1	logs/uq_pc_16160634_335.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10003521e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i13_j15.json	0.029	complete	1	logs/uq_pc_16160634_336.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i14_j0.json	0.029	complete	1	logs/uq_pc_16160634_337.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i14_j1.json	0.030	complete	1	logs/uq_pc_16160634_338.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i14_j2.json	0.030	complete	1	logs/uq_pc_16160634_339.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.97660559e+13 --cep 1.7132074585 --out results_phase_c/pc5/design32_k17.json	0.029	complete	1	logs/uq_pc_16160634_34.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i14_j3.json	0.030	complete	1	logs/uq_pc_16160634_340.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i14_j4.json	0.030	complete	1	logs/uq_pc_16160634_341.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i14_j5.json	0.029	complete	1	logs/uq_pc_16160634_342.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i14_j6.json	0.030	complete	1	logs/uq_pc_16160634_343.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i14_j7.json	0.030	complete	1	logs/uq_pc_16160634_344.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i14_j8.json	0.029	complete	1	logs/uq_pc_16160634_345.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i14_j9.json	0.029	complete	1	logs/uq_pc_16160634_346.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i14_j10.json	0.029	complete	1	logs/uq_pc_16160634_347.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i14_j11.json	0.029	complete	1	logs/uq_pc_16160634_348.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i14_j12.json	0.029	complete	1	logs/uq_pc_16160634_349.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.18853219e+14 --cep 5.9751573996 --out results_phase_c/pc5/design32_k18.json	0.029	complete	1	logs/uq_pc_16160634_35.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i14_j13.json	0.030	complete	1	logs/uq_pc_16160634_350.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i14_j14.json	0.030	complete	1	logs/uq_pc_16160634_351.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.17274604e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i14_j15.json	0.030	complete	1	logs/uq_pc_16160634_352.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i15_j0.json	0.030	complete	1	logs/uq_pc_16160634_353.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i15_j1.json	0.029	complete	1	logs/uq_pc_16160634_354.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i15_j2.json	0.030	complete	1	logs/uq_pc_16160634_355.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i15_j3.json	0.030	complete	1	logs/uq_pc_16160634_356.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i15_j4.json	0.029	complete	1	logs/uq_pc_16160634_357.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i15_j5.json	0.029	complete	1	logs/uq_pc_16160634_358.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i15_j6.json	0.029	complete	1	logs/uq_pc_16160634_359.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.67577942e+13 --cep 3.6584111754 --out results_phase_c/pc5/design32_k19.json	0.031	complete	1	logs/uq_pc_16160634_36.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i15_j7.json	0.029	complete	1	logs/uq_pc_16160634_360.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i15_j8.json	0.029	complete	1	logs/uq_pc_16160634_361.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i15_j9.json	0.030	complete	1	logs/uq_pc_16160634_362.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i15_j10.json	0.030	complete	1	logs/uq_pc_16160634_363.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i15_j11.json	0.030	complete	1	logs/uq_pc_16160634_364.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i15_j12.json	0.030	complete	1	logs/uq_pc_16160634_365.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i15_j13.json	0.029	complete	1	logs/uq_pc_16160634_366.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i15_j14.json	0.030	complete	1	logs/uq_pc_16160634_367.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.25112955e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i15_j15.json	0.030	complete	1	logs/uq_pc_16160634_368.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i16_j0.json	0.029	complete	1	logs/uq_pc_16160634_369.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10357423e+14 --cep 6.1539470034 --out results_phase_c/pc5/design32_k20.json	0.030	complete	1	logs/uq_pc_16160634_37.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i16_j1.json	0.029	complete	1	logs/uq_pc_16160634_370.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i16_j2.json	0.029	complete	1	logs/uq_pc_16160634_371.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i16_j3.json	0.029	complete	1	logs/uq_pc_16160634_372.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i16_j4.json	0.029	complete	1	logs/uq_pc_16160634_373.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i16_j5.json	0.030	complete	1	logs/uq_pc_16160634_374.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i16_j6.json	0.029	complete	1	logs/uq_pc_16160634_375.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i16_j7.json	0.030	complete	1	logs/uq_pc_16160634_376.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i16_j8.json	0.030	complete	1	logs/uq_pc_16160634_377.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i16_j9.json	0.029	complete	1	logs/uq_pc_16160634_378.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i16_j10.json	0.031	complete	1	logs/uq_pc_16160634_379.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.39700283e+13 --cep 2.9837859160 --out results_phase_c/pc5/design32_k21.json	0.031	complete	1	logs/uq_pc_16160634_38.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i16_j11.json	0.031	complete	1	logs/uq_pc_16160634_380.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i16_j12.json	0.029	complete	1	logs/uq_pc_16160634_381.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i16_j13.json	0.029	complete	1	logs/uq_pc_16160634_382.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i16_j14.json	0.029	complete	1	logs/uq_pc_16160634_383.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.33612397e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i16_j15.json	0.029	complete	1	logs/uq_pc_16160634_384.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i17_j0.json	0.029	complete	1	logs/uq_pc_16160634_385.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i17_j1.json	0.030	complete	1	logs/uq_pc_16160634_386.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i17_j2.json	0.030	complete	1	logs/uq_pc_16160634_387.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i17_j3.json	0.031	complete	1	logs/uq_pc_16160634_388.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i17_j4.json	0.031	complete	1	logs/uq_pc_16160634_389.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.09271985e+14 --cep 0.2441047856 --out results_phase_c/pc5/design32_k22.json	0.030	complete	1	logs/uq_pc_16160634_39.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i17_j5.json	0.030	complete	1	logs/uq_pc_16160634_390.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i17_j6.json	0.030	complete	1	logs/uq_pc_16160634_391.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i17_j7.json	0.030	complete	1	logs/uq_pc_16160634_392.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i17_j8.json	0.030	complete	1	logs/uq_pc_16160634_393.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i17_j9.json	0.030	complete	1	logs/uq_pc_16160634_394.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i17_j10.json	0.030	complete	1	logs/uq_pc_16160634_395.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i17_j11.json	0.030	complete	1	logs/uq_pc_16160634_396.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i17_j12.json	0.030	complete	1	logs/uq_pc_16160634_397.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i17_j13.json	0.030	complete	1	logs/uq_pc_16160634_398.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i17_j14.json	0.030	complete	1	logs/uq_pc_16160634_399.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.13696556e+13 --cep 3.6747975805 --out results_phase_c/pc5/design16_k3.json	0.030	complete	1	logs/uq_pc_16160634_4.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03457235e+14 --cep 3.7450121132 --out results_phase_c/pc5/design32_k23.json	0.031	complete	1	logs/uq_pc_16160634_40.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.42893681e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i17_j15.json	0.031	complete	1	logs/uq_pc_16160634_400.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i18_j0.json	0.030	complete	1	logs/uq_pc_16160634_401.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i18_j1.json	0.031	complete	1	logs/uq_pc_16160634_402.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i18_j2.json	0.032	complete	1	logs/uq_pc_16160634_403.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i18_j3.json	0.032	complete	1	logs/uq_pc_16160634_404.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i18_j4.json	0.029	complete	1	logs/uq_pc_16160634_405.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i18_j5.json	0.029	complete	1	logs/uq_pc_16160634_406.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i18_j6.json	0.029	complete	1	logs/uq_pc_16160634_407.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i18_j7.json	0.029	complete	1	logs/uq_pc_16160634_408.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i18_j8.json	0.029	complete	1	logs/uq_pc_16160634_409.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.54455400e+13 --cep 4.2731802948 --out results_phase_c/pc5/design32_k24.json	0.029	complete	1	logs/uq_pc_16160634_41.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i18_j9.json	0.030	complete	1	logs/uq_pc_16160634_410.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i18_j10.json	0.030	complete	1	logs/uq_pc_16160634_411.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i18_j11.json	0.031	complete	1	logs/uq_pc_16160634_412.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i18_j12.json	0.031	complete	1	logs/uq_pc_16160634_413.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i18_j13.json	0.029	complete	1	logs/uq_pc_16160634_414.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i18_j14.json	0.031	complete	1	logs/uq_pc_16160634_415.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.53117951e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i18_j15.json	0.031	complete	1	logs/uq_pc_16160634_416.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i19_j0.json	0.030	complete	1	logs/uq_pc_16160634_417.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i19_j1.json	0.030	complete	1	logs/uq_pc_16160634_418.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i19_j2.json	0.030	complete	1	logs/uq_pc_16160634_419.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.82031638e+13 --cep 3.3632071206 --out results_phase_c/pc5/design32_k25.json	0.030	complete	1	logs/uq_pc_16160634_42.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i19_j3.json	0.030	complete	1	logs/uq_pc_16160634_420.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i19_j4.json	0.030	complete	1	logs/uq_pc_16160634_421.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i19_j5.json	0.031	complete	1	logs/uq_pc_16160634_422.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i19_j6.json	0.029	complete	1	logs/uq_pc_16160634_423.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i19_j7.json	0.030	complete	1	logs/uq_pc_16160634_424.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i19_j8.json	0.030	complete	1	logs/uq_pc_16160634_425.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i19_j9.json	0.029	complete	1	logs/uq_pc_16160634_426.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i19_j10.json	0.030	complete	1	logs/uq_pc_16160634_427.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i19_j11.json	0.030	complete	1	logs/uq_pc_16160634_428.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i19_j12.json	0.029	complete	1	logs/uq_pc_16160634_429.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.19038144e+13 --cep 2.4388422128 --out results_phase_c/pc5/design32_k26.json	0.030	complete	1	logs/uq_pc_16160634_43.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i19_j13.json	0.029	complete	1	logs/uq_pc_16160634_430.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i19_j14.json	0.030	complete	1	logs/uq_pc_16160634_431.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.64510488e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i19_j15.json	0.029	complete	1	logs/uq_pc_16160634_432.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i20_j0.json	0.030	complete	1	logs/uq_pc_16160634_433.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i20_j1.json	0.030	complete	1	logs/uq_pc_16160634_434.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i20_j2.json	0.030	complete	1	logs/uq_pc_16160634_435.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i20_j3.json	0.031	complete	1	logs/uq_pc_16160634_436.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i20_j4.json	0.031	complete	1	logs/uq_pc_16160634_437.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i20_j5.json	0.030	complete	1	logs/uq_pc_16160634_438.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i20_j6.json	0.030	complete	1	logs/uq_pc_16160634_439.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.86673918e+13 --cep 1.8566673102 --out results_phase_c/pc5/design32_k27.json	0.030	complete	1	logs/uq_pc_16160634_44.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i20_j7.json	0.031	complete	1	logs/uq_pc_16160634_440.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i20_j8.json	0.029	complete	1	logs/uq_pc_16160634_441.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i20_j9.json	0.029	complete	1	logs/uq_pc_16160634_442.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i20_j10.json	0.030	complete	1	logs/uq_pc_16160634_443.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i20_j11.json	0.029	complete	1	logs/uq_pc_16160634_444.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i20_j12.json	0.029	complete	1	logs/uq_pc_16160634_445.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i20_j13.json	0.031	complete	1	logs/uq_pc_16160634_446.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i20_j14.json	0.030	complete	1	logs/uq_pc_16160634_447.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.77406712e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i20_j15.json	0.030	complete	1	logs/uq_pc_16160634_448.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i21_j0.json	0.030	complete	1	logs/uq_pc_16160634_449.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.47982538e+13 --cep 4.8772606668 --out results_phase_c/pc5/design32_k28.json	0.029	complete	1	logs/uq_pc_16160634_45.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i21_j1.json	0.030	complete	1	logs/uq_pc_16160634_450.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i21_j2.json	0.031	complete	1	logs/uq_pc_16160634_451.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i21_j3.json	0.031	complete	1	logs/uq_pc_16160634_452.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i21_j4.json	0.030	complete	1	logs/uq_pc_16160634_453.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i21_j5.json	0.029	complete	1	logs/uq_pc_16160634_454.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i21_j6.json	0.029	complete	1	logs/uq_pc_16160634_455.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i21_j7.json	0.030	complete	1	logs/uq_pc_16160634_456.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i21_j8.json	0.030	complete	1	logs/uq_pc_16160634_457.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i21_j9.json	0.030	complete	1	logs/uq_pc_16160634_458.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i21_j10.json	0.030	complete	1	logs/uq_pc_16160634_459.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.07764443e+14 --cep 4.9804075298 --out results_phase_c/pc5/design32_k29.json	0.029	complete	1	logs/uq_pc_16160634_46.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i21_j11.json	0.030	complete	1	logs/uq_pc_16160634_460.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i21_j12.json	0.030	complete	1	logs/uq_pc_16160634_461.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i21_j13.json	0.029	complete	1	logs/uq_pc_16160634_462.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i21_j14.json	0.030	complete	1	logs/uq_pc_16160634_463.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.92354050e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i21_j15.json	0.030	complete	1	logs/uq_pc_16160634_464.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i22_j0.json	0.098	complete	1	logs/uq_pc_16160634_465.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i22_j1.json	0.098	complete	1	logs/uq_pc_16160634_466.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i22_j2.json	0.102	complete	1	logs/uq_pc_16160634_467.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i22_j3.json	0.103	complete	1	logs/uq_pc_16160634_468.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i22_j4.json	0.101	complete	1	logs/uq_pc_16160634_469.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.15106070e+14 --cep 5.1772857038 --out results_phase_c/pc5/design32_k30.json	0.030	complete	1	logs/uq_pc_16160634_47.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i22_j5.json	0.103	complete	1	logs/uq_pc_16160634_470.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i22_j6.json	0.100	complete	1	logs/uq_pc_16160634_471.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i22_j7.json	0.103	complete	1	logs/uq_pc_16160634_472.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i22_j8.json	0.103	complete	1	logs/uq_pc_16160634_473.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i22_j9.json	0.100	complete	1	logs/uq_pc_16160634_474.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i22_j10.json	0.104	complete	1	logs/uq_pc_16160634_475.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i22_j11.json	0.105	complete	1	logs/uq_pc_16160634_476.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i22_j12.json	0.098	complete	1	logs/uq_pc_16160634_477.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i22_j13.json	0.099	complete	1	logs/uq_pc_16160634_478.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i22_j14.json	0.098	complete	1	logs/uq_pc_16160634_479.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.06070391e+14 --cep 0.6289550064 --out results_phase_c/pc5/design32_k31.json	0.030	complete	1	logs/uq_pc_16160634_48.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.10389222e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i22_j15.json	0.101	complete	1	logs/uq_pc_16160634_480.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 0.0000000000 --out results_phase_c/pc5/direct_i23_j0.json	0.101	complete	1	logs/uq_pc_16160634_481.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 0.3926990817 --out results_phase_c/pc5/direct_i23_j1.json	0.101	complete	1	logs/uq_pc_16160634_482.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 0.7853981634 --out results_phase_c/pc5/direct_i23_j2.json	0.102	complete	1	logs/uq_pc_16160634_483.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 1.1780972451 --out results_phase_c/pc5/direct_i23_j3.json	0.104	complete	1	logs/uq_pc_16160634_484.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 1.5707963268 --out results_phase_c/pc5/direct_i23_j4.json	0.098	complete	1	logs/uq_pc_16160634_485.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 1.9634954085 --out results_phase_c/pc5/direct_i23_j5.json	0.100	complete	1	logs/uq_pc_16160634_486.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 2.3561944902 --out results_phase_c/pc5/direct_i23_j6.json	0.100	complete	1	logs/uq_pc_16160634_487.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 2.7488935719 --out results_phase_c/pc5/direct_i23_j7.json	0.101	complete	1	logs/uq_pc_16160634_488.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 3.1415926536 --out results_phase_c/pc5/direct_i23_j8.json	0.099	complete	1	logs/uq_pc_16160634_489.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.07955398e+14 --cep 3.2796268647 --out results_phase_c/pc5/design64_k0.json	0.030	complete	1	logs/uq_pc_16160634_49.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 3.5342917353 --out results_phase_c/pc5/direct_i23_j9.json	0.100	complete	1	logs/uq_pc_16160634_490.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 3.9269908170 --out results_phase_c/pc5/direct_i23_j10.json	0.101	complete	1	logs/uq_pc_16160634_491.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 4.3196898987 --out results_phase_c/pc5/direct_i23_j11.json	0.101	complete	1	logs/uq_pc_16160634_492.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 4.7123889804 --out results_phase_c/pc5/direct_i23_j12.json	0.101	complete	1	logs/uq_pc_16160634_493.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 5.1050880621 --out results_phase_c/pc5/direct_i23_j13.json	0.098	complete	1	logs/uq_pc_16160634_494.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 5.4977871438 --out results_phase_c/pc5/direct_i23_j14.json	0.104	complete	1	logs/uq_pc_16160634_495.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 2.34147331e+14 --cep 5.8904862255 --out results_phase_c/pc5/direct_i23_j15.json	0.096	complete	1	logs/uq_pc_16160634_496.out
+2	short	0.13	python phase_c_workers.py pc6_tdvp --bins 16 --bond 16 --pump 1.2 --out results_phase_c/pc6/tdvp_b16_D16.json	0.058	complete	1	logs/uq_pc_16160634_497.out
+2	short	0.52	python phase_c_workers.py pc6_tdvp --bins 16 --bond 32 --pump 1.2 --out results_phase_c/pc6/tdvp_b16_D32.json	0.152	complete	1	logs/uq_pc_16160634_498.out
+2	short	0.13	python phase_c_workers.py pc6_tdvp --bins 32 --bond 16 --pump 1.2 --out results_phase_c/pc6/tdvp_b32_D16.json	0.131	complete	1	logs/uq_pc_16160634_499.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.21292986e+14 --cep 6.0168840398 --out results_phase_c/pc5/design16_k4.json	0.030	complete	1	logs/uq_pc_16160634_5.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.91162182e+13 --cep 2.2192563115 --out results_phase_c/pc5/design64_k1.json	0.030	complete	1	logs/uq_pc_16160634_50.out
+2	short	1.04	python phase_c_workers.py pc6_tdvp --bins 32 --bond 32 --pump 1.2 --out results_phase_c/pc6/tdvp_b32_D32.json	0.364	complete	1	logs/uq_pc_16160634_500.out
+2	short	0.26	python phase_c_workers.py pc6_tdvp --bins 64 --bond 16 --pump 1.2 --out results_phase_c/pc6/tdvp_b64_D16.json	0.274	complete	1	logs/uq_pc_16160634_501.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 4 --variant hermitian --trajectories 256000 --seed 14 --out results_phase_c/pc7/cascade_n4_hermitian.npz	0.013	complete	1	logs/uq_pc_16160634_502.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 5 --variant hermitian --trajectories 256000 --seed 15 --out results_phase_c/pc7/cascade_n5_hermitian.npz	0.017	complete	1	logs/uq_pc_16160634_503.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 6 --variant hermitian --trajectories 256000 --seed 16 --out results_phase_c/pc7/cascade_n6_hermitian.npz	0.020	complete	1	logs/uq_pc_16160634_504.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 7 --variant hermitian --trajectories 256000 --seed 17 --out results_phase_c/pc7/cascade_n7_hermitian.npz	0.025	complete	1	logs/uq_pc_16160634_505.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 1 --variant hermitian --trajectories 64000 --seed 21 --out results_phase_c/pc7/gain_c1_hermitian.npz	0.033	complete	1	logs/uq_pc_16160634_506.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 4 --variant hermitian --trajectories 64000 --seed 24 --out results_phase_c/pc7/gain_c4_hermitian.npz	0.033	complete	1	logs/uq_pc_16160634_507.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 16 --variant hermitian --trajectories 64000 --seed 36 --out results_phase_c/pc7/gain_c16_hermitian.npz	0.032	complete	1	logs/uq_pc_16160634_508.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 64 --variant hermitian --trajectories 64000 --seed 84 --out results_phase_c/pc7/gain_c64_hermitian.npz	0.034	complete	1	logs/uq_pc_16160634_509.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.57423131e+13 --cep 1.9678138901 --out results_phase_c/pc5/design64_k2.json	0.030	complete	1	logs/uq_pc_16160634_51.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 5 --variant hermitian --trajectories 16000 --seed 45 --out results_phase_c/pc7/linker_g5_hermitian.npz	0.177	complete	1	logs/uq_pc_16160634_510.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 10 --variant hermitian --trajectories 16000 --seed 50 --out results_phase_c/pc7/linker_g10_hermitian.npz	0.174	complete	1	logs/uq_pc_16160634_511.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 20 --variant hermitian --trajectories 16000 --seed 60 --out results_phase_c/pc7/linker_g20_hermitian.npz	0.176	complete	1	logs/uq_pc_16160634_512.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 40 --variant hermitian --trajectories 16000 --seed 80 --out results_phase_c/pc7/linker_g40_hermitian.npz	0.184	complete	1	logs/uq_pc_16160634_513.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 4 --variant phenomenological --trajectories 256000 --seed 14 --out results_phase_c/pc7/cascade_n4_phenomenological.npz	0.013	complete	1	logs/uq_pc_16160634_514.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 5 --variant phenomenological --trajectories 256000 --seed 15 --out results_phase_c/pc7/cascade_n5_phenomenological.npz	0.016	complete	1	logs/uq_pc_16160634_515.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 6 --variant phenomenological --trajectories 256000 --seed 16 --out results_phase_c/pc7/cascade_n6_phenomenological.npz	0.019	complete	1	logs/uq_pc_16160634_516.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case cascade --n 7 --variant phenomenological --trajectories 256000 --seed 17 --out results_phase_c/pc7/cascade_n7_phenomenological.npz	0.023	complete	1	logs/uq_pc_16160634_517.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 1 --variant phenomenological --trajectories 64000 --seed 21 --out results_phase_c/pc7/gain_c1_phenomenological.npz	0.030	complete	1	logs/uq_pc_16160634_518.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 4 --variant phenomenological --trajectories 64000 --seed 24 --out results_phase_c/pc7/gain_c4_phenomenological.npz	0.031	complete	1	logs/uq_pc_16160634_519.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.07449994e+14 --cep 0.0549167270 --out results_phase_c/pc5/design64_k3.json	0.031	complete	1	logs/uq_pc_16160634_52.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 16 --variant phenomenological --trajectories 64000 --seed 36 --out results_phase_c/pc7/gain_c16_phenomenological.npz	0.030	complete	1	logs/uq_pc_16160634_520.out
+2	short	0.65	python phase_c_workers.py pc7_mb --case gain --coupling 64 --variant phenomenological --trajectories 64000 --seed 84 --out results_phase_c/pc7/gain_c64_phenomenological.npz	0.032	complete	1	logs/uq_pc_16160634_521.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 5 --variant phenomenological --trajectories 16000 --seed 45 --out results_phase_c/pc7/linker_g5_phenomenological.npz	0.160	complete	1	logs/uq_pc_16160634_522.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 10 --variant phenomenological --trajectories 16000 --seed 50 --out results_phase_c/pc7/linker_g10_phenomenological.npz	0.162	complete	1	logs/uq_pc_16160634_523.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 20 --variant phenomenological --trajectories 16000 --seed 60 --out results_phase_c/pc7/linker_g20_phenomenological.npz	0.159	complete	1	logs/uq_pc_16160634_524.out
+2	short	1.30	python phase_c_workers.py pc7_mb --case linker --gain 40 --variant phenomenological --trajectories 16000 --seed 80 --out results_phase_c/pc7/linker_g40_phenomenological.npz	0.166	complete	1	logs/uq_pc_16160634_525.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.91073304e+13 --cep 1.5897042943 --out results_phase_c/pc5/design64_k4.json	0.031	complete	1	logs/uq_pc_16160634_53.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.86532658e+13 --cep 2.8754681361 --out results_phase_c/pc5/design64_k5.json	0.031	complete	1	logs/uq_pc_16160634_54.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.24581945e+14 --cep 5.2035756930 --out results_phase_c/pc5/design64_k6.json	0.031	complete	1	logs/uq_pc_16160634_55.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.14610704e+13 --cep 2.5202351377 --out results_phase_c/pc5/design64_k7.json	0.029	complete	1	logs/uq_pc_16160634_56.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.16890876e+14 --cep 4.1486516473 --out results_phase_c/pc5/design64_k8.json	0.029	complete	1	logs/uq_pc_16160634_57.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.19188320e+14 --cep 4.5963746028 --out results_phase_c/pc5/design64_k9.json	0.029	complete	1	logs/uq_pc_16160634_58.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.48559657e+13 --cep 5.5927991973 --out results_phase_c/pc5/design64_k10.json	0.029	complete	1	logs/uq_pc_16160634_59.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.79538084e+13 --cep 1.3107946730 --out results_phase_c/pc5/design16_k5.json	0.031	complete	1	logs/uq_pc_16160634_6.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.83861220e+13 --cep 0.2203689896 --out results_phase_c/pc5/design64_k11.json	0.030	complete	1	logs/uq_pc_16160634_60.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.16067240e+14 --cep 2.3915469828 --out results_phase_c/pc5/design64_k12.json	0.030	complete	1	logs/uq_pc_16160634_61.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.94908717e+13 --cep 3.3464751626 --out results_phase_c/pc5/design64_k13.json	0.031	complete	1	logs/uq_pc_16160634_62.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.06701514e+14 --cep 4.6719891595 --out results_phase_c/pc5/design64_k14.json	0.035	complete	1	logs/uq_pc_16160634_63.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.91809007e+13 --cep 4.2895301649 --out results_phase_c/pc5/design64_k15.json	0.035	complete	1	logs/uq_pc_16160634_64.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.97165527e+13 --cep 3.4598016488 --out results_phase_c/pc5/design64_k16.json	0.035	complete	1	logs/uq_pc_16160634_65.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.10867508e+13 --cep 1.3146197619 --out results_phase_c/pc5/design64_k17.json	0.031	complete	1	logs/uq_pc_16160634_66.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.70903169e+13 --cep 5.6902616048 --out results_phase_c/pc5/design64_k18.json	0.030	complete	1	logs/uq_pc_16160634_67.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.05820863e+14 --cep 3.9013124744 --out results_phase_c/pc5/design64_k19.json	0.028	complete	1	logs/uq_pc_16160634_68.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.56353498e+13 --cep 1.6952567208 --out results_phase_c/pc5/design64_k20.json	0.029	complete	1	logs/uq_pc_16160634_69.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.00615801e+14 --cep 0.7423090022 --out results_phase_c/pc5/design16_k6.json	0.031	complete	1	logs/uq_pc_16160634_7.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.10816565e+14 --cep 2.1031530286 --out results_phase_c/pc5/design64_k21.json	0.029	complete	1	logs/uq_pc_16160634_70.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.45018975e+13 --cep 3.6963884311 --out results_phase_c/pc5/design64_k22.json	0.029	complete	1	logs/uq_pc_16160634_71.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.01566099e+14 --cep 2.7639645274 --out results_phase_c/pc5/design64_k23.json	0.030	complete	1	logs/uq_pc_16160634_72.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.14659805e+14 --cep 3.1099389575 --out results_phase_c/pc5/design64_k24.json	0.030	complete	1	logs/uq_pc_16160634_73.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.27690656e+13 --cep 5.8820180469 --out results_phase_c/pc5/design64_k25.json	0.031	complete	1	logs/uq_pc_16160634_74.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.18958030e+13 --cep 3.0318506171 --out results_phase_c/pc5/design64_k26.json	0.030	complete	1	logs/uq_pc_16160634_75.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.02862636e+14 --cep 3.5535107723 --out results_phase_c/pc5/design64_k27.json	0.029	complete	1	logs/uq_pc_16160634_76.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.08699276e+14 --cep 2.7321370528 --out results_phase_c/pc5/design64_k28.json	0.029	complete	1	logs/uq_pc_16160634_77.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.80337468e+13 --cep 5.8918597908 --out results_phase_c/pc5/design64_k29.json	0.030	complete	1	logs/uq_pc_16160634_78.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.04911778e+14 --cep 0.3659789721 --out results_phase_c/pc5/design64_k30.json	0.031	complete	1	logs/uq_pc_16160634_79.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.72251111e+13 --cep 3.3863176730 --out results_phase_c/pc5/design16_k7.json	0.030	complete	1	logs/uq_pc_16160634_8.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.60198532e+13 --cep 4.7389340121 --out results_phase_c/pc5/design64_k31.json	0.031	complete	1	logs/uq_pc_16160634_80.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.01874568e+14 --cep 0.4160080186 --out results_phase_c/pc5/design64_k32.json	0.030	complete	1	logs/uq_pc_16160634_81.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.05999664e+14 --cep 0.6622088603 --out results_phase_c/pc5/design64_k33.json	0.031	complete	1	logs/uq_pc_16160634_82.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.04182496e+13 --cep 1.1486050005 --out results_phase_c/pc5/design64_k34.json	0.029	complete	1	logs/uq_pc_16160634_83.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.12435975e+14 --cep 3.1894453335 --out results_phase_c/pc5/design64_k35.json	0.030	complete	1	logs/uq_pc_16160634_84.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.02355667e+14 --cep 6.2089070494 --out results_phase_c/pc5/design64_k36.json	0.030	complete	1	logs/uq_pc_16160634_85.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.62676847e+13 --cep 1.5074784543 --out results_phase_c/pc5/design64_k37.json	0.031	complete	1	logs/uq_pc_16160634_86.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.21006833e+14 --cep 4.3661905229 --out results_phase_c/pc5/design64_k38.json	0.030	complete	1	logs/uq_pc_16160634_87.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.03745756e+14 --cep 0.9620153109 --out results_phase_c/pc5/design64_k39.json	0.031	complete	1	logs/uq_pc_16160634_88.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.32995217e+13 --cep 3.7584375728 --out results_phase_c/pc5/design64_k40.json	0.030	complete	1	logs/uq_pc_16160634_89.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 7.74231035e+13 --cep 3.0758721641 --out results_phase_c/pc5/design16_k8.json	0.029	complete	1	logs/uq_pc_16160634_9.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.01173929e+14 --cep 5.4335098483 --out results_phase_c/pc5/design64_k41.json	0.031	complete	1	logs/uq_pc_16160634_90.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.01976338e+13 --cep 1.0537317753 --out results_phase_c/pc5/design64_k42.json	0.030	complete	1	logs/uq_pc_16160634_91.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.21646695e+13 --cep 0.4920287606 --out results_phase_c/pc5/design64_k43.json	0.030	complete	1	logs/uq_pc_16160634_92.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.00350286e+14 --cep 5.7880326563 --out results_phase_c/pc5/design64_k44.json	0.029	complete	1	logs/uq_pc_16160634_93.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.40070068e+13 --cep 4.8256439071 --out results_phase_c/pc5/design64_k45.json	0.030	complete	1	logs/uq_pc_16160634_94.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.05210858e+14 --cep 1.4331130411 --out results_phase_c/pc5/design64_k46.json	0.030	complete	1	logs/uq_pc_16160634_95.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 9.84349012e+13 --cep 0.8799891735 --out results_phase_c/pc5/design64_k47.json	0.030	complete	1	logs/uq_pc_16160634_96.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.08652436e+14 --cep 4.4419733901 --out results_phase_c/pc5/design64_k48.json	0.030	complete	1	logs/uq_pc_16160634_97.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 8.73155036e+13 --cep 1.9081119912 --out results_phase_c/pc5/design64_k49.json	0.029	complete	1	logs/uq_pc_16160634_98.out
+2	short	0.13	python phase_c_workers.py pc5_tdse3d --intensity 1.13308051e+14 --cep 5.1115064704 --out results_phase_c/pc5/design64_k50.json	0.029	complete	1	logs/uq_pc_16160634_99.out
+2	medium	2.40	python phase_c_workers.py pc4_casscf --orbitals 2 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n2_s10.npz	4.231	complete	1	logs/uq_pc_16160635_0.out
+2	medium	4.16	python phase_c_workers.py pc6_tdvp --bins 16 --bond 64 --pump 1.2 --out results_phase_c/pc6/tdvp_b16_D64.json	0.192	complete	1	logs/uq_pc_16160635_1.out
+2	medium	2.08	python phase_c_workers.py pc6_tdvp --bins 64 --bond 32 --pump 1.2 --out results_phase_c/pc6/tdvp_b64_D32.json	0.783	complete	1	logs/uq_pc_16160635_2.out
+2	long	14.98	python phase_c_workers.py pc4_casscf --orbitals 5 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n5_s10.npz	32.956	complete	1	logs/uq_pc_16160636_0.out
+2	long	48.53	python phase_c_workers.py pc4_casscf --orbitals 9 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n9_s10.npz	216.178	timeout	2	logs/uq_pc_16160636_1.out;logs/uq_pc_16355359_0.out
+2	long	29.96	python phase_c_workers.py pc4_casscf --orbitals 5 --l_max 12 --r_max 80 --steps 20 --out results_phase_c/pc4/casscf_n5_s20.npz	62.511	complete	1	logs/uq_pc_16160636_2.out
+2	long	8.32	python phase_c_workers.py pc6_tdvp --bins 32 --bond 64 --pump 1.2 --out results_phase_c/pc6/tdvp_b32_D64.json	0.491	complete	1	logs/uq_pc_16160636_3.out
+2	long	16.64	python phase_c_workers.py pc6_tdvp --bins 64 --bond 64 --pump 1.2 --out results_phase_c/pc6/tdvp_b64_D64.json	1.207	complete	1	logs/uq_pc_16160636_4.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q -2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-2.json	0.083	complete (mode 8 = a1 stretch; held mode-5 line relabelled)	1	logs/uq_pc_16458912_0.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q -1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q-1.json	0.084	complete (mode 8 = a1 stretch; held mode-5 line relabelled)	1	logs/uq_pc_16458912_1.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q 1 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+1.json	0.084	complete (mode 8 = a1 stretch; held mode-5 line relabelled)	1	logs/uq_pc_16458912_2.out
+1	short	0.65	python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 8 --q 2 --nroots 40 --out results_phase_c/pc9/eom_a1_stretch_q+2.json	0.086	complete (mode 8 = a1 stretch; held mode-5 line relabelled)	1	logs/uq_pc_16458912_3.out
+1	tddft (8 ranks)		job 16159327 PC-2 octopus Ne kick	0.003	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159327)
+1	tddft (8 ranks)		job 16159328 PC-2 octopus Ne pulse	0.002	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159328)
+1	tddft (8 ranks)		job 16159106 PC-2 salmon Ne kick	0.002	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159106)
+1	tddft (8 ranks)		job 16159329 PC-2 octopus Ar kick	0.002	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159329)
+1	tddft (8 ranks)		job 16159330 PC-2 octopus Ar pulse	0.002	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159330)
+1	tddft (8 ranks)		job 16159107 PC-2 salmon Ar kick	0.002	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159107)
+1	tddft (8 ranks)		job 16159011 PC-2 salmon smoke	0.003	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159011)
+1	tddft (8 ranks)		job 16159292 PC-2 octopus smoke	0.004	failed (code rejected the runner's input; library runner issue)	1	external_build (job 16159292)
+1	trecx		PC-1 tRecX haCC (He, CO, N2; inputs in external_build/trecx/inputs)	0	not run (COLUMBUS data unavailable)	0	external_build/trecx/DATA_REQUEST.md
+-	rmt		PC-8 RMT Ruberti et al. pulse	0	not run (R-matrix I unavailable: HTTP 401)	0	results_phase_c/pc8/STATUS_PC8.md

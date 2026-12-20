@@ -1,0 +1,4 @@
+# The records of the run: a tier of the suite (quick, full, heavy) or a list of record keys. Override on the command
+# line: --config tier=full, or --config 'keys=["tdse3d_native","photoelectrons"]'
+tier: heavy
+keys: []

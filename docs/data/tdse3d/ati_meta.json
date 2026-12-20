@@ -1,0 +1,32 @@
+{
+ "I_wcm2": 100000000000000.0,
+ "E0": 0.05338025204887236,
+ "code": "Qprop 3.2 i-SURFV (tsurff-version 2), excited-example programs + potentials_ati.hh",
+ "potential": "pure Coulomb -1/r (pot-cutoff 1e6 a.u.)",
+ "E_1s": -0.5000093885365063,
+ "R_surff": 100.0,
+ "l_max": 60,
+ "dr": 0.1,
+ "dt": 0.05,
+ "imag_width": 150.0,
+ "isurfv_imag_width_factor": 5.0,
+ "n_theta": 301,
+ "post_pulse_time": "none (i-SURFV propagates the surface flux analytically to t -> infinity)",
+ "energy_grid": [
+  0.0,
+  1.995,
+  400
+ ],
+ "total_ionization_from_spectrum": 0.013782136727916446,
+ "yield_file": [
+  "5.9744938664e-03",
+  "1.6168585927e-02"
+ ],
+ "wall_s": {
+  "imag_prop": 0.4,
+  "real_prop": 627.2,
+  "isurfv": 12.4,
+  "tsurff": 500.7
+ },
+ "total_wall_s": 1141.0
+}

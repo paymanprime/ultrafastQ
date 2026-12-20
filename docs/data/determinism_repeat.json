@@ -1,0 +1,1555 @@
+{
+ "library_version": "2.14.1",
+ "reference": "/home/user/work/suite_2.14.1.pkl",
+ "reference_version": "2.13.8",
+ "threads": 1,
+ "records": {
+  "stammer2026_symmetry": {
+   "checks": 4,
+   "diffs": []
+  },
+  "pizzi2023": {
+   "checks": 3,
+   "diffs": []
+  },
+  "lange2024noninteger": {
+   "checks": 4,
+   "diffs": []
+  },
+  "farley2025": {
+   "checks": 4,
+   "diffs": []
+  },
+  "topology_statistics2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "topology_statistics2026_cavity": {
+   "checks": 3,
+   "diffs": []
+  },
+  "lange2024correlation": {
+   "checks": 4,
+   "diffs": []
+  },
+  "lange2025exciton": {
+   "checks": 8,
+   "diffs": []
+  },
+  "bicircular_leakage2026": {
+   "checks": 2,
+   "diffs": []
+  },
+  "cutoff_fluctuations2026": {
+   "checks": 4,
+   "diffs": []
+  },
+  "lange2025hierarchy": {
+   "checks": 3,
+   "diffs": []
+  },
+  "riveradean2025mtef": {
+   "checks": 1,
+   "diffs": []
+  },
+  "stammer2026_antibunching": {
+   "checks": 4,
+   "diffs": []
+  },
+  "gorlach2020": {
+   "checks": 5,
+   "diffs": []
+  },
+  "gorlach2023": {
+   "checks": 1,
+   "diffs": []
+  },
+  "iskhakov2012": {
+   "checks": 4,
+   "diffs": []
+  },
+  "iskhakov2016": {
+   "checks": 3,
+   "diffs": []
+  },
+  "perez2015": {
+   "checks": 4,
+   "diffs": []
+  },
+  "lewenstein2021": {
+   "checks": 4,
+   "diffs": []
+  },
+  "theidel2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "lyubarov2025": {
+   "checks": 3,
+   "diffs": []
+  },
+  "rasputnyi2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "riveradean2025": {
+   "checks": 4,
+   "diffs": []
+  },
+  "lemieux2025": {
+   "checks": 2,
+   "diffs": []
+  },
+  "stammer2026_streaking": {
+   "checks": 3,
+   "diffs": []
+  },
+  "yi2025": {
+   "checks": 5,
+   "diffs": []
+  },
+  "kern2026": {
+   "checks": 2,
+   "diffs": []
+  },
+  "manceau2017": {
+   "checks": 2,
+   "diffs": []
+  },
+  "frascella2021": {
+   "checks": 3,
+   "diffs": []
+  },
+  "theidel2024": {
+   "checks": 4,
+   "diffs": []
+  },
+  "rasputnyi2024": {
+   "checks": 9,
+   "diffs": []
+  },
+  "heimerl2024": {
+   "checks": 18,
+   "diffs": []
+  },
+  "constant1999": {
+   "checks": 3,
+   "diffs": []
+  },
+  "lewenstein1994": {
+   "checks": 5,
+   "diffs": []
+  },
+  "prabhu2026": {
+   "checks": 4,
+   "diffs": []
+  },
+  "lange2026ssh": {
+   "checks": 4,
+   "diffs": []
+  },
+  "liu2026": {
+   "checks": 4,
+   "diffs": []
+  },
+  "sharapova2020": {
+   "checks": 5,
+   "diffs": []
+  },
+  "thekkadath2024": {
+   "checks": 4,
+   "diffs": []
+  },
+  "manceau2019": {
+   "checks": 4,
+   "diffs": []
+  },
+  "horoshko2019": {
+   "checks": 4,
+   "diffs": []
+  },
+  "riveradean2026": {
+   "checks": 5,
+   "diffs": []
+  },
+  "jiang2026": {
+   "checks": 4,
+   "diffs": []
+  },
+  "heimerl2025": {
+   "checks": 3,
+   "diffs": []
+  },
+  "spasibko2017": {
+   "checks": 10,
+   "diffs": []
+  },
+  "borzsonyi2008": {
+   "checks": 3,
+   "diffs": []
+  },
+  "henke1993": {
+   "checks": 2,
+   "diffs": []
+  },
+  "tdse3d_hydrogen": {
+   "checks": 9,
+   "diffs": []
+  },
+  "tdse3d_native": {
+   "checks": 16,
+   "diffs": [
+    [
+     "tdse3d_native/energies_match_qprop_discretization",
+     "value",
+     6.048178373650762e-10
+    ],
+    [
+     "tdse3d_native/energy_convergence_orders",
+     "value",
+     1.4916825754974236e-09
+    ],
+    [
+     "tdse3d_native/norm_conserved_length_gauge",
+     "value",
+     0.09580838323353294
+    ],
+    [
+     "tdse3d_native/norm_conserved_velocity_gauge",
+     "value",
+     0.3
+    ],
+    [
+     "tdse3d_native/one_photon_rate_matches_stobbe",
+     "value",
+     3.307806231454008e-11
+    ],
+    [
+     "tdse3d_native/tsurff_yield_balance",
+     "value",
+     3.872852884712166e-11
+    ],
+    [
+     "tdse3d_native/tsurff_beta_one_photon",
+     "value",
+     4.440893878146104e-16
+    ],
+    [
+     "tdse3d_native/static_rate_matches_exact_F0.08",
+     "value",
+     6.551351880601134e-15
+    ],
+    [
+     "tdse3d_native/static_rate_matches_exact_F0.10",
+     "value",
+     2.2148855532873522e-15
+    ],
+    [
+     "tdse3d_native/gauge_invariance_depletion",
+     "value",
+     2.944954418930588e-09
+    ],
+    [
+     "tdse3d_native/gauge_invariance_acceleration",
+     "value",
+     4.772803341791712e-11
+    ],
+    [
+     "tdse3d_native/qprop_row_1e14_depletion",
+     "value",
+     7.202976270416409e-10
+    ],
+    [
+     "tdse3d_native/qprop_row_1e14_plateau",
+     "value",
+     1.4841750986683517e-11
+    ]
+   ]
+  },
+  "tdse3d_round4": {
+   "checks": 8,
+   "diffs": []
+  },
+  "predictions": {
+   "checks": 12,
+   "diffs": []
+  },
+  "harmonic_state": {
+   "checks": 21,
+   "diffs": [
+    [
+     "harmonic_state/few_mode_engine_moments_agree",
+     "value",
+     0.2857142857142857
+    ]
+   ]
+  },
+  "photoelectrons": {
+   "checks": 9,
+   "diffs": [
+    [
+     "photoelectrons/length_gauge_tsurff_equals_velocity_gauge",
+     "value",
+     7.989626106985288e-11
+    ],
+    [
+     "photoelectrons/argon_length_gauge_tsurff_on_fedvr",
+     "value",
+     3.573692346464372e-13
+    ]
+   ]
+  },
+  "tip_emission": {
+   "checks": 6,
+   "diffs": []
+  },
+  "detector_metrology": {
+   "checks": 7,
+   "diffs": []
+  },
+  "solids": {
+   "checks": 17,
+   "diffs": []
+  },
+  "collective_emission": {
+   "checks": 12,
+   "diffs": []
+  },
+  "apparatus_models": {
+   "checks": 6,
+   "diffs": []
+  },
+  "attosecond_trains": {
+   "checks": 7,
+   "diffs": []
+  },
+  "backaction": {
+   "checks": 10,
+   "diffs": []
+  },
+  "electron_light_entanglement": {
+   "checks": 4,
+   "diffs": []
+  },
+  "molecules": {
+   "checks": 11,
+   "diffs": [
+    [
+     "molecules/h2plus_energies_against_the_exact_solution",
+     "value",
+     2.88822166143575e-10
+    ],
+    [
+     "molecules/split_propagator_converges",
+     "value",
+     6.15292063300584e-14
+    ],
+    [
+     "molecules/tilted_propagator_is_rotationally_invariant",
+     "value",
+     0.00034322979234597563
+    ],
+    [
+     "molecules/h2plus_energy_against_pyscf",
+     "value",
+     6.523526684526349e-11
+    ]
+   ]
+  },
+  "chiral_channels_under_noise": {
+   "checks": 4,
+   "diffs": []
+  },
+  "bondani2007": {
+   "checks": 4,
+   "diffs": []
+  },
+  "brida2010": {
+   "checks": 2,
+   "diffs": []
+  },
+  "jaskula2010": {
+   "checks": 2,
+   "diffs": []
+  },
+  "mccormick2007": {
+   "checks": 2,
+   "diffs": []
+  },
+  "lundeen2009": {
+   "checks": 2,
+   "diffs": []
+  },
+  "lita2008": {
+   "checks": 2,
+   "diffs": []
+  },
+  "reddy2020": {
+   "checks": 2,
+   "diffs": []
+  },
+  "defienne2018": {
+   "checks": 2,
+   "diffs": []
+  },
+  "lantz2008": {
+   "checks": 2,
+   "diffs": []
+  },
+  "gorobtsov2018": {
+   "checks": 3,
+   "diffs": []
+  },
+  "rohlsberger2010": {
+   "checks": 3,
+   "diffs": []
+  },
+  "feist2022": {
+   "checks": 2,
+   "diffs": []
+  },
+  "dahan2020": {
+   "checks": 2,
+   "diffs": []
+  },
+  "fleischer2014": {
+   "checks": 2,
+   "diffs": []
+  },
+  "mair2001": {
+   "checks": 2,
+   "diffs": []
+  },
+  "casacio2021": {
+   "checks": 1,
+   "diffs": []
+  },
+  "taylor2013": {
+   "checks": 1,
+   "diffs": []
+  },
+  "maxwell2022": {
+   "checks": 2,
+   "diffs": []
+  },
+  "etpa_bounds": {
+   "checks": 2,
+   "diffs": []
+  },
+  "ansari2017": {
+   "checks": 3,
+   "diffs": []
+  },
+  "roslund2014": {
+   "checks": 2,
+   "diffs": []
+  },
+  "mcculler2020": {
+   "checks": 2,
+   "diffs": []
+  },
+  "shelby1986": {
+   "checks": 2,
+   "diffs": []
+  },
+  "korolkova2002": {
+   "checks": 2,
+   "diffs": []
+  },
+  "sloan2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "vrakking2021": {
+   "checks": 2,
+   "diffs": []
+  },
+  "koll2022": {
+   "checks": 1,
+   "diffs": []
+  },
+  "ruberti2024": {
+   "checks": 1,
+   "diffs": []
+  },
+  "haber2017": {
+   "checks": 2,
+   "diffs": []
+  },
+  "heeg2021": {
+   "checks": 2,
+   "diffs": []
+  },
+  "bocklage2024": {
+   "checks": 2,
+   "diffs": []
+  },
+  "shwartz2012": {
+   "checks": 1,
+   "diffs": []
+  },
+  "sofer2019": {
+   "checks": 1,
+   "diffs": []
+  },
+  "gothelf2025": {
+   "checks": 2,
+   "diffs": []
+  },
+  "avenhaus2010": {
+   "checks": 3,
+   "diffs": []
+  },
+  "ndagano2020": {
+   "checks": 2,
+   "diffs": []
+  },
+  "lyons2018": {
+   "checks": 2,
+   "diffs": []
+  },
+  "frasinski1989": {
+   "checks": 2,
+   "diffs": []
+  },
+  "rainbow_kraken2025": {
+   "checks": 2,
+   "diffs": []
+  },
+  "vogel2000": {
+   "checks": 2,
+   "diffs": []
+  },
+  "ferrie2014": {
+   "checks": 1,
+   "diffs": []
+  },
+  "pittman1995": {
+   "checks": 1,
+   "diffs": []
+  },
+  "lemos2014": {
+   "checks": 1,
+   "diffs": []
+  },
+  "tsang2016": {
+   "checks": 2,
+   "diffs": []
+  },
+  "nasr2003": {
+   "checks": 1,
+   "diffs": []
+  },
+  "pooser2020": {
+   "checks": 1,
+   "diffs": []
+  },
+  "dada2011": {
+   "checks": 4,
+   "diffs": []
+  },
+  "rego2019": {
+   "checks": 3,
+   "diffs": []
+  },
+  "ayuso2019": {
+   "checks": 7,
+   "diffs": []
+  },
+  "chong2020": {
+   "checks": 2,
+   "diffs": []
+  },
+  "tan2008": {
+   "checks": 1,
+   "diffs": []
+  },
+  "poyatos1996": {
+   "checks": 1,
+   "diffs": []
+  },
+  "berkhout2010": {
+   "checks": 2,
+   "diffs": []
+  },
+  "delapena2026": {
+   "checks": 12,
+   "diffs": []
+  },
+  "sloan2023": {
+   "checks": 16,
+   "diffs": []
+  },
+  "liu2026_ionization": {
+   "checks": 6,
+   "diffs": []
+  },
+  "singh2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "zhang2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "riveradean2026_erasure": {
+   "checks": 2,
+   "diffs": []
+  },
+  "imai2026": {
+   "checks": 10,
+   "diffs": []
+  },
+  "blumekohout2012": {
+   "checks": 9,
+   "diffs": []
+  },
+  "lyu2026": {
+   "checks": 9,
+   "diffs": []
+  },
+  "gonoskov2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "jeng2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "semenov2006": {
+   "checks": 9,
+   "diffs": []
+  },
+  "stammer2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "gonzalezmonge2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "riveradean2024bloch": {
+   "checks": 10,
+   "diffs": []
+  },
+  "berkane2025": {
+   "checks": 11,
+   "diffs": []
+  },
+  "mao2026": {
+   "checks": 7,
+   "diffs": []
+  },
+  "bojer2025": {
+   "checks": 9,
+   "diffs": []
+  },
+  "bouskila2026": {
+   "checks": 8,
+   "diffs": []
+  },
+  "wang2025": {
+   "checks": 7,
+   "diffs": []
+  },
+  "riveradean2025ati": {
+   "checks": 7,
+   "diffs": []
+  },
+  "gothelf2025crystal": {
+   "checks": 8,
+   "diffs": []
+  },
+  "stammer2026bec": {
+   "checks": 8,
+   "diffs": []
+  },
+  "horsley2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "guitter2025": {
+   "checks": 6,
+   "diffs": []
+  },
+  "goodrich2023": {
+   "checks": 12,
+   "diffs": []
+  },
+  "terrasson2026": {
+   "checks": 6,
+   "diffs": []
+  },
+  "liscidini2013": {
+   "checks": 6,
+   "diffs": []
+  },
+  "delapena2025qed": {
+   "checks": 7,
+   "diffs": [
+    [
+     "delapena2025qed/semiclassical_limit_converges_with_photon_number",
+     "value",
+     8.2853993227596e-12
+    ],
+    [
+     "delapena2025qed/electron_photon_entanglement_falls_with_photon_number",
+     "value",
+     4.833694635714551e-13
+    ],
+    [
+     "delapena2025qed/phase_squeezing_suppresses_the_plateau",
+     "value",
+     8.217197954408333e-12
+    ],
+    [
+     "delapena2025qed/multi_trajectory_ehrenfest_only_partly_reproduces_the_squeezing",
+     "value",
+     9.653001702378851e-13
+    ]
+   ]
+  },
+  "delapena2026entanglement": {
+   "checks": 9,
+   "diffs": [
+    [
+     "delapena2026entanglement/modes_are_filled_by_the_drive_not_by_the_vacuum",
+     "value",
+     1.8472122739781138e-11
+    ],
+    [
+     "delapena2026entanglement/photon_number_scales_with_the_square_of_the_coupling",
+     "value",
+     5.71381872312236e-12
+    ],
+    [
+     "delapena2026entanglement/harmonics_are_strongly_bunched",
+     "value",
+     1.6395808327605828e-11
+    ],
+    [
+     "delapena2026entanglement/cauchy_schwarz_violation_between_harmonics",
+     "value",
+     6.653232285645744e-11
+    ],
+    [
+     "delapena2026entanglement/correlation_measures_need_a_converged_grid_and_propagator",
+     "value",
+     2.9580017058380173e-10
+    ],
+    [
+     "delapena2026entanglement/focal_average_is_a_log_uniform_mixture",
+     "value",
+     9.225280359208076e-13
+    ],
+    [
+     "delapena2026entanglement/the_cauchy_schwarz_ratio_needs_five_quanta_per_mode",
+     "value",
+     9.007556007232696e-11
+    ],
+    [
+     "delapena2026entanglement/an_atom_emits_a_dipole_fluctuation_share",
+     "value",
+     8.693590496845971e-13
+    ]
+   ]
+  },
+  "suman2026jc": {
+   "checks": 8,
+   "diffs": []
+  },
+  "arend2025": {
+   "checks": 8,
+   "diffs": []
+  },
+  "gothelf2026app": {
+   "checks": 6,
+   "diffs": []
+  },
+  "christandl2012": {
+   "checks": 11,
+   "diffs": []
+  },
+  "fang2026cvtomography": {
+   "checks": 4,
+   "diffs": []
+  },
+  "oberender2026": {
+   "checks": 5,
+   "diffs": []
+  },
+  "echternkamp2016": {
+   "checks": 6,
+   "diffs": []
+  },
+  "tse2019": {
+   "checks": 4,
+   "diffs": []
+  },
+  "elkouss2016": {
+   "checks": 4,
+   "diffs": []
+  },
+  "ulanov2015": {
+   "checks": 4,
+   "diffs": []
+  },
+  "milosevic2026thermal": {
+   "checks": 4,
+   "diffs": []
+  },
+  "habibovic2025": {
+   "checks": 5,
+   "diffs": []
+  },
+  "habibovic2026": {
+   "checks": 3,
+   "diffs": []
+  },
+  "beaulieu2017": {
+   "checks": 5,
+   "diffs": []
+  },
+  "riveradean2022": {
+   "checks": 6,
+   "diffs": []
+  },
+  "liu2025double": {
+   "checks": 4,
+   "diffs": []
+  },
+  "neufeld2019": {
+   "checks": 7,
+   "diffs": []
+  },
+  "neufeld2023topology": {
+   "checks": 4,
+   "diffs": []
+  },
+  "gaharwar2026": {
+   "checks": 4,
+   "diffs": []
+  },
+  "gupt2019": {
+   "checks": 1,
+   "diffs": []
+  },
+  "qutip5": {
+   "checks": 1,
+   "diffs": []
+  },
+  "independent_codes": {
+   "checks": 13,
+   "diffs": []
+  },
+  "statistical_protocols": {
+   "checks": 4,
+   "diffs": []
+  },
+  "peng2006": {
+   "checks": 1,
+   "diffs": []
+  },
+  "nandi2024": {
+   "checks": 5,
+   "diffs": []
+  },
+  "ppt1966": {
+   "checks": 6,
+   "diffs": []
+  },
+  "stenquist2025": {
+   "checks": 3,
+   "diffs": []
+  },
+  "sennary2025": {
+   "checks": 6,
+   "diffs": []
+  }
+ },
+ "identical": [
+  "ansari2017",
+  "apparatus_models",
+  "arend2025",
+  "attosecond_trains",
+  "avenhaus2010",
+  "ayuso2019",
+  "backaction",
+  "beaulieu2017",
+  "berkane2025",
+  "berkhout2010",
+  "bicircular_leakage2026",
+  "blumekohout2012",
+  "bocklage2024",
+  "bojer2025",
+  "bondani2007",
+  "borzsonyi2008",
+  "bouskila2026",
+  "brida2010",
+  "casacio2021",
+  "chiral_channels_under_noise",
+  "chong2020",
+  "christandl2012",
+  "collective_emission",
+  "constant1999",
+  "cutoff_fluctuations2026",
+  "dada2011",
+  "dahan2020",
+  "defienne2018",
+  "delapena2026",
+  "detector_metrology",
+  "echternkamp2016",
+  "elkouss2016",
+  "electron_light_entanglement",
+  "etpa_bounds",
+  "fang2026cvtomography",
+  "farley2025",
+  "feist2022",
+  "ferrie2014",
+  "fleischer2014",
+  "frascella2021",
+  "frasinski1989",
+  "gaharwar2026",
+  "gonoskov2025",
+  "gonzalezmonge2025",
+  "goodrich2023",
+  "gorlach2020",
+  "gorlach2023",
+  "gorobtsov2018",
+  "gothelf2025",
+  "gothelf2025crystal",
+  "gothelf2026app",
+  "guitter2025",
+  "gupt2019",
+  "haber2017",
+  "habibovic2025",
+  "habibovic2026",
+  "heeg2021",
+  "heimerl2024",
+  "heimerl2025",
+  "henke1993",
+  "horoshko2019",
+  "horsley2025",
+  "imai2026",
+  "independent_codes",
+  "iskhakov2012",
+  "iskhakov2016",
+  "jaskula2010",
+  "jeng2025",
+  "jiang2026",
+  "kern2026",
+  "koll2022",
+  "korolkova2002",
+  "lange2024correlation",
+  "lange2024noninteger",
+  "lange2025exciton",
+  "lange2025hierarchy",
+  "lange2026ssh",
+  "lantz2008",
+  "lemieux2025",
+  "lemos2014",
+  "lewenstein1994",
+  "lewenstein2021",
+  "liscidini2013",
+  "lita2008",
+  "liu2025double",
+  "liu2026",
+  "liu2026_ionization",
+  "lundeen2009",
+  "lyons2018",
+  "lyu2026",
+  "lyubarov2025",
+  "mair2001",
+  "manceau2017",
+  "manceau2019",
+  "mao2026",
+  "maxwell2022",
+  "mccormick2007",
+  "mcculler2020",
+  "milosevic2026thermal",
+  "nandi2024",
+  "nasr2003",
+  "ndagano2020",
+  "neufeld2019",
+  "neufeld2023topology",
+  "oberender2026",
+  "peng2006",
+  "perez2015",
+  "pittman1995",
+  "pizzi2023",
+  "pooser2020",
+  "poyatos1996",
+  "ppt1966",
+  "prabhu2026",
+  "predictions",
+  "qutip5",
+  "rainbow_kraken2025",
+  "rasputnyi2024",
+  "rasputnyi2026",
+  "reddy2020",
+  "rego2019",
+  "riveradean2022",
+  "riveradean2024bloch",
+  "riveradean2025",
+  "riveradean2025ati",
+  "riveradean2025mtef",
+  "riveradean2026",
+  "riveradean2026_erasure",
+  "rohlsberger2010",
+  "roslund2014",
+  "ruberti2024",
+  "semenov2006",
+  "sennary2025",
+  "sharapova2020",
+  "shelby1986",
+  "shwartz2012",
+  "singh2026",
+  "sloan2023",
+  "sloan2025",
+  "sofer2019",
+  "solids",
+  "spasibko2017",
+  "stammer2025",
+  "stammer2026_antibunching",
+  "stammer2026_streaking",
+  "stammer2026_symmetry",
+  "stammer2026bec",
+  "statistical_protocols",
+  "stenquist2025",
+  "suman2026jc",
+  "tan2008",
+  "taylor2013",
+  "tdse3d_hydrogen",
+  "tdse3d_round4",
+  "terrasson2026",
+  "theidel2024",
+  "theidel2026",
+  "thekkadath2024",
+  "tip_emission",
+  "topology_statistics2026",
+  "topology_statistics2026_cavity",
+  "tsang2016",
+  "tse2019",
+  "ulanov2015",
+  "vogel2000",
+  "vrakking2021",
+  "wang2025",
+  "yi2025",
+  "zhang2026"
+ ],
+ "differ": [
+  "delapena2025qed",
+  "delapena2026entanglement",
+  "harmonic_state",
+  "molecules",
+  "photoelectrons",
+  "tdse3d_native"
+ ],
+ "errors": [],
+ "second_run": {
+  "records": {
+   "delapena2025qed": {
+    "checks": 7,
+    "diffs": [
+     [
+      "delapena2025qed/semiclassical_limit_converges_with_photon_number",
+      "value",
+      9.114030353433832e-12
+     ],
+     [
+      "delapena2025qed/electron_photon_entanglement_falls_with_photon_number",
+      "value",
+      1.6054676459299248e-13
+     ],
+     [
+      "delapena2025qed/phase_squeezing_suppresses_the_plateau",
+      "value",
+      1.1393641695381182e-12
+     ],
+     [
+      "delapena2025qed/multi_trajectory_ehrenfest_only_partly_reproduces_the_squeezing",
+      "value",
+      8.218166232763589e-13
+     ]
+    ]
+   },
+   "delapena2026entanglement": {
+    "checks": 9,
+    "diffs": [
+     [
+      "delapena2026entanglement/modes_are_filled_by_the_drive_not_by_the_vacuum",
+      "value",
+      1.2785886377310255e-11
+     ],
+     [
+      "delapena2026entanglement/photon_number_scales_with_the_square_of_the_coupling",
+      "value",
+      4.776542295047458e-12
+     ],
+     [
+      "delapena2026entanglement/harmonics_are_strongly_bunched",
+      "value",
+      1.6625432373986764e-11
+     ],
+     [
+      "delapena2026entanglement/cauchy_schwarz_violation_between_harmonics",
+      "value",
+      1.4384545411510506e-11
+     ],
+     [
+      "delapena2026entanglement/correlation_measures_need_a_converged_grid_and_propagator",
+      "value",
+      2.618429715015948e-10
+     ],
+     [
+      "delapena2026entanglement/focal_average_is_a_log_uniform_mixture",
+      "value",
+      6.24465307401483e-13
+     ],
+     [
+      "delapena2026entanglement/the_cauchy_schwarz_ratio_needs_five_quanta_per_mode",
+      "value",
+      1.3622454935436249e-11
+     ],
+     [
+      "delapena2026entanglement/an_atom_emits_a_dipole_fluctuation_share",
+      "value",
+      1.7888981727846348e-12
+     ]
+    ]
+   },
+   "harmonic_state": {
+    "checks": 21,
+    "diffs": [
+     [
+      "harmonic_state/few_mode_engine_moments_agree",
+      "value",
+      0.125
+     ]
+    ]
+   },
+   "molecules": {
+    "checks": 11,
+    "diffs": [
+     [
+      "molecules/h2plus_energies_against_the_exact_solution",
+      "value",
+      3.971304784474156e-10
+     ],
+     [
+      "molecules/split_propagator_converges",
+      "value",
+      6.858160053013035e-13
+     ],
+     [
+      "molecules/tilted_propagator_is_rotationally_invariant",
+      "value",
+      0.003505771697306541
+     ],
+     [
+      "molecules/h2plus_energy_against_pyscf",
+      "value",
+      1.304705336820157e-10
+     ]
+    ]
+   },
+   "photoelectrons": {
+    "checks": 9,
+    "diffs": [
+     [
+      "photoelectrons/length_gauge_tsurff_equals_velocity_gauge",
+      "value",
+      2.657121368151679e-11
+     ]
+    ]
+   },
+   "tdse3d_native": {
+    "checks": 16,
+    "diffs": [
+     [
+      "tdse3d_native/energies_match_qprop_discretization",
+      "value",
+      9.072267560476144e-10
+     ],
+     [
+      "tdse3d_native/energy_convergence_orders",
+      "value",
+      4.2613447179892625e-10
+     ],
+     [
+      "tdse3d_native/norm_conserved_length_gauge",
+      "value",
+      0.11695906432748537
+     ],
+     [
+      "tdse3d_native/norm_conserved_velocity_gauge",
+      "value",
+      0.03333333333333333
+     ],
+     [
+      "tdse3d_native/one_photon_rate_matches_stobbe",
+      "value",
+      1.0011012696028327e-11
+     ],
+     [
+      "tdse3d_native/tsurff_yield_balance",
+      "value",
+      5.091719613702194e-11
+     ],
+     [
+      "tdse3d_native/tsurff_beta_one_photon",
+      "value",
+      4.440893878146106e-16
+     ],
+     [
+      "tdse3d_native/static_rate_matches_exact_F0.08",
+      "value",
+      1.1103986238307007e-14
+     ],
+     [
+      "tdse3d_native/static_rate_matches_exact_F0.10",
+      "value",
+      1.3289313319724114e-15
+     ],
+     [
+      "tdse3d_native/gauge_invariance_depletion",
+      "value",
+      1.8320476466275128e-10
+     ],
+     [
+      "tdse3d_native/gauge_invariance_acceleration",
+      "value",
+      2.6283682553878736e-13
+     ],
+     [
+      "tdse3d_native/qprop_row_1e14_depletion",
+      "value",
+      3.787565023487571e-10
+     ],
+     [
+      "tdse3d_native/qprop_row_1e14_plateau",
+      "value",
+      6.021857982391294e-12
+     ]
+    ]
+   }
+  },
+  "identical": [],
+  "differ": [
+   "delapena2025qed",
+   "delapena2026entanglement",
+   "harmonic_state",
+   "molecules",
+   "photoelectrons",
+   "tdse3d_native"
+  ],
+  "errors": [],
+  "reference_version": "2.14.1"
+ },
+ "values_that_differ": [
+  {
+   "check": "delapena2025qed/semiclassical_limit_converges_with_photon_number",
+   "why": "value",
+   "rel": 8.2853993227596e-12,
+   "reference": 0.002380288112749559,
+   "rerun": 0.002380288112769281,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2025qed/electron_photon_entanglement_falls_with_photon_number",
+   "why": "value",
+   "rel": 4.833694635714551e-13,
+   "reference": 1.5920108541709204e-06,
+   "rerun": 1.5920108541701509e-06,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2025qed/phase_squeezing_suppresses_the_plateau",
+   "why": "value",
+   "rel": 8.217197954408333e-12,
+   "reference": 0.68180400183256,
+   "rerun": 0.6818040018269574,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2025qed/multi_trajectory_ehrenfest_only_partly_reproduces_the_squeezing",
+   "why": "value",
+   "rel": 9.653001702378851e-13,
+   "reference": 0.8550084439568135,
+   "rerun": 0.8550084439559882,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/modes_are_filled_by_the_drive_not_by_the_vacuum",
+   "why": "value",
+   "rel": 1.8472122739781138e-11,
+   "reference": 1577.15436630692,
+   "rerun": 1577.1543663360535,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/photon_number_scales_with_the_square_of_the_coupling",
+   "why": "value",
+   "rel": 5.71381872312236e-12,
+   "reference": 1.0269791637900747,
+   "rerun": 1.0269791637959427,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/harmonics_are_strongly_bunched",
+   "why": "value",
+   "rel": 1.6395808327605828e-11,
+   "reference": 44677.81313638504,
+   "rerun": 44677.81313565251,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/cauchy_schwarz_violation_between_harmonics",
+   "why": "value",
+   "rel": 6.653232285645744e-11,
+   "reference": 1.1904652865554697,
+   "rerun": 1.190465286634674,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/correlation_measures_need_a_converged_grid_and_propagator",
+   "why": "value",
+   "rel": 2.9580017058380173e-10,
+   "reference": 0.6836477702959103,
+   "rerun": 0.6836477704981334,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/focal_average_is_a_log_uniform_mixture",
+   "why": "value",
+   "rel": 9.225280359208076e-13,
+   "reference": 1.3476313939167617,
+   "rerun": 1.3476313939155184,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/the_cauchy_schwarz_ratio_needs_five_quanta_per_mode",
+   "why": "value",
+   "rel": 9.007556007232696e-11,
+   "reference": 1.116608106725742,
+   "rerun": 1.1166081068263212,
+   "verdict_changed": false
+  },
+  {
+   "check": "delapena2026entanglement/an_atom_emits_a_dipole_fluctuation_share",
+   "why": "value",
+   "rel": 8.693590496845971e-13,
+   "reference": 0.25885991199259817,
+   "rerun": 0.2588599119928232,
+   "verdict_changed": false
+  },
+  {
+   "check": "harmonic_state/few_mode_engine_moments_agree",
+   "why": "value",
+   "rel": 0.2857142857142857,
+   "reference": 5.551115123125783e-16,
+   "rerun": 7.771561172376096e-16,
+   "verdict_changed": false
+  },
+  {
+   "check": "molecules/h2plus_energies_against_the_exact_solution",
+   "why": "value",
+   "rel": 2.88822166143575e-10,
+   "reference": 3.075174012101556e-06,
+   "rerun": 3.0751740129897343e-06,
+   "verdict_changed": false
+  },
+  {
+   "check": "molecules/split_propagator_converges",
+   "why": "value",
+   "rel": 6.15292063300584e-14,
+   "reference": 0.013307330445135377,
+   "rerun": 0.013307330445136196,
+   "verdict_changed": false
+  },
+  {
+   "check": "molecules/tilted_propagator_is_rotationally_invariant",
+   "why": "value",
+   "rel": 0.00034322979234597563,
+   "reference": 8.083811398051921e-14,
+   "rerun": 8.086586955613484e-14,
+   "verdict_changed": false
+  },
+  {
+   "check": "molecules/h2plus_energy_against_pyscf",
+   "why": "value",
+   "rel": 6.523526684526349e-11,
+   "reference": 1.0211253007597065e-05,
+   "rerun": 1.0211253006930932e-05,
+   "verdict_changed": false
+  },
+  {
+   "check": "photoelectrons/length_gauge_tsurff_equals_velocity_gauge",
+   "why": "value",
+   "rel": 7.989626106985288e-11,
+   "reference": 0.0024317662265073148,
+   "rerun": 0.002431766226701604,
+   "verdict_changed": false
+  },
+  {
+   "check": "photoelectrons/argon_length_gauge_tsurff_on_fedvr",
+   "why": "value",
+   "rel": 3.573692346464372e-13,
+   "reference": 0.00031066552937147884,
+   "rerun": 0.0003106655293713678,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/energies_match_qprop_discretization",
+   "why": "value",
+   "rel": 6.048178373650762e-10,
+   "reference": 3.6712641571234883e-07,
+   "rerun": 3.6712641593439344e-07,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/energy_convergence_orders",
+   "why": "value",
+   "rel": 1.4916825754974236e-09,
+   "reference": 16.017907650532106,
+   "rerun": 16.017907626638472,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/norm_conserved_length_gauge",
+   "why": "value",
+   "rel": 0.09580838323353294,
+   "reference": 3.708144902248023e-14,
+   "rerun": 3.352873534367973e-14,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/norm_conserved_velocity_gauge",
+   "why": "value",
+   "rel": 0.3,
+   "reference": 4.6629367034256575e-15,
+   "rerun": 6.661338147750939e-15,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/one_photon_rate_matches_stobbe",
+   "why": "value",
+   "rel": 3.307806231454008e-11,
+   "reference": 0.9997761358948335,
+   "rerun": 0.9997761358617628,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/tsurff_yield_balance",
+   "why": "value",
+   "rel": 3.872852884712166e-11,
+   "reference": 0.999984014907337,
+   "rerun": 0.9999840148686091,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/tsurff_beta_one_photon",
+   "why": "value",
+   "rel": 4.440893878146104e-16,
+   "reference": 1.9999991985192498,
+   "rerun": 1.999999198519249,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/static_rate_matches_exact_F0.08",
+   "why": "value",
+   "rel": 6.551351880601134e-15,
+   "reference": 0.9998418593090961,
+   "rerun": 0.9998418593091026,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/static_rate_matches_exact_F0.10",
+   "why": "value",
+   "rel": 2.2148855532873522e-15,
+   "reference": 1.0025105116400723,
+   "rerun": 1.0025105116400745,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/gauge_invariance_depletion",
+   "why": "value",
+   "rel": 2.944954418930588e-09,
+   "reference": 0.000535705036113665,
+   "rerun": 0.000535705037691292,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/gauge_invariance_acceleration",
+   "why": "value",
+   "rel": 4.772803341791712e-11,
+   "reference": 3.567481347916714e-06,
+   "rerun": 3.567481347746445e-06,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/qprop_row_1e14_depletion",
+   "why": "value",
+   "rel": 7.202976270416409e-10,
+   "reference": -0.0009248035669796595,
+   "rerun": -0.0009248035663135257,
+   "verdict_changed": false
+  },
+  {
+   "check": "tdse3d_native/qprop_row_1e14_plateau",
+   "why": "value",
+   "rel": 1.4841750986683517e-11,
+   "reference": 0.05840699917449754,
+   "rerun": 0.05840699917363068,
+   "verdict_changed": false
+  }
+ ],
+ "excluded_causes": {
+  "fixed hash seed (PYTHONHASHSEED=0)": [
+   "delapena2025qed",
+   "harmonic_state"
+  ],
+  "fixed hash seed and no address randomization (setarch -R)": [
+   "harmonic_state"
+  ]
+ },
+ "cause": "ARPACK (scipy.sparse.linalg.eigsh, eigs) draws a random start vector when it is given none",
+ "arpack_sites_fixed": [
+  "gaussian_multimode/structured.py:83: eigsh() without v0",
+  "gaussian_multimode/structured.py:103: eigsh() without v0",
+  "qedhhg/atoms.py:86: eigsh() without v0",
+  "tdse3d/fedvr.py:140: eigsh() without v0",
+  "tdse3d/molecular.py:113: spla.eigs() without v0",
+  "tdse3d/states.py:58: eigsh() without v0"
+ ],
+ "after_fix": {
+  "library_version": "2.14.2",
+  "against_reference": {
+   "identical": [],
+   "differ": [
+    "delapena2025qed",
+    "delapena2026entanglement",
+    "harmonic_state",
+    "molecules",
+    "photoelectrons",
+    "tdse3d_native"
+   ]
+  },
+  "max_relative_change": 2.109756228694745e-09,
+  "residuals_below": 8.105321969154033e-14,
+  "verdicts_changed": 0,
+  "repeat": {
+   "identical": [
+    "delapena2025qed",
+    "delapena2026entanglement",
+    "harmonic_state",
+    "molecules",
+    "photoelectrons",
+    "tdse3d_native"
+   ],
+   "differ": [],
+   "errors": []
+  }
+ },
+ "summary": "Run in a fresh process with one thread, 168 of the 174 records reproduce the stored suite (computed with 2.13.8) bit for bit. The other 6 (delapena2025qed, delapena2026entanglement, harmonic_state, molecules, photoelectrons, tdse3d_native) differ in 32 of 847 values at round-off (4 residuals below 8e-14, the others within 2.9e-09 relative, no verdict changed) and differ again between two runs of the same code: their eigensolvers (ARPACK through SciPy's eigsh and eigs) start from a random vector. A fixed hash seed and a fixed address layout leave the difference; a fixed start vector removes it. Every ARPACK call of the library (6) now has one, the scan requires it, and two runs of these records agree bit for bit (their values move from the stored suite by at most 2.1e-09 relative)."
+}

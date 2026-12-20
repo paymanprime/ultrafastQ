@@ -1,0 +1,78 @@
+{
+ "id": "9cadea5c92052f81",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 0.10036172150601264,
+     "name": "plasma seen at emission (pulse peak against pulse end)",
+     "note": "g2 = 2.81 with the ionization at the end of the pulse"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.10.1",
+  "model": null,
+  "notes": "the focal-averaged single atom gives 5.03; the macroscopic g2 is 3.97 at 0.01 bar and saturates near 2.91 above 0.1 bar (plasma-limited phase matching filters the strong shots). ADK rates; the rate model (PPT) is not yet budgeted",
+  "quantity": "g2 of H19 (macroscopic)",
+  "question": "macroscopic_harmonic_g2",
+  "registered_utc": "2026-10-05T02:24:40+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "geometry": "thin jet at focus; the thin-target model uses relative intensities only (the waist is nominal)",
+    "harmonic": 19,
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "g2 of the macroscopic harmonic"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 150000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, 8 cycles, single-mode BSV, <I> = 1.5e14 W/cm^2, 1-mm jet at 100 mbar",
+   "medium": {
+    "kind": "gas_jet",
+    "params": {
+     "length_mm": 1.0,
+     "position_zR": 0.0,
+     "pressure_mbar": 100.0,
+     "waist_um": 30.0
+    }
+   },
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "38c20134e6f84f52440dfddf0c726fe27609273521db4b35246c5e990bde1271",
+  "schema": 1,
+  "target_experiment": "photon statistics of H19 from a 1-mm argon jet driven by single-mode BSV at 800 nm, <I> = 1.5e14 W/cm^2, against the jet pressure (0.01-0.3 bar)",
+  "units": "",
+  "validity": null,
+  "value": 2.9146137891395303,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

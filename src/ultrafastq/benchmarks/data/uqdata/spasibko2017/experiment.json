@@ -1,0 +1,18 @@
+{
+ "apparatus": {
+  "process": "n-th harmonic generation",
+  "source": "bright squeezed vacuum"
+ },
+ "conditions": {
+  "note": "Table I, second column"
+ },
+ "date": "2017",
+ "driver": {},
+ "group": "Chekhova (MPI for the Science of Light)",
+ "reference": {
+  "citation": "Spasibko et al., Phys. Rev. Lett. 119, 223603 (2017)",
+  "doi": "10.1103/PhysRevLett.119.223603",
+  "key": "spasibko2017"
+ },
+ "schema_version": "1.0"
+}

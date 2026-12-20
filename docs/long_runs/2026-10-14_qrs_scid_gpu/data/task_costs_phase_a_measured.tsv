@@ -1,0 +1,39 @@
+class	estimated_hours	command	measured_hours	status	attempts	log
+medium	2.09	python phase_a_workers.py pa2 --atom He --wavelength 800 --intensity 4.0000e+14 --vary base --out results_phase_a/pa2/He800_4.00e+14_base.npz	0.33	COMPLETED	1	logs/uq_pa_15513013_0.out
+medium	2.26	python phase_a_workers.py pa2 --atom He --wavelength 800 --intensity 6.0000e+14 --vary base --out results_phase_a/pa2/He800_6.00e+14_base.npz	0.45	COMPLETED	1	logs/uq_pa_15513013_1.out
+medium	3.39	python phase_a_workers.py pa2 --atom He --wavelength 800 --intensity 6.0000e+14 --vary lmax --out results_phase_a/pa2/He800_6.00e+14_lmax.npz	0.66	COMPLETED	1	logs/uq_pa_15513014_0.out
+medium	4.53	python phase_a_workers.py pa2 --atom He --wavelength 800 --intensity 6.0000e+14 --vary dt --out results_phase_a/pa2/He800_6.00e+14_dt.npz	0.70	COMPLETED	1	logs/uq_pa_15513014_1.out
+medium	4.56	python phase_a_workers.py pa2 --atom He --wavelength 1600 --intensity 2.0000e+14 --vary base --out results_phase_a/pa2/He1600_2.00e+14_base.npz	0.90	COMPLETED	1	logs/uq_pa_15513014_2.out
+long	16.36	python phase_a_workers.py pa2 --atom He --wavelength 1600 --intensity 3.0000e+14 --vary base --out results_phase_a/pa2/He1600_3.00e+14_base.npz	3.06	COMPLETED	1	logs/uq_pa_15513016_0.out
+long	20.43	python phase_a_workers.py pa2 --atom He --wavelength 1600 --intensity 3.0000e+14 --vary lmax --out results_phase_a/pa2/He1600_3.00e+14_lmax.npz	3.75	COMPLETED	2	logs/uq_pA_cal_pa2_15508944.out,logs/uq_pa_15513016_1.out
+short	0.61	python phase_a_workers.py pa2 --atom Ar --wavelength 800 --intensity 1.5000e+14 --vary base --out results_phase_a/pa2/Ar800_1.50e+14_base.npz	0.12	COMPLETED	1	logs/uq_pa_15513013_2.out
+short	0.61	python phase_a_workers.py pa2 --atom Ar --wavelength 800 --intensity 2.0000e+14 --vary base --out results_phase_a/pa2/Ar800_2.00e+14_base.npz	0.12	COMPLETED	1	logs/uq_pa_15513013_3.out
+short	0.90	python phase_a_workers.py pa2 --atom Ar --wavelength 800 --intensity 2.0000e+14 --vary lmax --out results_phase_a/pa2/Ar800_2.00e+14_lmax.npz	0.18	COMPLETED	1	logs/uq_pa_15513013_4.out
+medium	3.32	python phase_a_workers.py pa2 --atom Ar --wavelength 1600 --intensity 8.0000e+13 --vary base --out results_phase_a/pa2/Ar1600_8.00e+13_base.npz	0.63	COMPLETED	1	logs/uq_pa_15513013_5.out
+medium	3.80	python phase_a_workers.py pa2 --atom Ar --wavelength 1600 --intensity 1.2000e+14 --vary base --out results_phase_a/pa2/Ar1600_1.20e+14_base.npz	0.80	COMPLETED	1	logs/uq_pa_15513014_3.out
+medium	4.74	python phase_a_workers.py pa2 --atom Ar --wavelength 1600 --intensity 1.2000e+14 --vary lmax --out results_phase_a/pa2/Ar1600_1.20e+14_lmax.npz	1.00	COMPLETED	1	logs/uq_pa_15513014_4.out
+medium	7.60	python phase_a_workers.py pa2 --atom Ar --wavelength 1600 --intensity 1.2000e+14 --vary dt --out results_phase_a/pa2/Ar1600_1.20e+14_dt.npz	1.46	COMPLETED	1	logs/uq_pa_15513015_0.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut none --m 0 --vary base --out results_phase_a/pa3/x0.35_cutnone_m0_base.npz	1.96	COMPLETED	1	logs/uq_pa_15513017_0.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut none --m 1 --vary base --out results_phase_a/pa3/x0.35_cutnone_m1_base.npz	1.98	COMPLETED	1	logs/uq_pa_15513017_1.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut 40 --m 0 --vary base --out results_phase_a/pa3/x0.35_cut40_m0_base.npz	1.89	COMPLETED	1	logs/uq_pa_15513017_2.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut 40 --m 1 --vary base --out results_phase_a/pa3/x0.35_cut40_m1_base.npz	1.85	COMPLETED	1	logs/uq_pa_15513017_3.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut 20 --m 0 --vary base --out results_phase_a/pa3/x0.35_cut20_m0_base.npz	2.00	COMPLETED	1	logs/uq_pa_15513017_4.out
+short	1.02	python phase_a_workers.py pa3 --x 0.35 --cut 20 --m 1 --vary base --out results_phase_a/pa3/x0.35_cut20_m1_base.npz	2.02	COMPLETED	1	logs/uq_pa_15513017_5.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut none --m 0 --vary base --out results_phase_a/pa3/x0.5_cutnone_m0_base.npz	5.49	COMPLETED	1	logs/uq_pa_15513018_0.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut none --m 1 --vary base --out results_phase_a/pa3/x0.5_cutnone_m1_base.npz	5.28	COMPLETED	1	logs/uq_pa_15513018_1.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut 40 --m 0 --vary base --out results_phase_a/pa3/x0.5_cut40_m0_base.npz	5.23	COMPLETED	1	logs/uq_pa_15513018_2.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut 40 --m 1 --vary base --out results_phase_a/pa3/x0.5_cut40_m1_base.npz	5.43	COMPLETED	1	logs/uq_pa_15513018_3.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut 20 --m 0 --vary base --out results_phase_a/pa3/x0.5_cut20_m0_base.npz	5.46	COMPLETED	1	logs/uq_pa_15513018_4.out
+medium	5.25	python phase_a_workers.py pa3 --x 0.5 --cut 20 --m 0 --vary lmax --out results_phase_a/pa3/x0.5_cut20_m0_lmax.npz	7.76	COMPLETED	1	logs/uq_pa_15513019_0.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.5 --cut 20 --m 1 --vary base --out results_phase_a/pa3/x0.5_cut20_m1_base.npz	5.30	COMPLETED	1	logs/uq_pa_15513018_5.out
+medium	5.25	python phase_a_workers.py pa3 --x 0.5 --cut 20 --m 1 --vary lmax --out results_phase_a/pa3/x0.5_cut20_m1_lmax.npz	7.84	COMPLETED	1	logs/uq_pa_15513019_1.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut none --m 0 --vary base --out results_phase_a/pa3/x0.7_cutnone_m0_base.npz	6.38	COMPLETED	2	logs/uq_pA_cal_pa3_15508945.out,logs/uq_pa_15513018_6.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut none --m 1 --vary base --out results_phase_a/pa3/x0.7_cutnone_m1_base.npz	5.19	COMPLETED	1	logs/uq_pa_15513018_7.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut 40 --m 0 --vary base --out results_phase_a/pa3/x0.7_cut40_m0_base.npz	5.62	COMPLETED	1	logs/uq_pa_15513018_8.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut 40 --m 1 --vary base --out results_phase_a/pa3/x0.7_cut40_m1_base.npz	5.13	COMPLETED	1	logs/uq_pa_15513018_9.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut 20 --m 0 --vary base --out results_phase_a/pa3/x0.7_cut20_m0_base.npz	5.21	COMPLETED	1	logs/uq_pa_15513018_10.out
+medium	3.51	python phase_a_workers.py pa3 --x 0.7 --cut 20 --m 1 --vary base --out results_phase_a/pa3/x0.7_cut20_m1_base.npz	5.14	COMPLETED	1	logs/uq_pa_15513018_11.out
+short	0.61	python phase_a_workers.py pa4n --intensity 1.0000e+14 --out results_phase_a/pa4/native_1.00e+14.npz	0.12	COMPLETED	1	logs/uq_pa_15513013_6.out
+short	0.61	python phase_a_workers.py pa4n --intensity 1.5000e+14 --out results_phase_a/pa4/native_1.50e+14.npz	0.12	COMPLETED	1	logs/uq_pa_15513013_7.out
+short	0.61	python phase_a_workers.py pa4n --intensity 2.0000e+14 --out results_phase_a/pa4/native_2.00e+14.npz	0.11	COMPLETED	1	logs/uq_pa_15513013_8.out
+medium	2.09	python phase_a_workers.py pa4n --intensity 2.5000e+14 --out results_phase_a/pa4/native_2.50e+14.npz	0.35	calibration completed	1	logs/uq_pA_cal_pa4_15508946.out

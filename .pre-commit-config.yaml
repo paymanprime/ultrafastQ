@@ -1,0 +1,42 @@
+# The hooks of a commit: ruff (lint and import order), the size of added files, the end and the
+# trailing whitespace of text files, YAML, the licence header of the package's sources, the volatile metadata of the
+# notebooks (their outputs are kept: the site shows them), the import contracts of the layering, and mypy in strict
+# mode on the cores.  `pre-commit install` once; `pre-commit run --all-files` checks everything.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      - id: ruff
+        args: [--fix]
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-added-large-files
+        args: [--maxkb=2000]
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-yaml
+  - repo: local
+    hooks:
+      - id: licence-headers
+        name: licence headers of the package's sources
+        entry: python tools/license_headers.py
+        language: system
+        files: ^src/ultrafastq/.*\.py$
+      - id: notebooks
+        name: volatile metadata of the notebooks
+        entry: python tools/strip_notebooks.py
+        language: system
+        files: \.ipynb$
+      - id: import-contracts
+        name: import contracts of the layering (lint-imports)
+        entry: lint-imports
+        language: system
+        pass_filenames: false
+        files: ^src/ultrafastq/.*\.py$
+      - id: typing
+        name: mypy, strict, on the cores
+        entry: python tools/typing_gate.py
+        language: system
+        pass_filenames: false
+        files: ^src/ultrafastq/.*\.py$

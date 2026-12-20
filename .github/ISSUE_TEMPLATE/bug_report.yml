@@ -1,0 +1,25 @@
+name: Bug report
+description: A wrong result, an exception or a failing test.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: For a wrong number, give the value you expected and where it comes from (a closed form, a paper, another code).
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal code that reproduces it
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Output of `ultrafastq version`
+      render: text
+    validations:
+      required: true

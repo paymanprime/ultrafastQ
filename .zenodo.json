@@ -1,0 +1,8 @@
+{
+  "title": "ultrafastQ: an open-source Python library for strong-field and attosecond quantum optics",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Kazemikhah, Payman"}, {"name": "Zhang, Ruolun"}, {"name": "Kim, Byunghoon"}, {"name": "Luo, Xiangyu"}, {"name": "Ducorsky, Zachary"}, {"name": "Zhu, Yu-Peng"}, {"name": "Hossain, Md. Shafayat"}, {"name": "Hasan, M. Zahid"}],
+  "keywords": ["quantum optics", "high-harmonic generation", "attosecond", "squeezed light", "strong-field physics"],
+  "description": "Layered Python library for the quantum optics of strong-field and attosecond physics; each release is archived on Zenodo and versioned semantically (MAJOR.MINOR.PATCH: breaking API / new engines and case studies / fixes)."
+}

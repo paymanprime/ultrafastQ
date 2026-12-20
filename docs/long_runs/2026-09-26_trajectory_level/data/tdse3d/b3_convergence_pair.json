@@ -1,0 +1,29 @@
+[
+ {
+  "case": "base",
+  "l_max": 200,
+  "dt": 0.005,
+  "end": 199.9375,
+  "depletion": 0.9999018972936843
+ },
+ {
+  "case": "lmax",
+  "l_max": 250,
+  "dt": 0.005,
+  "end": 199.9375,
+  "depletion": 0.9999018972936843,
+  "d_end": 0.0,
+  "d_depletion_rel": 0.0,
+  "accepted": true
+ },
+ {
+  "case": "dt2",
+  "l_max": 200,
+  "dt": 0.0025,
+  "end": 199.9375,
+  "depletion": 0.9999031168716745,
+  "d_end": 0.0,
+  "d_depletion_rel": 1.2196976459034595e-06,
+  "accepted": true
+ }
+]

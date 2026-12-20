@@ -1,0 +1,37 @@
+{
+ "axes": {
+  "pulse_energy": {
+   "unit": "nJ",
+   "values": [
+    10.4,
+    12.1,
+    13.4,
+    14.9,
+    16.5,
+    18.2
+   ]
+  }
+ },
+ "counting": [
+  0.0001,
+  0.00017320508075688776,
+  0.00017320508075688773,
+  0.00022360679774997898,
+  0.00047958315233127195,
+  0.0008660254037844388
+ ],
+ "description": "probability of at least 30 electrons in a pulse; counting error sqrt(max(p, 1/N)/N)",
+ "digitization": null,
+ "kind": "moments",
+ "name": "bsv_p_ge_30",
+ "systematic": null,
+ "unit": "",
+ "values": [
+  0.0,
+  0.0003000000000000001,
+  0.00030000000000000003,
+  0.0005,
+  0.0023,
+  0.007500000000000003
+ ]
+}

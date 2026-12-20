@@ -1,0 +1,548 @@
+{
+ "schema": "ultrafastq independent-code references 1.0",
+ "note": "Stored outputs of external programs read by the IC and XR checks. Paths are relative to the ultrafastq package (location 'package') or to the repository root (location 'repository': raw outputs and the programs that produced them, absent from an installed wheel). benchmarks.independent_codes.verify_reference recomputes every SHA-256; a test keeps them current. In the files a cluster returned, the directories of the computing account, the scheduler's account and the host names are replaced (tools/scrub_identifiers.py); the digests are those of the files as stored.",
+ "references": [
+  {
+   "id": "qprop_hydrogen_rounds1_3",
+   "code": "qprop",
+   "version": "3.2",
+   "input_deck": {
+    "system": "hydrogen, one active electron, m = 0",
+    "potential": "Coulomb -1/r",
+    "gauge": "velocity",
+    "pulse": "the library's pulse: 8-cycle sin^2 field envelope, omega = 0.057 a.u. (800 nm)",
+    "grids_by_intensity": {
+     "<=2e14": "l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05",
+     "2-6e14": "l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03",
+     "6e14-1.2e15": "l_max 150, dr 0.1, r_abs 3 alpha, width 200, dt 0.01"
+    },
+    "E_1s": -0.5000094,
+    "qprop_source_sha256": "441b3f0b8cf0c4160cab0668ca1509f2fd666d0e4b832620bad7d4b5b8e785df",
+    "convergence": "the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2; the strongest 24-node node (1.34e15 W/cm^2) uses l_max 200 and dt 0.005: l_max 250 changes the end by 0.000, dt 0.01 -> 0.005 by 0.125 orders; the trajectory-level runs: dt 0.0025 at 1.336e15 W/cm^2 leaves the end unchanged and moves the depletion by 1.4e-7 (dt 0.005 confirmed above 1.2e15); at 1.64e15 W/cm^2 l_max 250 and dt 0.0025 change the depletion by 0 and 1.2e-6 relative (the end is at the top of the computed range, H199.9)"
+   },
+   "command": "Qprop 3.2 runs per intensity and per driver node through the Qprop backend of docs/long_runs/qprop/adapter.py (programs in docs/long_runs/qprop/uq), as specified for the 3D hydrogen runs (docs/long_runs.md), in docs/long_runs/2026-09-26_hydrogen_ensembles_3d/specification.md and docs/long_runs/2026-09-26_trajectory_level/specification.md; summarized into benchmarks/data/tdse3d_hydrogen.json. The exact command lines of the runs were not stored with the outputs; the photoelectron and bunching runs rerun the references with the commands and input decks recorded.",
+   "outputs": [
+    {
+     "path": "benchmarks/data/tdse3d_hydrogen.json",
+     "location": "package",
+     "sha256": "15a83d9d058ef64f086967f63dcbb17d6f96a88b9051c51b97c9d102f1baa62d"
+    },
+    {
+     "path": "docs/data/tdse3d/task3_tdse3d.json",
+     "location": "repository",
+     "sha256": "790ce4171ffd3d9c6cc41e7fe75b04fb4a347895301fc488d99d663e3f8b257c"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_clamp3d.json",
+     "location": "repository",
+     "sha256": "a752e84fac09a76ed62977c61be50c5c68ed97c818d61e76e7fd57c3d533a228"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_clamp_table.csv",
+     "location": "repository",
+     "sha256": "be7035f50bf05cec4afe27eeaff079127e7449ba537611a7761bf4903603cd54"
+    },
+    {
+     "path": "docs/data/tdse3d/convergence_task3.csv",
+     "location": "repository",
+     "sha256": "e814c99a088bf375d73a10666d1b19bf5da85e4b5d9c4e90cd2b7c80b79e4e91"
+    },
+    {
+     "path": "docs/data/tdse3d/task3_spectra_I_1.000000e+14.csv",
+     "location": "repository",
+     "sha256": "518ef6fa9212f6f0a432b92be347a0ff9424b729f9bd66b18935b892811149ef"
+    },
+    {
+     "path": "docs/data/tdse3d/task3_spectra_I_1.500000e+14.csv",
+     "location": "repository",
+     "sha256": "6e723f112b4c13f0a8b8deea3c28500f8bb02ba94410818142d27516dcf968c1"
+    },
+    {
+     "path": "docs/data/tdse3d/task3_spectra_I_2.000000e+14.csv",
+     "location": "repository",
+     "sha256": "7e62b9d0a933821157e91688e3eb478d7f27d49ab92f365ad2e71a007f9ab755"
+    },
+    {
+     "path": "docs/data/tdse3d/task3_spectra_I_2.500000e+14.csv",
+     "location": "repository",
+     "sha256": "c03bdf485c1ed37402506dcc76278945a2efcd6780848ac5afdff062a4a91a6c"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_1.000000e+14.csv",
+     "location": "repository",
+     "sha256": "e89e2fefa29c157baab14817452e54afb7781c6a85f4dfe5e0482c704124d68b"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_1.000000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "5524347362c25ae750078d5301168e8e062f1ee3ab6aee3ebee4de351bdf36ae"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_1.500000e+14.csv",
+     "location": "repository",
+     "sha256": "923c3e5e5613e5e2bde460062aa4e855b8e1d0dfa41580b64c031ee355fd11ab"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_2.000000e+14.csv",
+     "location": "repository",
+     "sha256": "4f2648a231b9702ef8198e600d88fd8191aa372fbbe3097a102125b56d3609ca"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_2.500000e+14.csv",
+     "location": "repository",
+     "sha256": "a0f3734d86f94f7c66d10277b60a34480fad68b5dc370af5dc5db17074005956"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_5.000000e+13.csv",
+     "location": "repository",
+     "sha256": "25d2c6ff426a9943f8520b75d8d24ddf2ddcbc8d19f1481cd161a29c63a2771d"
+    },
+    {
+     "path": "docs/data/tdse3d/task4_ensemble_spectrum_7.500000e+13.csv",
+     "location": "repository",
+     "sha256": "045581a18f3b558943818fcdc5fcafbca81811a1e167d403e05098e813269f70"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/b2_convergence_pair.json",
+     "location": "repository",
+     "sha256": "9cea97ce29fefdc55de305ff275b9f80a39ca1f3040af9224a9a97a94f51d054"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/b2_ensemble_spectrum_1.500000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "c399856f329266a93906ead12f5a8b0ec9207a5e2313258267b50f59665028cc"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/b2_ensemble_spectrum_2.000000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "05fdec7a6fc87ce14770dd6fd7faea82d67d42d6ad129d8521537fb683b26f57"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/b2_ensemble_spectrum_2.500000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "0f5ceb80b466c8e7249714f5f9a0feedda1964b8861812e97fea0085c618a2b5"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/b2_nodes24.json",
+     "location": "repository",
+     "sha256": "6bfe95adb4930df8767e7acf4db651b623930263496378b9660384f8b816c0ca"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_convergence_pair.json",
+     "location": "repository",
+     "sha256": "1f702ba9754715f680c43dbdc6b15e6921c928b56e332127532682adf389ae6b"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_1.500000e+14_n16.csv",
+     "location": "repository",
+     "sha256": "923c3e5e5613e5e2bde460062aa4e855b8e1d0dfa41580b64c031ee355fd11ab"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_1.500000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "c399856f329266a93906ead12f5a8b0ec9207a5e2313258267b50f59665028cc"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_1.500000e+14_n32.csv",
+     "location": "repository",
+     "sha256": "d0b6ffd3fe89b0f7ff26868bf4621b9f1d8c32c412c94ac93e88e683077cd853"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_1.500000e+14_n48.csv",
+     "location": "repository",
+     "sha256": "f4d53dad19c67f447c609006602c724144d5a7bc97d0eb035f182e1fd3078061"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.000000e+14_n16.csv",
+     "location": "repository",
+     "sha256": "4f2648a231b9702ef8198e600d88fd8191aa372fbbe3097a102125b56d3609ca"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.000000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "05fdec7a6fc87ce14770dd6fd7faea82d67d42d6ad129d8521537fb683b26f57"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.000000e+14_n32.csv",
+     "location": "repository",
+     "sha256": "b390efb50ac998cf1d0ba66bfe2b045a9431d1a9facbc2bf1ceadf992014a5d7"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.000000e+14_n48.csv",
+     "location": "repository",
+     "sha256": "2fcbe53549ac9fc451ab8381cce13933cfd642beb5c8be58118c230a0356c08f"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.500000e+14_n16.csv",
+     "location": "repository",
+     "sha256": "a0f3734d86f94f7c66d10277b60a34480fad68b5dc370af5dc5db17074005956"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.500000e+14_n24.csv",
+     "location": "repository",
+     "sha256": "0f5ceb80b466c8e7249714f5f9a0feedda1964b8861812e97fea0085c618a2b5"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.500000e+14_n32.csv",
+     "location": "repository",
+     "sha256": "03f4cdad4dc383ec8879c38a685ef1a978ebd0a3223c5808ac562e289e4f17a8"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_ensemble_spectrum_2.500000e+14_n48.csv",
+     "location": "repository",
+     "sha256": "7e413f94bc7d263b9e10c3f133e71053afc02094115be89a2d9b9c624ac0acb8"
+    },
+    {
+     "path": "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/b3_nodes_convergence.json",
+     "location": "repository",
+     "sha256": "6f3ae7cb3b23e091d61b1125f8ef9223fe0eee10be941c68a64d6b5332b71dab"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/long_runs/qprop/adapter.py",
+     "location": "repository",
+     "sha256": "64179a9df4ef90cf6b34b75b47a78236e1e27dc799024fd39968c0a99b703a6f"
+    },
+    {
+     "path": "docs/long_runs/qprop/uq/Makefile",
+     "location": "repository",
+     "sha256": "f7a83e179f307608a36f96bc5d2069d6f58c754768ebacc60c9940a8b97d6750"
+    },
+    {
+     "path": "docs/long_runs/qprop/uq/imag_prop.cc",
+     "location": "repository",
+     "sha256": "3849a92b78e23176f71b67aaf19e2a22edc0c83bab74451c0cd34575442e59b1"
+    },
+    {
+     "path": "docs/long_runs/qprop/uq/potentials_uq.hh",
+     "location": "repository",
+     "sha256": "8422504fb301f79b6c9be251a1686ae5f9f9838b885ad537626f82f7dd2306f1"
+    },
+    {
+     "path": "docs/long_runs/qprop/uq/real_prop_uq.cc",
+     "location": "repository",
+     "sha256": "930fddcd4b9abe78854dab17c624d5bbf49645cc54e4c64c97278e0d3330cd72"
+    }
+   ],
+   "observables": [
+    "-25 dB ends, ground-state depletion and the 1D atom's ionization at 1.0-2.5e14 W/cm^2",
+    "the saturation curve to 1.2e15 W/cm^2 and its 90% intensity",
+    "single-mode BSV ensemble ends, levels and c for 16-48 nodes"
+   ],
+   "provenance": "three-dimensional TDSE of hydrogen, Qprop 3.2 (velocity gauge, m = 0), computed for this work with the library's pulse (8-cycle sin^2 field envelope, omega = 0.057 a.u.) and measure; converged grids per intensity range"
+  },
+  {
+   "id": "qprop_hydrogen_ati_1e14",
+   "code": "qprop",
+   "version": "3.2",
+   "input_deck": {
+    "I_wcm2": 100000000000000.0,
+    "E0": 0.05338025204887236,
+    "code": "Qprop 3.2 i-SURFV (tsurff-version 2), excited-example programs + potentials_ati.hh",
+    "potential": "pure Coulomb -1/r (pot-cutoff 1e6 a.u.)",
+    "E_1s": -0.5000093885365063,
+    "R_surff": 100.0,
+    "l_max": 60,
+    "dr": 0.1,
+    "dt": 0.05,
+    "imag_width": 150.0,
+    "isurfv_imag_width_factor": 5.0,
+    "n_theta": 301,
+    "post_pulse_time": "none (i-SURFV propagates the surface flux analytically to t -> infinity)",
+    "energy_grid": [
+     0.0,
+     1.995,
+     400
+    ]
+   },
+   "command": "Qprop 3.2 i-SURFV at 1e14 W/cm^2 with the programs in docs/long_runs/qprop/ati (the 3D hydrogen runs, docs/long_runs.md); the peak spacing is summarized in benchmarks/data/tdse3d_hydrogen.json (ati_1e14). The exact command lines of the runs were not stored with the outputs; the photoelectron and bunching runs rerun the references with the commands and input decks recorded.",
+   "outputs": [
+    {
+     "path": "benchmarks/data/tdse3d_hydrogen.json",
+     "location": "package",
+     "sha256": "15a83d9d058ef64f086967f63dcbb17d6f96a88b9051c51b97c9d102f1baa62d"
+    },
+    {
+     "path": "docs/data/tdse3d/ati.csv",
+     "location": "repository",
+     "sha256": "963f96dc5b96de8006504be49d46fc93b6c33458877255e659af62bffa59d31a"
+    },
+    {
+     "path": "docs/data/tdse3d/ati_meta.json",
+     "location": "repository",
+     "sha256": "9a0df828538489f85d2b55d6f96b9923abc28f9781b30e1081f7ccda978053a8"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/long_runs/qprop/ati/Makefile",
+     "location": "repository",
+     "sha256": "22abfc03b4bd5b83c4da0768301f51402a4687baff00a0c2bb634e04da4bd2c9"
+    },
+    {
+     "path": "docs/long_runs/qprop/ati/imag_prop.cc",
+     "location": "repository",
+     "sha256": "8e907109d99990040ce921b6604804c0bd3ac36fea98bb343b4570a22e7979e4"
+    },
+    {
+     "path": "docs/long_runs/qprop/ati/isurfv.cc",
+     "location": "repository",
+     "sha256": "43d04ecc34c7904ee4541cfd2c548a49f59b71579aa784d9bcdd7b6eb49b012d"
+    },
+    {
+     "path": "docs/long_runs/qprop/ati/potentials_ati.hh",
+     "location": "repository",
+     "sha256": "fea663bdb99cee3eade3f7351d502b7c9af1046e77bf9963fa8da6062bf8d4ea"
+    },
+    {
+     "path": "docs/long_runs/qprop/ati/real_prop.cc",
+     "location": "repository",
+     "sha256": "a2f1128733d19b18ce32973d083f1eb86c1b4faa9cb191cae2606160753166c8"
+    },
+    {
+     "path": "docs/long_runs/qprop/ati/tsurff.cc",
+     "location": "repository",
+     "sha256": "4d80769765654c0e726a8ea3d22dcf476a86daef862b8df22f5c730344b469c7"
+    }
+   ],
+   "observables": [
+    "photoelectron spectrum at 1e14 W/cm^2 (i-SURFV) and its ATI peak spacing"
+   ],
+   "provenance": "the 3D hydrogen runs; wall times {\"imag_prop\": 0.4, \"real_prop\": 627.2, \"isurfv\": 12.4, \"tsurff\": 500.7}"
+  },
+  {
+   "id": "qprop_round4",
+   "code": "qprop",
+   "version": "3.2",
+   "input_deck": {
+    "hydrogen": "importance-stratified nodes, one point per stratum; three replicas at 0.50 and 0.70 I_sat, two at 0.35; Qprop velocity gauge on the hydrogen grid",
+    "argon": {
+     "potential": "Tong-Lin",
+     "gauge": "velocity (Qprop)",
+     "dr": 0.0125,
+     "dt_by_band": {
+      "<=2e14": 0.05,
+      "2e14-6e14": 0.03,
+      "6e14-1.2e15": 0.01
+     }
+    }
+   },
+   "command": "the Slurm arrays and post-processing of docs/long_runs/2026-10-03_qprop_noble_gases/specification.md (docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB1_tdse3d_is, docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d, summarized by summarize_round4.py), copied into benchmarks/data/long_runs/2026-10-03_qprop_noble_gases.json. The exact command lines of the runs were not stored with the outputs; the photoelectron and bunching runs rerun the references with the commands and input decks recorded.",
+   "outputs": [
+    {
+     "path": "benchmarks/data/long_runs/2026-10-03_qprop_noble_gases.json",
+     "location": "package",
+     "sha256": "f583db060e7736e850db192ec5b34a80f222dc76eb85dce690f30b1cc81481a4"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/data/round4_results.json",
+     "location": "repository",
+     "sha256": "3ddf95e4f7ff4f101b179561b310b86d53122d1d9bf4f9e62642fb4f6e706d81"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/data/cluster_results_round4.md",
+     "location": "repository",
+     "sha256": "11e18c3fffbd19da6229505e5a3c2c66d9fcbfd11194cdfb771e49be356b8b0f"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/CLAUDE_CODE_CLUSTER_PROMPT_ROUND4.md",
+     "location": "repository",
+     "sha256": "0d4a326ce3d7cf1827d226f5a44b26badca3b67124dbf118137611ecd4af953f"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/summarize_round4.py",
+     "location": "repository",
+     "sha256": "a9ebcbd24d4f3fbdb7237182c612b06a284fe7f0f8dc5641b7258764e2e7da4c"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB1_tdse3d_is/nodes_b1.py",
+     "location": "repository",
+     "sha256": "6773bcc492d85847366769a31bc986859b51983cd4629e861820c440cd5eb4b6"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB1_tdse3d_is/post_b1.py",
+     "location": "repository",
+     "sha256": "5a34996f2d8f044198f6a4b2648edd89b7b0f77f34e17fb3dcf30e59cc7e4877"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB1_tdse3d_is/slurm_b1_array.sh",
+     "location": "repository",
+     "sha256": "f3a8ebeda8dd5af5479ac06a56a47fce882d121a3a6cd5e7ff2a47d828e10ec4"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/accept_argon.py",
+     "location": "repository",
+     "sha256": "527fc06d9f095ca424fbfab8509202b133779868a909b4301fa69155ecac6284"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/adapter_argon.py",
+     "location": "repository",
+     "sha256": "6ead96a5af2ac304c7b5298500bdd58e294ef3a103756963ac9b396a266a70dd"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/lists_b2.py",
+     "location": "repository",
+     "sha256": "d903198cf88eee64bf5ef27b6ae365d9ab101da8b5d75695f68a45fe18601cf0"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/post_b2a.py",
+     "location": "repository",
+     "sha256": "a204639479ded575f0f42ef23bf8b65439d6e9cf0b44b2e4e73c11c89cea9864"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/post_b2b.py",
+     "location": "repository",
+     "sha256": "d3e650eda62a660bb87399cfc6c42ebee313b7b08920c54575e90cf39a3893f0"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/run_one_argon.py",
+     "location": "repository",
+     "sha256": "5536fe97ad6051e92df8b5f57535bb05d06efd98a1264401e514a16e9bf74882"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/slurm_b2_array.sh",
+     "location": "repository",
+     "sha256": "99683411b359a2ce43d207bc0959be22c6e3c0394674acc2c4a7158cc90f0fca"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/uq_argon/Makefile",
+     "location": "repository",
+     "sha256": "13a2c15d89d7654454454d991149f49d0dbf565c0db299fe918e858126d0025b"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/uq_argon/imag_prop.cc",
+     "location": "repository",
+     "sha256": "b0ac1af69e3cb7b42113f6a7fa3442a7dcbb1a324884411150d4f653d5850535"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/uq_argon/potentials_argon.hh",
+     "location": "repository",
+     "sha256": "4a006ae64b83b68428e5dfc779b7f74b0399b4704d0139ae3e7c5efa7a531534"
+    },
+    {
+     "path": "docs/long_runs/2026-10-03_qprop_noble_gases/bundle/taskB2_argon3d/uq_argon/real_prop_argon.cc",
+     "location": "repository",
+     "sha256": "00806f2babc676c12d4eb2a0a4a47f9670dcff46ac96cd9ba63aad67d6ae90c4"
+    }
+   ],
+   "observables": [
+    "3D hydrogen ensemble ends by replica at 0.35, 0.50 and 0.70 I_sat (importance-stratified nodes), the level, c and the extension over coherent light",
+    "argon (Tong-Lin, closed 3p shell): energies, the saturation curve and single-atom ends"
+   ],
+   "provenance": "the Qprop noble-gas runs (Della, Qprop 3.2 via ultrafastq 2.4.44), report cluster_results_round4.md of 2026-10-03; native diagnostic: ultrafastq 2.7.8"
+  },
+  {
+   "id": "qprop_1s_energies",
+   "code": "qprop",
+   "version": "3.2",
+   "input_deck": {
+    "program": "imag_prop",
+    "potential": "Coulomb -1/r",
+    "l": 0,
+    "dr": [
+     0.2,
+     0.15,
+     0.1
+    ]
+   },
+   "command": "Qprop 3.2 imag_prop at each spacing (the 3D hydrogen runs, docs/long_runs.md); the energies were recorded in the report of the 3D hydrogen runs and in docs/long_runs/qprop/adapter.py. The exact command lines of the runs were not stored with the outputs; the photoelectron and bunching runs rerun the references with the commands and input decks recorded.",
+   "outputs": [
+    {
+     "path": "benchmarks/data/external/qprop_1s_energies.json",
+     "location": "package",
+     "sha256": "53fa28262b26fe0546950bb4ef372c7c472bc050041a7ea930cfa2db57ed3b8e"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/long_runs/qprop/adapter.py",
+     "location": "repository",
+     "sha256": "64179a9df4ef90cf6b34b75b47a78236e1e27dc799024fd39968c0a99b703a6f"
+    },
+    {
+     "path": "docs/long_runs/qprop/uq/imag_prop.cc",
+     "location": "repository",
+     "sha256": "3849a92b78e23176f71b67aaf19e2a22edc0c83bab74451c0cd34575442e59b1"
+    }
+   ],
+   "observables": [
+    "the 1s energy on Qprop's Numerov grid at dr = 0.2, 0.15 and 0.1"
+   ],
+   "provenance": "the 3D hydrogen runs"
+  },
+  {
+   "id": "pyscf_h2plus_r2",
+   "code": "pyscf",
+   "version": "2.14.0",
+   "input_deck": {
+    "molecule": "H2+ at R = 2.0 bohr (charge +1, one electron)",
+    "method": "ROHF",
+    "bases": [
+     "aug-cc-pv5z",
+     "aug-cc-pvqz",
+     "aug-cc-pvtz",
+     "cc-pvdz"
+    ]
+   },
+   "command": "python docs/pyscf_h2plus.py (writes src/ultrafastq/benchmarks/data/external/pyscf_h2plus_r2.json); the check recomputes the energies live when PySCF is installed and reads this file otherwise",
+   "outputs": [
+    {
+     "path": "benchmarks/data/external/pyscf_h2plus_r2.json",
+     "location": "package",
+     "sha256": "c7f456586698b034f2600ccca0ccdd60ff98b9b81190aadbb53c9d1842f9aa22"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/pyscf_h2plus.py",
+     "location": "repository",
+     "sha256": "533c6d94870eaaa76aad33c1637340e6445ed7f2d4714fc420473481daccdb4d"
+    }
+   ],
+   "observables": [
+    "ROHF electronic energies of H2+ for cc-pVDZ, aug-cc-pVTZ, aug-cc-pVQZ and aug-cc-pV5Z"
+   ],
+   "provenance": "PySCF 2.14.0, single-threaded, the energies rounded to 1e-11 hartree"
+  },
+  {
+   "id": "cued_dirac_velocity",
+   "code": "cued",
+   "version": "git 8cc00d8d25d37d87d2b52b8e12ec52aba5629902",
+   "input_deck": {
+    "tests": [
+     "01_Dirac_Nk1_2_Nk2_2_velocity",
+     "02_Dirac_Nk1_5_Nk2_2_velocity_gidx_0.4"
+    ],
+    "model": "BiTe(C0=0, C2=0, A=0.1974, R=0, mz=0)",
+    "gauge": "velocity",
+    "solver": "2band",
+    "field": "E0 = 5 MV/cm, f = 25 THz, sigma = 50 fs, phase 0",
+    "damping": "T1 = 1000 fs, T2 = 1 fs",
+    "time": "t0 = -1000 fs, dt = 0.05 fs",
+    "mesh": "rectangle 0.5 x 0.1 a.u., Nk1 x Nk2 = 2 x 2 and 5 x 2"
+   },
+   "command": "the regression references of CUED's tests (tests/<test>/reference_time_data.dat of the repository at the commit), read by python docs/cued_reference.py /path/to/CUED <commit> (writes src/ultrafastq/benchmarks/data/external/cued_dirac_velocity.json, every 20th time point of j_E_dir, with the SHA-256 of each source file and CUED's licence notice)",
+   "outputs": [
+    {
+     "path": "benchmarks/data/external/cued_dirac_velocity.json",
+     "location": "package",
+     "sha256": "48cb9ccf15694c795d2d2ade99213651e80cd42df5137d601288393fe7f4927f"
+    }
+   ],
+   "inputs": [
+    {
+     "path": "docs/cued_reference.py",
+     "location": "repository",
+     "sha256": "a9090e8c3189d52ccedb1014e010a93a978b0d0ca1dedf4d0c0c6120d5363458"
+    }
+   ],
+   "observables": [
+    "current along the field j_E_dir(t) of the two-band Dirac model, velocity gauge, tests 01 and 02"
+   ],
+   "provenance": "CUED (Wilhelm et al., Phys. Rev. B 103, 125419 (2021)), MIT licence; the references are those its regression workflow checks, produced by its maintainers, not run here"
+  }
+ ]
+}

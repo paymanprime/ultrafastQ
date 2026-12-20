@@ -1,0 +1,2700 @@
+{
+ "source": "the xenon, RMT and absorber runs (Princeton Della; ultrafastq 2.24.0; returned 2026-10-31)",
+ "library": "3.3.1",
+ "merge_library": "2.24.0",
+ "summary_sha256": "7b2a241c153adf06ad1b0978c37232c2905dd9ef6979ba4fdc7f16045322be59",
+ "r11_1": {
+  "runs": {
+   "1690_full_base": {
+    "wavelength_nm": 1690,
+    "coupling": "full",
+    "vary": "base",
+    "ground_final": 0.43971,
+    "norm_final": 0.533097,
+    "krylov_error_bound": 1.06492e-07,
+    "seconds": 341122.0,
+    "dim": 292947,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 15.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 120,
+     "observe_every": 4,
+     "r_cap": 220.0,
+     "r_max": 250.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 1.34563e-07,
+     "4d m=+1": 2.26426e-07,
+     "4d m=+2": 1.24487e-07,
+     "5s m=+0": 3.64284e-05,
+     "5p m=+0": 0.0885547,
+     "5p m=+1": 0.00479568
+    },
+    "yield_window_velocity": 1.57785,
+    "yield_ps_range_velocity": 4.99652,
+    "bins_velocity": [
+     1.09473,
+     0.35143,
+     0.120373,
+     0.229445,
+     0.159385,
+     0.251742,
+     0.307,
+     0.483154,
+     0.47559,
+     0.312106,
+     0.653707,
+     0.250122,
+     0.307737
+    ],
+    "yield_window_length": 1.5765,
+    "yield_ps_range_length": 4.99659,
+    "bins_length": [
+     1.09486,
+     0.351441,
+     0.120415,
+     0.229433,
+     0.159661,
+     0.251881,
+     0.306656,
+     0.482899,
+     0.475629,
+     0.311319,
+     0.654811,
+     0.248904,
+     0.308683
+    ]
+   },
+   "1690_full_ecut": {
+    "wavelength_nm": 1690,
+    "coupling": "full",
+    "vary": "ecut",
+    "ground_final": 0.439525,
+    "norm_final": 0.53383,
+    "krylov_error_bound": 1.12721e-07,
+    "seconds": 362489.0,
+    "dim": 341587,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 20.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 120,
+     "observe_every": 4,
+     "r_cap": 220.0,
+     "r_max": 250.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 1.52122e-07,
+     "4d m=+1": 2.40933e-07,
+     "4d m=+2": 1.31448e-07,
+     "5s m=+0": 3.76189e-05,
+     "5p m=+0": 0.0891798,
+     "5p m=+1": 0.00508767
+    },
+    "yield_window_velocity": 2.84637,
+    "yield_ps_range_velocity": 7.07529,
+    "bins_velocity": [
+     1.18222,
+     0.172432,
+     0.224661,
+     0.100239,
+     0.356649,
+     0.488586,
+     0.703376,
+     1.10843,
+     0.2192,
+     0.815369,
+     0.633539,
+     0.437573,
+     0.633022
+    ],
+    "yield_window_length": 2.84672,
+    "yield_ps_range_length": 7.07578,
+    "bins_length": [
+     1.1823,
+     0.172575,
+     0.224784,
+     0.100761,
+     0.356687,
+     0.487487,
+     0.703738,
+     1.10936,
+     0.217366,
+     0.816254,
+     0.633322,
+     0.437631,
+     0.633508
+    ]
+   },
+   "1690_full_lmax": {
+    "wavelength_nm": 1690,
+    "coupling": "full",
+    "vary": "lmax",
+    "ground_final": 0.439328,
+    "norm_final": 0.545737,
+    "krylov_error_bound": 9.73832e-08,
+    "seconds": 458359.0,
+    "dim": 359505,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 15.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 150,
+     "observe_every": 4,
+     "r_cap": 220.0,
+     "r_max": 250.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 1.59766e-07,
+     "4d m=+1": 2.45832e-07,
+     "4d m=+2": 1.34311e-07,
+     "5s m=+0": 3.60722e-05,
+     "5p m=+0": 0.100333,
+     "5p m=+1": 0.00603852
+    },
+    "yield_window_velocity": 1.71282,
+    "yield_ps_range_velocity": 5.0032,
+    "bins_velocity": [
+     1.05824,
+     0.352918,
+     0.0991193,
+     0.161474,
+     0.207622,
+     0.390329,
+     0.428358,
+     0.472061,
+     0.580491,
+     0.231907,
+     0.493786,
+     0.230944,
+     0.29595
+    ],
+    "yield_window_length": 1.71138,
+    "yield_ps_range_length": 5.00565,
+    "bins_length": [
+     1.05823,
+     0.35273,
+     0.0993033,
+     0.161639,
+     0.208224,
+     0.390195,
+     0.429108,
+     0.472284,
+     0.579506,
+     0.230485,
+     0.49601,
+     0.230245,
+     0.297693
+    ]
+   },
+   "1690_intra_base": {
+    "wavelength_nm": 1690,
+    "coupling": "intra",
+    "vary": "base",
+    "ground_final": 0.459634,
+    "norm_final": 0.550886,
+    "krylov_error_bound": 1.06634e-07,
+    "seconds": 274167.0,
+    "dim": 292947,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 15.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 120,
+     "observe_every": 4,
+     "r_cap": 220.0,
+     "r_max": 250.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 3.38518e-11,
+     "4d m=+1": 8.26462e-13,
+     "4d m=+2": 2.14719e-13,
+     "5s m=+0": 1.55401e-07,
+     "5p m=+0": 0.087776,
+     "5p m=+1": 0.00347637
+    },
+    "yield_window_velocity": 0.568523,
+    "yield_ps_range_velocity": 3.05788,
+    "bins_velocity": [
+     1.09319,
+     0.291485,
+     0.119593,
+     0.234205,
+     0.164374,
+     0.149337,
+     0.115202,
+     0.110608,
+     0.184123,
+     0.15859,
+     0.232754,
+     0.0761909,
+     0.128222
+    ],
+    "yield_window_length": 0.567887,
+    "yield_ps_range_length": 3.05813,
+    "bins_length": [
+     1.09329,
+     0.291507,
+     0.119626,
+     0.23419,
+     0.164512,
+     0.149385,
+     0.115139,
+     0.110412,
+     0.184141,
+     0.158195,
+     0.232866,
+     0.0763107,
+     0.128559
+    ]
+   },
+   "1800_full_base": {
+    "wavelength_nm": 1800,
+    "coupling": "full",
+    "vary": "base",
+    "ground_final": 0.422274,
+    "norm_final": 0.511428,
+    "krylov_error_bound": 1.04301e-07,
+    "seconds": 349363.0,
+    "dim": 335721,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 15.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 120,
+     "observe_every": 4,
+     "r_cap": 250.0,
+     "r_max": 284.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 1.47776e-07,
+     "4d m=+1": 3.11445e-07,
+     "4d m=+2": 1.45102e-07,
+     "5s m=+0": 4.16365e-05,
+     "5p m=+0": 0.0842817,
+     "5p m=+1": 0.00482983
+    },
+    "yield_window_velocity": 4.54962,
+    "yield_ps_range_velocity": 14.9276,
+    "bins_velocity": [
+     2.15645,
+     1.82357,
+     0.709218,
+     0.547848,
+     0.528198,
+     0.963329,
+     0.845243,
+     1.65573,
+     1.20945,
+     0.839201,
+     1.76009,
+     1.281,
+     0.608242
+    ],
+    "yield_window_length": 4.37953,
+    "yield_ps_range_length": 14.5285,
+    "bins_length": [
+     2.13924,
+     1.8122,
+     0.684461,
+     0.544061,
+     0.53784,
+     0.929123,
+     0.823036,
+     1.57984,
+     1.15658,
+     0.820072,
+     1.68258,
+     1.23748,
+     0.581935
+    ]
+   },
+   "1800_intra_base": {
+    "wavelength_nm": 1800,
+    "coupling": "intra",
+    "vary": "base",
+    "ground_final": 0.444591,
+    "norm_final": 0.528721,
+    "krylov_error_bound": 1.0749e-07,
+    "seconds": 336454.0,
+    "dim": 335721,
+    "settings": {
+     "chunk": 40,
+     "dt": 0.05,
+     "e_cut": 15.0,
+     "eta": 0.005,
+     "h_max": 2.0,
+     "l_max": 120,
+     "observe_every": 4,
+     "r_cap": 250.0,
+     "r_max": 284.0
+    },
+    "hole_populations_final": {
+     "4d m=+0": 3.83347e-11,
+     "4d m=+1": 2.09498e-12,
+     "4d m=+2": 5.39018e-13,
+     "5s m=+0": 2.39433e-07,
+     "5p m=+0": 0.0806348,
+     "5p m=+1": 0.00349439
+    },
+    "yield_window_velocity": 1.97482,
+    "yield_ps_range_velocity": 11.4011,
+    "bins_velocity": [
+     2.39155,
+     1.55148,
+     0.578167,
+     0.247821,
+     0.46158,
+     1.26529,
+     0.434407,
+     0.540235,
+     0.651287,
+     0.348894,
+     0.983241,
+     1.0965,
+     0.850682
+    ],
+    "yield_window_length": 1.94726,
+    "yield_ps_range_length": 11.4103,
+    "bins_length": [
+     2.3957,
+     1.55069,
+     0.569174,
+     0.246387,
+     0.455708,
+     1.26617,
+     0.418885,
+     0.529383,
+     0.655472,
+     0.343523,
+     0.979914,
+     1.12173,
+     0.877563
+    ]
+   }
+  },
+  "checks": {
+   "run_1690_full_base": {
+    "value": 0.43971,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1690_full_base"
+   },
+   "run_1690_full_ecut": {
+    "value": 0.439525,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1690_full_ecut"
+   },
+   "run_1690_full_lmax": {
+    "value": 0.439328,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1690_full_lmax"
+   },
+   "run_1690_intra_base": {
+    "value": 0.459634,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1690_intra_base"
+   },
+   "run_1800_full_base": {
+    "value": 0.422274,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1800_full_base"
+   },
+   "run_1800_intra_base": {
+    "value": 0.444591,
+    "pass": false,
+    "numerics_pass": true,
+    "file": "xe1800_intra_base"
+   }
+  },
+  "partners": {
+   "lmax": {
+    "window_db": 0.356451,
+    "ps_range_db": 0.00580231,
+    "pass": true,
+    "setting": 150,
+    "base_setting": 120
+   },
+   "ecut": {
+    "window_db": 2.56226,
+    "ps_range_db": 1.51077,
+    "pass": false,
+    "setting": 20.0,
+    "base_setting": 15.0
+   }
+  },
+  "enhancement": {
+   "1690": {
+    "velocity": {
+     "window_ratio": 2.77535,
+     "ps_range_ratio": 1.63398,
+     "bin_ratios": [
+      1.0014,
+      1.20565,
+      1.00652,
+      0.979677,
+      0.969648,
+      1.68573,
+      2.66489,
+      4.36819,
+      2.583,
+      1.968,
+      2.80858,
+      3.28284,
+      2.40002
+     ],
+     "max_bin_ratio": 4.36819,
+     "max_bin_ev": 97.5
+    },
+    "length": {
+     "window_ratio": 2.77609,
+     "ps_range_ratio": 1.63387,
+     "bin_ratios": [
+      1.00143,
+      1.2056,
+      1.0066,
+      0.979687,
+      0.970509,
+      1.68613,
+      2.66336,
+      4.37359,
+      2.58297,
+      1.96794,
+      2.81197,
+      3.26172,
+      2.4011
+     ],
+     "max_bin_ratio": 4.37359,
+     "max_bin_ev": 97.5
+    }
+   },
+   "1800": {
+    "velocity": {
+     "window_ratio": 2.30381,
+     "ps_range_ratio": 1.30931,
+     "bin_ratios": [
+      0.901696,
+      1.17537,
+      1.22667,
+      2.21066,
+      1.14433,
+      0.761352,
+      1.94574,
+      3.06483,
+      1.85702,
+      2.40532,
+      1.79009,
+      1.16827,
+      0.715004
+     ],
+     "max_bin_ratio": 3.06483,
+     "max_bin_ev": 97.5
+    },
+    "length": {
+     "window_ratio": 2.24907,
+     "ps_range_ratio": 1.27328,
+     "bin_ratios": [
+      0.892951,
+      1.16864,
+      1.20255,
+      2.20816,
+      1.18023,
+      0.733806,
+      1.96482,
+      2.9843,
+      1.7645,
+      2.38724,
+      1.71707,
+      1.10319,
+      0.663126
+     ],
+     "max_bin_ratio": 2.9843,
+     "max_bin_ev": 97.5
+    }
+   }
+  },
+  "enhancement_cell": {
+   "max_bin_ratio": 4.36819,
+   "max_bin_ev": 97.5,
+   "window_ratio": 2.77535,
+   "length_form": {
+    "max_bin_ratio": 4.37359,
+    "window_ratio": 2.77609
+   },
+   "at_1800nm": {
+    "max_bin_ratio": 3.06483,
+    "window_ratio": 2.30381
+   },
+   "within_half_a_decade_of_the_published_order": true,
+   "merge_verdict": "incomplete",
+   "merge_reason": "a run check failed (stop and report)",
+   "verdict": "documented",
+   "reading": "the six runs end with the ground state at 0.42-0.46 (below the run check's 0.5: Pabst and Santra's pulse saturates xenon; norm and Krylov bound pass), and the e_cut partner (e_cut 20 against 15) moves the 90-110 eV yield by +2.56 dB and the 60-125 eV yield by +1.51 dB (1 dB stated): the merge holds the cell incomplete for the run check, and the cell's own rule makes it documented for the partner; no rerun can change either without another pulse"
+  },
+  "saturated_runs": [
+   "run_1690_full_base",
+   "run_1690_full_ecut",
+   "run_1690_full_lmax",
+   "run_1690_intra_base",
+   "run_1800_full_base",
+   "run_1800_intra_base"
+  ],
+  "same_as_the_merge": true,
+  "pb2_checks": {
+   "pb2/partner_lmax_x0.5": {
+    "criterion": "the lmax partner at x = 0.5 (full): the plateau measure (total) within 15%",
+    "pass": true,
+    "value": -0.00120966,
+    "yield_change": 4.01676e-05
+   },
+   "pb2/partner_post_x0.5": {
+    "criterion": "the post partner at x = 0.5 (full): the plateau measure within 15% and the yield within 5%",
+    "pass": true,
+    "value": 0.00597457,
+    "yield_change": 0.0102134
+   },
+   "pb2/run_x0.35_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0148477,
+    "pass": true,
+    "value": 0.0124842
+   },
+   "pb2/run_x0.35_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0147328,
+    "pass": true,
+    "value": 0.0123125
+   },
+   "pb2/run_x0.5_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0659816,
+    "pass": true,
+    "value": 0.0582109
+   },
+   "pb2/run_x0.5_full_lmax": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0659817,
+    "pass": true,
+    "value": 0.0582133
+   },
+   "pb2/run_x0.5_full_post": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0659816,
+    "pass": true,
+    "value": 0.0588055
+   },
+   "pb2/run_x0.5_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.0655873,
+    "pass": true,
+    "value": 0.0578606
+   },
+   "pb2/run_x0.7_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.228178,
+    "pass": true,
+    "value": 0.213925
+   },
+   "pb2/run_x0.7_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.22452,
+    "pass": true,
+    "value": 0.212715
+   }
+  },
+  "pb2_cells": {
+   "tdcis-argon-channels": {
+    "criterion": "documented (no published reference is scored)",
+    "rows": {
+     "x0.35": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.00729318,
+       "3p m=+1": 0.0823412,
+       "3s m=+0": 0.331294
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.00894172,
+       "3p m=+1": 0.0218404,
+       "3s m=+0": 0.192425
+      },
+      "plateau_full": 0.00799819,
+      "plateau_full_over_intra": 0.883897,
+      "plateau_intra": 0.00904879,
+      "share_3s_full": 0.000603508,
+      "share_3s_intra": 8.81344e-06,
+      "yield_full_over_intra": 1.01395
+     },
+     "x0.5": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.00161779,
+       "3p m=+1": 0.00413845,
+       "3s m=+0": 0.0691942
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.00250094,
+       "3p m=+1": 5.36245e-05,
+       "3s m=+0": 0.0186165
+      },
+      "plateau_full": 0.00166189,
+      "plateau_full_over_intra": 0.671535,
+      "plateau_intra": 0.00247476,
+      "share_3s_full": 0.000742718,
+      "share_3s_intra": 1.01554e-05,
+      "yield_full_over_intra": 1.00605
+     },
+     "x0.7": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.00145945,
+       "3p m=+1": 0.0104456,
+       "3s m=+0": 0.0713488
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.0019181,
+       "3p m=+1": 0.00346856,
+       "3s m=+0": 0.112498
+      },
+      "plateau_full": 0.00159654,
+      "plateau_full_over_intra": 0.82317,
+      "plateau_intra": 0.0019395,
+      "share_3s_full": 0.000832102,
+      "share_3s_intra": 1.11888e-05,
+      "yield_full_over_intra": 1.00569
+     }
+    },
+    "verdict": "documented"
+   },
+   "tdcis-argon-sae-plateau": {
+    "criterion": "documented",
+    "rows": {
+     "x0.35": {
+      "plateau_sae": 0.0071766,
+      "plateau_tdcis_3p": 0.00794993,
+      "plateau_tdcis_total": 0.00799819,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 1.10776,
+      "yield_sae": 0.0187126,
+      "yield_tdcis_3p": 0.0124767
+     },
+     "x0.5": {
+      "plateau_sae": 0.00194163,
+      "plateau_tdcis_3p": 0.00164505,
+      "plateau_tdcis_total": 0.00166189,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 0.847254,
+      "yield_sae": 0.0964111,
+      "yield_tdcis_3p": 0.0581677
+     },
+     "x0.7": {
+      "plateau_sae": 0.0012553,
+      "plateau_tdcis_3p": 0.00157492,
+      "plateau_tdcis_total": 0.00159654,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 1.25461,
+      "yield_sae": 0.30494,
+      "yield_tdcis_3p": 0.213747
+     }
+    },
+    "sae_source": "round 10's supplement, S8 (S2's grid: the absorber at least 2.5 quiver amplitudes beyond the surface, l_max 150)",
+    "verdict": "documented"
+   }
+  }
+ },
+ "r11_2": {
+  "cell": {
+   "measure": "rms over 5 eV bins in 30-150 eV of the dB difference of the length-form harmonic yields of RMT and of TDCIS 'full' (the same pulse), after the mean difference",
+   "criterion": "consistent within 3.0 dB (model 'cis_equivalent'), stated before the TDCIS, UPPE and orbit runs",
+   "rms_db": 6.0009,
+   "mean_db": -8.94516,
+   "velocity_rms_db": 5.93572,
+   "velocity_mean_db": -11.5114,
+   "model": "cis_equivalent",
+   "verdict": "inconsistent",
+   "merge_verdict": "incomplete",
+   "merge_reason": "the merge of the TDCIS, UPPE and orbit runs takes RMT's dipole sign from its weak-pulse runs, which the merge of these runs left held"
+  },
+  "forms": {
+   "length": {
+    "rms_db": 6.0009,
+    "mean_db": -8.94516,
+    "bins": 24,
+    "bin_db_after_mean": [
+     2.69463,
+     -1.50413,
+     -6.80548,
+     -11.6004,
+     -10.6935,
+     -11.9217,
+     -9.66208,
+     -4.31004,
+     2.71866,
+     0.462178,
+     2.87321,
+     4.64589,
+     5.56581,
+     4.86469,
+     3.24236,
+     6.49985,
+     3.21786,
+     7.35376,
+     5.92084,
+     5.54418,
+     0.454717,
+     4.27698,
+     -0.419016,
+     -3.41928
+    ],
+    "bin_centres_ev": [
+     32.5,
+     37.5,
+     42.5,
+     47.5,
+     52.5,
+     57.5,
+     62.5,
+     67.5,
+     72.5,
+     77.5,
+     82.5,
+     87.5,
+     92.5,
+     97.5,
+     102.5,
+     107.5,
+     112.5,
+     117.5,
+     122.5,
+     127.5,
+     132.5,
+     137.5,
+     142.5,
+     147.5
+    ],
+    "rmt_window_over_30_50": 1.1792,
+    "tdcis_window_over_30_50": 0.157985
+   },
+   "velocity": {
+    "rms_db": 5.93572,
+    "mean_db": -11.5114,
+    "bins": 24,
+    "bin_db_after_mean": [
+     0.441439,
+     -4.32082,
+     -9.4936,
+     -11.8519,
+     -11.0592,
+     -8.86387,
+     -7.2299,
+     -1.29403,
+     5.18306,
+     2.5588,
+     4.50993,
+     5.43587,
+     6.12457,
+     5.15254,
+     3.36688,
+     6.36756,
+     2.98969,
+     6.8597,
+     5.23986,
+     4.60065,
+     -0.681981,
+     2.88277,
+     -1.91879,
+     -4.99927
+    ],
+    "bin_centres_ev": [
+     32.5,
+     37.5,
+     42.5,
+     47.5,
+     52.5,
+     57.5,
+     62.5,
+     67.5,
+     72.5,
+     77.5,
+     82.5,
+     87.5,
+     92.5,
+     97.5,
+     102.5,
+     107.5,
+     112.5,
+     117.5,
+     122.5,
+     127.5,
+     132.5,
+     137.5,
+     142.5,
+     147.5
+    ],
+    "rmt_window_over_30_50": 2.09102,
+    "tdcis_window_over_30_50": 0.158124
+   }
+  },
+  "field_check": {
+   "value": 9.26762e-09,
+   "pass": true
+  },
+  "rmt_sign_from_the_weak_runs": [
+   -1
+  ],
+  "ground_population": {
+   "rmt": 0.439747,
+   "tdcis": 0.43971,
+   "relative_difference": 8.37059e-05
+  },
+  "rmt": {
+   "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+   "model": "cis_equivalent",
+   "targets": [
+    "2D (4d9 5s2 5p6)",
+    "2S (4d10 5s 5p6)",
+    "2Po (4d10 5s2 5p5)"
+   ],
+   "L_max": 120,
+   "outer_box_au": 245.12,
+   "delta_t": 0.01,
+   "steps": 116525,
+   "cores": 128,
+   "wall_seconds": 6461,
+   "core_hours": 229.72,
+   "absorb": {
+    "absorb_desired": true,
+    "note": "as Phase B's cal_hhg1690 input",
+    "start_factor": 0.8298
+   },
+   "symmetries": "L <= 120, both parities (reduced_L_max 120), M_L = 0"
+  },
+  "series": {
+   "samples": 23305,
+   "stride": 5,
+   "steps": 116525,
+   "dt": 0.05
+  },
+  "diagnosis": {
+   "case": "xe_hhg_1690nm_3targets (Phase B cal_hhg1690 input; inner_3_L120: L_max 120, 121 LML blocks, 722 channels; 3064 outer points = same box for every core count)",
+   "extrapolation": {
+    "basis": "cal1000_128ranks later steps",
+    "core_h_128": 187.3,
+    "feasible": true,
+    "phase_b_limit_core_h": 20000,
+    "s_per_step": 0.0452,
+    "steps": 116525,
+    "wall_h": 1.46
+   },
+   "rmt": "b8090be (Phase B build, ifx + Intel MPI 2021.13, libfabric 1.20.1 provider mlx, PMI2 via srun)",
+   "runs": {
+    "cal1000_128ranks": {
+     "CPUTimeRAW_s": 9344,
+     "bcast_and_distribute_s": 0.699,
+     "core_h": 2.6,
+     "first_step_wallclock_s": 0.251,
+     "job": 16135598,
+     "job_wall_s": 73,
+     "later_steps_s_per_step": 0.0452,
+     "launch_to_banner_s_upper": 10,
+     "nodes": "node-1",
+     "ranks": 128,
+     "read_inner_region_s": 0.748,
+     "setup_phases_s": {
+      "Read_D_File": 0.272812,
+      "Read_H_File": 0.429832,
+      "Read_H_Parameters": 0.0454211,
+      "Setup_And_Distribute_Dblocks": 0.178776,
+      "bcast_ham_data": 0.52053
+     },
+     "steps": 1000
+    },
+    "run_128ranks": {
+     "CPUTimeRAW_s": 3456,
+     "bcast_and_distribute_s": 0.821,
+     "core_h": 0.96,
+     "first_step_wallclock_s": 0.257,
+     "job": 16102765,
+     "job_wall_s": 26,
+     "later_steps_s_per_step": 0.0396,
+     "launch_to_banner_s_upper": 10,
+     "nodes": "node-1",
+     "ranks": 128,
+     "read_inner_region_s": 0.897,
+     "setup_phases_s": {
+      "Read_D_File": 0.302192,
+      "Read_H_File": 0.545571,
+      "Read_H_Parameters": 0.048785,
+      "Setup_And_Distribute_Dblocks": 0.228431,
+      "bcast_ham_data": 0.592444
+     },
+     "steps": 100
+    },
+    "run_256ranks": {
+     "CPUTimeRAW_s": 11008,
+     "bcast_and_distribute_s": 3.445,
+     "core_h": 3.06,
+     "first_step_wallclock_s": 0.49,
+     "job": 16102766,
+     "job_wall_s": 42,
+     "later_steps_s_per_step": 0.0244,
+     "launch_to_banner_s_upper": 20,
+     "nodes": "node-2,node-3",
+     "ranks": 256,
+     "read_inner_region_s": 1.102,
+     "setup_phases_s": {
+      "Read_D_File": 0.332864,
+      "Read_H_File": 0.561817,
+      "Read_H_Parameters": 0.207004,
+      "Setup_And_Distribute_Dblocks": 0.224007,
+      "bcast_ham_data": 3.22078
+     },
+     "steps": 100
+    },
+    "run_64ranks": {
+     "CPUTimeRAW_s": 1600,
+     "bcast_and_distribute_s": 0.328,
+     "core_h": 0.44,
+     "first_step_wallclock_s": 0.173,
+     "job": 16102663,
+     "job_wall_s": 23,
+     "later_steps_s_per_step": 0.101,
+     "launch_to_banner_s_upper": 10,
+     "nodes": "node-3",
+     "ranks": 64,
+     "read_inner_region_s": 1.634,
+     "setup_phases_s": {
+      "Read_D_File": 1.16974,
+      "Read_H_File": 0.419849,
+      "Read_H_Parameters": 0.0442121,
+      "Setup_And_Distribute_Dblocks": 0.213662,
+      "bcast_ham_data": 0.114604
+     },
+     "steps": 100
+    }
+   },
+   "total_core_h_r11_2": 7.06
+  },
+  "feasible": true,
+  "reading": "the codes deplete xenon alike (ground state at the end 0.43975 in RMT, 0.43971 in TDCIS) but their harmonic spectra differ: 6.0 dB rms after a mean of -8.9 dB (velocity form 5.9 dB); RMT holds 1.18 times its 30-50 eV yield in 90-110 eV, TDCIS 0.16 times; TDCIS's own e_cut partner moves its 60-125 eV yield by several dB, and RMT's run has no partner"
+ },
+ "r11_3": {
+  "cases": {
+   "c10_20fs": {
+    "library_partner": {
+     "I": 1.28418e-05,
+     "S_db": 8.66833e-05,
+     "U": 1.74952e-07,
+     "band_points": 10
+    },
+    "luna_change_1e-9_vs_1e-8": {
+     "I": 0.000523793,
+     "S_db": 0.0010342,
+     "U": 2.1826e-06,
+     "band_points": 10
+    },
+    "luna_partner_1e-10_vs_1e-9": {
+     "I": 0.00016651,
+     "S_db": 4.85562e-05,
+     "U": 8.89069e-07,
+     "band_points": 10
+    },
+    "luna_rtol1e-10": {
+     "I": 0.000119249,
+     "S_db": 0.000289096,
+     "U": 1.64869e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-10_complete": true,
+    "luna_rtol1e-8": {
+     "I": 0.000602578,
+     "S_db": 0.00124201,
+     "U": 3.78673e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-8_complete": true,
+    "luna_rtol1e-9": {
+     "I": 0.000210637,
+     "S_db": 0.000306679,
+     "U": 1.6782e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-9_complete": true,
+    "missing": [],
+    "reason": "a convergence partner moved a measure by more than a quarter of its tolerance",
+    "verdict": "incomplete"
+   },
+   "c10_40fs": {
+    "library_partner": {
+     "I": 1.61549e-05,
+     "S_db": 7.14943e-05,
+     "U": 1.02088e-07,
+     "band_points": 10
+    },
+    "luna_change_1e-9_vs_1e-8": {
+     "I": 0.000464457,
+     "S_db": 0.00115006,
+     "U": 2.55659e-06,
+     "band_points": 10
+    },
+    "luna_partner_1e-10_vs_1e-9": {
+     "I": 0.000225756,
+     "S_db": 0.000835804,
+     "U": 1.00301e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-10": {
+     "I": 0.000136235,
+     "S_db": 0.000487556,
+     "U": 1.25826e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-10_complete": true,
+    "luna_rtol1e-8": {
+     "I": 0.000711114,
+     "S_db": 0.00230783,
+     "U": 4.13128e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-8_complete": true,
+    "luna_rtol1e-9": {
+     "I": 0.000305051,
+     "S_db": 0.00131085,
+     "U": 1.91917e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-9_complete": true,
+    "missing": [],
+    "reason": "a convergence partner moved a measure by more than a quarter of its tolerance",
+    "verdict": "incomplete"
+   },
+   "c10_80fs": {
+    "library_partner": {
+     "I": 1.77357e-05,
+     "S_db": 7.25758e-05,
+     "U": 5.3328e-08,
+     "band_points": 10
+    },
+    "luna_change_1e-9_vs_1e-8": {
+     "I": 0.000529153,
+     "S_db": 0.0013604,
+     "U": 2.79327e-06,
+     "band_points": 10
+    },
+    "luna_partner_1e-10_vs_1e-9": {
+     "I": 0.000272107,
+     "S_db": 0.000898372,
+     "U": 1.31182e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-10": {
+     "I": 0.00014032,
+     "S_db": 0.000358441,
+     "U": 9.22096e-07,
+     "band_points": 10
+    },
+    "luna_rtol1e-10_complete": true,
+    "luna_rtol1e-8": {
+     "I": 0.000715087,
+     "S_db": 0.00244495,
+     "U": 4.11162e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-8_complete": true,
+    "luna_rtol1e-9": {
+     "I": 0.000312449,
+     "S_db": 0.0012006,
+     "U": 1.78601e-06,
+     "band_points": 10
+    },
+    "luna_rtol1e-9_complete": true,
+    "missing": [],
+    "reason": "a convergence partner moved a measure by more than a quarter of its tolerance",
+    "verdict": "incomplete"
+   }
+  },
+  "cells": {
+   "uppe-luna-c10": {
+    "per_case": {
+     "c10_20fs": "incomplete",
+     "c10_40fs": "incomplete",
+     "c10_80fs": "incomplete"
+    },
+    "verdict": "incomplete"
+   },
+   "uppe-luna-envelope-limit": {
+    "dI": {
+     "c10_20fs": {
+      "luna_1e-10": 0.00184324,
+      "luna_1e-9": 0.00175098
+     },
+     "c10_40fs": {
+      "luna_1e-10": 0.000937718,
+      "luna_1e-9": 0.000895358
+     },
+     "c10_80fs": {
+      "luna_1e-10": 0.000461088,
+      "luna_1e-9": 0.000625793
+     }
+    },
+    "ratio_40_20": 0.511347,
+    "ratio_80_40": 0.69893,
+    "value": 0.0113471,
+    "verdict": "consistent"
+   }
+  },
+  "decides": "uppe-luna on C10's cases with Luna.jl at rtol 1e-9 (2e-4 peak intensity, 2e-5 energy, 0.2 dB exit spectrum; counted when the 1e-10 run moves each by at most a quarter of its tolerance) and uppe-luna-envelope-limit (|dI(40)/dI(20) - 1/2| <= 0.15)",
+  "tolerance": {
+   "I": 0.0002,
+   "S_db": 0.2,
+   "U": 2e-05
+  },
+  "luna_runs": {
+   "luna/c10_20fs_rtol1e-10/luna_run.json": {
+    "case": "c10_20fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-10,
+    "seconds": 37.656
+   },
+   "luna/c10_20fs_rtol1e-8/luna_run.json": {
+    "case": "c10_20fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-08,
+    "seconds": 11.1072
+   },
+   "luna/c10_20fs_rtol1e-9/luna_run.json": {
+    "case": "c10_20fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-09,
+    "seconds": 23.0705
+   },
+   "luna/c10_40fs_rtol1e-10/luna_run.json": {
+    "case": "c10_40fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-10,
+    "seconds": 42.9114
+   },
+   "luna/c10_40fs_rtol1e-8/luna_run.json": {
+    "case": "c10_40fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-08,
+    "seconds": 18.5648
+   },
+   "luna/c10_40fs_rtol1e-9/luna_run.json": {
+    "case": "c10_40fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-09,
+    "seconds": 26.8365
+   },
+   "luna/c10_80fs_rtol1e-10/luna_run.json": {
+    "case": "c10_80fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-10,
+    "seconds": 48.0177
+   },
+   "luna/c10_80fs_rtol1e-8/luna_run.json": {
+    "case": "c10_80fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-08,
+    "seconds": 21.6328
+   },
+   "luna/c10_80fs_rtol1e-9/luna_run.json": {
+    "case": "c10_80fs",
+    "julia": "1.10.5",
+    "luna_version": "0.6.2",
+    "rtol": 1e-09,
+    "seconds": 31.2659
+   }
+  }
+ },
+ "r11_4": {
+  "runs": {
+   "f1.4_l300_R20_abs200": {
+    "intensity": 670180000000000.0,
+    "Up": 1.46941,
+    "R": 20.0,
+    "r_abs": 200.0,
+    "absorber_beyond_surface_in_quiver_amplitudes": 4.232,
+    "l_max": 300,
+    "grid_top_Up": 30.6245,
+    "end": 26.664,
+    "end_over_up": 18.1461,
+    "median_5_8_Up": -5.51665,
+    "largest_drop_decades": 2.96047,
+    "status": "ok",
+    "midpoint": {
+     "end": 16.092,
+     "end_over_up": 10.9513,
+     "median_5_8_Up": -5.51665,
+     "floor": -7.34896
+    },
+    "ionization": 0.965961,
+    "depletion": 0.989883,
+    "same_as_the_merge": true
+   },
+   "f1.4_l300_R30_abs140": {
+    "intensity": 670180000000000.0,
+    "Up": 1.46941,
+    "R": 30.0,
+    "r_abs": 140.0,
+    "absorber_beyond_surface_in_quiver_amplitudes": 2.58622,
+    "l_max": 300,
+    "grid_top_Up": 30.6245,
+    "end": null,
+    "end_over_up": null,
+    "median_5_8_Up": -4.87376,
+    "largest_drop_decades": 1.95126,
+    "status": "floor",
+    "midpoint": {
+     "end": 16.308,
+     "end_over_up": 11.0983,
+     "median_5_8_Up": -4.87376,
+     "floor": -6.38324
+    },
+    "ionization": 0.965961,
+    "depletion": 0.989883,
+    "same_as_the_merge": true
+   },
+   "f1.4_l300_R30_abs200": {
+    "intensity": 670180000000000.0,
+    "Up": 1.46941,
+    "R": 30.0,
+    "r_abs": 200.0,
+    "absorber_beyond_surface_in_quiver_amplitudes": 3.99689,
+    "l_max": 300,
+    "grid_top_Up": 30.6245,
+    "end": null,
+    "end_over_up": null,
+    "median_5_8_Up": -4.87376,
+    "largest_drop_decades": 1.95127,
+    "status": "floor",
+    "midpoint": {
+     "end": 16.308,
+     "end_over_up": 11.0983,
+     "median_5_8_Up": -4.87376,
+     "floor": -6.38324
+    },
+    "ionization": 0.965961,
+    "depletion": 0.989883,
+    "same_as_the_merge": true
+   }
+  },
+  "surface_with_the_absorber_at_200": {
+   "median_change_decades": 0.642881,
+   "end_change": null,
+   "midpoint_end_change": 0.0134228
+  },
+  "check_absorber_was_the_cause": false,
+  "rule_2p5_against_200": {
+   "median_change_decades": -7.2977e-08,
+   "end_change": null,
+   "midpoint_end_change": 0.0
+  },
+  "check_rule_2p5_suffices": true,
+  "against_the_supplement": {
+   "f1.4_l300_R20_abs200": {
+    "median_change_decades": -5.1454e-06,
+    "end": 26.664,
+    "supplement_end": 26.664,
+    "supplement_r_abs": null
+   },
+   "f1.4_l300_R30_abs200": {
+    "median_change_decades": 5.47771e-06,
+    "end": null,
+    "supplement_end": null,
+    "supplement_r_abs": null
+   }
+  },
+  "all_same_as_the_merge": true,
+  "merge": {
+   "check_absorber_was_the_cause": false,
+   "check_rule_2p5_suffices": true
+  },
+  "reading": "with the absorber four quiver amplitudes beyond both surfaces R = 30 still lies +0.64 decades above R = 20 in the 5-8 Up median and has no end (largest drop 1.95 decades, a floor), as with the 400-sample bunching runs' absorber: the absorber is not the cause of the photoelectron surface dependence; S2's rule of 2.5 quiver amplitudes suffices (R = 30 at 140 against 200 a.u.: -7.3e-08 decade); R = 20 at 200 a.u. reproduces the supplement's end (26.664 a.u.)"
+ },
+ "r11_5": {
+  "replicas": {
+   "3": {
+    "0.35": {
+     "shots": 96,
+     "end": 38.125,
+     "status": "ok",
+     "end_16_84": [
+      37.875,
+      39.145
+     ],
+     "ess": 62.7721,
+     "status_counts": {}
+    },
+    "0.5": {
+     "shots": 96,
+     "end": 41.125,
+     "status": "ok",
+     "end_16_84": [
+      39.875,
+      42.125
+     ],
+     "ess": 71.0737,
+     "status_counts": {}
+    },
+    "level": 39.625,
+    "c": 1.47797
+   },
+   "4": {
+    "0.35": {
+     "shots": 96,
+     "end": 37.875,
+     "status": "ok",
+     "end_16_84": [
+      36.125,
+      38.125
+     ],
+     "ess": 73.4053,
+     "status_counts": {}
+    },
+    "0.5": {
+     "shots": 96,
+     "end": 41.875,
+     "status": "ok",
+     "end_16_84": [
+      40.125,
+      42.125
+     ],
+     "ess": 68.9472,
+     "status_counts": {}
+    },
+    "level": 39.875,
+    "c": 1.49221
+   }
+  },
+  "spread_3_4": 0.25,
+  "check_certified": true,
+  "check_c_in_the_band": true,
+  "four_replicas": {
+   "levels": {
+    "1": 38.5625,
+    "2": 39.625,
+    "3": 39.625,
+    "4": 39.875
+   },
+   "spread": 1.3125,
+   "standard_error": 0.272298,
+   "weighted_mean": 39.5312
+  },
+  "outputs": 768,
+  "per_replica_mean_channel": {
+   "r3_x0.35_m0": 96,
+   "r3_x0.35_m1": 96,
+   "r3_x0.5_m0": 96,
+   "r3_x0.5_m1": 96,
+   "r4_x0.35_m0": 96,
+   "r4_x0.35_m1": 96,
+   "r4_x0.5_m0": 96,
+   "r4_x0.5_m1": 96
+  },
+  "complete": true
+ },
+ "r11_6": {
+  "reruns": {
+   "pair_base_1.1607e+15": {
+    "I": 1160740000000000.0,
+    "vary": "base",
+    "end": 150.875,
+    "status": "ok",
+    "top": 470.0,
+    "depletion": 0.999892,
+    "pts_per_cycle": 940,
+    "pts_per_cycle_auto": 470
+   },
+   "pair_base_2.5000e+15": {
+    "I": 2500000000000000.0,
+    "vary": "base",
+    "end": 759.125,
+    "status": "ok",
+    "top": 894.0,
+    "depletion": 0.999694,
+    "pts_per_cycle": 1788,
+    "pts_per_cycle_auto": 894
+   },
+   "pair_dt4_1.1607e+15": {
+    "I": 1160740000000000.0,
+    "vary": "dt4",
+    "end": 150.875,
+    "status": "ok",
+    "top": 470.0,
+    "depletion": 0.999886,
+    "pts_per_cycle": 940,
+    "pts_per_cycle_auto": 470
+   },
+   "pair_dt4_2.5000e+15": {
+    "I": 2500000000000000.0,
+    "vary": "dt4",
+    "end": 759.75,
+    "status": "ok",
+    "top": 894.0,
+    "depletion": 0.999678,
+    "pts_per_cycle": 1788,
+    "pts_per_cycle_auto": 894
+   },
+   "pair_lmax15_1.1607e+15": {
+    "I": 1160740000000000.0,
+    "vary": "lmax15",
+    "end": 150.875,
+    "status": "ok",
+    "top": 470.0,
+    "depletion": 0.999856,
+    "pts_per_cycle": 940,
+    "pts_per_cycle_auto": 470
+   },
+   "pair_lmax15_2.5000e+15": {
+    "I": 2500000000000000.0,
+    "vary": "lmax15",
+    "end": 732.875,
+    "status": "ok",
+    "top": 894.0,
+    "depletion": 0.999704,
+    "pts_per_cycle": 1788,
+    "pts_per_cycle_auto": 894
+   }
+  },
+  "pairs": {
+   "1.1607e+15": {
+    "verdict": "certified",
+    "statuses": {
+     "base": "ok",
+     "lmax15": "ok",
+     "dt4": "ok"
+    },
+    "ends": {
+     "base": 150.875,
+     "lmax15": 150.875,
+     "dt4": 150.875
+    },
+    "end_changes": {
+     "lmax15": 0.0,
+     "dt4": 0.0
+    },
+    "top": 470.0,
+    "depletion": 0.999892
+   },
+   "2.5000e+15": {
+    "verdict": "not certified",
+    "statuses": {
+     "base": "ok",
+     "lmax15": "ok",
+     "dt4": "ok"
+    },
+    "ends": {
+     "base": 759.125,
+     "lmax15": 732.875,
+     "dt4": 759.75
+    },
+    "end_changes": {
+     "lmax15": -26.25,
+     "dt4": 0.625
+    },
+    "top": 894.0,
+    "depletion": 0.999694
+   }
+  },
+  "same_as_the_merge": true,
+  "round10_remeasured": {
+   "pair_dt4_1.1607e+15": {
+    "I": 1160740000000000.0,
+    "end_2.24.0": 150.75,
+    "end_as_stored": 235.0,
+    "status_2.24.0": "ok",
+    "status_as_stored": "capped",
+    "top": 235.0
+   },
+   "pair_dt4_2.5000e+15": {
+    "I": 2500000000000000.0,
+    "end_2.24.0": 447.0,
+    "end_as_stored": 447.0,
+    "status_2.24.0": "floor",
+    "status_as_stored": "capped",
+    "top": 447.0
+   },
+   "pair_dt4_5.9267e+14": {
+    "I": 592672000000000.0,
+    "end_2.24.0": 89.25,
+    "end_as_stored": 89.25,
+    "status_2.24.0": "ok",
+    "status_as_stored": "ok",
+    "top": 200.0
+   },
+   "pair_lmax15_1.1607e+15": {
+    "I": 1160740000000000.0,
+    "end_2.24.0": 150.875,
+    "end_as_stored": 235.0,
+    "status_2.24.0": "ok",
+    "status_as_stored": "capped",
+    "top": 235.0
+   },
+   "pair_lmax15_2.5000e+15": {
+    "I": 2500000000000000.0,
+    "end_2.24.0": 446.875,
+    "end_as_stored": 447.0,
+    "status_2.24.0": "floor",
+    "status_as_stored": "capped",
+    "top": 447.0
+   },
+   "pair_lmax15_5.9267e+14": {
+    "I": 592672000000000.0,
+    "end_2.24.0": 89.375,
+    "end_as_stored": 89.375,
+    "status_2.24.0": "ok",
+    "status_as_stored": "ok",
+    "top": 200.0
+   }
+  }
+ },
+ "r11_7": {
+  "rms_native_vs_qprop_db": 1.09869,
+  "native_change_from_width_100_db": 0.000569584,
+  "qprop_change_from_phase_a_db": 0.000296722,
+  "rms_db_qrs": 4.16074,
+  "rms_db_sfa": 6.89284,
+  "cooper_order_3d": 53.0,
+  "cooper_order_qrs": 53.0,
+  "n_c": 98.3626,
+  "check_codes_agree_within_1db": false,
+  "absorber_not_converged": false,
+  "verdict": "not usable",
+  "qrs_scid_gpu_qprop_rms_db": 1.0986,
+  "orders": [
+   21.0,
+   23.0,
+   25.0,
+   27.0,
+   29.0,
+   31.0,
+   33.0,
+   35.0,
+   37.0,
+   39.0,
+   41.0,
+   43.0,
+   45.0,
+   47.0,
+   49.0,
+   51.0,
+   53.0,
+   55.0,
+   57.0,
+   59.0,
+   61.0,
+   63.0,
+   65.0,
+   67.0,
+   69.0,
+   71.0,
+   73.0,
+   75.0,
+   77.0,
+   79.0,
+   81.0,
+   83.0,
+   85.0,
+   87.0,
+   89.0,
+   91.0,
+   93.0,
+   95.0,
+   97.0
+  ]
+ },
+ "r11_8": {
+  "tasks": 106,
+  "reproduction": {
+   "bsv_k0.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   },
+   "bsv_k1.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   },
+   "coh_p0.001_z0_x0.5.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   },
+   "coh_p0.01_z0_x0.5.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   },
+   "dec_x1.0_full.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   },
+   "dec_x1.0_noabsorption.json": {
+    "same_orders": true,
+    "max_rel_difference": 0.0
+   }
+  },
+  "check_interp_reproduces_round9": true,
+  "bsv": {
+   "shots": 64,
+   "end": 55.0,
+   "top_order": 99.0,
+   "end_16_84": [
+    55.0,
+    55.0
+   ],
+   "below_threshold": 6,
+   "peak_model_end": 43.0,
+   "difference": 12.0,
+   "round9": {
+    "end": 51.0,
+    "end_16_84": [
+     51.0,
+     53.0
+    ],
+    "shots": 64
+   },
+   "same_as_the_merge": true
+  },
+  "check_bsv_end_within_4_of_the_peak_model": false,
+  "coherent": [
+   {
+    "run": "coh_p0.001_z-1_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.001,
+    "position": -1.0,
+    "end": 25.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 25.0,
+    "end_round9": 25.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z-1_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.001,
+    "position": -1.0,
+    "end": 35.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 35.0,
+    "end_round9": 37.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z-1_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.001,
+    "position": -1.0,
+    "end": 45.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 45.0,
+    "end_round9": 45.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z-1_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.001,
+    "position": -1.0,
+    "end": 99.0,
+    "top_order": 99.0,
+    "capped": true,
+    "end_peak_model": 53.0,
+    "end_round9": 99.0,
+    "difference": null,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z0_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.001,
+    "position": 0.0,
+    "end": 33.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 33.0,
+    "end_round9": 33.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z0_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.001,
+    "position": 0.0,
+    "end": 45.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 45.0,
+    "end_round9": 47.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z0_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.001,
+    "position": 0.0,
+    "end": 57.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 59.0,
+    "end_round9": 61.0,
+    "difference": -2.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z0_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.001,
+    "position": 0.0,
+    "end": 65.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 77.0,
+    "end_round9": 67.0,
+    "difference": -12.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z1_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.001,
+    "position": 1.0,
+    "end": 25.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 25.0,
+    "end_round9": 25.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z1_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.001,
+    "position": 1.0,
+    "end": 35.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 35.0,
+    "end_round9": 37.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z1_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.001,
+    "position": 1.0,
+    "end": 45.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 45.0,
+    "end_round9": 45.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.001_z1_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.001,
+    "position": 1.0,
+    "end": 55.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 53.0,
+    "end_round9": 53.0,
+    "difference": 2.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z-1_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.01,
+    "position": -1.0,
+    "end": 25.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 25.0,
+    "end_round9": 25.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z-1_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.01,
+    "position": -1.0,
+    "end": 35.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 35.0,
+    "end_round9": 35.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z-1_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.01,
+    "position": -1.0,
+    "end": 99.0,
+    "top_order": 99.0,
+    "capped": true,
+    "end_peak_model": 43.0,
+    "end_round9": 45.0,
+    "difference": null,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z-1_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.01,
+    "position": -1.0,
+    "end": 99.0,
+    "top_order": 99.0,
+    "capped": true,
+    "end_peak_model": 51.0,
+    "end_round9": 99.0,
+    "difference": null,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z0_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.01,
+    "position": 0.0,
+    "end": 33.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 35.0,
+    "end_round9": 33.0,
+    "difference": -2.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z0_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.01,
+    "position": 0.0,
+    "end": 47.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 45.0,
+    "end_round9": 47.0,
+    "difference": 2.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z0_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.01,
+    "position": 0.0,
+    "end": 57.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 55.0,
+    "end_round9": 57.0,
+    "difference": 2.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z0_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.01,
+    "position": 0.0,
+    "end": 65.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 77.0,
+    "end_round9": 65.0,
+    "difference": -12.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z1_x0.5.json",
+    "intensity": 156900000000000.0,
+    "pressure": 0.01,
+    "position": 1.0,
+    "end": 25.0,
+    "top_order": 77.0,
+    "capped": false,
+    "end_peak_model": 25.0,
+    "end_round9": 25.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z1_x1.0.json",
+    "intensity": 313800000000000.0,
+    "pressure": 0.01,
+    "position": 1.0,
+    "end": 35.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 35.0,
+    "end_round9": 37.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z1_x1.5.json",
+    "intensity": 470700000000000.0,
+    "pressure": 0.01,
+    "position": 1.0,
+    "end": 45.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 45.0,
+    "end_round9": 45.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   },
+   {
+    "run": "coh_p0.01_z1_x2.0.json",
+    "intensity": 627600000000000.0,
+    "pressure": 0.01,
+    "position": 1.0,
+    "end": 53.0,
+    "top_order": 99.0,
+    "capped": false,
+    "end_peak_model": 53.0,
+    "end_round9": 53.0,
+    "difference": 0.0,
+    "same_as_the_merge": true
+   }
+  ],
+  "coherent_decided": 21,
+  "coherent_capped": [
+   "coh_p0.001_z-1_x2.0.json",
+   "coh_p0.01_z-1_x1.5.json",
+   "coh_p0.01_z-1_x2.0.json"
+  ],
+  "coherent_within_4": 19,
+  "coherent_max_abs_difference_decided": 12.0,
+  "coherent_off_by_more_than_4": [
+   "coh_p0.001_z0_x2.0.json",
+   "coh_p0.01_z0_x2.0.json"
+  ],
+  "check_coherent_within_4": false,
+  "merge": {
+   "check_bsv_end_within_4_of_the_peak_model": false,
+   "check_coherent_within_4": false,
+   "coherent_max_abs_difference": 56.0
+  }
+ },
+ "r11_9": {
+  "level2": {
+   "steps": 82,
+   "by_status": {
+    "skipped (needs jax)": 2,
+    "reproduced": 71,
+    "differs": 9
+   },
+   "rules": {
+    "autodiff_reference": {
+     "status": "skipped (needs jax)",
+     "cause": "needs jax",
+     "reported_differences": 0,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "positive_p_gauge": {
+     "status": "differs",
+     "cause": "kept",
+     "reported_differences": 4,
+     "within_the_manifest": 4,
+     "all_within_the_manifest": true
+    },
+    "tdse3d_methods": {
+     "status": "skipped (needs jax)",
+     "cause": "needs jax",
+     "reported_differences": 0,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "certificates": {
+     "status": "differs",
+     "cause": "threshold",
+     "reported_differences": 8,
+     "within_the_manifest": 8,
+     "all_within_the_manifest": true
+    },
+    "focused_end_measures": {
+     "status": "differs",
+     "cause": "cascade",
+     "reported_differences": 6,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "clamp_focusing": {
+     "status": "differs",
+     "cause": "threshold",
+     "reported_differences": 2,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "engine_numbers_sfa": {
+     "status": "differs",
+     "cause": "run",
+     "reported_differences": 30,
+     "within_the_manifest": 30,
+     "all_within_the_manifest": true
+    },
+    "engines_manybody": {
+     "status": "differs",
+     "cause": "platform",
+     "reported_differences": 10,
+     "within_the_manifest": 10,
+     "all_within_the_manifest": true
+    },
+    "engines_expansion_exact_partners": {
+     "status": "differs",
+     "cause": "round-off",
+     "reported_differences": 1,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "clamp_universality": {
+     "status": "differs",
+     "cause": "threshold",
+     "reported_differences": 2,
+     "within_the_manifest": 0,
+     "all_within_the_manifest": false
+    },
+    "validation_suite": {
+     "status": "differs",
+     "cause": "round-off",
+     "reported_differences": 8,
+     "within_the_manifest": 7,
+     "all_within_the_manifest": false
+    }
+   },
+   "by_cause": {
+    "cascade": [
+     "focused_end_measures"
+    ],
+    "kept": [
+     "positive_p_gauge"
+    ],
+    "needs jax": [
+     "autodiff_reference",
+     "tdse3d_methods"
+    ],
+    "platform": [
+     "engines_manybody"
+    ],
+    "round-off": [
+     "engines_expansion_exact_partners",
+     "validation_suite"
+    ],
+    "run": [
+     "engine_numbers_sfa"
+    ],
+    "threshold": [
+     "certificates",
+     "clamp_focusing",
+     "clamp_universality"
+    ]
+   },
+   "order_problems": {
+    "engines_full_tail_tdse": [
+     "engines_orbits"
+    ],
+    "engines_caustics": [
+     "engines_orbits",
+     "engines_orbits_tdse3d"
+    ],
+    "engines_rzt_exact_reading": [
+     "native_tdse3d_analysis"
+    ]
+   },
+   "order_in_the_manifest": {
+    "engines_full_tail_tdse": true,
+    "engines_caustics": true,
+    "engines_rzt_exact_reading": true
+   },
+   "suite": {
+    "checks": 1267,
+    "identical": 1099,
+    "within": 160,
+    "verdict_changed": [],
+    "missing": [],
+    "added": [],
+    "max_rel": 0.209431,
+    "differ": [
+     [
+      "independent_codes/jaynes_cummings_floquet_gap_against_qutip_floquet",
+      6.69607e-05
+     ],
+     [
+      "independent_codes/jaynes_cummings_driven_cavity_against_qutip_sesolve",
+      8.37888e-06
+     ],
+     [
+      "theory_core/continued_sfa_is_holomorphic",
+      1.64599e-05
+     ],
+     [
+      "engines_continuum/seaton_threshold_phase_equals_the_quantum_defect",
+      7.28164e-06
+     ],
+     [
+      "engines_numerics/window_operator_finds_the_populations",
+      5.74245e-05
+     ],
+     [
+      "engines_manybody/hf_xenon_reproduces_the_hartree_fock_limit",
+      0.122511
+     ],
+     [
+      "engines_response_table/exact_coefficient_is_the_sfa_amplitude",
+      0.209431
+     ],
+     [
+      "engines_response_table/sfa_direct_cell",
+      1.89532e-06
+     ]
+    ]
+   },
+   "cpus": 192,
+   "jobs": 32,
+   "library": "2.24.0",
+   "seconds": 10960.9,
+   "merge_read_rules": 0,
+   "merge_schema_note": "merge_round11.py read a 'rules' key; ultrafastq reproduce --json writes 'steps'"
+  },
+  "paper": {
+   "pages": null,
+   "built": true,
+   "problems": [
+    "rule validation_suite: differs",
+    "rule certificates: differs",
+    "rule focused_end_measures: differs",
+    "rule clamp_focusing: differs",
+    "rule clamp_universality: differs",
+    "rule engines_manybody: differs",
+    "rule engines_full_tail_tdse reads the outputs of rule engines_orbits but does not run after it",
+    "rule engines_caustics reads the outputs of rule engines_orbits but does not run after it",
+    "rule engines_caustics reads the outputs of rule engines_orbits_tdse3d but does not run after it",
+    "rule engines_expansion_exact_partners: differs",
+    "rule engines_rzt_exact_reading reads the outputs of rule native_tdse3d_analysis but does not run after it",
+    "rule positive_p_gauge: differs",
+    "rule engine_numbers_sfa: differs",
+    "paper on the recomputed results: figures: make_fig_solids_ssh.py failed: pdflatex failed:\nThis is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(./compose.tex\nLaTeX2e <2020-10-01> patch level 4\nL3 programming layer <2021-02-18>\n\n! LaTeX Error: File `standalone.cls' not found.\n\nType X to quit or <RETURN> to proceed,\nor enter new name. (Default extension: cls)\n\nEnter file name: \n! Emergency stop.\n<read *> \n         \nl.2 \\usepackage\n               {graphicx}^^M\n!  ==> Fatal error occurred, no output PDF file produced!\nTranscript written on compose.log.\n\n",
+    "paper on the recomputed results: figure figs/figS_bsv_source.pdf differs from the committed one (0.0022515527950310557)",
+    "paper on the recomputed results: figure figs/figS_calibration.pdf differs from the committed one (0.011607142857142858)",
+    "paper on the recomputed results: figure figs/figS_convergence.pdf differs from the committed one (0.016420807453416147)",
+    "paper on the recomputed results: figure figs/figS_harmonic_state.pdf differs from the committed one (0.01462912087912088)",
+    "paper on the recomputed results: figure figs/figS_ionization_validity.pdf differs from the committed one (0.03461850649350649)",
+    "paper on the recomputed results: figure figs/figS_lcog_bright.pdf differs from the committed one (0.010107142857142858)",
+    "paper on the recomputed results: figure figs/figS_pillarB.pdf differs from the committed one (0.14010093167701862)",
+    "paper on the recomputed results: figure figs/figS_sources.pdf differs from the committed one (0.046816770186335406)",
+    "paper on the recomputed results: figure figs/figS_tomography.pdf differs from the committed one (0.009122670807453416)",
+    "paper on the recomputed results: figure figs/fig_architecture.pdf differs from the committed one (0.1362847222222222)",
+    "paper on the recomputed results: figure figs/fig_casestudies.pdf differs from the committed one (0.031964285714285716)",
+    "paper on the recomputed results: figure figs/fig_casestudies2.pdf differs from the committed one (0.03039285714285714)",
+    "paper on the recomputed results: figure figs/fig_certification.pdf differs from the committed one (0.011535714285714286)",
+    "paper on the recomputed results: figure figs/fig_engines.pdf differs from the committed one (0.017224702380952382)",
+    "paper on the recomputed results: figure figs/fig_ensemble.pdf differs from the committed one (0.019079968944099378)",
+    "paper on the recomputed results: figure figs/fig_loop.pdf differs from the committed one (0.02225)",
+    "paper on the recomputed results: figure figs/fig_phase_a.pdf differs from the committed one (0.19293091168091167)",
+    "paper on the recomputed results: figure figs/fig_phase_b_atoms.pdf differs from the committed one (0.2193287037037037)",
+    "paper on the recomputed results: figure figs/fig_phase_b_media.pdf differs from the committed one (0.20793269230769232)",
+    "paper on the recomputed results: figure figs/fig_phase_b_methods.pdf differs from the committed one (0.19431089743589744)",
+    "paper on the recomputed results: figure figs/fig_quantum_ionization.pdf differs from the committed one (0.13738861611202036)",
+    "paper on the recomputed results: figure figs/fig_quantum_xuv.pdf differs from the committed one (0.20971331908831908)",
+    "paper on the recomputed results: figure figs/fig_r1_clamp.pdf differs from the committed one (0.09615701797789873)",
+    "paper on the recomputed results: figure figs/fig_r2_validity.pdf differs from the committed one (0.005230496453900709)",
+    "paper on the recomputed results: figure figs/fig_roadmap_b.pdf differs from the committed one (0.008964285714285715)",
+    "paper on the recomputed results: figure figs/fig_roadmap_c.pdf differs from the committed one (0.026631181318681318)",
+    "paper on the recomputed results: figure figs/fig_roadmap_d.pdf differs from the committed one (0.12964771412037038)",
+    "paper on the recomputed results: figure figs/fig_roadmap_e.pdf differs from the committed one (0.013875)",
+    "paper on the recomputed results: figure figs/fig_roadmap_f.pdf differs from the committed one (0.017732142857142856)",
+    "paper on the recomputed results: figure figs/fig_roadmap_g.pdf differs from the committed one (0.036892857142857144)",
+    "paper on the recomputed results: figure figs/fig_sm_clamp_factor_all.pdf differs from the committed one (0.033935041407867496)",
+    "paper on the recomputed results: figure figs/fig_sm_observability.pdf differs from the committed one (0.16152950310559006)",
+    "paper on the recomputed results: figure figs/fig_su11.pdf differs from the committed one (0.001892857142857143)",
+    "paper on the recomputed results: audit_macros.tex differs from the committed file",
+    "paper on the recomputed results: closure_macros.tex differs from the committed file",
+    "paper on the recomputed results: companion.tex differs from the committed file",
+    "paper on the recomputed results: methods_macros.tex differs from the committed file",
+    "paper on the recomputed results: phasea_macros.tex differs from the committed file",
+    "paper on the recomputed results: phaseb_macros.tex differs from the committed file",
+    "paper on the recomputed results: phasec_macros.tex differs from the committed file",
+    "paper on the recomputed results: pillarA.tex differs from the committed file",
+    "paper on the recomputed results: qxuv_macros.tex differs from the committed file"
+   ]
+  },
+  "container": {
+   "version_printed": "ultrafastq 2.24.0\nPython 3.12.15 (CPython), NumPy 2.5.4, SciPy 1.18.1\noptional: numba 0.68.0, joblib 1.6.0, pytest 9.1.1\nnot installed: qutip, thewalrus, strawberryfields, jax, pyscf, h5py, PyYAML, pint, matplotlib, hypothesis\nLinux 5.14.0-687.59.1.el9_8.x86_64 (x86_64), 192 CPUs",
+   "digest": "372ea2df6f92576ff0ff7ccf2ee2187ae91c95ec51860cc1c9b4a422aa13151c  ultrafastq.sif\n119a1e46e7e1f87e81a0d86eee713a175b1e6146eda7911a256339a895000334  dist/ultrafastq-2.24.0-py3-none-any.whl",
+   "smoke_tail": "150 checks; undocumented failures: []"
+  },
+  "workflows": {
+   "clamp_scan_accepted": true,
+   "clamp_point": "H_800_8c_M1_adk",
+   "trajectory_runs": 96,
+   "trajectory_summary_models": [
+    "M10_adk",
+    "M10_ppt_exact",
+    "M2_adk",
+    "M2_ppt_exact",
+    "M4_adk",
+    "M4_ppt_exact"
+   ]
+  }
+ },
+ "r11_10": {
+  "cases": {
+   "a14": {
+    "photons": 196.0,
+    "alpha0": 14.0,
+    "coupling": 0.015,
+    "deviation_box120": {
+     "P": [
+      0.0117185,
+      0.0473999,
+      0.0700061,
+      0.524501
+     ],
+     "W12": [
+      0.00932016,
+      0.0442461,
+      0.092231,
+      0.21554
+     ],
+     "W16": [
+      0.00943792,
+      0.0460913,
+      0.0969871,
+      0.161775
+     ],
+     "Q12": [
+      0.00954847,
+      0.0315319,
+      0.120823,
+      0.160686
+     ],
+     "Q16": [
+      0.00914314,
+      0.0344801,
+      0.12604,
+      0.276228
+     ]
+    },
+    "deviation_box240": {
+     "P": [
+      0.00639126,
+      0.13102,
+      0.314217,
+      0.787654
+     ],
+     "W12": [
+      0.0119931,
+      0.0340788,
+      0.194016,
+      0.428638
+     ],
+     "W16": [
+      0.0117487,
+      0.0264757,
+      0.206305,
+      0.169787
+     ],
+     "Q12": [
+      0.0233768,
+      0.0417136,
+      0.156621,
+      0.211683
+     ],
+     "Q16": [
+      0.0240998,
+      0.0735553,
+      0.115504,
+      0.63389
+     ]
+    },
+    "exact_box_change": [
+     0.0499814,
+     0.0928021,
+     0.228867,
+     0.234463
+    ],
+    "route_box_change": {
+     "P": [
+      0.0562716,
+      0.186286,
+      0.398921,
+      1.02434
+     ],
+     "W12": [
+      0.0709233,
+      0.145356,
+      0.163037,
+      0.284569
+     ],
+     "W16": [
+      0.0705724,
+      0.139247,
+      0.126945,
+      0.230044
+     ],
+     "Q12": [
+      0.078944,
+      0.158995,
+      0.195798,
+      0.560703
+     ],
+     "Q16": [
+      0.0807255,
+      0.186352,
+      0.296826,
+      0.427442
+     ]
+    },
+    "quadrature_change_12_16_box240": {
+     "W": [
+      0.000888948,
+      0.0103263,
+      0.0438453,
+      0.285254
+     ],
+     "Q": [
+      0.00304167,
+      0.0315612,
+      0.153744,
+      0.766289
+     ]
+    },
+    "norm_box240": 0.999932,
+    "photons_final_box240": 195.994,
+    "photons_initial_box240": 196.0,
+    "largest_box_change": 1.02434,
+    "worst_h3_h5_box240": 0.13102,
+    "best_h7_h9_box240": [
+     0.115504,
+     0.169787
+    ]
+   },
+   "a20": {
+    "photons": 400.0,
+    "alpha0": 20.0,
+    "coupling": 0.0105,
+    "deviation_box120": {
+     "P": [
+      0.0115487,
+      0.044144,
+      0.0808895,
+      1.36852
+     ],
+     "W12": [
+      0.00825543,
+      0.02385,
+      0.0422069,
+      0.496239
+     ],
+     "W16": [
+      0.00825933,
+      0.0238664,
+      0.0421705,
+      0.496273
+     ],
+     "Q12": [
+      0.00764424,
+      0.0197696,
+      0.0637387,
+      0.398742
+     ],
+     "Q16": [
+      0.00772799,
+      0.0207048,
+      0.061138,
+      0.455038
+     ]
+    },
+    "deviation_box240": {
+     "P": [
+      0.043076,
+      0.150495,
+      0.45494,
+      2.11281
+     ],
+     "W12": [
+      0.0299011,
+      0.0645572,
+      0.11361,
+      0.484482
+     ],
+     "W16": [
+      0.0298996,
+      0.064521,
+      0.113496,
+      0.485013
+     ],
+     "Q12": [
+      0.0324387,
+      0.0863324,
+      0.134082,
+      0.409477
+     ],
+     "Q16": [
+      0.0323818,
+      0.0851008,
+      0.128321,
+      0.473041
+     ]
+    },
+    "exact_box_change": [
+     0.0496889,
+     0.0848268,
+     0.14339,
+     1.04006
+    ],
+    "route_box_change": {
+     "P": [
+      0.0967524,
+      0.190628,
+      0.37396,
+      2.49356
+     ],
+     "W12": [
+      0.087634,
+      0.173571,
+      0.11684,
+      1.32379
+     ],
+     "W16": [
+      0.0876335,
+      0.173584,
+      0.116849,
+      1.32144
+     ],
+     "Q12": [
+      0.0899745,
+      0.188832,
+      0.180652,
+      0.75451
+     ],
+     "Q16": [
+      0.090016,
+      0.190067,
+      0.184365,
+      0.520187
+     ]
+    },
+    "quadrature_change_12_16_box240": {
+     "W": [
+      1.04255e-05,
+      7.48645e-05,
+      0.000149663,
+      0.00058605
+     ],
+     "Q": [
+      0.000535049,
+      0.00340203,
+      0.00646653,
+      0.0968639
+     ]
+    },
+    "norm_box240": 0.999891,
+    "photons_final_box240": 399.994,
+    "photons_initial_box240": 400.0,
+    "largest_box_change": 2.49356,
+    "worst_h3_h5_box240": 0.150495,
+    "best_h7_h9_box240": [
+     0.113496,
+     0.473041
+    ]
+   },
+   "a28": {
+    "photons": 784.0,
+    "alpha0": 28.0,
+    "coupling": 0.0075,
+    "deviation_box120": {
+     "P": [
+      0.00575198,
+      0.0439245,
+      0.159383,
+      1.89561
+     ],
+     "W12": [
+      0.00414805,
+      0.043527,
+      0.133213,
+      1.60813
+     ],
+     "W16": [
+      0.00414804,
+      0.043527,
+      0.133213,
+      1.60814
+     ],
+     "Q12": [
+      0.0031533,
+      0.0407295,
+      0.112175,
+      1.38334
+     ],
+     "Q16": [
+      0.00315308,
+      0.0407099,
+      0.112121,
+      1.38529
+     ]
+    },
+    "deviation_box240": {
+     "P": [
+      0.0218744,
+      0.241938,
+      0.705642,
+      1.77067
+     ],
+     "W12": [
+      0.0260047,
+      0.206603,
+      0.522811,
+      1.42833
+     ],
+     "W16": [
+      0.0260047,
+      0.206603,
+      0.522811,
+      1.42833
+     ],
+     "Q12": [
+      0.0282514,
+      0.195045,
+      0.430735,
+      1.12826
+     ],
+     "Q16": [
+      0.0282517,
+      0.195031,
+      0.430655,
+      1.12786
+     ]
+    },
+    "exact_box_change": [
+     0.0337916,
+     0.046463,
+     0.1345,
+     3.87135
+    ],
+    "route_box_change": {
+     "P": [
+      0.060852,
+      0.18193,
+      0.376735,
+      2.40352
+     ],
+     "W12": [
+      0.0633354,
+      0.149069,
+      0.245056,
+      1.73201
+     ],
+     "W16": [
+      0.0633354,
+      0.149069,
+      0.245056,
+      1.73201
+     ],
+     "Q12": [
+      0.0649556,
+      0.136059,
+      0.17807,
+      1.00619
+     ],
+     "Q16": [
+      0.0649558,
+      0.136051,
+      0.178051,
+      1.00439
+     ]
+    },
+    "quadrature_change_12_16_box240": {
+     "W": [
+      1.47146e-08,
+      1.11032e-07,
+      2.21993e-07,
+      1.31296e-06
+     ],
+     "Q": [
+      8.45417e-06,
+      6.45611e-05,
+      0.000139355,
+      0.00177738
+     ]
+    },
+    "norm_box240": 0.999856,
+    "photons_final_box240": 783.994,
+    "photons_initial_box240": 784.0,
+    "largest_box_change": 3.87135,
+    "worst_h3_h5_box240": 0.241938,
+    "best_h7_h9_box240": [
+     0.430655,
+     1.12786
+    ]
+   }
+  },
+  "tolerances": {
+   "converged": 0.01,
+   "h3_h5": 0.05,
+   "h7_h9": 0.1,
+   "box": 0.02
+  },
+  "a28_dt_quarter_change": [
+   5.50709e-05,
+   0.000235025,
+   0.000681292,
+   0.00377779
+  ],
+  "a28_dt_quarter_against_half": [
+   1.46925e-05,
+   9.71184e-05,
+   7.76384e-05,
+   0.000854485
+  ],
+  "check_converged_in_the_step": true,
+  "check_the_box_does_not_shape_the_comparison": false,
+  "check_routes_at_h3_h5_box240": false,
+  "check_a_route_at_h7_h9_box240": false,
+  "worst_h3_h5_box240": 0.241938,
+  "exact_box_change_h3_h5": 0.0928021,
+  "exact_box_change_h7_h9": [
+   0.1345,
+   3.87135
+  ],
+  "same_as_the_merge": true,
+  "verdict": "the routes miss the exact solution (the box moves the amplitudes by more than its tolerance: the larger box's comparison counts)"
+ },
+ "core_hours": 1523.0,
+ "array_tasks": 903,
+ "array_tasks_failed": 0
+}

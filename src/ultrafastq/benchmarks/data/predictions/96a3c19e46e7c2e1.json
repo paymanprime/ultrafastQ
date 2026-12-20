@@ -1,0 +1,70 @@
+{
+ "id": "96a3c19e46e7c2e1",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 0.02299534247761137,
+     "name": "unequal absorption and emission pathways (|M_e/M_a| = 0.8)",
+     "note": "visibility x 2|M_a M_e|/(|M_a|^2 + |M_e|^2)"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.10.3",
+  "model": null,
+  "notes": "V = 2 sqrt(n(n+1))/(2n+1) = 2 sqrt 2/3; thermal dressing gives 0; the phase follows the squeezing angle",
+  "quantity": "sideband visibility",
+  "question": "rabbitt_quantum_dressing_visibility",
+  "registered_utc": "2026-10-05T02:49:26+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "dressing": "squeezed vacuum, mean photon number 1",
+    "pathways": "equal absorption and emission amplitudes",
+    "photons_per_pulse": 1.0,
+    "quantity": "RABBITT sideband visibility"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 1000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "RABBITT sideband with a squeezed-vacuum dressing of one mean photon",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "bc689ca45982836ec7fdae6aa380a13bc5c0a33d78b974f7cb47eec3818133c5",
+  "schema": 1,
+  "target_experiment": "RABBITT with the IR dressing replaced by a squeezed vacuum of one mean photon (phase-locked to the harmonics), against a thermal dressing of the same intensity",
+  "units": "",
+  "validity": null,
+  "value": 0.9428090415820635,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

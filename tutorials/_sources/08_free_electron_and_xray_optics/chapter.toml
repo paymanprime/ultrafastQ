@@ -1,0 +1,110 @@
+number = 8
+title = "Free-electron and X-ray optics"
+summary = "Quantum optics with free electrons (PINEM, Ramsey control, electron-state tomography, Q-PINEM, electron-heralded photons and cats), relativistic electrons as emitters, and quantum optics at X-ray energies (FEL photon statistics, X-ray parametric down-conversion and pair imaging, nuclear cavity QED)."
+
+[[notebooks]]
+file = "01_pinem_photon_exchange"
+title = "PINEM: a free electron exchanges photons with a light field"
+summary = "Phase matching of the electron-light coupling, the Bessel comb of energy sidebands, the ladder operator, and what a spectrometer of finite resolution records."
+budget_s = 40
+figures = ["setup:electrons_100_kev>800_nm_light>near_field>electron_spectrometer@1"]
+
+[[notebooks]]
+file = "02_free_electron_ramsey"
+title = "Free-electron Ramsey interferometry"
+summary = "Two near-field interactions in sequence: additive couplings, Ramsey fringes of the zero-loss line, phase jitter, the Talbot effect of free drift, and the leakage of a ladder qubit."
+budget_s = 40
+figures = [
+    "setup:electrons>near_field_1>free_drift>near_field_2>electron_spectrometer@1",
+    "mechanism:pinem_ladder@1",
+    "mechanism:electron_bunching@4",
+]
+
+[[notebooks]]
+file = "03_electron_wigner_attosecond_trains"
+title = "The quantum state of a free electron: Wigner function and attosecond pulse trains"
+summary = "The Wigner function on the energy-phase cylinder, the pure phase imprinted by PINEM, dispersion as a shear, the optimal compression into attosecond trains, and a reported train width read as a coupling."
+budget_s = 90
+figures = ["setup:electrons>near_field>free_drift@1", "mechanism:electron_bunching@2"]
+
+[[notebooks]]
+file = "04_electron_state_tomography"
+title = "Electron-state tomography and the stability of the inverse problem"
+summary = "Electron homodyne with maximum likelihood, the continuous-variable shearing scheme with its closed-form inversion, and why PINEM spectrogram tomography is ill-conditioned while positivity keeps it bounded."
+budget_s = 60
+figures = ["setup:electrons>near_field>electron_homodyne@0"]
+
+[[notebooks]]
+file = "05_qpinem_photon_statistics"
+title = "Q-PINEM: electron spectra that read the photon statistics of light"
+summary = "The electron spectrum after a quantum light field depends only on its photon-number distribution; the classical Bessel limit, the factorial moments in the gain sidebands, and what a maximum-likelihood fit of the spectrum determines: the mean and g2, not the distribution."
+budget_s = 120
+figures = [
+    "setup:electrons>coherent_light_n_2>quantum_pinem>dichroic>electron_spectrometer>light_mode_end@1",
+    "mechanism:pinem_ladder@1",
+    "result:hybrid_diagnostics@2",
+]
+
+[[notebooks]]
+file = "06_electron_heralded_photons"
+title = "Electron-heralded single photons"
+summary = "An electron that loses n quanta to a vacuum mode leaves n photons behind: the number-correlated joint state, heralded Fock states, the electron-photon cross-correlation, and what loss and background do to a measured g2."
+budget_s = 60
+figures = [
+    "setup:electrons>pinem_source>dichroic>electron_spectrometer>beam_splitter>click_detector>click_detector_2@0",
+    "mechanism:pinem_ladder@1",
+    "result:hybrid_diagnostics@1",
+]
+
+[[notebooks]]
+file = "07_electron_heralded_cats"
+title = "Electron-heralded cat states"
+summary = "A comb-shaped electron acts as a conditional displacement: heralding its energy prepares even or odd cat states, while a two-tooth electron on vacuum only heralds a single photon."
+budget_s = 60
+figures = [
+    "setup:comb_electrons>free_electron_cat_generator>electron_spectrometer>heralded_light_end@1",
+    "mechanism:phase_space@2",
+    "mechanism:phase_space@2",
+]
+
+[[notebooks]]
+file = "08_relativistic_electron_emitters"
+title = "Relativistic electrons as quantum emitters"
+summary = "Control of nonlinear Compton emission by a squeezed vacuum and its link to the quadrature variance, the two-photon synchrotron rates of laser-driven plasma electrons, and the validity limits the library enforces."
+budget_s = 30
+figures = ["mechanism:phase_space@0"]
+
+[[notebooks]]
+file = "09_fel_photon_statistics"
+title = "Photon statistics of free-electron lasers"
+summary = "SASE pulses as M chaotic modes, seeded pulses as coherent light, the Hanbury Brown-Twiss contrast 1/M and its inversion with the resolution bias, and the factorial enhancement of multiphoton yields."
+budget_s = 40
+figures = ["setup:fel>beam_splitter>photodiode>photodiode_2@0", "mechanism:intensity_law@2"]
+
+[[notebooks]]
+file = "10_xray_parametric_down_conversion"
+title = "X-ray parametric down-conversion and heralded X-ray photons"
+summary = "Pair rates and energy conservation, sinc-squared phase matching, the two-mode squeezed vacuum and the sub-Poissonian X-ray photon heralded by an idler click."
+budget_s = 40
+figures = ["setup:xfel_pump>x_ray_pairs>signal_end>click_detector@1", "mechanism:phase_space@3"]
+
+[[notebooks]]
+file = "11_xray_pair_imaging"
+title = "Imaging X-ray photon pairs: acceptance, entanglement witness and ghost imaging"
+summary = "The diamond SPDC ring on an area detector, its energy-angle law and acceptance, accidental coincidences, the EPR witness on a pixelated camera, and the acquisition time of X-ray ghost imaging."
+budget_s = 40
+figures = ["setup:synchrotron_pump>diamond_111>pixel_grid@0"]
+
+[[notebooks]]
+file = "12_nuclear_cavity_qed"
+title = "Nuclear resonances in thin-film cavities: collective Lamb shift and superradiance"
+summary = "Moessbauer nuclei in an X-ray cavity: the adiabatic Heeg-Evers formulas against the single-excitation model and a QuTiP master equation, their domain of validity, and the stiffness guard for 14.4 keV transitions."
+budget_s = 40
+figures = ["setup:x_rays_14_4_kev>nuclear_cavity>apd@0"]
+
+[[notebooks]]
+file = "13_nuclear_quantum_control"
+title = "Nuclear quantum control: Rabi oscillations, superradiance, transparency and memory"
+summary = "Strong and weak coupling of a nuclear ensemble to a cavity mode, the superradiant decay up to its exceptional point, the transparency window of two ensembles coupled by the cavity field, and the storage and retrieval of an X-ray excitation."
+budget_s = 40
+figures = ["setup:x_ray_probe_14_4_kev>thin_film_cavity_two_ensembles>apd@0", "mechanism:nuclear_lambda@3"]

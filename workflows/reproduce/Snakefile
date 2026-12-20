@@ -1,0 +1,45 @@
+"""Level 2 of the reproduction as a workflow: one job per rule of level 2 of reproduce.toml.
+
+    snakemake -s workflows/reproduce/Snakefile --profile profiles/local --directory RUN
+    snakemake -s workflows/reproduce/Snakefile --profile profiles/della --directory RUN --config 'only=["certificates"]'
+
+The first job copies the checkout (level2/checkout); each rule then runs in the copy as its own job, after the rules
+whose outputs it reads, and records its comparison with the stored outputs (level2/rules/<rule>.json); the last job
+rebuilds the documents on the recomputed results (unless config paper=false) and writes the report of the level
+(level2.json; recorded in docs/data/reproduce_runs.json of the checkout when config record=true)."""
+from pathlib import Path
+
+from ultrafastq import reproduce as RP
+
+ROOT = Path(workflow.basedir).resolve().parents[1]           # the checkout
+ONLY = config.get("only") or []
+RULES = {r["name"]: r for r in RP.load_manifest(ROOT)["rules"] if r["level"] == 2 and (not ONLY or r["name"] in ONLY)}
+OUT = config.get("outdir", "level2")
+UQ = f"ultrafastq reproduce paper --level 2 --root {ROOT} --outdir {OUT}"
+
+
+rule all:
+    input: f"{OUT}.json"
+
+
+rule prepare:
+    output: touch(f"{OUT}/prepared")
+    shell: UQ + " --prepare"
+
+
+for _name, _rule in RULES.items():
+    rule:
+        name: f"rule_{_name}"
+        input: [f"{OUT}/prepared"] + [f"{OUT}/rules/{a}.json" for a in _rule["after"] if a in RULES]
+        output: f"{OUT}/rules/{_name}.json"
+        threads: 8 if _name == "validation_suite" else 1
+        resources: runtime=int(2 * (_rule["estimate_min"] or 60)) + 10
+        shell: UQ + f" --only {_name} --no-paper --jobs {{threads}}"
+
+
+rule level2:
+    input: [f"{OUT}/rules/{n}.json" for n in RULES]
+    output: f"{OUT}.json"
+    params: record="--record" if config.get("record") else "", paper="" if config.get("paper", True) else "--no-paper"
+    resources: runtime=60
+    shell: UQ + " --only " + " ".join(RULES) + " {params.record} {params.paper} --json {output} || test -s {output}"

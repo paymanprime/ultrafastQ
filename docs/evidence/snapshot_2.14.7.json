@@ -1,0 +1,5445 @@
+{
+"nodes": {
+"certificate:attosecond_timing_jitter": {
+"converged": true,
+"value": 119.06331164060033
+},
+"certificate:conditional_driver": {
+"converged": true,
+"value": 1.7600152976060879
+},
+"certificate:electron_clamp": {
+"converged": true,
+"value": 4.608294969141014
+},
+"certificate:ensemble_cutoff": {
+"converged": true,
+"value": 99.71648185483875
+},
+"certificate:harmonic_statistics": {
+"converged": true,
+"value": 5.793882209008801
+},
+"certificate:macroscopic_harmonic_g2": {
+"converged": true,
+"value": 3.761646370697173
+},
+"certificate:solid_clamp_share": {
+"converged": true,
+"value": 0.7560927323410077
+},
+"certificate:two_centre_minimum": {
+"converged": true,
+"value": 1.2909629999999999
+},
+"check:ansari2017/matched_gate_selectivity_exceeds_record": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ansari2017/mismatched_gate_loses_selectivity": {
+"computed": 0.8043887449926801,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ansari2017/multi_output_gates_are_orthogonal": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/calibration_routes_agree_on_a_synthetic_source": {
+"computed": 5.551115123125783e-17,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/electron_counter_thinning_is_binomial": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/focal_average_of_a_constant_is_the_focal_volume": {
+"computed": 5.7721605273286514e-11,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/heimerl_named_alternatives": {
+"computed": 2.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/intensity_calibration_reproduces_lognormal_moments": {
+"computed": 3.3306690738754696e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:apparatus_d4/spectrometer_response_conserves_area_and_sets_the_resolution": {
+"computed": 2.6813881781606597e-08,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/electron_photon_correlation_violates_cauchy_schwarz": {
+"computed": 21.999999999999996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/energy_loss_heralds_the_photon_number": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/hanbury_brown_twiss_simulation_agrees_with_the_formula": {
+"computed": 0.2698635623136378,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/heralded_efficiency_returns_the_detector_efficiency": {
+"computed": 0.3,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/loss_cannot_fake_the_antibunching": {
+"computed": 0.2653061224489796,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/one_quantum_heralds_a_single_photon": {
+"computed": 0.5,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/spontaneous_and_driven_ladders_differ": {
+"computed": 0.047619047619047616,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:arend2025/unheralded_light_is_thermal": {
+"computed": 1.999999999999999,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/attochirp_against_lopez_martens_2005": {
+"computed": -0.17194800011858902,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/attochirp_scales_inversely_with_intensity": {
+"computed": 2.452547039810682e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/bsv_driver_jitters_the_attosecond_bursts": {
+"computed": 119.01293276293465,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/classical_cutoff_of_the_short_branch": {
+"computed": 3.172378689608735e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/cutoff_against_lopez_martens_2005": {
+"computed": 0.23180464286151192,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/quantum_dressing_rabbitt_closed_forms": {
+"computed": 1.5999680006428818e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:attosecond_c7/rabbitt_dressing_against_qutip": {
+"computed": 2.0966814880405345e-09,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:avenhaus2010/click_estimator_saturates_at_higher_flux": {
+"computed": 1.8,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:avenhaus2010/coherent_light_stays_poissonian": {
+"computed": 1.0000000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:avenhaus2010/thermal_g2_and_g3_from_clicks_at_low_flux": {
+"computed": 5.889797773233358,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/dissymmetry_sign_flips_with_enantiomer": {
+"computed": 0.17320508075688767,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/handedness_flips_under_mirror": {
+"computed": -1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/locally_chiral_light_beats_magnetic_dipole_chirality": {
+"computed": 0.015707721035147934,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/matched_amplitudes_give_complete_discrimination": {
+"computed": 100.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/the_field_pseudoscalar_needs_a_two_colour_phase": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/the_molecular_pseudoscalar_flips_under_reflection": {
+"computed": 0.9,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ayuso2019/the_orientation_average_leaves_one_sixth_of_the_pseudoscalar": {
+"computed": 0.004790369454253374,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/bsv_selection_reverses_the_conditional_shift": {
+"computed": 0.7564336437380801,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/coherent_driver_selection_offsets_p_over_q": {
+"computed": 0.21052631713046954,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/conditioned_driver_against_qutip": {
+"computed": 0.06168508419218641,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/conditioned_kitten_limit": {
+"computed": 8.698865505600847e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/fixed_driver_diagnostic": {
+"computed": 0.3589011932081558,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/fixed_driver_limit": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/fixed_number_driver_conditional_shift": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/fluctuating_driver_washes_out_the_kitten": {
+"computed": 0.07515115352092644,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/p_marginal_invariant_under_shot_mixing": {
+"computed": 3.885780586188048e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:backaction_c2/per_realization_energy_balance": {
+"computed": 1.0661111700341204e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:beaulieu2017/attosecond_delays_are_resolvable": {
+"computed": 23.99425386401813,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:beaulieu2017/pecd_is_linear_in_the_enantiomeric_excess": {
+"computed": 0.01,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:beaulieu2017/sub_percent_excess_needs_tens_of_millions_of_electrons": {
+"computed": 44444444.44444445,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:beaulieu2017/the_chiral_delay_changes_sign_with_the_enantiomer": {
+"computed": -24.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:beaulieu2017/the_delay_is_a_sideband_phase": {
+"computed": 0.11310999744505827,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/decoherence_is_fastest_inside_the_second_pulse": {
+"computed": 1.0788598152125057,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/electron_and_ion_purities_coincide": {
+"computed": 0.4711718839873215,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/half_period_delay_entangles_electron_and_ion": {
+"computed": 0.47117188398732146,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/leading_schmidt_modes_are_interleaved_combs": {
+"computed": -0.9679854468746549,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/morse_ion_reproduces_the_vibrational_period": {
+"computed": 271.43223989722924,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/purity_between_pulses_is_the_single_pulse_value": {
+"computed": 0.941951012810188,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/retrieval_without_the_ion_is_exact": {
+"computed": 3.412825577697731e-13,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/retrieved_rate_follows_the_pulse_intensity": {
+"computed": 0.0011032430787304426,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/schmidt_weights_follow_the_reported_table": {
+"computed": 47.67264721974417,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/single_pulse_leaves_a_nearly_pure_photoelectron": {
+"computed": 0.9419510048341764,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:berkane2025/spectrum_alone_hides_the_entanglement": {
+"computed": 0.9998685744405479,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:berkhout2010/angular_fisher_is_four_l_squared": {
+"computed": 36.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:berkhout2010/eigenmode_lands_in_its_port": {
+"computed": 0.7360000000000001,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bicircular_leakage2026/classical_limit_is_dark": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bicircular_leakage2026/forbidden_intensity_linear_in_variance": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/bound_approaches_its_asymptotic_form": {
+"computed": 0.8601296959784678,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/chi_squared_region_attains_the_nominal_coverage": {
+"computed": 0.9,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/error_ellipsoid_leaks_outside_the_state_space": {
+"computed": 0.3751,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/guaranteed_coverage_costs_region_size": {
+"computed": 2.116504854368932,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/maximum_likelihood_state_is_the_region_centre": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/probability_ratio_reduces_to_the_likelihood_ratio": {
+"computed": -6.422940022512265,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/region_shrinks_with_more_data": {
+"computed": 0.045871559633027525,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/robust_region_never_undercovers": {
+"computed": 0.9966666666666667,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:blumekohout2012/robust_threshold_exceeds_the_chi_squared_one": {
+"computed": 1.9446922959845139,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bocklage2024/excitation_is_held_while_the_coupling_is_off": {
+"computed": 0.8624311149420509,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bocklage2024/excitation_is_retrieved": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/antibunching_vanishes_with_the_number_of_excitations": {
+"computed": 0.9898267747467745,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/closed_form_matches_the_many_body_state": {
+"computed": 8.881784197001252e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/destructive_interference_superbunches_a_chain": {
+"computed": 41.98,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/disorder_enhances_superbunching": {
+"computed": 8436.671719896256,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/generalized_structure_factor_counts_distinct_emitters": {
+"computed": 2.864289338439558e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/intensity_and_bunching_are_anticorrelated": {
+"computed": -0.3294768373900906,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/single_emitter_is_perfectly_antibunched": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/strong_driving_restores_chaotic_light": {
+"computed": 1.9600000003347213,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bojer2025/two_level_emitters_depart_from_classical_scatterers": {
+"computed": 0.012837449304657123,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bondani2007/nrf_below_one": {
+"computed": 0.40000000000000024,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bondani2007/nrf_is_one_minus_eta_at_0.3": {
+"computed": 0.6999999999999997,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bondani2007/nrf_is_one_minus_eta_at_0.6": {
+"computed": 0.40000000000000024,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bondani2007/nrf_is_one_minus_eta_at_0.9": {
+"computed": 0.10000000000000041,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:borzsonyi2008/refractivity_Ar": {
+"computed": 0.00028,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:borzsonyi2008/refractivity_He": {
+"computed": 3.4e-05,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:borzsonyi2008/refractivity_Ne": {
+"computed": 6.7e-05,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/delay_tunes_the_dichroism_at_the_wave_packet_frequencies": {
+"computed": 0.09388105672984286,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/dichroism_follows_sin_2theta": {
+"computed": 1.3943531441794023e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/enantiomer_and_rotation_sense_flip_the_sign": {
+"computed": -1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/pecd_equals_twice_the_forward_backward_asymmetry": {
+"computed": -0.18964064357166915,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/pulse_train_has_no_instantaneous_optical_chirality": {
+"computed": 5.633838470309382e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/single_linear_polarization_gives_no_dichroism": {
+"computed": 1.4016565685892601e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/the_reference_turning_angle_gives_a_signal": {
+"computed": -0.8660254037844392,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:bouskila2026/train_handedness_lives_in_the_delay": {
+"computed": 41.7651157350846,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:brida2010/loss_never_makes_it_super_poissonian": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:brida2010/sub_shot_noise_at_70_percent": {
+"computed": 0.300000000000001,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:casacio2021/snr_gain_equals_squeezing_factor": {
+"computed": 1.3489628825916535,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:chirality_c53/amplitude_and_phase_noise_protects_every_channel": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:chirality_c53/even_harmonic_noise_opens_the_chiral_channels": {
+"computed": 5.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:chirality_c53/first_order_within_the_full_field": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:chirality_c53/odd_harmonic_noise_cannot_open_even_chiral_channels": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:chong2020/stov_l0_separable": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:chong2020/stov_l1_schmidt_number_two": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/coverage_bound_for_two_qubits": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/dimension_sets_the_shot_cost": {
+"computed": 5.478016482070532,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/enlargement_formula_and_its_inverse": {
+"computed": 1.7763568394002505e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/published_constants_reproduce_the_quoted_enlargement": {
+"computed": 0.10912513794121682,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_enlargement_shrinks_as_data_accumulate": {
+"computed": 0.10911176453149828,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_guarantee_covers_every_state": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_guarantee_is_conservative": {
+"computed": 0.050000000000000044,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_heuristic_variant_is_smaller": {
+"computed": 1.3774749313836339,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_laplace_ellipsoid_falls_short_of_the_weight": {
+"computed": 9.580268281322637,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_region_shrinks_while_the_cost_stays_polynomial": {
+"computed": 0.0014166666666666668,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:christandl2012/the_region_weight_is_computed_exactly_for_a_qubit": {
+"computed": 0.9999850800282363,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/a_common_driver_keeps_the_statistics": {
+"computed": 1.084687895058778e-13,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/absorption_limited_yield_of_constant_1999": {
+"computed": 0.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/collective_source_cumulant_scaling": {
+"computed": 8.881784197001252e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/collective_squeezing_follows_the_single_emitter": {
+"computed": -1.2611357483613221,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/dicke_cascade_against_qutip_piqs": {
+"computed": 9.820178596607813e-11,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/dicke_cascade_exact_properties": {
+"computed": 2.275957200481571e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/half_maximum_rule_of_constant_1999": {
+"computed": 0.5177157482852038,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/one_schmidt_mode_for_a_shape_preserving_response": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/phase_matching_without_plasma_keeps_the_statistics": {
+"computed": 3.1086244689504383e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/plasma_phase_matching_lowers_the_macroscopic_g2": {
+"computed": 0.6789207253734485,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/superradiant_peak_grows_as_n_squared": {
+"computed": 1.9714546967466298,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:collective_c6/the_dipole_phase_spreads_the_emission_over_modes": {
+"computed": 7.598323239864248,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:constant1999/absorption_limited_saturation": {
+"computed": 0.9999999999998127,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:constant1999/design_criteria_half_max": {
+"computed": 0.460498696844003,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:constant1999/plasma_dispersion_limits_the_bsv_extension": {
+"computed": 48.109960937500006,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:cutoff_fluctuations2026/coherent_reference_and_sub_sql_witness": {
+"computed": 0.2018965179946554,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:cutoff_fluctuations2026/fano_closed_forms": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:cutoff_fluctuations2026/linear_transduction_flag": {
+"computed": 4.779162402681981,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:cutoff_fluctuations2026/ponderomotive_bound_on_the_slope": {
+"computed": 0.4599737822025934,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:dada2011/cglmp_value_d2": {
+"computed": 2.8284271247461907,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:dada2011/cglmp_value_d3": {
+"computed": 2.8729340511723356,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:dada2011/cglmp_value_d4": {
+"computed": 2.8962432184587072,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:dada2011/violation_grows_with_dimension": {
+"computed": 2.9202036063790637,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:dahan2020/bessel_law_at_bright_field": {
+"computed": 1.4242715270324307,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:dahan2020/comb_width_grows_with_coupling": {
+"computed": 2.850167852968973,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:defienne2018/correlation_recovered_after_sensor_subtraction": {
+"computed": 0.3125170740283453,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:defienne2018/no_correlation_manufactured_on_the_null": {
+"computed": 0.0010150072773294882,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/electron_photon_entanglement_falls_with_photon_number": {
+"computed": 1.5920108541719853e-06,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/initial_state_photon_statistics": {
+"computed": 1.3965014577259491,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/model_parameters_match_the_reference": {
+"computed": 0.05297553718462891,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/multi_trajectory_ehrenfest_only_partly_reproduces_the_squeezing": {
+"computed": 0.8550084439563121,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/phase_squeezing_suppresses_the_plateau": {
+"computed": 0.6818040018270359,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/semiclassical_limit_converges_with_photon_number": {
+"computed": 0.0023802881127656527,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2025qed/squeezed_state_conventions_are_consistent": {
+"computed": 0.5563816719086647,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/bsv_rabi_reaches_kappa_exp_xi": {
+"computed": 0.9999998874648253,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/collective_emission_suppresses_the_fluctuation_share": {
+"computed": 7.163052394665304e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/negativity_volume_invariant_under_squeezing_map": {
+"computed": 0.9926365909684547,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/perturbative_fundamental_g2_is_three": {
+"computed": 2.9956430002045513,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/semiclassical_ensemble_equals_joint_propagation": {
+"computed": 4.084922318309259e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/single_mode_statistics_need_two_quanta_per_mode": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/the_coherent_part_reproduces_the_branch_ensemble": {
+"computed": 0.010135831887879367,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/the_emitter_fluctuations_carry_much_of_the_emission": {
+"computed": 0.8614845192382398,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/the_gap_to_the_branch_ensemble_does_not_close_with_coupling": {
+"computed": 73.85394940243341,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/the_single_emitter_share_depends_on_the_emitter": {
+"computed": 0.5907303491603062,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/two_wigner_routes_agree": {
+"computed": 0.0021976715152329657,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026/wigner_negativity_emerges_and_accumulates": {
+"computed": 0.2480714928206312,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/an_atom_emits_a_dipole_fluctuation_share": {
+"computed": 0.258859911993528,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/cauchy_schwarz_violation_between_harmonics": {
+"computed": 1.1904652866198866,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/cavity_and_pulse_parameters_match_the_reference": {
+"computed": 13.299668605189487,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/correlation_measures_need_a_converged_grid_and_propagator": {
+"computed": 0.6836477703629198,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/focal_average_is_a_log_uniform_mixture": {
+"computed": 1.3476313939036753,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/harmonics_are_strongly_bunched": {
+"computed": 44677.81313588867,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/modes_are_filled_by_the_drive_not_by_the_vacuum": {
+"computed": 1577.1543663509929,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/photon_number_scales_with_the_square_of_the_coupling": {
+"computed": 1.0269791637956178,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:delapena2026entanglement/the_cauchy_schwarz_ratio_needs_five_quanta_per_mode": {
+"computed": 1.116608106816711,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/background_limited_certification_is_refused": {
+"computed": 0.2604551643854246,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/certification_budget_against_monte_carlo": {
+"computed": 0.05232334931789939,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/classical_detector_noise_does_not_certify_vacuum": {
+"computed": 0.05733333333333333,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/eos_budget_against_monte_carlo": {
+"computed": 0.04987386879594857,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/ideal_balanced_detector_reproduces_eos": {
+"computed": 8.881784197001252e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/ideal_spectrometer_reproduces_the_certification": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:detector_metrology/shot_noise_dilutes_the_eos_squeezing_advantage": {
+"computed": 1.0127099747131774,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/a_two_level_qubit_leaks_into_the_ladder": {
+"computed": 0.3012888546849619,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/antiphased_fields_undo_each_other": {
+"computed": 1.0000000000000004,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/free_propagation_gives_talbot_revivals": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/phase_jitter_washes_out_the_fringes": {
+"computed": 0.09666389433545179,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/ramsey_fringes_follow_the_bessel_law": {
+"computed": 7.771561172376096e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:echternkamp2016/sequential_interactions_compose_additively": {
+"computed": 1.9434546777790285e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:elkouss2016/chsh_game_probabilities": {
+"computed": 0.8535533905932737,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:elkouss2016/rounds_needed_depend_on_the_violation": {
+"computed": 358.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:elkouss2016/the_gaussian_pvalue_overstates_significance": {
+"computed": 102786.59479988809,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:elkouss2016/the_pvalue_falls_at_the_chernoff_rate": {
+"computed": 1.0237932739170241,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:entanglement_c36/absorption_shift_scales_inversely_with_the_amplitude": {
+"computed": 1.4210854715202004e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:entanglement_c36/bsv_driver_entangles_more_electrons": {
+"computed": 2.730344611941738,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:entanglement_c36/many_electron_entropy_matches_two_directions": {
+"computed": 9.71445146547012e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:entanglement_c36/small_shift_entropy_of_the_light": {
+"computed": 8.953677603784627e-07,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:etpa_bounds/claim_above_bound_is_flagged": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:etpa_bounds/time_scales_as_inverse_cross_section_squared_at_high_background": {
+"computed": 99.73080757726821,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:fang2026cvtomography/coherence_separates_a_wavepacket_from_an_ensemble": {
+"computed": 0.1769819629908075,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:fang2026cvtomography/counting_noise_degrades_the_reconstruction_gracefully": {
+"computed": 0.9982572203234259,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:fang2026cvtomography/the_four_phase_inversion_is_exact": {
+"computed": 7.850462293418876e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:fang2026cvtomography/the_projection_returns_a_physical_state": {
+"computed": -3.244870942192669e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:farley2025/added_noise_cancels_from_the_third_cumulant": {
+"computed": 0.02880799972387172,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:farley2025/junction_noise_limits": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:farley2025/third_cumulant_is_vacuum_dominated": {
+"computed": 0.9999988826855877,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:farley2025/zero_point_residue": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:feist2022/energy_loss_heralds_photons": {
+"computed": 0.9999754623337896,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:feist2022/one_loss_heralds_one_photon": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ferrie2014/self_guided_estimate_converges": {
+"computed": 0.9931819605482569,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:fleischer2014/helicity_alternates": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:fleischer2014/orders_3k_forbidden": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:frascella2021/gain_inferred_at_50pct_loss": {
+"computed": 0.5077868538546463,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:frascella2021/tolerance_to_87pct": {
+"computed": 4.366526425361888,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:frasinski1989/correlated_channels_light_up": {
+"computed": 3.1460050012503125,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:frasinski1989/partial_covariance_removes_the_common_fluctuation": {
+"computed": -0.1429057964357212,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gaharwar2026/a_coherent_loop_picks_up_twice_its_area": {
+"computed": 0.00014534147366718209,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gaharwar2026/geometry_departs_from_the_coherent_state_at_small_shifts": {
+"computed": 1.797603194471691,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gaharwar2026/the_cat_phase_follows_its_photon_number": {
+"computed": 0.00015299785544220512,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gaharwar2026/the_metric_is_the_photon_number_variance": {
+"computed": 4.869273345642355e-07,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/action_follows_the_dipole_expansion": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/co_radiating_emitters_amplify_nonclassicality": {
+"computed": 7.669956027182834,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/constant_dipole_leaves_the_light_coherent": {
+"computed": -1.499833341258996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/higher_order_nonlinearity_makes_the_wigner_function_negative": {
+"computed": 0.06336966035378473,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/independent_emitters_dilute_bunching_as_one_over_n": {
+"computed": 0.02,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/integrated_absolute_wigner_is_one_plus_twice_the_negativity": {
+"computed": 1.0763373955342384,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/linear_dipole_is_a_pure_symplectic_shear": {
+"computed": 7.655795824332125,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonoskov2025/response_classification_follows_the_expansion": {
+"computed": 4.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/a_single_classical_field_is_recovered_for_many_photons": {
+"computed": 0.005392817997953021,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/diagonal_approximation_error_falls_as_one_over_photon_number": {
+"computed": -0.9115843866230465,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/diagonal_marginal_of_the_positive_p_is_the_husimi_function": {
+"computed": 0.999999999999987,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/few_photons_show_revivals_the_husimi_average_cannot": {
+"computed": 0.5805291902045291,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/free_space_hhg_needs_about_1e11_photons": {
+"computed": 120818797695.053,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/past_the_collapse_the_diagonal_approximation_fails": {
+"computed": 0.12315527458748377,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/photon_number_scales_with_mode_volume": {
+"computed": 1000.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gonzalezmonge2025/revival_time_grows_with_photon_number": {
+"computed": 804.247719318987,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/accidentals_break_the_formal_estimator_but_not_the_fit": {
+"computed": 1.3783333333333334,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/accidentals_exceed_pairs_before_energy_and_momentum_selections": {
+"computed": 3.0176667792521115,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/certification_time_follows_the_margin": {
+"computed": 36.00000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/conjugate_photons_share_the_phase_matching_constant": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/degenerate_emission_angle_matches_the_reference": {
+"computed": 0.9964795114036162,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/detector_edge_cuts_match_the_reported_energies": {
+"computed": 6.3500493017335975,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/eisenberger_cross_section_is_the_inverted_parabola": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/geometric_pair_acceptance_bounds_the_detected_fraction": {
+"computed": 0.35679902857233403,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/ghost_imaging_time_at_the_record_rate": {
+"computed": 23.16043425814234,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/pixellation_inflates_the_witness": {
+"computed": 0.12360330811826105,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/the_covariance_takes_minutes_at_the_reported_rate": {
+"computed": 2.8950542822677923,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:goodrich2023/the_epr_product_is_the_inverse_schmidt_number": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2020/classical_limit_and_scaling": {
+"computed": 0.010961203267173092,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2020/driver_harmonic_correlation": {
+"computed": 0.262471941781766,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2020/ensemble_reproduces_traced_numbers_not_correlations": {
+"computed": 2.6639292343148036,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2020/husimi_validity_edge": {
+"computed": 0.20752575337145687,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2020/product_state_identity": {
+"computed": 2.786821887193001e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gorlach2023/yield_tracks_quadrature_variance": {
+"computed": 529.0390696396383,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gorobtsov2018/mode_number_from_measured_contrast": {
+"computed": 8.333333333333334,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:gorobtsov2018/sase_contrast_is_inverse_mode_number": {
+"computed": 0.125,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gorobtsov2018/seeded_has_fewer_modes": {
+"computed": 3.428571428571428,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025/planner_allows_mean_photons_on_positive_p": {
+"computed": 1.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025/planner_refuses_squeezing_on_positive_p": {
+"computed": 1.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/broad_drivers_leave_the_perturbative_regime_first": {
+"computed": 6.792879890102082,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/coherent_and_fock_spectra_coincide": {
+"computed": 1.783528880139329e-09,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/cutoff_follows_the_reach_of_the_radial_distribution": {
+"computed": 67.23969541205508,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/generated_field_inherits_the_driver_character": {
+"computed": 0.9999999999750219,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/husimi_moments_are_antinormally_ordered": {
+"computed": 10.999999999999995,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/intraband_current_has_only_odd_harmonics": {
+"computed": 1.8755810140543977e-34,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/perturbative_harmonics_carry_the_nth_order_correlation": {
+"computed": 0.0006142611766699613,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2025crystal/thermal_and_bsv_reach_much_higher_harmonics": {
+"computed": 2157609841.6370826,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/a_classical_mixture_can_neither_squeeze_nor_antibunch": {
+"computed": 0.499999999999967,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/a_single_coherent_component_carries_no_fluctuation": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/the_approximation_drops_the_squeezing_a_library_emitter_has": {
+"computed": 0.49994220505306797,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/the_criterion_rejects_claims_below_the_error": {
+"computed": 0.0005020295460194333,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/the_emitted_field_inherits_the_classicality": {
+"computed": 0.5,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gothelf2026app/the_error_grows_with_pulse_duration_and_emitter_number": {
+"computed": 100.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/a_gaussian_fit_barely_sees_a_flat_background": {
+"computed": 1.0369714437393354,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/accidentals_grow_linearly_with_the_window": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/camera_presets_match_the_reference": {
+"computed": 0.132,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/formal_threshold_is_about_one_percent_accidentals": {
+"computed": 0.010493897570434582,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/formal_variances_fail_even_at_the_shortest_windows": {
+"computed": 4.370803975435174,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:guitter2025/subtraction_certifies_at_every_window": {
+"computed": 0.132,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:gupt2019/gaussian_quantities_agree_with_the_walrus": {
+"computed": 2.928070756507122e-14,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:haber2017/strong_coupling_oscillates": {
+"computed": 63.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:haber2017/weak_coupling_decays_monotonically": {
+"computed": 0.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2025/bsv_enhances_a_k_photon_rate_by_the_double_factorial": {
+"computed": 0.017848383480468133,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2025/bsv_ionizes_more_than_thermal_light": {
+"computed": 18.11375500160385,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2025/channel_closing_enhancements_are_shared": {
+"computed": 0.233905,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2025/husimi_average_overstates_k_photon_yields": {
+"computed": 0.028025333796305008,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2025/the_photoelectron_spectrum_broadens": {
+"computed": 6.656174695808434,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2026/the_displacement_pulls_towards_coherent_light": {
+"computed": 9.122350126945173,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2026/the_squeeze_amplitude_raises_it": {
+"computed": 1.4751347892181152,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:habibovic2026/zero_displacement_is_bright_squeezed_vacuum": {
+"computed": 103.36365102052692,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/bsv_driver_inheritance_closed_form": {
+"computed": 3.333333333510602e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/coherent_driver_gives_coherent_harmonics": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/driver_harmonic_correlation_closed_form": {
+"computed": 2.6645352591003757e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/few_mode_engine_moments_agree": {
+"computed": 6.661338147750939e-16,
+"evidence_class": "AR",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/fock_route_equals_the_wigner_harmonic_state": {
+"computed": 1.7531953400151679e-07,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/fock_route_excess_is_the_driver_vacuum_noise": {
+"computed": 0.012139231051291999,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/gaussian_heralding_matches_nongaussian_heralding": {
+"computed": 1.5543122344752192e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/gaussian_state_identities_in_both_representations": {
+"computed": 1.5902343442064648e-08,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/hhg_cat_construction_and_its_limits": {
+"computed": 1.9336705532049803e-06,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/homodyne_conditioning_closed_form": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/linearized_view_reproduces_the_isserlis_closed_form": {
+"computed": 1.320816789274204e-10,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/loss_channel_on_gaussian_states": {
+"computed": 2.5757174171303632e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/mode_mismatch_is_loss_plus_vacuum": {
+"computed": 2.9766332176883736e-09,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/normal_order_correction_remainder_falls_as_1_over_n_squared": {
+"computed": 0.03302004582374041,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/one_photon_wigner_negativity": {
+"computed": 0.21307902270369553,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/parity_of_gaussian_states": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/pnr_crosstalk_moments": {
+"computed": 4.8180570644262843e-11,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/spasibko2017_bsv_over_thermal_enhancement_theory": {
+"computed": 0.005596595170852647,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/spasibko2017_fourth_harmonic_bunching_theory": {
+"computed": 183.85994372541188,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/thermal_driver_inheritance_closed_form": {
+"computed": 6.661338147750939e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:harmonic_state/wigner_negativity_under_loss": {
+"computed": 7.590788038996932e-06,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:heeg2021/second_ensemble_opens_a_transparency_dip": {
+"computed": 0.4675324675324676,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heeg2021/transparency_deepens_with_the_control_coupling": {
+"computed": 0.44372294372294374,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_10.4nJ": {
+"computed": 2.9208162476329735,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_12.1nJ": {
+"computed": 3.8975321531454195,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_13.4nJ": {
+"computed": 5.004284384855962,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_14.9nJ": {
+"computed": 6.687894507844378,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_16.5nJ": {
+"computed": 9.540525053824501,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_18.2nJ": {
+"computed": 12.515718268081988,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_chi2": {
+"computed": 5.82780241754255,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_fano_chi2_one_mode_number": {
+"computed": 15.8728192719631,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_nonlinearity_order": {
+"computed": 4.040602555505196,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/bsv_tail_ge30_electrons": {
+"computed": 0.008222335769569393,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/coherent_light_cannot_reach_the_extreme_events": {
+"computed": 5.253434318990416e+46,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/coherent_nonlinearity_order": {
+"computed": 4.296078122082462,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/electron_bunching": {
+"computed": 107.38331489733501,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/extreme_event_poisson_likelihood": {
+"computed": -127.99316489984415,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/extreme_event_probability": {
+"computed": 0.0012872607577009698,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/mode_number_tailors_the_electron_distribution": {
+"computed": 2135.516733585977,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/photon_statistics_is_imprinted_on_the_electrons": {
+"computed": 0.013825324722744892,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2024/poissonian_contrast": {
+"computed": 2.533911407750717e-50,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2025/cutoff_exponent_reference": {
+"computed": 0.944330879532595,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2025/postselected_cutoffs_grow_with_photon_number": {
+"computed": 3.490816671273688,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:heimerl2025/sharp_edge_only_under_postselection": {
+"computed": 4.292344787190572,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:henke1993/sigma_Ar_26eV": {
+"computed": 33.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:henke1993/sigma_Ar_cooper_48eV": {
+"computed": 0.7,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:horoshko2019/multi_pair_pairwise_degeneracy": {
+"computed": 3.885780586188048e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horoshko2019/physical_source_degeneracy": {
+"computed": 7.854827899222983e-15,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:horoshko2019/resolved_basis_is_arm_localized": {
+"computed": 2.220446049250313e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horoshko2019/twin_beam_eigenvalue_multiplicity": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/adiabatic_replacement_jumps_but_stepanov_does_not": {
+"computed": 0.49080678255487353,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/memory_term_matters_only_for_fast_modulation": {
+"computed": 0.36373417411828257,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/modulated_coupling_permittivity_jumps_at_a_step": {
+"computed": 0.22480908545334446,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/modulated_reservoir_permittivity_is_continuous": {
+"computed": 4.417260918065215e-10,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/modulated_reservoir_tends_to_stepanov_as_damping_vanishes": {
+"computed": 0.014087872224076545,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/noise_settles_above_the_new_equilibrium": {
+"computed": 0.08000000000000007,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/reservoir_noise_correlates_across_the_step_at_mirror_times": {
+"computed": 6.800849105019174,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:horsley2025/unmodulated_noise_obeys_the_fluctuation_dissipation_theorem": {
+"computed": 1.3877787807814457e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/any_outcome_converges_to_the_same_state": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/counter_rotating_terms_make_a_ghz_like_cat": {
+"computed": 0.9998017966025173,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/finite_resolution_crossover_time": {
+"computed": 14.14213562373095,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/heralded_qfi_saturates_at_the_dicke_value": {
+"computed": 17.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/heralding_prepares_the_zero_dicke_state": {
+"computed": 0.9999999713318036,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/large_n_formula_matches_the_exact_qfi": {
+"computed": 0.0001378416420039219,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/preparation_time_falls_as_one_over_sqrt_photon_number": {
+"computed": 10.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/success_probability_falls_as_one_over_sqrt_n": {
+"computed": 0.4497187797938039,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/unconditional_dynamics_stays_classical": {
+"computed": 0.9999999999999976,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:imai2026/weighted_qfi_scales_as_n_to_the_three_halves": {
+"computed": 1.4668198221763087,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/click_heralded_gaussian_state_against_qutip": {
+"computed": 0.2895975373569771,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/click_probabilities_agree_with_the_walrus_torontonian": {
+"computed": 1.9038590148845458e-15,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/fock_conditioned_statistics_agree_with_the_walrus_loop_hafnians": {
+"computed": 1.5404344466674047e-15,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/hybrid_matter_field_states_against_qutip": {
+"computed": 0.006438183319801283,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/jaynes_cummings_driven_cavity_against_qutip_sesolve": {
+"computed": 0.1192512755210373,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/jaynes_cummings_floquet_gap_against_qutip_floquet": {
+"computed": 0.034403938031779546,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/lindblad_steady_state_against_qutip": {
+"computed": 3.3306690738754696e-16,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/mollow_spectrum_against_qutip": {
+"computed": 5.591120609298693e-05,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/photon_number_moments_agree_with_the_walrus": {
+"computed": 4.551914400963142e-15,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/photon_subtracted_and_added_squeezed_vacuum_against_qutip": {
+"computed": 0.0625409072785776,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/quantum_jump_trajectories_against_qutip_mesolve": {
+"computed": 0.7827481020783593,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/resonance_fluorescence_g2_against_qutip": {
+"computed": 6.420157738773469e-10,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:independent_codes/twin_beam_heralding_agrees_with_the_walrus_hafnians": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2012/classical_reference_is_far_above_one": {
+"computed": 80001.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2012/log_negativity_closed_form": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2012/stokes_nrf_closed_form": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2012/witness_survives_brightness": {
+"computed": 9911.009628092988,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2016/conditional_fano_limits": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2016/fano_bounded_by_loss": {
+"computed": 0.00999983992316313,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:iskhakov2016/heralding_efficiency_inference": {
+"computed": 0.6848851994644991,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:jaskula2010/sub_poissonian_number_difference": {
+"computed": -2.044306044907779e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jaskula2010/sub_poissonian_survives_40_percent_detection": {
+"computed": 0.6,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/bessel_comb_is_normalized_and_unitary": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/coupling_inferred_from_the_reported_width": {
+"computed": 1.7094175088850305,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/dispersion_compresses_the_comb_into_a_train": {
+"computed": 1.074074074074074,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/phase_resolved_spectra_are_tomographically_complete": {
+"computed": 0.9983819730390759,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/reported_train_width_matches_the_quoted_duration": {
+"computed": 229.4920974963286,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/the_comb_carries_pure_phase_before_dispersion": {
+"computed": 4.210520820890906e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/wigner_marginals_match_the_density_matrix": {
+"computed": 2.7755575615628914e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jeng2025/wigner_ridge_is_the_instantaneous_energy": {
+"computed": 4.000000000000001,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jiang2026/effective_nonlinearity_of_boost": {
+"computed": 5.043745185012527,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:jiang2026/keldysh_regime_at_published_conditions": {
+"computed": 1.0499217677188124,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:jiang2026/moment_closed_forms": {
+"computed": 22.500000000000004,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:jiang2026/tunnelling_boost_tail_ordering": {
+"computed": 8.963000238825904,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:kern2026/duration_std": {
+"computed": 5.4114713426852905,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:kern2026/mean_duration": {
+"computed": 27.066442560947387,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:koll2022/purity_varies_monotonically_with_the_control_parameter": {
+"computed": -0.20585632118130281,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:korolkova2002/bright_twin_beams_are_polarization_squeezed": {
+"computed": 9.196986029286052,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:korolkova2002/coherent_light_sits_at_the_shot_noise_level": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024correlation/closed_shell_condition": {
+"computed": 0.0640418569945399,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024correlation/correlation_is_hermitian": {
+"computed": 1.7161601651125766e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024correlation/interaction_switches_on_fluctuations": {
+"computed": 0.06492582645533194,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024correlation/uncorrelated_limit_is_exactly_coherent": {
+"computed": 7.145396831523274e-13,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024noninteger/floquet_ladder_predicts_noninteger_lines": {
+"computed": 0.1236160852407726,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024noninteger/peak_classifier": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024noninteger/propagator_unitarity": {
+"computed": 5.040412531798211e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2024noninteger/zero_field_floquet_identity": {
+"computed": 8.187894806610529e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/exciton_binds_with_interaction": {
+"computed": 0.16564373434969754,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/free_limit_has_no_connected_current_fluctuations": {
+"computed": 9.851070843396336e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/free_limit_matches_the_bloch_band_source": {
+"computed": 2.980957791690841e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/interaction_switches_on_squeezing_at_the_exciton": {
+"computed": 0.48387126353844057,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/interaction_turns_on_the_kernel": {
+"computed": 1.1195769699163964,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/mott_chain_is_an_order_two_source": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/nyquist_alias_identity_and_guard": {
+"computed": 7.771561172376096e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025exciton/zero_interaction_regression": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025hierarchy/decision_table_is_complete": {
+"computed": 5.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025hierarchy/markov_closed_form": {
+"computed": 1.1102230246251565e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2025hierarchy/markov_validity_edge": {
+"computed": 0.038461538461538464,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2026ssh/edge_energy_scaling": {
+"computed": 1.000220959232619,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lange2026ssh/size_dependent_discrimination": {
+"computed": 66.96844737878014,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2026ssh/squeezing_near_gap_both_phases": {
+"computed": 0.08058052996026069,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lange2026ssh/winding_and_edge_states": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lantz2008/excess_noise_factor_squared_is_two": {
+"computed": 1.9989737567614476,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lantz2008/thresholding_gives_click_statistics_with_counting_loss": {
+"computed": 0.0606,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lemieux2025/seed_sideband_entanglement": {
+"computed": 2.5173048645605474,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lemieux2025/super_bunched_cascade": {
+"computed": 11.666666666666666,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lemos2014/visibility_tracks_the_idler_transmission": {
+"computed": 0.8991433707739656,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein1994/cutoff_law_3p17": {
+"computed": 3.173135846976694,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein1994/plain_spa_fails_where_saddles_coalesce": {
+"computed": 16.67744835283107,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein1994/spa_orbit_amplitudes_vs_periodic_sfa": {
+"computed": 1.1551708986449611,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein1994/spa_short_long_relative_phase": {
+"computed": 0.0814752383672526,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein1994/spa_total_spectrum_vs_periodic_sfa": {
+"computed": 0.6589569606886911,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein2021/conditioned_cat_negativity": {
+"computed": -0.23916579055194842,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein2021/kitten_wigner_closed_form": {
+"computed": -0.3183098861837907,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein2021/negativity_volume_witness": {
+"computed": 0.21306017372773478,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lewenstein2021/photon_subtracted_negativity_invariant": {
+"computed": -0.31830988618379075,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/counting_noise_falls_with_seed_power": {
+"computed": 0.005072314083132436,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/either_arm_may_be_seeded": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/schmidt_number_exact_without_phase": {
+"computed": 2.12499999999996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/schmidt_number_matches_the_closed_form": {
+"computed": 2.1249999999999596,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/stimulated_scan_recovers_the_modulus": {
+"computed": 2.7755575615628914e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liscidini2013/stimulated_tomography_is_blind_to_pump_chirp": {
+"computed": 2.3485367785069475,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lita2008/mean_preserved_by_resolution_blur": {
+"computed": 8.581206663937913e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lita2008/photon_number_peaks_resolved": {
+"computed": 0.9044192954543706,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:liu2025double/fluctuations_smear_the_knee": {
+"computed": 3.3042877863798488,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2025double/quantum_light_opens_double_ionization_at_lower_mean_intensity": {
+"computed": 30000000000000.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2025double/the_coherent_knee_opens_at_the_recollision_threshold": {
+"computed": 243339249236906.75,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2025double/the_ratio_is_raised_below_the_threshold": {
+"computed": 3779.1569834415977,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026/coherent_limit_vacuum_term": {
+"computed": 0.010587975090415667,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026/inheritance_linear_response": {
+"computed": 0.007153520787178637,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026/moment_ordering_squeezed_vacuum": {
+"computed": 0.19090909090909092,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026/validity_edge_large_fluctuations": {
+"computed": 3.033743661381499,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/coherent_driver_has_no_boost": {
+"computed": 1.0000003004626454,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/effective_intensity_matches_the_closed_form": {
+"computed": 2.6051710854047583,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/measured_heavy_tail_makes_the_boost_cutoff_set": {
+"computed": 1.31,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/mode_number_inference_round_trip": {
+"computed": 0.40000000000073727,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/thermal_moment_ratio_is_the_factorial": {
+"computed": 5040.000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:liu2026_ionization/tunnelling_boost_follows_the_local_nonlinearity": {
+"computed": 1.0121358828783182,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lundeen2009/efficiency_recovered": {
+"computed": 0.5222510890076212,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lundeen2009/povm_reconstructed_from_coherent_probes": {
+"computed": 0.9921549909973154,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyons2018/single_photons_show_a_full_dip": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyons2018/timing_sensitivity_scales_with_the_inverse_coherence_time": {
+"computed": 1.9974763435286575,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/bloch_nonlinearity_saturates_in_the_plateau": {
+"computed": 0.6631480630967032,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/coherent_driver_transfers_no_bunching": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/cross_correlation_map_is_symmetric_and_bunched": {
+"computed": 2.9999999999999996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/g2_is_strictly_increasing_in_the_nonlinearity": {
+"computed": 29732.685396768975,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/independent_drivers_show_no_cross_correlation": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/measured_g2_inverts_to_the_nonlinearity": {
+"computed": 3.700000000000001,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/predicted_g2_turns_over_while_the_reference_does_not": {
+"computed": 9.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/squeezed_driver_g2_is_three_at_unit_nonlinearity": {
+"computed": 2.9999999999999996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyu2026/thermal_harmonic_g2_is_the_central_binomial": {
+"computed": 20.000000000000007,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyubarov2025/cluster_nullifier_law": {
+"computed": 0.10094825899732829,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyubarov2025/mathieu_gap_growth": {
+"computed": 0.01999625168273524,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:lyubarov2025/ptc_pairs_as_quantum_channels": {
+"computed": 2.7971233570315928,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:mair2001/oam_conserved_pairwise": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mair2001/pairs_are_entangled_not_product": {
+"computed": 3.5445410697005206,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2017/first_stage_gain_inferred": {
+"computed": 0.6796577603959938,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2017/internal_transmission_inferred": {
+"computed": 0.86517636566505,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2017/protection_in_fisher_language": {
+"computed": 2.0627708703820304,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2019/hill_estimator_recovers_the_exponent": {
+"computed": 1.313099074886971,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2019/indefinite_mean_at_measured_exponent": {
+"computed": 0.31000000000000005,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2019/sample_mean_diverges": {
+"computed": 116.2669217580533,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:manceau2019/truncated_moments_closed_form": {
+"computed": 7.952926539545047e-09,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/bsv_pushes_harder_than_coherent_light_at_equal_intensity": {
+"computed": 6.676023639374769,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/bsv_radiation_pressure_approaches_two_thirds": {
+"computed": 0.6730347509593861,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/coherent_radiation_pressure_is_linear": {
+"computed": 1.0000000000000018,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/ionization_potential_sets_the_bsv_prefactor": {
+"computed": 2.6475370694687688,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/photon_number_parity_selects_complementary_combs": {
+"computed": 0.22800000000000004,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/saddle_value_converges_on_the_exact_average": {
+"computed": 0.9854771556456243,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:mao2026/tunneling_selects_two_opposite_field_amplitudes": {
+"computed": 3.4128257460539295,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:maxwell2022/bias_of_the_average_reported": {
+"computed": 0.0832654004373865,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:maxwell2022/entanglement_survives_focal_averaging": {
+"computed": 1.1962797757956682,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:mccormick2007/cascading_adds_gain": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mccormick2007/squeezing_db_from_fitted_efficiency": {
+"computed": -3.499999999999999,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:mcculler2020/ellipse_rotates_by_90_degrees_across_the_detuning": {
+"computed": 89.99997135211025,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:mcculler2020/rotation_is_lossless": {
+"computed": 1.0000000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:milosevic2026thermal/rare_strong_shots_carry_the_ionization": {
+"computed": 6.499515896967694,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:milosevic2026thermal/the_ionization_gain_is_largest_far_from_saturation": {
+"computed": 30873.648379674476,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:milosevic2026thermal/the_plateau_reaches_beyond_ten_up": {
+"computed": 4.59759214945108,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:milosevic2026thermal/thermal_light_enhances_a_k_photon_rate_by_k_factorial": {
+"computed": 0.0016950200255518855,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/angular_matrix_elements": {
+"computed": 1.5765166949677223e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/h2plus_energies_against_the_exact_solution": {
+"computed": 3.0751740124346227e-06,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/h2plus_energy_against_pyscf": {
+"computed": 1.0211253006930932e-05,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/multi_trajectory_spectra_scatter_the_minimum": {
+"computed": 6.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/multipole_expansion_reproduces_the_coulomb_potential": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/split_propagator_converges": {
+"computed": 0.013307330445134385,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/squeezing_angle_steers_the_even_harmonics_of_h2plus": {
+"computed": 24.94069929186221,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/tilted_propagator_is_rotationally_invariant": {
+"computed": 8.105321969154033e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/two_centre_minimum_against_van_der_zwan_lein_2010": {
+"computed": 0.0518819930376005,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/vacuum_seeded_forbidden_channel": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:molecules_c5/wigner_route_exact_for_linear_response": {
+"computed": 0.004830203106584427,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:nandi2024/a_two_level_ion_bounds_the_entanglement": {
+"computed": 0.6880733816760722,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:nandi2024/entanglement_grows_as_the_doublet_resolves": {
+"computed": 0.6928223911438083,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:nandi2024/fermi_parameters_give_the_reported_rabi_cycle": {
+"computed": 21.620744471062434,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:nandi2024/strong_dressing_leaves_a_maximally_mixed_ion": {
+"computed": 0.5003247542518923,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:nandi2024/the_doublet_splitting_follows_the_field": {
+"computed": 2.0882352941176485,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:nasr2003/quantum_resolution_immune_to_dispersion": {
+"computed": 2.23606797749979,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ndagano2020/independent_pixels_do_not": {
+"computed": 1.3711262256310357,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ndagano2020/pair_pixels_show_correlation": {
+"computed": 247.47806034594535,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/allowed_harmonics_are_chirality_independent": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/excess_sensitivity_per_photon_against_dichroism": {
+"computed": 15684.72906403941,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/forbidden_harmonics_vanish_for_achiral_and_racemic_media": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/forbidden_orders_follow_from_the_dynamical_symmetry_group": {
+"computed": 3.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/one_spectrum_returns_the_enantiomeric_excess": {
+"computed": 1.1102230246251565e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/the_helicity_reveals_the_handedness": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2019/the_reported_contrast_sets_an_excess_floor": {
+"computed": 0.07088812050083362,
+"evidence_class": "AR",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2023topology/only_edge_physics_is_flagged_as_discriminating": {
+"computed": 1.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2023topology/the_bulk_bands_cannot_see_the_winding": {
+"computed": 8.326672684688674e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2023topology/the_four_flagged_signatures": {
+"computed": 4.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:neufeld2023topology/the_topology_records_carry_the_caveat": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:oberender2026/a_finite_set_of_bases_is_not_informationally_complete": {
+"computed": 36.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:oberender2026/no_global_stability_as_the_problem_grows": {
+"computed": 18029.15228778906,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:oberender2026/the_data_are_diagonals_in_different_bases": {
+"computed": 0.00034322966070587935,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:oberender2026/the_positivity_constraint_regularizes": {
+"computed": 2.462117148607794,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:oberender2026/without_the_constraint_the_solution_is_not_a_state": {
+"computed": -0.16908826128709561,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:peng2006/adk_overestimates_the_exact_static_rates": {
+"computed": 3.5107139347305076,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:perez2015/aperture_gives_a_single_mode_beam": {
+"computed": 1.0686807805170486,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:perez2015/beamlike_brightness_gain": {
+"computed": 120.00416659433121,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:perez2015/dispersionless_gap_identity_and_reshaping": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:perez2015/fibre_phase_matching_tightens_with_pressure": {
+"computed": 1.116594869682526,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/argon_length_gauge_tsurff_on_fedvr": {
+"computed": 0.00031066552937147884,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/ati_comb_at_n_omega_minus_ip_minus_up": {
+"computed": 0.012314444287154514,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/bsv_ensemble_estimators_reproduce_the_exact_yield": {
+"computed": 0.5415004608916458,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/electron_clamp_coherent_limit": {
+"computed": 1.2362556357836674e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/electron_clamp_is_partial": {
+"computed": 2.6620079527166336,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/electron_clamp_quadrature_converged": {
+"computed": 5.3127984581458065e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/length_gauge_tsurff_equals_velocity_gauge": {
+"computed": 0.002431766226559162,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/orbit_model_against_the_sfa_single_shots": {
+"computed": 0.05319209457383722,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:photoelectrons/rescattering_plateau_end_follows_the_cutoff_law": {
+"computed": 0.039180720712200134,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:pittman1995/classical_mimic_has_half_the_visibility": {
+"computed": 0.5,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:pizzi2023/full_correlation_removes_the_dilution": {
+"computed": 3.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:pizzi2023/independent_limit_is_the_coherence_law": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:pizzi2023/interruption_controls_the_statistics": {
+"computed": 2.986658864941811,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:pooser2020/advantage_is_the_detected_squeezing": {
+"computed": 2.5118864315095806,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:poyatos1996/steady_state_is_the_target": {
+"computed": 1.0000000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/barrier_suppression_intensities": {
+"computed": 137087796093750.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/p_shell_rate_of_argon_is_twice_the_s_state_form": {
+"computed": 2.113444665789169,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/the_multiphoton_limit_is_a_power_law": {
+"computed": 8.75895687968786,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/the_nonadiabatic_correction_moves_saturation_little": {
+"computed": 0.9071074417296967,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/the_quasi_static_rate_fails_in_the_multiphoton_regime": {
+"computed": 9837.903602242828,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ppt1966/the_tunnelling_limit_is_adk": {
+"computed": 0.0002083469736482435,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:prabhu2026/allowed_helicity_alternation": {
+"computed": 0.9773450201318221,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:prabhu2026/bicircular_selection_rule": {
+"computed": 0.01863560411733969,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:prabhu2026/chi_square_limit_of_activated_g2": {
+"computed": 3.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:prabhu2026/forbidden_order_activation": {
+"computed": 5.491234273904137,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__2814fb9860110e88": {
+"computed": 0.0574891875412704,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__3421f90893836831": {
+"computed": -0.11531945644728497,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__8c63705961f38379": {
+"computed": 0.10407921129595446,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__b912d6fdfeceeddf": {
+"computed": -0.04981508181369821,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__d8b921b08121c142": {
+"computed": -0.030215070665414883,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/clamp_factor__e2aab1294b8769af": {
+"computed": 0.08381616748672517,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/saturation_intensity__04a7e7b229f7553f": {
+"computed": 0.016882137492940954,
+"evidence_class": "MI",
+"passed": false,
+"status": "failed"
+},
+"check:predictions/saturation_intensity__0c1cf93640311a0c": {
+"computed": 0.009011565962019834,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/saturation_intensity__1c79dd9ad6cee150": {
+"computed": -0.00114430884976717,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/saturation_intensity__5b2a6b252c36e295": {
+"computed": 0.005114379883765907,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:predictions/saturation_intensity__d4c8ab45bf762955": {
+"computed": 0.016036747287310152,
+"evidence_class": "MI",
+"passed": false,
+"status": "failed"
+},
+"check:predictions/saturation_intensity__d76cb6ef1e07b20c": {
+"computed": 0.007238575348869346,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:qutip5/fock_states_and_dynamics_agree_with_qutip": {
+"computed": 1.8537775137161816e-07,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:rainbow_kraken2025/fidelity_grows_with_the_subdiagonals_resolved": {
+"computed": 0.9983011088308312,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rainbow_kraken2025/single_scan_reaches_the_record_fidelity_with_enough_subdiagonals": {
+"computed": 0.9983011088308312,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/bsv_averaging_preserves_the_power_law_exponent": {
+"computed": 8.881784197001252e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/bsv_driver_g2": {
+"computed": 2.9999999999999956,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/heavy_intensity_tail": {
+"computed": 0.02528652265070098,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/husimi_average_equals_the_moment_enhancement": {
+"computed": 9.27216081691995e-09,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/measured_enhancement_is_below_the_statistical_ceiling": {
+"computed": 31.560799180113243,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/one_bsv_measurement_spans_the_whole_power_dependence": {
+"computed": 4.999999999999994,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/rare_events_reach_beyond_the_damage_threshold": {
+"computed": 0.025347318677468325,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/super_poissonian_harmonics": {
+"computed": 667.3450150239324,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2024/superbunching_matches_the_double_factorial": {
+"computed": 944.9999999999994,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2026/deterministic_s_shape": {
+"computed": -0.019094478891315825,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2026/mixture_decomposition_and_negativity": {
+"computed": 0.25226071740352335,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rasputnyi2026/squeezed_coherent_mixture": {
+"computed": 0.5059844596514302,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:reddy2020/calibration_requirements_declared": {
+"computed": 3.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:reddy2020/loss_confusion_equals_thinning": {
+"computed": 0.3678048768743716,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rego2019/oam_runs_from_q_l1_to_q_l2": {
+"computed": 33.957965406337216,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rego2019/self_torque_sign_follows_l2_minus_l1": {
+"computed": 8.499974500092321,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rego2019/single_driver_conserves_oam": {
+"computed": 34.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/absorbed_photons_follow_energy_conservation": {
+"computed": 17.543859649122805,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/an_undepleted_classical_driver_leaves_no_entanglement": {
+"computed": 2.7840008788236993e-06,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/opposite_directions_form_an_effective_qubit": {
+"computed": 1.3877787807814457e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/physical_coupling_sets_the_entanglement": {
+"computed": 1.3614063412129032e-10,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/the_electron_current_entangles_the_light": {
+"computed": 0.9725088705077848,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2022/unbalanced_emission_limits_the_entanglement": {
+"computed": 0.5004024235381879,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/below_saturation_a_stronger_field_moves_the_state_towards_coherent": {
+"computed": 0.9588557782619007,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/conditioned_fundamental_runs_from_single_photon_to_coherent": {
+"computed": 0.8574887740530248,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/fundamental_is_more_entangled_without_dephasing": {
+"computed": 0.4558775191100841,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/interband_emission_dominates_between_the_gap_extremes": {
+"computed": 3.2934031686831666,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/intraband_motion_dominates_the_fundamental_displacement": {
+"computed": 14.81520195894977,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/maximal_fundamental_entanglement_matches_the_reported_value": {
+"computed": 0.4558775191100841,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/reported_fidelity_pairs_are_self_consistent": {
+"computed": 0.040270275205893075,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/short_dephasing_resolves_the_harmonic_comb": {
+"computed": 3.076570375310907,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/wigner_negativity_fades_as_the_displacement_grows": {
+"computed": -0.31407215612242556,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2024bloch/zno_bands_follow_table_one": {
+"computed": 11.844375174168356,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025/classical_limit_fade": {
+"computed": 0.36860812368599893,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025/fluctuation_induced_witness": {
+"computed": 2.376437573982574,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025/forbidden_activation_and_growth": {
+"computed": 43665.718798354166,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025/squeezed_cd_sensitivity": {
+"computed": 0.36787944117144233,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/amplitude_squeezing_displacement_does_not_grow_for_earlier_ionization": {
+"computed": 10.849800959489414,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/ionization_purity_oscillates_at_twice_the_laser_frequency": {
+"computed": 1.5707963267948966,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/mean_field_displacement_is_not_the_zero_squeezing_limit": {
+"computed": 0.18631984473980281,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/squeezing_enhances_the_coupling_exponentially": {
+"computed": 20.085536923187668,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/strong_squeezing_vector_potentials": {
+"computed": 3.775132381673101e-11,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/stronger_squeezing_widens_the_purity_bounds": {
+"computed": 0.9963569857168525,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025ati/without_squeezing_ionization_leaves_the_field_pure": {
+"computed": 2.3314683517128287e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2025mtef/routes_agree_where_applicable": {
+"computed": 0.04928208792611821,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026/bsv_decoherence_with_length": {
+"computed": 0.4841885981889061,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026/channel_composition_closed_form": {
+"computed": 1.1102230246251565e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026/coherent_driver_stays_pure": {
+"computed": 1.0000000000000004,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026/harmonic_squeezing_bounded_by_loss": {
+"computed": 0.4975390719164767,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026/narrow_distribution_decoheres_less": {
+"computed": 0.07215693598443657,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026_erasure/cat_amplitude_grows_with_the_erased_photons": {
+"computed": 1.8893610785463069,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:riveradean2026_erasure/one_erased_photon_heralds_an_odd_cat": {
+"computed": 0.9839460276880732,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rohlsberger2010/adiabatic_regime_holds": {
+"computed": 10.880010904196839,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:rohlsberger2010/collective_lamb_shift_exceeds_ten_gamma0": {
+"computed": 12.546517809675706,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:rohlsberger2010/superradiant_width_fitted": {
+"computed": 60.0,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:roslund2014/linear_cluster_nullifiers_below_shot_noise": {
+"computed": 0.40936537653899085,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:roslund2014/six_supermodes_resolved_with_decreasing_squeezing": {
+"computed": 6.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ruberti2024/spin_resolved_chsh_reaches_the_quantum_bound": {
+"computed": 2.8284271247461894,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/a_warm_absorber_turns_squeezing_into_excess_noise": {
+"computed": 1.4501320714612176,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/both_baths_enter_rate_weighted": {
+"computed": 0.7999999999999999,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/comparable_losses_cap_the_output_at_3_db": {
+"computed": 3.010299945781364,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/critically_coupled_cavity_absorbs_everything": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/intracavity_field_stays_within_3_db_while_the_output_can_exceed_it": {
+"computed": 3.0081279411811703,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/output_squeezing_is_capped_by_the_escape_efficiency": {
+"computed": 0.20000000200019996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/resonant_leaky_cavity_is_a_beam_splitter": {
+"computed": 2.220446049250313e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/squeezing_bandwidth_is_set_by_the_linewidth": {
+"computed": 0.75,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:semenov2006/unwanted_loss_erodes_outgoing_nonclassicality": {
+"computed": 2.9982862703647344,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/a_quarter_turn_switches_amplitude_and_phase_squeezing": {
+"computed": 0.1715728752538099,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/only_the_right_quadrature_reads_the_encoding": {
+"computed": 872.3625422327581,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/the_band_supports_femtosecond_quantum_pulses": {
+"computed": 1.10325,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/the_kerr_shear_squeezes_below_vacuum": {
+"computed": 7.655513706757267,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/the_shear_alone_does_not_squeeze_the_amplitude": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sennary2025/the_uncertainty_follows_the_waveform": {
+"computed": 0.1715728752538099,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sharapova2020/bogoliubov_identity": {
+"computed": 2.4868995751603507e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sharapova2020/gain_dependence_of_modes": {
+"computed": 0.7862781209406257,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sharapova2020/lowgain_limit_of_the_solver": {
+"computed": 0.9999999774324247,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sharapova2020/lowgain_schmidt_closed_form": {
+"computed": 7.582071637202148e-10,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sharapova2020/separable_source_identity": {
+"computed": 2.999999999999998,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:shelby1986/gawbs_phase_noise_degrades_squeezing": {
+"computed": 0.482713713590191,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:shelby1986/squeezing_survives_moderate_gawbs": {
+"computed": 0.482713713590191,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:shwartz2012/pair_rate_follows_phase_matching": {
+"computed": 0.002147699596046042,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:singh2026/asymmetry_enhancement_grows_with_the_nonlinearity": {
+"computed": 631.6855468749983,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:singh2026/asymmetry_vanishes_without_a_coherent_second_colour": {
+"computed": 1.3877787807814457e-17,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:singh2026/classical_second_colour_matches_up_to_cubic_order": {
+"computed": 0.9999999999999996,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/breaking_the_symmetry_opens_every_q": {
+"computed": 46.30661160087669,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/degenerate_pair_angle_is_the_cherenkov_angle": {
+"computed": 0.20033484232312024,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/heralded_photon_is_an_attosecond_pulse_train": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/hhg_keeps_the_odd_harmonic_rule": {
+"computed": 246406.68990083737,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/hom_dip_at_zero_delay": {
+"computed": -1.1102230246251565e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/many_stripes_and_high_dimensional_entanglement": {
+"computed": 9.985088426204843,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/pair_probability_is_half_the_hhg_product": {
+"computed": 0.06701869971018737,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/pairs_obey_the_even_q_selection_rule": {
+"computed": 2442.8645123987617,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/per_particle_pair_probability_in_range": {
+"computed": -16.30102999566398,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/plasma_cancels_the_neutral_term_at_a_critical_ionization": {
+"computed": 0.03778728035170415,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/primary_cutoff_is_the_hhg_cutoff": {
+"computed": 51.56512395176924,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/the_emission_angle_closes_the_mismatch": {
+"computed": 7.260925194412034,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/the_neutral_term_scales_with_pressure": {
+"computed": 1649.3361431346411,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/the_optimum_meets_the_absorption_limited_criteria": {
+"computed": 0.003872038781812557,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/the_pair_absorption_length_is_the_harmonic_mean": {
+"computed": 0.00021309584011852564,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2023/vacuum_pair_matching_is_automatic": {
+"computed": 2.9802322387695312e-08,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/collective_pair_rate_reaches_thousands_per_shot": {
+"computed": 5407.460951874599,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/conditioning_on_the_driver_entangles_the_harmonic_pair": {
+"computed": 0.5338125210570513,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/pair_witnesses_match_the_closed_forms": {
+"computed": 1.5543122344752192e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/shared_classical_noise_is_not_entanglement": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/shot_budget_certifies_the_violation": {
+"computed": 51.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/shot_budget_scales_with_the_inverse_square_of_the_violation": {
+"computed": 4.431744594311454,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/single_emitter_pairs_are_rare": {
+"computed": 5.407460951874599e-07,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:sloan2025/thermal_noise_kills_the_pair_at_the_predicted_threshold": {
+"computed": 0.06529833599883364,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:sofer2019/heralded_xray_photons_are_sub_poissonian": {
+"computed": 0.09273260912113385,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/band_basis_against_the_velocity_gauge": {
+"computed": 7.342259827673303e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/beyond_breakdown_shots_carry_the_bsv_extension": {
+"computed": 0.8279354685932324,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/breakdown_precedes_the_band_ceiling": {
+"computed": 25.436568178023595,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/bulk_boundary_correspondence": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/cutoff_against_ghimire_2011": {
+"computed": 61.0,
+"evidence_class": "MP",
+"passed": false,
+"status": "failed"
+},
+"check:solids_c4/edges_carry_the_topological_harmonic_response": {
+"computed": 6.037194282186294,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/haldane_chern_phase_diagram": {
+"computed": 1.2212453270876722e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/hall_response_is_tknn": {
+"computed": 0.0009307205421691389,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/interband_emission_dominates_above_the_gap": {
+"computed": 55.20572238154814,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/kane_mele_spin_chern_number": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/perturbative_limit_of_the_solid_response": {
+"computed": 0.008391924755770663,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/rasputnyi_bsv_from_the_coherent_single_shot_response": {
+"computed": 0.16713339681385955,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/thin_film_absorption_limit": {
+"computed": 3.3306690738754696e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/thin_film_maker_fringes": {
+"computed": 5.551115123125783e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/two_band_limit_reproduces_the_reference_solver": {
+"computed": 2.51302000788676e-07,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/zno_effective_mass_against_measurements": {
+"computed": -0.08842255214213623,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:solids_c4/zone_average_and_dephasing_set_the_carrier_density": {
+"computed": 126.39885495921892,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/bsv_g2": {
+"computed": 3.0000000000000004,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/bsv_g3": {
+"computed": 15.0,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/bsv_g4": {
+"computed": 105.00000000000006,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/bsv_gn_chi2": {
+"computed": 0.47222222222222143,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/bsv_gn_through_source_model": {
+"computed": 0.4135121188671649,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/enhancement_chi2": {
+"computed": 3.811748835432055,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/enhancement_n2": {
+"computed": 2.9702970297029707,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/enhancement_n3": {
+"computed": 14.705882352941176,
+"evidence_class": "RD",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/enhancement_n4": {
+"computed": 62.72727272727272,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:spasibko2017/fhg_bunching_ideal_bsv": {
+"computed": 183.85714285714255,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/a_single_emitter_is_antibunched": {
+"computed": 0.12125340679996607,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/a_single_resonant_emitter_radiates_mostly_incoherently": {
+"computed": 0.025048598282980446,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/coherent_part_is_the_semiclassical_spectrum": {
+"computed": 3.008894020834545e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/coherent_part_keeps_the_odd_harmonic_rule": {
+"computed": 246406.68989942555,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/dipole_correlation_splits_into_coherent_and_incoherent": {
+"computed": 2.9176661087149114e-13,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/harmonic_emission_has_first_order_coherence": {
+"computed": 1.0000000000000002,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/many_emitters_make_the_spectrum_coherent": {
+"computed": 0.024390243902439025,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2025/many_emitters_restore_classical_statistics": {
+"computed": 1.0000480892598291,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_antibunching/antibunching_is_a_few_emitter_observable": {
+"computed": 18.038438295575194,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_antibunching/dilution_and_shot_scaling": {
+"computed": 2.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_antibunching/loss_invariance_of_g2": {
+"computed": 3.3306690738754696e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_antibunching/witness_closed_forms": {
+"computed": 0.0002931047535148501,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_streaking/certifies_where_g2_blind": {
+"computed": 0.9998077477632906,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_streaking/phase_retrieval_round_trip": {
+"computed": 1.5719999999999998,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_streaking/squeezed_reference_field_sensing": {
+"computed": 0.7275679443233102,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_symmetry/classical_selection_rule": {
+"computed": 5.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_symmetry/helicity_of_the_allowed_orders": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_symmetry/helicity_zero_channel_linear_in_variance": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026_symmetry/materials_differ_in_the_allowed_set": {
+"computed": 5.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/a_condensate_of_definite_number_emits_a_nearly_pure_state": {
+"computed": 0.9800617660988944,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/condensate_fraction_follows_the_trap_law": {
+"computed": 0.0002676011189083338,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/forward_emission_does_not_distinguish_configurations": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/grand_canonical_condensate_fluctuations_mix_the_state": {
+"computed": 0.012279190891682078,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/mixedness_peaks_near_the_critical_temperature": {
+"computed": 0.8,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/mixing_destroys_squeezing_only_through_displacement_spread": {
+"computed": 0.36050048747581975,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/thermal_configurations_mix_the_harmonic_state": {
+"computed": 0.5198035499892557,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stammer2026bec/weak_mixing_follows_the_amplitude_spread": {
+"computed": 1.6380441636432153e-07,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:statistical_protocols/bootstrap_intervals_cover_for_matched_importance_shots": {
+"computed": 0.03269999999999995,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:statistical_protocols/node_certificate_bounds_the_error_where_the_policy_is_met": {
+"computed": 0.8000000000000114,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:statistical_protocols/prediction_scores_cover_at_the_nominal_rates": {
+"computed": 0.007549999999999946,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:statistical_protocols/trajectory_standard_errors_cover": {
+"computed": 0.03300000000000003,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stenquist2025/even_envelopes_hide_the_entanglement_from_coincidences": {
+"computed": 0.05537460289519519,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stenquist2025/odd_envelopes_make_the_channels_identifiable": {
+"computed": 9.391740809359286,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:stenquist2025/the_odd_envelope_has_zero_area": {
+"computed": 2.220446049250313e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/dressed_state_shift_matches_second_order_theory": {
+"computed": 5.381777643864716e-06,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/driven_two_level_atom_emits_odd_harmonics": {
+"computed": 182.7458953798143,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/harmonics_become_nonclassical_near_the_resonance": {
+"computed": 8927.794815258045,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/inter_harmonic_cauchy_schwarz_violation": {
+"computed": 12.284363503289072,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/mean_field_matches_the_coherent_state_of_equation_one": {
+"computed": 0.003290305655273662,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/multiphoton_resonance_located_three_ways": {
+"computed": 0.20273257457095267,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/photon_number_scales_with_the_square_of_the_coupling": {
+"computed": 0.9970444833493787,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:suman2026jc/the_coherent_baseline_misses_the_photon_number": {
+"computed": 7.914229360811456,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tan2008/six_db_exponent_advantage": {
+"computed": 6.020599913279624,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:taylor2013/measurement_rate_gain_near_squeezing_factor": {
+"computed": 1.7378008287493754,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/adk_ionization_within_factor_two": {
+"computed": 1.8607968799394992,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/ati_peaks_are_spaced_by_the_photon_energy": {
+"computed": 0.03508771929824561,
+"evidence_class": "XR",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/cutoff_ends_match_3d_adk": {
+"computed": 0.3760475852272691,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/cutoff_ends_match_3d_ppt_exact": {
+"computed": 0.3760475852272691,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/ppt_ionization_matches_3d": {
+"computed": 0.0840042856155594,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/ppt_saturation_intensity_matches_3d": {
+"computed": 0.04751549333282101,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/the_1d_atom_overionizes": {
+"computed": 2.2749976901198514,
+"evidence_class": "XR",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_hydrogen/the_3d_level_is_node_stable": {
+"computed": 1.2558809500383668,
+"evidence_class": "XR",
+"passed": true,
+"status": "unconverged"
+},
+"check:tdse3d_hydrogen/the_depletion_time_argument_gives_c": {
+"computed": 0.1235638321878203,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/energies_match_qprop_discretization": {
+"computed": 3.6712641571234883e-07,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/energy_convergence_orders": {
+"computed": 16.01790762038094,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/gauge_invariance_acceleration": {
+"computed": 3.567481347885827e-06,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/gauge_invariance_depletion": {
+"computed": 0.0005357050372438721,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/norm_conserved_length_gauge": {
+"computed": 3.352873534367973e-14,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/norm_conserved_velocity_gauge": {
+"computed": 5.10702591327572e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/one_photon_rate_matches_stobbe": {
+"computed": 0.9997761358813679,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/qprop_row_1e14_depletion": {
+"computed": -0.0009248035665401222,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/qprop_row_1e14_end": {
+"computed": 0.008554687499998437,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/qprop_row_1e14_plateau": {
+"computed": 0.05840699917430925,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/static_rate_matches_exact_F0.08": {
+"computed": 0.9998418593090942,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/static_rate_matches_exact_F0.10": {
+"computed": 1.002510511640072,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/tsurff_beta_one_photon": {
+"computed": 1.9999991985192502,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/tsurff_one_photon_peak": {
+"computed": 0.3,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/tsurff_yield_balance": {
+"computed": 0.9999840147918698,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_native/vector_potential_reproduces_field": {
+"computed": 1.7650811368064012e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_round4/argon_ends_at_the_finest_step_lie_beyond_the_cutoff": {
+"computed": 11.702845029045378,
+"evidence_class": "XR",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_round4/argon_energy_matches_the_native_fedvr": {
+"computed": 5.1404293972989734e-05,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_round4/argon_ppt_p_saturates_below_the_3d_atom": {
+"computed": 0.7647815571918063,
+"evidence_class": "IC",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_round4/importance_replicas_agree_at_035": {
+"computed": 0.0,
+"evidence_class": "XR",
+"passed": true,
+"status": "unconverged"
+},
+"check:tdse3d_round4/importance_stratified_c_lies_in_the_node_band": {
+"computed": 1.2715970750839216,
+"evidence_class": "XR",
+"passed": true,
+"status": "unconverged"
+},
+"check:tdse3d_round4/the_3d_extension_is_largest_at_the_lowest_mean": {
+"computed": 52.74175781250001,
+"evidence_class": "XR",
+"passed": true,
+"status": "unconverged"
+},
+"check:tdse3d_round4/the_velocity_gauge_artefact_is_reproduced_natively": {
+"computed": 64.5028649424509,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tdse3d_round4/the_velocity_gauge_depletion_error_falls_with_the_step": {
+"computed": 11.012137532795183,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/asymmetric_band_follows_from_a_symmetric_efficiency_uncertainty": {
+"computed": 1.048969140605078,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/bright_channel_implies_lower_efficiency": {
+"computed": 0.5368529148675967,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/bright_squeezing_exceeds_earlier_pulsed_reports": {
+"computed": 3.2,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/efficiency_needed_for_six_decibels": {
+"computed": 0.7710486426062358,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/measured_and_generated_squeezing_imply_one_efficiency": {
+"computed": 0.5802178328458673,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:terrasson2026/microscopy_gain_and_dose_saving": {
+"computed": 2.0892961308540396,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2024/cauchy_schwarz_violation_multipath": {
+"computed": 6.747707266135405,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2024/displaced_squeezed_state": {
+"computed": 0.49617021607387146,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2024/low_schmidt_number": {
+"computed": 1.0000000000229732,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2024/rank_one_state_at_cauchy_schwarz_boundary": {
+"computed": 3.161526596073827e-12,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2026/heralded_sub_poissonian": {
+"computed": -0.6895346997201367,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2026/qng_depth_near_bound": {
+"computed": 1.85546875,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:theidel2026/qng_witnessed": {
+"computed": 5.17578125,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:thekkadath2024/commuting_generators_no_correction": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:thekkadath2024/gain_induced_group_delay": {
+"computed": 0.93401952342102,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:thekkadath2024/magnus2_improves_on_first_order": {
+"computed": 4.189796666509364,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:thekkadath2024/magnus_ratio_linear_in_gain": {
+"computed": 4.440892098500626e-16,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tip_emission/heimerl2024_tail_at_every_operating_point": {
+"computed": 14.245145070381268,
+"evidence_class": "MP",
+"passed": false,
+"status": "failed"
+},
+"check:tip_emission/multiphoton_limit_of_metal_emission": {
+"computed": 0.008937061778706124,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tip_emission/operating_point_stays_ambiguous_with_bandwidth": {
+"computed": 13.0,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tip_emission/strong_field_limit_of_metal_emission": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tip_emission/surface_reflection_raises_the_effective_nonlinearity": {
+"computed": 4.514852461363616,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:tip_emission/tip_statistics_multiphoton_limit_is_the_gamma_mixed_poisson_law": {
+"computed": 8.251346457233133e-05,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/cavity_reduces_to_free_space": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/counting_estimator_closed_forms": {
+"computed": 5.329070518200751e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/dark_mode_divergence_is_visible": {
+"computed": 1598988.063043577,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/invariant_matches_the_closed_form": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/no_fluctuations_gives_a_coherent_state": {
+"computed": 0.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:topology_statistics2026/output_coupling_trade": {
+"computed": 2.598522535854131,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tsang2016/direct_imaging_loses_information_as_the_sources_merge": {
+"computed": 0.0012484400984791825,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tsang2016/mode_sorting_keeps_a_quarter_per_sigma_squared": {
+"computed": 0.25,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:tse2019/generated_and_detected_squeezing_imply_the_losses": {
+"computed": 0.5719512717137065,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:tse2019/range_gain_gives_the_reported_detection_rate": {
+"computed": 0.4815440000000004,
+"evidence_class": "AR",
+"passed": true,
+"status": "passed"
+},
+"check:tse2019/the_range_gains_less_than_the_shot_noise": {
+"computed": 1.9285447279839578,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:tse2019/the_source_is_nearly_pure": {
+"computed": 0.9549925860214359,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:ulanov2015/amplification_restores_entanglement": {
+"computed": 0.45392284544889894,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:ulanov2015/the_amplified_state_is_an_equivalent_squeezed_state": {
+"computed": 2.1452284393319587e-12,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ulanov2015/the_amplifier_is_bounded_by_normalizability": {
+"computed": 1.4230249470757708,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:ulanov2015/the_effective_channel_is_better": {
+"computed": 0.2,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:vogel2000/squeezed_vacuum_has_a_negative_minor": {
+"computed": -0.27154031740762186,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:vogel2000/thermal_and_coherent_light_do_not": {
+"computed": 0.25,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:vrakking2021/single_channel_ion_is_pure": {
+"computed": 1.0000000000000004,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:vrakking2021/two_channels_with_distinct_electron_spectra_mix_the_ion": {
+"computed": 0.7941436788186976,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/carrier_phase_noise_is_path_blind": {
+"computed": 1.0000000000000133,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/intensity_noise_selects_the_short_path": {
+"computed": 0.2108355221895468,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/long_path_phase_is_most_intensity_sensitive": {
+"computed": 9.072290944810543,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/positive_p_marginal_matches_equation_18": {
+"computed": 5.001465091908261e-15,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/positive_p_marginal_of_a_coherent_state_has_unit_width": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/quadrature_noise_of_amplitude_squeezed_light_barely_distinguishes_the_paths": {
+"computed": 1.0144480405245044,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:wang2025/quadrature_variances_match_table_one": {
+"computed": 1.8473,
+"evidence_class": "MP",
+"passed": true,
+"status": "passed"
+},
+"check:yi2025/bridge_generates_squeezing": {
+"computed": 2.5260798931862856,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:yi2025/genuine_cs_violation_multipath": {
+"computed": 6.747707266135391,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:yi2025/near_resonant_strongest": {
+"computed": 0.4144717414083484,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:yi2025/pump_control_growth": {
+"computed": 0.2575882390662028,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"check:yi2025/single_squeezed_supermode": {
+"computed": 1.0,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:zhang2026/order_zero_splitting_is_half_normal": {
+"computed": 0.7978845608028656,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:zhang2026/rms_splitting_is_rabi_times_sqrt_two_n_plus_one": {
+"computed": 9.949874371066201,
+"evidence_class": "CF",
+"passed": true,
+"status": "passed"
+},
+"check:zhang2026/splitting_grows_with_the_ati_order": {
+"computed": 4.0634920634920615,
+"evidence_class": "MI",
+"passed": true,
+"status": "passed"
+},
+"claim:c1_g2_h19": {
+"value": 5.793882209008801,
+"verdict": "supported"
+},
+"claim:c2_bsv_click_raises": {
+"value": 75.64336437380801,
+"verdict": "supported"
+},
+"claim:c2_u_given_click": {
+"value": 1.7600152976060879,
+"verdict": "supported"
+},
+"claim:c3_ce": {
+"value": 4.608294969141014,
+"verdict": "supported"
+},
+"claim:c4_share": {
+"value": 0.7560927323410077,
+"verdict": "supported"
+},
+"claim:c5_minimum": {
+"value": 1.2909629999999999,
+"verdict": "supported"
+},
+"claim:c6_dicke_piqs": {
+"value": 9.820178596607813e-11,
+"verdict": "supported"
+},
+"claim:c6_g2_jet": {
+"value": 3.761646370697173,
+"verdict": "supported"
+},
+"claim:c6_g2_prediction": {
+"value": 3.746975001498457,
+"verdict": "supported"
+},
+"claim:c7_jitter": {
+"value": 119.06331164060033,
+"verdict": "supported"
+},
+"claim:c7_jitter_prediction": {
+"value": 119.9002677577686,
+"verdict": "supported"
+},
+"claim:c7_rabbitt_qutip": {
+"value": 2.0966814880405345e-09,
+"verdict": "supported"
+},
+"claim:n_checks": {
+"value": 847.0,
+"verdict": "supported"
+},
+"claim:n_known_failures": {
+"value": 4.0,
+"verdict": "supported"
+},
+"claim:zno_effective_mass": {
+"value": 0.2187785874858873,
+"verdict": "supported"
+},
+"claim:zno_mass_deviation": {
+"value": 8.842255214213623,
+"verdict": "supported"
+},
+"dataset:heimerl2024": {
+"content_hash": "e4a48460873c9c80",
+"redistribution": "moments only"
+},
+"dataset:rasputnyi2024": {
+"content_hash": "871ab09fef179679",
+"redistribution": "full"
+},
+"dataset:spasibko2017": {
+"content_hash": "1213ff036a7b7489",
+"redistribution": "derived values only"
+},
+"prediction:04a7e7b2": {
+"status": "scored",
+"value": 141100000000000.0
+},
+"prediction:0c1cf936": {
+"status": "scored",
+"value": 113600000000000.0
+},
+"prediction:0d921416": {
+"status": "open",
+"value": 6.931289960769289
+},
+"prediction:0ec6a5c4": {
+"status": "open",
+"value": 78.66830861183962
+},
+"prediction:1c79dd9a": {
+"status": "scored",
+"value": 187100000000000.0
+},
+"prediction:211151a2": {
+"status": "open",
+"value": 5.07850055744245
+},
+"prediction:2814fb98": {
+"status": "scored",
+"value": 1.46
+},
+"prediction:3421f908": {
+"status": "scored",
+"value": 1.4
+},
+"prediction:4238be56": {
+"status": "open",
+"value": 4.964543821636707
+},
+"prediction:4f00edc0": {
+"status": "open",
+"value": 1.7728734244414812
+},
+"prediction:550a5151": {
+"status": "open",
+"value": 119.9002677577686
+},
+"prediction:5b2a6b25": {
+"status": "scored",
+"value": 105100000000000.0
+},
+"prediction:63b5ae36": {
+"status": "superseded",
+"value": 110.62901591350979
+},
+"prediction:7b5a6007": {
+"status": "open",
+"value": 3.746975001498457
+},
+"prediction:877f0f4a": {
+"status": "open",
+"value": 0.0024940699291862213
+},
+"prediction:8c637059": {
+"status": "scored",
+"value": 1.6
+},
+"prediction:92c55406": {
+"status": "open",
+"value": 29.39937880429168
+},
+"prediction:96a3c19e": {
+"status": "open",
+"value": 0.9428090415820635
+},
+"prediction:97206c75": {
+"status": "open",
+"value": 5.472725937131379
+},
+"prediction:9cadea5c": {
+"status": "superseded",
+"value": 2.9146137891395303
+},
+"prediction:b912d6fd": {
+"status": "scored",
+"value": 1.48
+},
+"prediction:d4c8ab45": {
+"status": "scored",
+"value": 175800000000000.0
+},
+"prediction:d76cb6ef": {
+"status": "scored",
+"value": 139300000000000.0
+},
+"prediction:d8b921b0": {
+"status": "scored",
+"value": 1.43
+},
+"prediction:e2aab129": {
+"status": "scored",
+"value": 1.53
+},
+"prediction:f5244571": {
+"status": "open",
+"value": 5.894360824883776
+},
+"protocol:heimerl2024": {
+"amendments": 2,
+"registered_before_data": false,
+"verdict": "reproduced"
+},
+"protocol:rasputnyi2024": {
+"amendments": 0,
+"registered_before_data": false,
+"verdict": "reproduced"
+},
+"protocol:spasibko2017": {
+"amendments": 1,
+"registered_before_data": false,
+"verdict": "reproduced"
+},
+"target:conditioned_harmonic_covariance": {
+"status": "wanted"
+},
+"target:delapena2026_correlation_maps": {
+"status": "figures only"
+},
+"target:heimerl2025": {
+"status": "record exists, data not requested"
+},
+"target:kern2026": {
+"status": "record exists, data not requested"
+},
+"target:lemieux2025": {
+"status": "on request"
+},
+"target:molecular_minima_chiral": {
+"status": "published"
+},
+"target:nandi2024": {
+"status": "figures only"
+},
+"target:phase_matching_pressure_scans": {
+"status": "published"
+},
+"target:rasputnyi2024": {
+"status": "in the library"
+},
+"target:theidel2024": {
+"status": "no deposit"
+},
+"target:tzallas_conditioning": {
+"status": "figures only"
+},
+"target:vacuum_fluctuation_sampling": {
+"status": "published"
+},
+"target:xray_pdc_coincidence_covariance": {
+"status": "wanted"
+},
+"watch:ati_photon_erasure": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:attosecond_entangled_xuv": {
+"state": "waiting for data",
+"status": "provisional"
+},
+"watch:bsv_autler_townes": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:bsv_heralded_matter_states": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:bsv_hhg_multimode_continuum": {
+"state": "waiting for data",
+"status": "provisional"
+},
+"watch:bsv_interferometric_asymmetry": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:bsv_strong_field_ionization": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:christandl_renner_confidence_regions": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:continuous_variable_electron_tomography": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:dissipative_many_body": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:electron_tomography_well_posedness": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:free_electron_qubits": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:high_d_oam_bell": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:locally_chiral_quantum": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:phase_space_approximation_limits": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:positive_p_squeezing": {
+"state": "not promotable",
+"status": "import_only"
+},
+"watch:quantum_hhg_in_solids_squeezed_driver": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:quantum_illumination_receiver": {
+"state": "waiting for an implementation",
+"status": "provisional"
+},
+"watch:quantum_oam_sorting_efficiency": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:self_torque_time_resolved": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:sfpg_phase_matched_yield": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:stov_hhg": {
+"state": "promoted",
+"status": "promoted"
+},
+"watch:x_ray_parametric_down_conversion_entanglement": {
+"state": "waiting for data",
+"status": "provisional"
+}
+},
+"version": "2.14.7"
+}

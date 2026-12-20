@@ -1,0 +1,19 @@
+{
+ "version": "3.3.2",
+ "min_confidence": 60,
+ "candidates": 322,
+ "public": 163,
+ "internal": 159,
+ "by_type": {
+  "attribute/internal": 4,
+  "attribute/public": 26,
+  "class/public": 1,
+  "function/internal": 103,
+  "function/public": 43,
+  "method/internal": 1,
+  "method/public": 88,
+  "property/public": 4,
+  "variable/internal": 51,
+  "variable/public": 1
+ }
+}

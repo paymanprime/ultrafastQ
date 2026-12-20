@@ -1,0 +1,1088 @@
+{
+ "environment": {
+  "matplotlib": "3.11.2",
+  "freetype": "2.14.3",
+  "freetype_build": "local",
+  "dpi": "100"
+ },
+ "baselines": {
+  "glyph_sheet_light": {
+   "sha256": "7ed59166ac03f2044cc2fef51aac491d5f38a04c3082ee3febb16057ec466038",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the curved mirror concave toward the incoming beam and centred in its box; lattice discs that leave every bond visible; the wave packet in its role's colour",
+   "pixels_changed": 0.00129
+  },
+  "glyph_sheet_dark": {
+   "sha256": "db6a4565ffbef7afd4e9260fd25322d3a1525c156f581642dfdd9c3145e128c3",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the curved mirror concave toward the incoming beam and centred in its box; lattice discs that leave every bond visible; the wave packet in its role's colour",
+   "pixels_changed": 0.001251
+  },
+  "card_coherent_driver": {
+   "sha256": "213fbdae929a678a7d07ae2b2395fe85873215ad3546f87e638c35f1b6fb2883",
+   "release": "2.30.0",
+   "reason": "stage 1 of the visual layer: the first baselines",
+   "pixels_changed": null
+  },
+  "card_bsv_driver": {
+   "sha256": "fd59e80af4b390f411f1e145132faf8e4e8b7f01f16636f59634c5a717dfc720",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.001888
+  },
+  "card_gas_jet": {
+   "sha256": "0bbc90072c5f2e32afb5400b2686019d3d745f264518aad10173a697f9f696c1",
+   "release": "2.36.0",
+   "reason": "the gallery's review: card values marked set or default against the constructor, never stated; units printed (ns, Hz, um, a.u.); insets with the efficiency, the covariance ellipse, matrices with row 0 at the top, a sequential map for magnitudes and the image's range; distinct reference dashes; barrier-suppression and model-switch marks; the not-modelled mark on the name; ticks with the minus sign U+2212",
+   "pixels_changed": 1.0
+  },
+  "card_spectrometer": {
+   "sha256": "948793ffa3aada09f9a6cef96e67d7599cb28c6ef11c7e9cd7b8e9780c3ac432",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.000281
+  },
+  "card_gaussian_state": {
+   "sha256": "2ddf65623c1156b0f38fc506b88d68199b625d23f2f5c2bcd66f99c6aff0b6fe",
+   "release": "2.36.0",
+   "reason": "the gallery's review: card values marked set or default against the constructor, never stated; units printed (ns, Hz, um, a.u.); insets with the efficiency, the covariance ellipse, matrices with row 0 at the top, a sequential map for magnitudes and the image's range; distinct reference dashes; barrier-suppression and model-switch marks; the not-modelled mark on the name; ticks with the minus sign U+2212",
+   "pixels_changed": 0.002582
+  },
+  "layout_line_8": {
+   "sha256": "19804af5785712d24b20e534d2bc536b2499568c2cb4afc18bc1b34fb3dfe285",
+   "release": "2.30.0",
+   "reason": "stage 1 of the visual layer: the first baselines",
+   "pixels_changed": null
+  },
+  "layout_branch": {
+   "sha256": "f57ca50b8301c7239f130a802a79aadd58fac94be1aeb843dcbaf506d06d6e71",
+   "release": "2.30.0",
+   "reason": "stage 1 of the visual layer: the first baselines",
+   "pixels_changed": null
+  },
+  "layout_dense_labels": {
+   "sha256": "430242cddb13e4b27685da512a11873024b5beb242c4f90e41219799be4c02c8",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.004309
+  },
+  "layout_grid_2x3": {
+   "sha256": "4741fdf56be7bba1991d79b0f84e7f904a1b0ecb4c233bf17e8c92112678a959",
+   "release": "2.36.0",
+   "reason": "glyph details as the glyphs draw them now (the atom's nucleus grey, as the matter tokens say, where the baselines showed it black): changes under the 0.1 % rule left unrecorded, recorded by stage 6",
+   "pixels_changed": 9.1e-05
+  }
+ },
+ "setups": {
+  "sheet_drivers": {
+   "sha256": "575335a8fac551a070b5a433916dfc6c1735c797ddfbd9d02c81e2c096d50eb4",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.004143
+  },
+  "sheet_media_1": {
+   "sha256": "50bfa2d518e99e4b5e10eda3c1b54d0ce4f28d8b8b3b17be26e05dadd8cc0d60",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 1.0
+  },
+  "sheet_media_2": {
+   "sha256": "e1aacf2a3c98de825a5411851da76f09656d0079dd300631f7297054861a510b",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.002011
+  },
+  "sheet_detectors_1": {
+   "sha256": "fb51cf64134cc6533612369b9b549105ad70359be0105253370b401ebdcd6a9b",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 1.0
+  },
+  "sheet_detectors_2": {
+   "sha256": "45ec8a9edcbb4084b2cc61c9899623af0829b3c17fa8d03521ce4483d5d340ee",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.000486
+  },
+  "sheet_channels": {
+   "sha256": "3b935116e561ac1373a736973d0f60e696c09e3fc789cae06fde9199860516ac",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.002442
+  },
+  "sheet_sources_1": {
+   "sha256": "10981308555380118565f097e0bcba61a194ef537bb9f40ca068d7cf4ccada19",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.016542
+  },
+  "sheet_sources_2": {
+   "sha256": "ceaaba7431e903a29e3dae61f5f05a396b51c54d0ea36646b36df251cc6d911a",
+   "release": "3.1.3",
+   "reason": "The card of the PINEM source holds its coherent field in 160 Fock levels",
+   "pixels_changed": 1.0
+  },
+  "preset_heimerl2024": {
+   "sha256": "d3abe97bb805bbfcbd202efd44ef616f692903117be8ccd982bd3f6c08b31826",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.006362
+  },
+  "preset_heimerl2025": {
+   "sha256": "f4a6eb6ddd4b80d8ba236b14e9598fa82e525a909f3e29d2e2e1d90be66bf850",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.016432
+  },
+  "preset_kern2026": {
+   "sha256": "46dee19ca93bbe34050a92e1a456a07112b285945faceef69c529946dd0069d9",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.007511
+  },
+  "preset_lemieux2025": {
+   "sha256": "4be21e6642ff24c41ee3e1ef1f63c161ad7301635c2ac181004aaa6becd4598e",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.004193
+  },
+  "preset_argon_bsv": {
+   "sha256": "184495b77284dd0ef929118eccb8d05413d9ea843b6990eb0be5adc534d791cf",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.004932
+  },
+  "preset_h2plus_bsv": {
+   "sha256": "d60a3903bcda3cf73dc3afc0d74439a482492622faf2242f952de085bc35701c",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.004213
+  },
+  "preset_rasputnyi2024_LN": {
+   "sha256": "b9b853b5e225310658dcaa50dc2df8b13c931ef1e20e144b88c59a65ebbfba8f",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 1.0
+  },
+  "preset_rasputnyi2024_aSi": {
+   "sha256": "debf4d38314010402cfb601411479575365547e5fc11366fd3ca7bcd56bd5a41",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.007811
+  },
+  "preset_spasibko2017": {
+   "sha256": "61a685ca652821dc206db1f8dd547d486fca5b06a0b1100480cc5c76e161ff27",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.003474
+  },
+  "preset_theidel2024": {
+   "sha256": "5a8cc8e666802fc226f635e8fc6d911ee79b6063b384df35088d4205c48f3aef",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: one space before 'assumed' and 'derived'; a part the record states (a detector the library does not model) drawn without '?'; ticks with U+2212",
+   "pixels_changed": 0.009597
+  },
+  "schematic_sheet_1": {
+   "sha256": "e4ed37ed516a4eb8af69ce2f66c3cbc8bfbb55c0582cac158ccd841c5df5fb75",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "schematic_sheet_2": {
+   "sha256": "ffa786a438ca1acb2cc8131493005b03239ca5da1edb8026ec0f8c90aa6de3bf",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: the not-modelled mark before the name; an interferometer's second arm a direct beam, no mirror standing on it; a setup's cavity mirrors facing the cavity; the pair crystals' second output at their cone, a branch starting above its port; one space before 'assumed'",
+   "pixels_changed": 1.0
+  },
+  "setup_hhg_beamline": {
+   "sha256": "8215a24a684b7bf2cc8d25962fd099e5ca65b3202f5cf759017a6f38c861e38d",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: the not-modelled mark before the name; an interferometer's second arm a direct beam, no mirror standing on it; a setup's cavity mirrors facing the cavity; the pair crystals' second output at their cone, a branch starting above its port; one space before 'assumed'",
+   "pixels_changed": 0.004312
+  },
+  "setup_hom": {
+   "sha256": "d1087e92a1801a7c5378a03181c3325417fffc11f4086433fa9d8ecd9e369fd0",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "setup_squeezed_interferometer": {
+   "sha256": "c1f415aa61b45ec5201039460eab0012a7b4f8cf6743d9711091a72e4f94adec",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: the not-modelled mark before the name; an interferometer's second arm a direct beam, no mirror standing on it; a setup's cavity mirrors facing the cavity; the pair crystals' second output at their cone, a branch starting above its port; one space before 'assumed'",
+   "pixels_changed": 1.0
+  }
+ },
+ "mechanisms": {
+  "mech_phase_space": {
+   "sha256": "b76b4b86f1764a4267d7ed0d9a7d7c69e481babc8d922f1405906d465364730e",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000876
+  },
+  "mech_photon_ladder": {
+   "sha256": "7263ad23229c8bbee5838f205f182d44c3a81de0a7275f568d502dc2f82c6b5d",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.007194
+  },
+  "mech_mode_shapes": {
+   "sha256": "e6f7574a61fa0cedc5659e00306e279e239bc8296c94e30a144139c02f1710f2",
+   "release": "3.3.1",
+   "reason": "A drawn mode's phase is fixed by the first of its largest samples: between the two equal lobes of an odd mode the largest sample is decided by round-off, and on another processor the odd modes were drawn mirrored",
+   "pixels_changed": 0.026208
+  },
+  "mech_field_object": {
+   "sha256": "eb719494cedff95cd4547347b33194aa2424b7bb7044a3ad9122b530c9f4abb3",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.003957
+  },
+  "mech_level_scheme": {
+   "sha256": "058041261ac60566387f3ca5acdcb7863cc07a29e2cc486056f6b49626a91837",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.014432
+  },
+  "mech_hierarchy_graph": {
+   "sha256": "e9a2a60bcfb09671e45f5c78f77eabc765b029f789f962b6ce87a433deda0f0b",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.090635
+  },
+  "mech_schmidt_modes": {
+   "sha256": "47acbe24e9444364b09e0ff5bc3ff3f9591c0188281f7542a2d36d277902e22b",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.001895
+  },
+  "mech_intensity_law": {
+   "sha256": "b08201a450957d54785d92decb50aeb8fc0da69bdc6f9626373490743695a620",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.009413
+  },
+  "mech_single_shots": {
+   "sha256": "1f8c54c63c10b30f9e0dbab510399011fa066a09af1f1427a9453bcdf17e6f42",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.001907
+  },
+  "mech_kerr_husimi": {
+   "sha256": "113e827c172fe473ce19e319a93ee25fd6cf953fdc5cd596f1aaab8dd9372405",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "mech_floquet_tongue": {
+   "sha256": "a76c30004ba68538cb5bf7c2624001b747535a4bdf327c34400e82a3073ea3b5",
+   "release": "2.32.0",
+   "reason": "stage 3: the 35 mechanism views of areas 0-5 at their defaults, after the physics review",
+   "pixels_changed": null
+  },
+  "mech_intensity_ensemble": {
+   "sha256": "e4278b11a6f250aa440584c0619883e102170f1106140657a23291badd281162",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the views' fixes (streaking_map's defaults inside the impulsive limit, timing_jitter's share above barrier suppression, intensity_ensemble's computed headroom with its mark at the axis end, exciton_levels' 2s check, room for the last OAM label), series told apart by dashes, legend swatches for clipped bars, ellipses from the covariance; ticks with the minus sign U+2212",
+   "pixels_changed": 1.0
+  },
+  "mech_conditioning": {
+   "sha256": "3d0b147b18bc2807d4eaca5ef20d23c2fff8c668c6fffc378266054a8b7b6d66",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000895
+  },
+  "mech_mode_chain": {
+   "sha256": "3335d36e086e21134ff56c9444cd7852ba3886caa09976ad5e6d99d51b2ae29c",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.013759
+  },
+  "mech_comb_graph": {
+   "sha256": "d79a51c9e8974ec1f9a06a51a1ef07dd5eeaeb680c67e44bafd9109cf22cc496",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "mech_click_statistics": {
+   "sha256": "0e44561061fb7b748b157baa5606e3989c24c2b5f64a029f0bd15cf587f34e9b",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.003937
+  },
+  "mech_resonant_entangler": {
+   "sha256": "84a7f2af16e31c9179f8471f64f6d19c5f282a590b2f00043ee0f0b973d25a29",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.003074
+  },
+  "mech_pair_generation": {
+   "sha256": "c22202d569fb542fdd49bcbae0eec2d9526808343984d5b34f2ffe0cd2f2bc76",
+   "release": "2.36.0",
+   "reason": "the validity sentence names the energy-conservation check the view states (signal plus idler at q times w0): a change under the 0.1 % rule left unrecorded, recorded by stage 6",
+   "pixels_changed": 0.00095
+  },
+  "mech_squeeze_buildup": {
+   "sha256": "7ef3deb304b6b53ae5e4517e19a55d26972604558fd549a758363ac343dd655b",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "mech_rabbitt_paths": {
+   "sha256": "4d272324163d7f1af426a84e3ecb049cd1483b56aa51eaaff6a0badcb6d9a74d",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "mech_attosecond_train": {
+   "sha256": "40c143773e1510ea3b1af5189c1cfa8de487ad5f944ec3667986d3a762434354",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.004019
+  },
+  "mech_streaking_map": {
+   "sha256": "5191ce9b35132b55b08903a2b5aa8909981ff1412b003394db763608dfafe523",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the views' fixes (streaking_map's defaults inside the impulsive limit, timing_jitter's share above barrier suppression, intensity_ensemble's computed headroom with its mark at the axis end, exciton_levels' 2s check, room for the last OAM label), series told apart by dashes, legend swatches for clipped bars, ellipses from the covariance; ticks with the minus sign U+2212",
+   "pixels_changed": 1.0
+  },
+  "mech_timing_jitter": {
+   "sha256": "149798c7bd24ae9f18f2fd700c76658f85560090522ee18a9f2ab6bc30b3d549",
+   "release": "3.1.3",
+   "reason": "The timing-jitter view weights each shot by the energy of its train and draws 384 quadrature nodes",
+   "pixels_changed": 0.021132
+  },
+  "mech_band_transitions": {
+   "sha256": "9d91b0ea39465f9ee1afbd1dd76508048445a40566ef531ba857607c37c0d18e",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.006262
+  },
+  "mech_brillouin_zone": {
+   "sha256": "1737796724704fac526e377aafee7f81474aa6beb37ff1f5c00e2ed2d2f93afd",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.013196
+  },
+  "mech_lattice": {
+   "sha256": "9526433e8bd0947593dc6588d5d4b56e33ab659ea673482c1d4485080f534079",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.001477
+  },
+  "mech_hubbard_doublon": {
+   "sha256": "a60497566e3348a83f795a39340d6ab5e7dcfa1cc4b045781f7b4ca13182dc27",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.007893
+  },
+  "mech_exciton_levels": {
+   "sha256": "ee46ae868bff1ac0fcfa3af66a40cb5d6fd54856655c95ad24b4e69cf1d7fd0e",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.001236
+  },
+  "mech_selection_rules": {
+   "sha256": "51c655448a69907149cb04a007256e9a52317df2a812a7d9ff519bd6a3aac5d9",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.00743
+  },
+  "mech_dielectric": {
+   "sha256": "721af7fc6df6add9406ba094655d68316647fe1a9a6b02d81b5218c579010264",
+   "release": "2.34.0",
+   "reason": "the badge's one rule (no check, an unchecked assumption included: ?), closed forms and references upright, the decimation keeping each bin's extremes and spectra at their own sampling, a linear tick reading its own value, a legend counting each marker it would hide, the single_shots window set by the dominant mode, electron_counting on a metal's J(F) curve, interpolated burst widths (the review of stage 4 and its verification)",
+   "pixels_changed": 0.012154
+  },
+  "mech_phase_matching": {
+   "sha256": "01c497d9c5aec6650d6b5a2ea1504a3e94a5fa3bd57b4c9bf9bb0ee3d4a4c706",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.001735
+  },
+  "mech_buildup": {
+   "sha256": "a7eee7494e3827ad72244ab35fb2e7a2a5d89a85492faa858211d65176a4e771",
+   "release": "2.32.0",
+   "reason": "stage 3: the 35 mechanism views of areas 0-5 at their defaults, after the physics review",
+   "pixels_changed": null
+  },
+  "mech_lindblad_channels": {
+   "sha256": "f0be48018b5576edd5ba2579b0c65d73b8795b1a5ace49bb1b119d99673d0974",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the views' fixes (streaking_map's defaults inside the impulsive limit, timing_jitter's share above barrier suppression, intensity_ensemble's computed headroom with its mark at the axis end, exciton_levels' 2s check, room for the last OAM label), series told apart by dashes, legend swatches for clipped bars, ellipses from the covariance; ticks with the minus sign U+2212",
+   "pixels_changed": 0.001565
+  },
+  "mech_dicke_ladder": {
+   "sha256": "317613a3cb9ced15813caed1aa73c22230ebba9dd0dbefd56a540fc9a7060304",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000211
+  },
+  "mech_maxwell_bloch": {
+   "sha256": "bfc7fe86ad9dd40ecca868f9f562c6333db92f49531243f1b90ff0d80918a62b",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.008801
+  },
+  "mech_three_step": {
+   "sha256": "feb0a5dcc3a4f6d2746b0fcab3f89de5571dc46fd0e609d9045cac244de55123",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.00306
+  },
+  "mech_quantum_orbits": {
+   "sha256": "be76e4dd1ab2b0ab80eb997f7246938dea750fc39a3adadcadd2e9ba8d3fde72",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.020966
+  },
+  "mech_coulomb_orbits": {
+   "sha256": "7e05885e6dd2f110d69c0bf7acea1f9b898dc22ac6ea19c73efd8426a7b6c81a",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.004606
+  },
+  "mech_depletion": {
+   "sha256": "f5f4e535cc57f8ab0ebf5996754f523aa0fd403d90a8c1bae52bdc94ef0f9acf",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.00072
+  },
+  "mech_electron_counting": {
+   "sha256": "0705456a45f4fc9fcb87837ade61547cb1667f7ead47f07fd18b093888d5df5b",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.002936
+  },
+  "mech_povm_elements": {
+   "sha256": "179de44c7eebf61bfe3d512c49c2862525f7092468cadff98d85066056242f07",
+   "release": "2.36.0",
+   "reason": "drawing details (a curve's first point, a marker's colour, a line's dashes, pixel shifts of antialiased edges): changes under the 0.1 % rule left unrecorded since the baselines were written, recorded by stage 6",
+   "pixels_changed": 0.000247
+  },
+  "mech_inference_chain": {
+   "sha256": "32a43f76398450535367e26dc2ad568a1a5dd729ef082f968d0842e6c85b083b",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.001044
+  },
+  "mech_evidence_graph": {
+   "sha256": "c1d547f4ef926faed94bebb1886c5f7cb4961c7f4dfadff9490ba0f56ca02d99",
+   "release": "3.1.3",
+   "reason": "The claim on ZnO's interband share is stated at the critical-density field with the certified share 0.740, and the stored graph holds the registry's five new predictions",
+   "pixels_changed": 1.0
+  },
+  "mech_pinem_ladder": {
+   "sha256": "a58a42ecfb1b28e344abb6c83cd1d4858258ae7869afe991c0cb2318ae0d7013",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.011521
+  },
+  "mech_electron_bunching": {
+   "sha256": "02b924c6820945ef0380767e42619dfec2902c54c6ebe73e89d150c15592bc5c",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.01377
+  },
+  "mech_nuclear_lambda": {
+   "sha256": "a196d8c12162473772095f5d2624fd63fe64ee684a93167297df1b976a1a6074",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000868
+  },
+  "mech_bicircular_rosette": {
+   "sha256": "24047eec68eb2548ac5b8deef5b729922635da72148f770bfd9b602373774cc8",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002376
+  },
+  "mech_oam_conservation": {
+   "sha256": "2f064b95c636f0f8284ca01c5e7e60ebceb90e92e10d61314160966358a8cf40",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000615
+  },
+  "mech_polarization_map": {
+   "sha256": "81e01473fea4791eb85189476df8f260ed873e10e9d835ce67f85cfa044c9daa",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002431
+  },
+  "mech_orbitals": {
+   "sha256": "0781c39d99e7b4a4e6e50c89f53bc2a4789e4784d9fc5444194f71b694f96c19",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.003215
+  },
+  "mech_tdcis_channels": {
+   "sha256": "17398c7da41a7e99884a1e3e24e9324ec5e741e2c1c42ec75be920d6f3079921",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.004276
+  },
+  "mech_two_centre": {
+   "sha256": "4c8977864fc61ab4d02fdbd85490fd2d6b97e15e1224b8d3a7b4ae68dd642add",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002441
+  },
+  "mech_vibronic_surfaces": {
+   "sha256": "1ac44dc5bb9ed7e92470ad5ad7275ab3fe071678150ddb6be20df1975b5c47d4",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002224
+  },
+  "mech_nondipole_momentum": {
+   "sha256": "179410a21924efc6f7c9e84279361bd58d3d2d1094f3cbf01d41750b8b6201d4",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.001357
+  },
+  "mech_hf_orbitals": {
+   "sha256": "97c061ec605cd88da6aed440ce26ea1c216ad104ed8c87a64c4ddf8a3811504e",
+   "release": "3.3.0",
+   "reason": "The residuals that the self-consistent iteration leaves at the round-off level (the virial ratio minus 2, the energy against Saito's) are stated by their bounds: their digits differ between processors",
+   "pixels_changed": 0.00894
+  }
+ },
+ "results": {
+  "res_spectrum": {
+   "sha256": "430b90f7ad721531e7e9ac34907b5589c5cb6ceb36b800f26263052c82958f7c",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.001302
+  },
+  "res_gaussian_result": {
+   "sha256": "5f0e5847b9246017136b0b780b39a36d554a7e562d3730469509b028ae924523",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.006938
+  },
+  "res_certification": {
+   "sha256": "ca8ddd837d9d939d3a06420e8e267023d65019b2e4f683c8f85a39504ed919d0",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.003564
+  },
+  "res_design_estimate": {
+   "sha256": "b80da8eaa8346ee6ca5ae1f0603492261a1efc0e3ba72a1f81640d9c4f3e8f9e",
+   "release": "3.1.3",
+   "reason": "The number of shots that certifies a sub-shot-noise cutoff variance follows the chi-square law of a variance estimate",
+   "pixels_changed": 0.021916
+  },
+  "res_helicity_spectrum": {
+   "sha256": "568976a5e19a6622b62df40f2bfa8eeaff49ec363aaa590a63af5f6f440535a8",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.002695
+  },
+  "res_chain_response": {
+   "sha256": "8a03a0e1823601b54ff4372cba5ff7f4437d9f26ab3fd46255b165ab8f6cae3f",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.002777
+  },
+  "res_propagation_record": {
+   "sha256": "d5f657f74daaa064e72185e34c45d3e61b0871e52d198b1c59363ec591a602e7",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.001107
+  },
+  "res_mode_spectrum": {
+   "sha256": "5ca12672671725f267ee4b6a7001828e8427f6345932657a19562141fad9238e",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.001098
+  },
+  "res_drive_samples": {
+   "sha256": "2922295a9622b3f7765955914dd48f7e39d3003f923c0695ad418e285eae839b",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.000822
+  },
+  "res_drive_estimate": {
+   "sha256": "bdc4938c92cc04971f2e41d5c386ce983a7770f68ce50d1f2e50ed86008b1ec6",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_unfolding": {
+   "sha256": "0a2c03b1204971359013703f681753f3e931a644201c0a43f087c76ea92d7760",
+   "release": "2.36.0",
+   "reason": "drawing details (a curve's first point, a marker's colour, a line's dashes, pixel shifts of antialiased edges): changes under the 0.1 % rule left unrecorded since the baselines were written, recorded by stage 6",
+   "pixels_changed": 0.000165
+  },
+  "res_mixture_moments": {
+   "sha256": "c96c3bbf09415df57f279c6f4a33c40032eca727f5610318d8532167608c4992",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.016745
+  },
+  "res_propagation_result": {
+   "sha256": "1176918be453bfa42458bdd0b44b79885f5dca72b69b277ecc93480048a81a15",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.005661
+  },
+  "res_response_batch": {
+   "sha256": "95e1740cac992a861993b193c375af49b04ac0730d347f8149e87849ee91e10b",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 1.0
+  },
+  "res_validity_report": {
+   "sha256": "f58d476c88bb336978b3f1e1d31bddd13e35cb15bef1c4c8ae30ea2f7400b27a",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_route_result": {
+   "sha256": "f736769bc84f7fa54bbf4a15e021c1f110f86b315e034ec71d36306bc1baaaf6",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_observable_result": {
+   "sha256": "eb68ed071663c6a59c1d1b674e58e0a222d46e8285746dfbfd2974f29bbd23a2",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_markov_report": {
+   "sha256": "4ec9500f2aba3a608c33f1ea83f25c206a3bef094c63712742b656e7b7cce990",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.0244
+  },
+  "res_open_result": {
+   "sha256": "de1f9cc2467094d573784c63b2de9efce37f2ace69413ca0ac53716de337cf83",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_few_mode_fit": {
+   "sha256": "aba63d01c3d06b0f10c2373f96777d341c918692ac8e350e6118e72723d883ac",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.000523
+  },
+  "res_mqed_report": {
+   "sha256": "99e63975d79851171cbdcd385ae0842bde58817071c1bbaa01a938ccc240aa7b",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.003355
+  },
+  "res_hybrid_diagnostics": {
+   "sha256": "cc0419c17edb674077a55324f5fe795ddbef0707b981ffc89f771284a501c54d",
+   "release": "3.1.3",
+   "reason": "The coherent field of the example is built in logarithms; the step change at round-off is 2.71e-15",
+   "pixels_changed": 0.002953
+  },
+  "res_compatibility": {
+   "sha256": "f4bd7c60cb508d3778276fbe8c837e3d5b806f727d16baeba7ba98af9533e1f0",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_amortized_gaussian": {
+   "sha256": "ebba0aa88dd876b1fed5aaa37b6170e92e8ffa9872f49d056e108aa67af2fdc3",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.012394
+  },
+  "res_inverse_problem": {
+   "sha256": "c6992f04d55bf59e5e7e516a551c3f7cd020bbc0fa3a239d2240ae86bfa3c62c",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.001071
+  },
+  "res_detector_model": {
+   "sha256": "739fce55ce89e47d117f4329ddb35fa32f7a1d96586e5ef9750de70e605781d4",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_experiment": {
+   "sha256": "5610aee38085b50820e6de8770922ef012b5966251d97f1149b4603f2e736b32",
+   "release": "2.36.0",
+   "reason": "the gallery's review: one badge per run (the strongest node against barrier suppression and the fall-off's cutoffs in every figure of a run); explanations described by the panels they draw; kern2026 one model, one badge; heimerl2025's effective order over the shots' field range; ticks with the minus sign U+2212",
+   "pixels_changed": 1.0
+  },
+  "res_trajectories": {
+   "sha256": "e49c595692df645def6ac49f59c5fe104bc38474ed7052480e086af873ffd016",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 1.0
+  },
+  "res_force_panels": {
+   "sha256": "4d994f9e7aae86013ab9ef05cf40bcfc1431c431db42be4691c01b3e24ebb5a5",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.001831
+  },
+  "res_buildup_result": {
+   "sha256": "c6c4212b4bff319b6c2f9a6692971a5a09b251851b284802ca6791f2413a2a1d",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_rabbitt_trace": {
+   "sha256": "17f14170388c567be19e976ca8477c8e3678d13134f90c50851c941bed5964ff",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.002986
+  },
+  "res_schmidt_weights": {
+   "sha256": "8ff80d9a644da96ba6d59465a46c8c7c7f53f2a41cb8f23db2ceb18928a760fd",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "res_detector_reconstruction": {
+   "sha256": "268ff0927992fc4bb6ffd870e952ef339aa510c6690749cbc88c711a62cdeff9",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.001935
+  },
+  "res_inference_result": {
+   "sha256": "2e2777b8c27e423ac57913a8c4107343d55a1f3b6818b2e3e603b61ee6557881",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.003155
+  },
+  "plot_wigner": {
+   "sha256": "0eeb95aa72e6ef336d8f24d59c3101bc29bd2baf40798e1be3449759a36ede9c",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 1.0
+  },
+  "plot_photon_statistics": {
+   "sha256": "f3dbaf4e7e985a214ac10984f308c1bb8f2576c6204f04db4dd2792334926e30",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_intensity_distribution": {
+   "sha256": "c5c7169d15ce314e27aa9d2166550a907090eae74b1fde679134d5219366d232",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_spectra": {
+   "sha256": "3462e02d9127447d0d10a4dbfe8bc750eff8e26859fa17df762084f68ef3ad1d",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_experiment": {
+   "sha256": "2cb9a52153dedd016e20051192115b5c46160412dd6f0d49660050a6009fd99a",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.002765
+  },
+  "plot_trajectories": {
+   "sha256": "abc3f423cdf111ca954a1698a0ac5b4f20f288fbfc2444213cdfa95419196a3c",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": 0.003085
+  },
+  "plot_density_matrix": {
+   "sha256": "404d940df1d01fe502ec139903df13d5185189af061b07c690e781f018d61443",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_kraken_traces": {
+   "sha256": "4d180ed5e7633615d9b5fcd25457d9acfd8f1480cb33d4c0a80067c337784817",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_homodyne_tomogram": {
+   "sha256": "58f98e6c72d91118380efa58a98106c5ef89d75b5545fb3aa066ddee40c20d97",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 1.0
+  },
+  "plot_schmidt_weights": {
+   "sha256": "2eecf8bc14c25e2e6fd88bc7aa0b2b7ab42103310cdcb181bb886da2ea1e50bb",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_buildup": {
+   "sha256": "eefadf1358925571c8744fadb7490663133b00a277bbc5b2c93b0629adf24274",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_sideband_comb": {
+   "sha256": "d631cb3460886e2d214ff6c5e198a1383b3ad7ddfab44119a0cfd20ff66f08e7",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_jsa": {
+   "sha256": "2ad2942aaab9c89356c75aa693a08d9274509cddf6ec3b145bb09450c8797c08",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "plot_rabbitt": {
+   "sha256": "4703339ed2776335b5b55878ee99fb550f2ac5773e2d483b548b1322e8ccb29f",
+   "release": "2.34.0",
+   "reason": "stage 4's figures (34 result views, 14 plots, 10 explained presets, 3 animation strips) as the physics review and its independent verification left them",
+   "pixels_changed": null
+  },
+  "explain_heimerl2024": {
+   "sha256": "03ed670541b78c75a42efa38df8209fccec612b0b6ccb41158a8dcac779c47a7",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.002901
+  },
+  "explain_heimerl2025": {
+   "sha256": "23ef429b28a57ac61629b88ce53625f3ab51a15714b0c30c321344af352cd093",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.018919
+  },
+  "explain_kern2026": {
+   "sha256": "6f7763465e57ee605454c61344397f9ac666dc7fd551f8770ea8fc4cf2fd44e6",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.003251
+  },
+  "explain_lemieux2025": {
+   "sha256": "67ddbad34029f4f155366fb6b895e08d07328dc4f67656b032d8a29c9b4284ad",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.003373
+  },
+  "explain_argon-bsv": {
+   "sha256": "b3ed190df916532698c4939dc386cd1a0b890785804fc3ecf51fb2d4d9e52f03",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.002285
+  },
+  "explain_h2plus-bsv": {
+   "sha256": "2000c33835fa05c5a456b595ce9ae4131bd64303236d0f00a003edb6d1ae6a10",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.002026
+  },
+  "explain_rasputnyi2024-LN": {
+   "sha256": "d3756f269b7f3d0fff36738437686e7044b59dfa3658a447deeaec3d339f1e88",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.016478
+  },
+  "explain_rasputnyi2024-aSi": {
+   "sha256": "dfad01a88d188d7f351900d04f45837cc90648ec060743bd4b806d9a653079c1",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.004264
+  },
+  "explain_spasibko2017": {
+   "sha256": "f71fe9693d356b68f87d816b6b81c6b83c21746ddb857996b96bf0e2be90d7aa",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.001673
+  },
+  "explain_theidel2024": {
+   "sha256": "d1bd56a477739f41e1c7b1cf9335c45c03a149991f635188aa742c5f697787d3",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212; a Markov report with its flatness unsupplied badged '! flat bath assumed'; one top margin for a row's panels; a to-scale panel keeping its box; plot_experiment's badge with its reason; heimerl2025's order fitted over the shots' central fields (robust); the nodes' limits named once; one space before 'assumed'; a stated part's placeholder without '?'",
+   "pixels_changed": 0.004053
+  },
+  "anim_three_step": {
+   "sha256": "f6fcb3484604020bd2b98c61050a8acc856b47d86887b727e41108d72ce20ec8",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: each cell headed by its frame's title (attosecond_train); the badge with the check that sets it; ticks with U+2212",
+   "pixels_changed": 0.01121
+  },
+  "anim_wigner_loss": {
+   "sha256": "4046d9091ce48ebf13a680ffe978ef58efa79148c0b6986e10cf63673bb2a6d5",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: each cell headed by its frame's title (attosecond_train); the badge with the check that sets it; ticks with U+2212",
+   "pixels_changed": 0.002409
+  },
+  "anim_attosecond_train": {
+   "sha256": "a3ca5c4553934b0f693c552c90d9e729c544479aa200bbcda8f37e233752dd38",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: each cell headed by its frame's title (attosecond_train); the badge with the check that sets it; ticks with U+2212",
+   "pixels_changed": 0.010307
+  }
+ },
+ "tutorials": {
+  "tut_sheet_pulses": {
+   "sha256": "32d5152ab936847e9570a20cd349d4ccf6d237cdcf1255e1ff16a86a5fd283aa",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.003144
+  },
+  "tut_sheet_engines_1": {
+   "sha256": "ccb904a79e63cb7b4f531e3cbf5adddfc0c19c456f4574c7e4c3689c95789e1b",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.00179
+  },
+  "tut_sheet_engines_2": {
+   "sha256": "e2d32a7859eac92c70658b8ce3d7f2f32a029c5c5ab93f3c9bd8a830e1df92fc",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 1.0
+  },
+  "tut_sheet_cards": {
+   "sha256": "e01df5d1274e6aaefcfa68b02f7ec9869a228a1022616172fbfdb8c7ab1666de",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.011813
+  },
+  "tut_sheet_states": {
+   "sha256": "db60878b42f75aa2be83fe752bc01a748955234b040e893f66eef8adc024cd93",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in every panel; matrices square with integer ticks set after the scales; bars at whole numbers ticked at whole numbers; a one-row band without y ticks; PINEMSource's own comb with the classical limit as reference; physical examples (an amplitude-damping channel, the noiseless amplifier, the tests' nuclear cavity, a 1e14 W/cm2 plane-wave pulse); a polarization circle inside its glyph; a Gaussian pulse's envelope; closed-shell references with their occupations; units printed (decay time, e_cut, support); the plasma pumps as alpha_1, alpha_2; the EMCCD inset's notes; the not-modelled mark before the name",
+   "pixels_changed": 0.001993
+  },
+  "tut_setup_run_values": {
+   "sha256": "6fc2bcb13c0f52b58ab86c049cdd5180a590ac6625923ab8395796cd2f354279",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: the not-modelled mark before the name; an interferometer's second arm a direct beam, no mirror standing on it; a setup's cavity mirrors facing the cavity; the pair crystals' second output at their cone, a branch starting above its port; one space before 'assumed'",
+   "pixels_changed": 0.000401
+  },
+  "tut_setup_electrons": {
+   "sha256": "fd2b38265dfbdd3b2cd75818ba02016d328ba8e41ef2f93ac8a8d8774d5bb743",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: the not-modelled mark before the name; an interferometer's second arm a direct beam, no mirror standing on it; a setup's cavity mirrors facing the cavity; the pair crystals' second output at their cone, a branch starting above its port; one space before 'assumed'",
+   "pixels_changed": 0.012686
+  },
+  "tut_setup_state_source": {
+   "sha256": "8458e4334d893d9658c0d8734eca6036b7de61ab360c0827550b34f2bdaf6a94",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "tut_setup_modelled": {
+   "sha256": "940dc203e4729e9f3f36d1aadffeda2f7cb840e8b7f5f244e5a7e14daf8616cd",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_squeeze_buildup_loss": {
+   "sha256": "13e88c47684f9033c04afe3e8d7781055ab015626e6eb6a7e221214670150470",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.002591
+  },
+  "tut_three_step_tdse3d": {
+   "sha256": "b655d9939b289954d9178156464ac054b7fa130440dadf9b53d20a608e7300cb",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.003048
+  },
+  "tut_nondipole_linear": {
+   "sha256": "ea6ec283996b468881e50e87db99a005b832444f8ddafe1c0e89b4091cae3352",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002315
+  },
+  "tut_schmidt_no_spectrum": {
+   "sha256": "3606c3cfdfeca986b0c5e79f851a9ad206c93580a08fd492755893a77678e07b",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.00167
+  },
+  "tut_pair_generation_plateau": {
+   "sha256": "35ce84942bb32ea31835f4c92e14f2d16d6b3bb38e1f1663f6654d02d28ab5f2",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_hf_orbitals_xe": {
+   "sha256": "d01e5b83ce2aeda96e004bc20d782cb039b4d029333eaf663222f4128e3be97b",
+   "release": "3.3.0",
+   "reason": "The residuals that the self-consistent iteration leaves at the round-off level (the virial ratio minus 2, the energy against Saito's) are stated by their bounds: their digits differ between processors",
+   "pixels_changed": 0.005909
+  },
+  "tut_tdcis_kr_spin_orbital": {
+   "sha256": "6f3c440985ccd54168fb04025608ea13ad98715f0d72fcc5f5bbcb9979311b57",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_tdcis_xe_holes": {
+   "sha256": "65dda283de78720b665eee1f0b6d77592a4963c9c3d543f6e2699735bb2c3ef8",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_vibronic_cut": {
+   "sha256": "4f13021376505968ae2305fd819534836b197066c7c7fa5f57069f729343ed31",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.002092
+  },
+  "tut_orbitals_h2plus": {
+   "sha256": "bb682adfca5340f48c682dcd8ae3a1a104921c26b0aa5e71b332f991ff5507e6",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.005049
+  },
+  "tut_rabbitt_squeezed": {
+   "sha256": "fdc7bfa65bc1fcf4c0967184226a59ac3c5833c504fd315e639192241969ceab",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 1.0
+  },
+  "tut_maxwell_bloch_run": {
+   "sha256": "b79dbd424edb3350dedcfe55e2ed2ed0d2cfe97af138e4a31032eac95ec56339",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.008853
+  },
+  "tut_intensity_ensemble_cap": {
+   "sha256": "9075cfa01df1eaf60cffb11c8c2c77e3d832590d7bda2806cd0f5ad20c8c6a64",
+   "release": "2.36.0",
+   "reason": "the gallery's review: the views' fixes (streaking_map's defaults inside the impulsive limit, timing_jitter's share above barrier suppression, intensity_ensemble's computed headroom with its mark at the axis end, exciton_levels' 2s check, room for the last OAM label), series told apart by dashes, legend swatches for clipped bars, ellipses from the covariance; ticks with the minus sign U+2212",
+   "pixels_changed": 0.001723
+  },
+  "tut_photon_ladder_chaotic": {
+   "sha256": "f1006f728050e406e65d5763de1d6d8ac2e59d173d5b0055883d7e921d40b843",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_click_dark_counts": {
+   "sha256": "38ba53278d57fcbccb4270a1f44154cdc2e01008d9f7ff33418915d64768ac03",
+   "release": "3.1.0",
+   "reason": "the views as the figures of the paper draw them: a compared law as open points, the detectors' efficiency printed in setups, named branches, levels and widths, the beats in both timing panels, the brightness check of the Kerr map, the closed form of the squeezing's growth, the evidence graph's wrapped texts",
+   "pixels_changed": 0.004101
+  },
+  "tut_povm_time_binned": {
+   "sha256": "0997bf714e67a299360752dc6ec9c4ad881a9ec76621afc07c6bbe813f6738dd",
+   "release": "2.35.0",
+   "reason": "the cards, setups, views and renderer of the tutorials' figures after their two reviews (a legend makes room above data it would cover, reference points drawn open, footnotes drawn whole, labels kept off curves, note markers bracketed, the balanced_diodes glyph, X-ray photons keyed by name); stage 5's 27 baselines written",
+   "pixels_changed": null
+  },
+  "tut_phase_space_two_mode": {
+   "sha256": "1508845cb03d73c2125142854add9231403dd1e9e7a8e7bd91cca8a271fb5b76",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.001034
+  },
+  "tut_phase_space_ensemble": {
+   "sha256": "4e666dfd9670252daf454d4b1a58ad3109ab002f6ad0d1c04c367617e160b8bc",
+   "release": "2.36.0",
+   "reason": "the gallery's second pass: ticks with U+2212 in the mechanism panels; one top margin for a row's panels; a to-scale panel keeping the square the layout gives it (its shorter range widened); maxwell_bloch's and intensity_law's symbols told apart; three_step's grid maximum named so; electron_counting's order fitted over the shots' central fields; the Lindblad view's flat-bath caution",
+   "pixels_changed": 0.000812
+  }
+ },
+ "readme": {
+  "readme_explain": {
+   "sha256": "08bb9bf77e783f4f24321664e07acb490b4825a6cfd6c00cb9aa0fd0fdcac4c1",
+   "release": "3.0.0",
+   "reason": "3.0.0: the drawings name the library's objects as 3.0.0 names them (the presets argon-bsv and h2plus-bsv) and carry its final texts",
+   "pixels_changed": 0.001931
+  }
+ }
+}

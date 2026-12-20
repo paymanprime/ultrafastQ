@@ -1,0 +1,29 @@
+name: Dataset contribution
+description: Measured or digitized data for a comparison (docs/contributing_data.md).
+labels: ["data"]
+body:
+  - type: input
+    id: reference
+    attributes:
+      label: Publication (DOI or arXiv identifier)
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Redistribution
+      options: ["full", "moments only", "derived values only", "on request", "none"]
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: The observables, the detector and the uncertainties
+      description: What was measured, the detector and its calibration, and how the statistical and systematic uncertainties are separated.
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: The comparison you propose
+      description: The domain, the model and the acceptance criteria, to be registered before the data are compared (benchmarks.protocols).

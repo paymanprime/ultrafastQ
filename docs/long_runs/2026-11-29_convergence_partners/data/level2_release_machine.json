@@ -1,0 +1,2314 @@
+{
+ "library": "3.2.0",
+ "machine": "the release machine (two cores, one thread per rule)",
+ "rules": {
+  "clamp_focusing": {
+   "outputs": {
+    "docs/data/clamp_focusing.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "identical",
+     "values": null
+    },
+    "docs/data/clamp_focusing_grid_ar800_adk.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 82161
+    },
+    "docs/data/clamp_focusing_grid_ar800_calibrated.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 82161
+    },
+    "docs/data/clamp_focusing_grid_ar800_ppt_p1.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 82161
+    }
+   },
+   "seconds": 2494.8,
+   "status": "reproduced"
+  },
+  "clamp_theory": {
+   "outputs": {
+    "docs/data/clamp_theory.json": {
+     "added": 0,
+     "differences": 3,
+     "first": [
+      [
+       "/uniform_rescore/shapes/Ip=0.5000, omega=0.0285/Up_over_omega",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform_rescore/shapes/Ip=0.5000, omega=0.0285/x_25db",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform_rescore/shapes/Ip=0.5000, omega=0.0285/x_6db",
+       "length 11",
+       "length 12",
+       null
+      ]
+     ],
+     "max_rel": 0.0,
+     "status": "differs",
+     "values": 767
+    }
+   },
+   "seconds": 607.7,
+   "status": "differs"
+  },
+  "clamp_universality": {
+   "outputs": {
+    "docs/data/clamp_universality/Ar_800_8c_M1_adk.json": {
+     "added": 0,
+     "differences": 5,
+     "first": [
+      [
+       "/ensemble/0/end",
+       82.69828125,
+       82.573359375,
+       0.0015105740181268676
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.06942988621174431,
+       0.06928181224793548,
+       0.002132712177537598
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.1631521097898514,
+       0.1627953662135562,
+       0.002186570414288258
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.2406904736145149,
+       0.24016410528766763,
+       0.0021869096808970175
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.3196731775024793,
+       0.31897424895148085,
+       0.0021863847209797134
+      ]
+     ],
+     "max_rel": 0.0021869096808970175,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_1600_8c_M1_adk.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/c",
+       1.4924427950842059,
+       1.4891415195798565,
+       0.002211994667549767
+      ],
+      [
+       "/c_range/0",
+       1.3594794738233884,
+       1.3531195558466917,
+       0.004678200810792738
+      ],
+      [
+       "/c_range/1",
+       1.5866282096131863,
+       1.585306802088502,
+       0.0008328400545749166
+      ],
+      [
+       "/clamp_level",
+       423.53997356960735,
+       422.8317039611646,
+       0.0016722615399756948
+      ],
+      [
+       "/clamp_spread",
+       48.5112421734745,
+       49.76102218005735,
+       0.02511564175793248
+      ],
+      [
+       "/ensemble/0/end",
+       393.694883818589,
+       392.1950937849943,
+       0.0038095238095240173
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.15606465478145143,
+       0.15571341359555738,
+       0.002250613288357448
+      ],
+      [
+       "/ensemble/1/end",
+       442.2061259920635,
+       441.95611596505165,
+       0.0005653698859349153
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.23372052241974095,
+       0.23321182307084518,
+       0.0021765283751257265
+      ],
+      [
+       "/ensemble/1/pts_per_cycle",
+       1260,
+       1259,
+       0.0007936507936507937
+      ]
+     ],
+     "max_rel": 0.02511564175793248,
+     "status": "differs",
+     "values": 121
+    },
+    "docs/data/clamp_universality/H_800_16c_M1_adk.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/c",
+       1.4951945000832585,
+       1.4942879879792546,
+       0.000606283733623595
+      ],
+      [
+       "/c_range/0",
+       1.4151967729408808,
+       1.4125464202103792,
+       0.0018727803660786276
+      ],
+      [
+       "/clamp_level",
+       63.48272603170391,
+       63.46189920878724,
+       0.00032807070865661453
+      ],
+      [
+       "/clamp_spread",
+       3.9376989462209337,
+       4.000179414970937,
+       0.015619416598207028
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.06434043853239646,
+       0.0642046743185613,
+       0.0021100915214743985
+      ],
+      [
+       "/ensemble/1/end",
+       61.6057421875,
+       61.543261718749996,
+       0.0010141987829615112
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.15551803462949793,
+       0.15517805639908788,
+       0.0021861016390799827
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.23232496275386408,
+       0.23181686597712042,
+       0.0021870089667547113
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.3111870793661159,
+       0.3105066940922896,
+       0.0021864187780939897
+      ],
+      [
+       "/three_step_c",
+       1.6484393325864568,
+       1.6478118192536464,
+       0.00038067117206298687
+      ]
+     ],
+     "max_rel": 0.015619416598207028,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_800_32c_M1_adk.json": {
+     "added": 0,
+     "differences": 5,
+     "first": [
+      [
+       "/ensemble/0/end",
+       43.11826171875,
+       43.0870166015625,
+       0.0007246376811593148
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.06262622401931987,
+       0.06248680037259542,
+       0.0022262821830267127
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.15182264613401514,
+       0.15148978708281208,
+       0.00219242029880867
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.22830504073961796,
+       0.2278054614637785,
+       0.0021882095735644876
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.30720848962750175,
+       0.3065371163097025,
+       0.002185399624252961
+      ]
+     ],
+     "max_rel": 0.0022262821830267127,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_800_8c_M10_adk.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 1.1380105266460314e-09,
+     "status": "within",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_800_8c_M1_adk.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "identical",
+     "values": null
+    },
+    "docs/data/clamp_universality/H_800_8c_M1_ppt.json": {
+     "added": 0,
+     "differences": 6,
+     "first": [
+      [
+       "/clamp_spread",
+       19.643069010416653,
+       19.643005741127354,
+       3.220947259599641e-06
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.0948420618321954,
+       0.09463458363745636,
+       0.002187617927435337
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.1960748648169704,
+       0.1956461901244193,
+       0.0021862806992178417
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.27480764696899285,
+       0.2742060274980774,
+       0.0021892384638894456
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.3529735809920818,
+       0.3522016190558437,
+       0.0021870246891238228
+      ],
+      [
+       "/ensemble/3/pts_per_cycle",
+       480,
+       479,
+       0.0020833333333333333
+      ]
+     ],
+     "max_rel": 0.0021892384638894456,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_800_8c_M2_adk.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/c",
+       1.3251848500268324,
+       1.3239227730834304,
+       0.0009523780349408717
+      ],
+      [
+       "/c_range/1",
+       1.3886670665109846,
+       1.3847032359381855,
+       0.002854413896887637
+      ],
+      [
+       "/clamp_level",
+       69.66825919939338,
+       69.62656850961538,
+       0.0005984172743382808
+      ],
+      [
+       "/clamp_spread",
+       5.382121348180078,
+       5.257049278846139,
+       0.023238433554871634
+      ],
+      [
+       "/ensemble/0/ionization",
+       0.040189999854031815,
+       0.03992262975083786,
+       0.0066526525047283375
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.1476309964925004,
+       0.14675051336037268,
+       0.005964080396710193
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.25437187903814124,
+       0.25285396902863855,
+       0.0059672870100357595
+      ],
+      [
+       "/ensemble/3/coherent_end",
+       44.72856800766284,
+       44.72848557692308,
+       1.8429103240061174e-06
+      ],
+      [
+       "/ensemble/3/end",
+       71.71563697318008,
+       71.59056490384614,
+       0.001743999978424689
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.370979767726468,
+       0.3687660097115478,
+       0.005967328160473811
+      ]
+     ],
+     "max_rel": 0.023238433554871634,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/H_800_8c_M4_adk.json": {
+     "added": 0,
+     "differences": 4,
+     "first": [
+      [
+       "/ensemble/0/ionization",
+       0.016439693157545898,
+       0.016436896134026185,
+       0.00017013842611952494
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.11477002825748381,
+       0.11475361211957058,
+       0.00014303506030684685
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.24588439883754945,
+       0.24584937551709274,
+       0.00014243815639499363
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.4066556624120936,
+       0.40659772773276726,
+       0.00014246618129626644
+      ]
+     ],
+     "max_rel": 0.00017013842611952494,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/clamp_universality/Xe_800_8c_M1_adk.json": {
+     "added": 0,
+     "differences": 4,
+     "first": [
+      [
+       "/ensemble/0/ionization",
+       0.07160444122352269,
+       0.07145104182853809,
+       0.002142316766438309
+      ],
+      [
+       "/ensemble/1/ionization",
+       0.16625820572325728,
+       0.16589464423091124,
+       0.002186728112242462
+      ],
+      [
+       "/ensemble/2/ionization",
+       0.24402861736069442,
+       0.24349495753920758,
+       0.0021868739300278436
+      ],
+      [
+       "/ensemble/3/ionization",
+       0.3230135590721311,
+       0.3223073310285887,
+       0.002186372750329846
+      ]
+     ],
+     "max_rel": 0.0021868739300278436,
+     "status": "differs",
+     "values": 128
+    }
+   },
+   "seconds": 1557.9,
+   "status": "differs"
+  },
+  "dyson_reference": {
+   "outputs": {
+    "docs/data/dyson_reference.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 32
+    },
+    "src/ultrafastq/benchmarks/data/dyson_reference.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 32
+    }
+   },
+   "seconds": 3.6,
+   "status": "reproduced"
+  },
+  "engine_numbers_sfa": {
+   "outputs": {
+    "docs/data/engine_harness_cpu.json": {
+     "added": 0,
+     "differences": 1,
+     "first": [
+      [
+       "/jax_device",
+       "missing in the rerun",
+       null,
+       null
+      ]
+     ],
+     "max_rel": 0.0,
+     "status": "differs",
+     "values": 33
+    },
+    "docs/data/engine_numbers_sfa.json": {
+     "added": 0,
+     "differences": 3,
+     "first": [
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/Up_over_omega",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/x_25db",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/x_6db",
+       "length 11",
+       "length 12",
+       null
+      ]
+     ],
+     "max_rel": 5.894213330152476e-11,
+     "status": "differs",
+     "values": 2281
+    },
+    "src/ultrafastq/benchmarks/data/engine_cells_sfa.json": {
+     "added": 0,
+     "differences": 3,
+     "first": [
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/Up_over_omega",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/x_25db",
+       "length 11",
+       "length 12",
+       null
+      ],
+      [
+       "/uniform/orbit_rescore/shapes/Ip=0.5000, omega=0.0285/x_6db",
+       "length 11",
+       "length 12",
+       null
+      ]
+     ],
+     "max_rel": 5.894213330152476e-11,
+     "status": "differs",
+     "values": 2281
+    }
+   },
+   "seconds": 448.1,
+   "status": "differs"
+  },
+  "engines_emulators": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/emulators.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "identical",
+     "values": null
+    }
+   },
+   "seconds": 96.3,
+   "status": "reproduced"
+  },
+  "engines_kraken_argon": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/kraken_argon.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/branching_32_over_12/0",
+       1.9651824728858727,
+       1.964385568905085,
+       0.0004055114432286399
+      ],
+      [
+       "/branching_32_over_12/1",
+       1.9652658126731897,
+       1.9651351644202908,
+       6.647866769796876e-05
+      ],
+      [
+       "/branching_32_over_12/2",
+       1.9643012113210765,
+       1.9646013568341187,
+       0.00015277680227500324
+      ],
+      [
+       "/model/fwhm_intensity_ev_for_measured",
+       0.16908518651118173,
+       0.16908950677185156,
+       2.5550140587082013e-05
+      ],
+      [
+       "/model/fwhm_intensity_ev_for_rrpae",
+       0.14563703844707784,
+       0.14564227252789286,
+       3.593792327026335e-05
+      ],
+      [
+       "/model/incoherent_floor",
+       0.5529830058196183,
+       0.5529733322013431,
+       1.749351819746907e-05
+      ],
+      [
+       "/model/p32",
+       0.6627621052635078,
+       0.6627472460617124,
+       2.242011375926287e-05
+      ],
+      [
+       "/model/width_rms_ev_for_measured",
+       0.07180386750485618,
+       0.07180570215064108,
+       2.5550140587094142e-05
+      ],
+      [
+       "/model/width_rms_ev_for_rrpae",
+       0.0618463558412438,
+       0.061848578550714135,
+       3.5937923270302115e-05
+      ],
+      [
+       "/sigma_mb/3p1/2/0",
+       15.314704615442533,
+       15.323285574964391,
+       0.0005599947530755146
+      ]
+     ],
+     "max_rel": 0.0005599947530755146,
+     "status": "differs",
+     "values": 39
+    }
+   },
+   "seconds": 10.0,
+   "status": "differs"
+  },
+  "engines_manybody": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/manybody.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/xenon/curves/full/partial/4d/111",
+       1.0408451180706726,
+       1.0408587213662526,
+       1.3069300665629351e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/112",
+       0.9632707136140313,
+       0.9632845563368556,
+       1.4370336089454901e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/116",
+       0.718305544195102,
+       0.718319694947288,
+       1.9699797020134128e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/117",
+       0.6711879572090755,
+       0.6712084559063325,
+       3.053998661157348e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/118",
+       0.628919038664296,
+       0.6289364486791771,
+       2.7681675815822776e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/122",
+       0.5011002469857403,
+       0.5011159483711585,
+       3.1332839174671413e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/123",
+       0.4779659245274833,
+       0.47798565673422516,
+       4.1282005984568935e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/124",
+       0.4578445142719953,
+       0.4578598002616272,
+       3.3385743022587596e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/128",
+       0.4034059447727871,
+       0.4034172411407557,
+       2.8001698531045488e-05
+      ],
+      [
+       "/xenon/curves/full/partial/4d/129",
+       0.39526985211977794,
+       0.39528298659120925,
+       3.322802113133178e-05
+      ]
+     ],
+     "max_rel": 0.7304786633915921,
+     "status": "differs",
+     "values": 3635
+    }
+   },
+   "seconds": 120.1,
+   "status": "differs"
+  },
+  "engines_nuclear_motion": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/nuclear_motion.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/character_at_0/0/2",
+       0.6733625928275775,
+       0.6406183898352871,
+       0.04862789133383737
+      ],
+      [
+       "/character_at_0/1/0",
+       8,
+       6,
+       0.25
+      ],
+      [
+       "/character_at_0/1/2",
+       0.6732362039892351,
+       0.4666713501949224,
+       0.3068237456190274
+      ],
+      [
+       "/character_at_0/2/0",
+       6,
+       8,
+       0.25
+      ],
+      [
+       "/character_at_0/2/2",
+       0.6634703479575458,
+       0.5122175442182564,
+       0.227972213385138
+      ],
+      [
+       "/character_at_0/3/0",
+       8,
+       7,
+       0.125
+      ],
+      [
+       "/character_at_0/3/1",
+       10,
+       17,
+       0.4117647058823529
+      ],
+      [
+       "/character_at_0/3/2",
+       0.16848660204923435,
+       0.11953312999220365,
+       0.2905481590917582
+      ],
+      [
+       "/character_at_0/4/0",
+       7,
+       8,
+       0.125
+      ],
+      [
+       "/character_at_0/4/2",
+       0.1981195140311144,
+       0.1881132182759669,
+       0.05050636129450656
+      ]
+     ],
+     "max_rel": 0.4762414805647913,
+     "status": "differs",
+     "values": 299
+    }
+   },
+   "seconds": 24.1,
+   "status": "differs"
+  },
+  "engines_stochastic": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/stochastic.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "identical",
+     "values": null
+    }
+   },
+   "seconds": 40.3,
+   "status": "reproduced"
+  },
+  "engines_supermodes": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/supermodes.json": {
+     "added": 0,
+     "differences": 1,
+     "first": [
+      [
+       "/tdvp/truncated_discarded",
+       0.0009924026723894925,
+       0.000991915062990578,
+       0.0004913422872396025
+      ]
+     ],
+     "max_rel": 0.0004913422872396025,
+     "status": "differs",
+     "values": 80
+    }
+   },
+   "seconds": 27.1,
+   "status": "differs"
+  },
+  "engines_xuv_tdcis_sbe": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/engines/xuv_tdcis_sbe.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/irecs_neon/ecs_length/0",
+       10.115270637998199,
+       10.115162781135014,
+       1.0662775821295516e-05
+      ],
+      [
+       "/irecs_neon/ecs_length/1",
+       9.282899615408638,
+       9.282833257584546,
+       7.14839401929229e-06
+      ],
+      [
+       "/irecs_neon/ecs_length/2",
+       7.895321892874904,
+       7.8952650251040914,
+       7.202717201903374e-06
+      ],
+      [
+       "/irecs_neon/ecs_length/3",
+       6.519941742208739,
+       6.519890326809286,
+       7.885867924351588e-06
+      ],
+      [
+       "/irecs_neon/ecs_length/4",
+       4.321091655270705,
+       4.321039841843427,
+       1.1990818851353555e-05
+      ],
+      [
+       "/irecs_neon/ecs_velocity/1",
+       6.943823135712348,
+       6.943833929690911,
+       1.5544695728341255e-06
+      ],
+      [
+       "/irecs_neon/ecs_vs_cap_length",
+       0.0005217611572313485,
+       0.0005337445746700364,
+       0.022451595777055203
+      ],
+      [
+       "/irecs_neon/ecs_vs_cap_velocity",
+       0.002651942790821926,
+       0.002651319633473981,
+       0.00023498144458547788
+      ],
+      [
+       "/irecs_neon/velocity_over_length_minus_1/0",
+       -0.24572514091152076,
+       -0.24571676650622032,
+       3.408037642942259e-05
+      ],
+      [
+       "/irecs_neon/velocity_over_length_minus_1/1",
+       -0.25197692279400163,
+       -0.2519704128028535,
+       2.5835664139265375e-05
+      ]
+     ],
+     "max_rel": 0.022451595777055203,
+     "status": "differs",
+     "values": 95
+    }
+   },
+   "seconds": 73.2,
+   "status": "differs"
+  },
+  "ensemble_levels": {
+   "outputs": {
+    "docs/data/ensemble_levels.json": {
+     "added": 0,
+     "differences": 4,
+     "first": [
+      [
+       "/M1_int/1",
+       0.2838250353605438,
+       0.2832044204680132,
+       0.002186610817267248
+      ],
+      [
+       "/M4_amp/0",
+       58.485375,
+       66.7333125,
+       0.12359550561797752
+      ],
+      [
+       "/M4_amp/1",
+       0.34427769970490774,
+       0.3336217740662615,
+       0.030951541873841432
+      ],
+      [
+       "/M4_int/1",
+       0.33363315104636887,
+       0.33358561843142737,
+       0.00014246970000561258
+      ]
+     ],
+     "max_rel": 0.12359550561797752,
+     "status": "differs",
+     "values": 12
+    }
+   },
+   "seconds": 267.7,
+   "status": "differs"
+  },
+  "fock_convergence": {
+   "outputs": {
+    "docs/data/convergence.json": {
+     "added": 0,
+     "differences": 3,
+     "first": [
+      [
+       "/qedhhg_fock",
+       "length 12",
+       "length 13",
+       null
+      ],
+      [
+       "/qedhhg_fock_grid_limit/spacings/0",
+       0.05,
+       0.025,
+       0.5
+      ],
+      [
+       "/qedhhg_fock_grid_limit/spacings/1",
+       0.025,
+       0.0125,
+       0.5
+      ]
+     ],
+     "max_rel": 0.5,
+     "status": "differs",
+     "values": 127
+    }
+   },
+   "seconds": 3794.1,
+   "status": "differs"
+  },
+  "focused_end_measures": {
+   "outputs": {
+    "docs/data/focused_end_measures.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 822
+    }
+   },
+   "seconds": 2268.6,
+   "status": "reproduced"
+  },
+  "headroom_replicas_analysis": {
+   "outputs": {
+    "docs/long_runs/2026-10-15_headroom_replicas/data/derived.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 2243
+    },
+    "src/ultrafastq/benchmarks/data/long_runs/2026-10-15_headroom_replicas.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 2243
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/ar_1600nm_13c_ppt_p_3d.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 73
+    }
+   },
+   "seconds": 16.3,
+   "status": "reproduced"
+  },
+  "ionic_coherence_ata": {
+   "outputs": {
+    "docs/data/ionic_coherence_ata.json": {
+     "added": 3,
+     "differences": 10,
+     "first": [
+      [
+       "/kr_l10_full/ionization",
+       0.043523093295391835,
+       0.043523104346081753,
+       2.539039915631625e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p1/2 mj=+1/2",
+       0.00607655294319478,
+       0.006076554616332396,
+       2.753431380019086e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p1/2 mj=-1/2",
+       0.006076552943194782,
+       0.0060765546163324006,
+       2.7534313843012564e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=+1/2",
+       0.018971874752312455,
+       0.018971879354508513,
+       2.42579871623498e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=+3/2",
+       0.0013636417756443403,
+       0.0013636422535640504,
+       3.50472940282618e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=-1/2",
+       0.01897187475231243,
+       0.018971879354508538,
+       2.425798741837215e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=-3/2",
+       0.0013636417756443427,
+       0.0013636422535640517,
+       3.504729394875395e-07
+      ],
+      [
+       "/kr_l10_full/retrieval/depth_I",
+       2.548386195063542,
+       2.5484870872780334,
+       3.958906246574249e-05
+      ],
+      [
+       "/kr_l10_full/retrieval/depth_J",
+       0.1591285854504498,
+       0.15913488023759043,
+       3.95563004868718e-05
+      ],
+      [
+       "/kr_l10_full/retrieval/g",
+       0.6368053787476323,
+       0.6368305798413229,
+       3.957268147646005e-05
+      ]
+     ],
+     "max_rel": 3.958906246574249e-05,
+     "status": "differs",
+     "values": 291
+    },
+    "src/ultrafastq/benchmarks/data/ionic_coherence_ata.json": {
+     "added": 3,
+     "differences": 10,
+     "first": [
+      [
+       "/kr_l10_full/ionization",
+       0.043523093295391835,
+       0.043523104346081753,
+       2.539039915631625e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p1/2 mj=+1/2",
+       0.00607655294319478,
+       0.006076554616332396,
+       2.753431380019086e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p1/2 mj=-1/2",
+       0.006076552943194782,
+       0.0060765546163324006,
+       2.7534313843012564e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=+1/2",
+       0.018971874752312455,
+       0.018971879354508513,
+       2.42579871623498e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=+3/2",
+       0.0013636417756443403,
+       0.0013636422535640504,
+       3.50472940282618e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=-1/2",
+       0.01897187475231243,
+       0.018971879354508538,
+       2.425798741837215e-07
+      ],
+      [
+       "/kr_l10_full/populations/4p3/2 mj=-3/2",
+       0.0013636417756443427,
+       0.0013636422535640517,
+       3.504729394875395e-07
+      ],
+      [
+       "/kr_l10_full/retrieval/depth_I",
+       2.548386195063542,
+       2.5484870872780334,
+       3.958906246574249e-05
+      ],
+      [
+       "/kr_l10_full/retrieval/depth_J",
+       0.1591285854504498,
+       0.15913488023759043,
+       3.95563004868718e-05
+      ],
+      [
+       "/kr_l10_full/retrieval/g",
+       0.6368053787476323,
+       0.6368305798413229,
+       3.957268147646005e-05
+      ]
+     ],
+     "max_rel": 3.958906246574249e-05,
+     "status": "differs",
+     "values": 291
+    }
+   },
+   "seconds": 808.3,
+   "status": "differs"
+  },
+  "native_tdse3d_analysis": {
+   "outputs": {
+    "docs/data/clamp_cep1600_ensembles.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "identical",
+     "values": null
+    },
+    "docs/long_runs/2026-10-09_native_tdse3d/data/derived.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 3965
+    },
+    "src/ultrafastq/benchmarks/data/long_runs/2026-10-09_native_tdse3d.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 3965
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/ar_800nm_8c_ppt_p_3d.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 73
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_1600nm_8c_ppt_exact.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 70
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_16c_ppt_exact.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 76
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_32c_ppt_exact.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 73
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_4c_ppt_exact.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 82
+    },
+    "src/ultrafastq/strong_field/data/rate_calibrations/xe_800nm_8c_ppt_p_3d.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 73
+    }
+   },
+   "seconds": 14.2,
+   "status": "reproduced"
+  },
+  "native_tdse3d_argon_grids": {
+   "outputs": {
+    "docs/data/argon_grid_1600nm.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 561789
+    },
+    "docs/data/argon_grid_800nm.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 82161
+    },
+    "docs/long_runs/2026-10-09_native_tdse3d/data/argon_grids.json": {
+     "added": 3,
+     "differences": 2,
+     "first": [
+      [
+       "/m3_grid_ar.npz",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/m4_grid_ar1600.npz",
+       "missing in the rerun",
+       null,
+       null
+      ]
+     ],
+     "max_rel": 0.0,
+     "status": "differs",
+     "values": 3
+    }
+   },
+   "seconds": 1418.5,
+   "status": "differs"
+  },
+  "node_scan": {
+   "outputs": {
+    "docs/data/node_scan.json": {
+     "added": 0,
+     "differences": 2,
+     "first": [
+      [
+       "/ppt_exact|2.00e+14|48",
+       98.59698153409092,
+       98.47201704545454,
+       0.0012674271229405933
+      ],
+      [
+       "/ppt_exact|7.50e+13|48",
+       74.47883522727273,
+       74.35387073863636,
+       0.0016778523489933128
+      ]
+     ],
+     "max_rel": 0.0016778523489933128,
+     "status": "differs",
+     "values": 24
+    }
+   },
+   "seconds": 772.0,
+   "status": "differs"
+  },
+  "observability_certified": {
+   "outputs": {
+    "docs/data/observability_certified.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/models/adk/configurations/0.35|1 mbar, 1 mm, peak plasma/bsv_nodes24/40.0",
+       93.227,
+       93.102,
+       0.0013408132837053643
+      ],
+      [
+       "/models/adk/configurations/0.35|10 mbar, 3 mm, peak plasma/bsv_nodes24/40.0",
+       68.233,
+       68.108,
+       0.001831958143420339
+      ],
+      [
+       "/models/adk/configurations/0.35|single atom/bsv_nodes24/40.0",
+       119.22,
+       118.22,
+       0.008387854386847844
+      ],
+      [
+       "/models/adk/configurations/0.7|single atom/bsv_nodes24/20.0",
+       95.601,
+       95.476,
+       0.0013075177037897092
+      ],
+      [
+       "/models/adk/configurations/0.7|single atom/bsv_nodes24/40.0",
+       129.593,
+       129.468,
+       0.0009645582708942614
+      ],
+      [
+       "/models/calibrated/configurations/0.35|single atom/bsv_nodes24/20.0",
+       87.478,
+       87.353,
+       0.001428930702576648
+      ],
+      [
+       "/models/calibrated/configurations/0.5|single atom/bsv_nodes24/25.0",
+       91.352,
+       91.477,
+       0.0013664637012582397
+      ],
+      [
+       "/models/calibrated/configurations/0.7|10 mbar, 3 mm, peak plasma/bsv_nodes24/25.0",
+       51.862,
+       50.362,
+       0.028922910801743085
+      ],
+      [
+       "/models/calibrated/configurations/0.7|focal average/bsv_nodes24/40.0",
+       107.223,
+       107.348,
+       0.0011644371576554756
+      ],
+      [
+       "/models/calibrated/configurations/0.7|single atom/bsv_nodes24/25.0",
+       92.602,
+       97.351,
+       0.0487822415794393
+      ]
+     ],
+     "max_rel": 0.0487822415794393,
+     "status": "differs",
+     "values": 5898
+    }
+   },
+   "seconds": 1657.0,
+   "status": "differs"
+  },
+  "pyscf_h2plus": {
+   "outputs": {
+    "src/ultrafastq/benchmarks/data/external/pyscf_h2plus_r2.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 16
+    }
+   },
+   "seconds": 2.6,
+   "status": "reproduced"
+  },
+  "qed_mode_chain": {
+   "outputs": {
+    "docs/data/qed_mode_chain.json": {
+     "added": 0,
+     "differences": 1,
+     "first": [
+      [
+       "/dense/cut_4",
+       "missing in the rerun",
+       null,
+       null
+      ]
+     ],
+     "max_rel": 5.115281284654714e-10,
+     "status": "differs",
+     "values": 489
+    },
+    "src/ultrafastq/benchmarks/data/qed_mode_chain.json": {
+     "added": 0,
+     "differences": 1,
+     "first": [
+      [
+       "/dense/cut_4",
+       "missing in the rerun",
+       null,
+       null
+      ]
+     ],
+     "max_rel": 5.115281284654714e-10,
+     "status": "differs",
+     "values": 489
+    }
+   },
+   "seconds": 5481.1,
+   "status": "differs"
+  },
+  "quantum_orbits": {
+   "outputs": {
+    "docs/data/quantum_orbits.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/clamp/0/grid_gaussian/c",
+       1.6325595085495515,
+       1.6344292161871443,
+       0.0011439514290833514
+      ],
+      [
+       "/clamp/0/grid_gaussian/c_range/0",
+       1.573639777748595,
+       1.5795765452625559,
+       0.0037584550946684054
+      ],
+      [
+       "/clamp/0/grid_gaussian/c_range/1",
+       1.693685293573797,
+       1.6911867112347454,
+       0.001475234123205586
+      ],
+      [
+       "/clamp/0/grid_gaussian/clamp_level",
+       80.10901840073723,
+       80.16114980652097,
+       0.0006503325602185822
+      ],
+      [
+       "/clamp/0/qo/all/c",
+       1.6774472427327949,
+       1.6762341700208523,
+       0.00072316593991137
+      ],
+      [
+       "/clamp/0/qo/all/c_range/0",
+       1.6039754849299117,
+       1.6024852534529088,
+       0.0009290861930274503
+      ],
+      [
+       "/clamp/0/qo/all/c_range/1",
+       1.7649245597982766,
+       1.7638173818664786,
+       0.0006273230918858521
+      ],
+      [
+       "/clamp/0/qo/all/clamp_level",
+       81.67302030909092,
+       81.63962806666652,
+       0.0004088527924891879
+      ],
+      [
+       "/clamp/0/qo/all/ensemble/0/end",
+       63.440051274379904,
+       63.42331962964105,
+       0.0002637394580040541
+      ],
+      [
+       "/clamp/0/qo/all/ensemble/1/end",
+       83.74035777046632,
+       83.7164783317578,
+       0.0002851604572071832
+      ]
+     ],
+     "max_rel": 0.004461134938899182,
+     "status": "differs",
+     "values": 739
+    },
+    "src/ultrafastq/benchmarks/data/quantum_orbits.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/clamp/0/grid_gaussian/c",
+       1.6325595085495515,
+       1.6344292161871443,
+       0.0011439514290833514
+      ],
+      [
+       "/clamp/0/grid_gaussian/c_range/0",
+       1.573639777748595,
+       1.5795765452625559,
+       0.0037584550946684054
+      ],
+      [
+       "/clamp/0/grid_gaussian/c_range/1",
+       1.693685293573797,
+       1.6911867112347454,
+       0.001475234123205586
+      ],
+      [
+       "/clamp/0/grid_gaussian/clamp_level",
+       80.10901840073723,
+       80.16114980652097,
+       0.0006503325602185822
+      ],
+      [
+       "/clamp/0/qo/all/c",
+       1.6774472427327949,
+       1.6762341700208523,
+       0.00072316593991137
+      ],
+      [
+       "/clamp/0/qo/all/c_range/0",
+       1.6039754849299117,
+       1.6024852534529088,
+       0.0009290861930274503
+      ],
+      [
+       "/clamp/0/qo/all/c_range/1",
+       1.7649245597982766,
+       1.7638173818664786,
+       0.0006273230918858521
+      ],
+      [
+       "/clamp/0/qo/all/clamp_level",
+       81.67302030909092,
+       81.63962806666652,
+       0.0004088527924891879
+      ],
+      [
+       "/clamp/0/qo/all/ensemble/0/end",
+       63.440051274379904,
+       63.42331962964105,
+       0.0002637394580040541
+      ],
+      [
+       "/clamp/0/qo/all/ensemble/1/end",
+       83.74035777046632,
+       83.7164783317578,
+       0.0002851604572071832
+      ]
+     ],
+     "max_rel": 0.004461134938899182,
+     "status": "differs",
+     "values": 739
+    }
+   },
+   "seconds": 2951.2,
+   "status": "differs"
+  },
+  "sfa_electron_clamp": {
+   "outputs": {
+    "docs/data/electron_clamp/sfa_Ar_M1_refined.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 128
+    },
+    "docs/data/electron_clamp/sfa_Ar_M1_x0.35.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 47
+    },
+    "docs/data/electron_clamp/sfa_Ar_M1_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 5.95059327679337e-06,
+     "status": "within",
+     "values": 77238
+    },
+    "docs/data/electron_clamp/sfa_Ar_M1_x0.50.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 47
+    },
+    "docs/data/electron_clamp/sfa_Ar_M1_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 5.95059327679337e-06,
+     "status": "within",
+     "values": 77238
+    },
+    "docs/data/electron_clamp/sfa_H_M1_refined.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e/0.35",
+       4.311820416584922,
+       4.312108664158024,
+       6.684608286840234e-05
+      ],
+      [
+       "/orbit_c_e/0.50",
+       6.818775674019247,
+       6.819289576049926,
+       7.536005399801855e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/midpoints",
+       4.361998299557522,
+       4.372981881733136,
+       0.0025116916723333877
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/refined",
+       4.364929154268537,
+       4.376096474994623,
+       0.0025518908894941084
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/registered",
+       4.681063209104026,
+       4.703596989696038,
+       0.004790754956552667
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/midpoints",
+       6.293751578842012,
+       6.294902130211861,
+       0.0001827751005575355
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/refined",
+       6.310117125831434,
+       6.311240822790872,
+       0.00017804691517706579
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/registered",
+       6.23372014682351,
+       6.234711592102909,
+       0.00015902023128942997
+      ],
+      [
+       "/orbit_level",
+       5.565298045302084,
+       5.565699120103975,
+       7.206189074114137e-05
+      ],
+      [
+       "/orbit_level_same_quadrature/midpoints",
+       5.327874939199766,
+       5.3339420059724985,
+       0.0011374452076791733
+      ]
+     ],
+     "max_rel": 0.004790754956552667,
+     "status": "differs",
+     "values": 128
+    },
+    "docs/data/electron_clamp/sfa_H_M1_x0.35.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e",
+       4.311820416584922,
+       4.312108664158024,
+       6.684608286840234e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature",
+       4.681063209104026,
+       4.703596989696038,
+       0.004790754956552667
+      ],
+      [
+       "/orbit_ensemble_end",
+       42.62818560673149,
+       42.66286621981977,
+       0.0008128992766117852
+      ],
+      [
+       "/orbit_ensemble_end_same_quadrature",
+       43.10570750488273,
+       43.20519235346757,
+       0.0023026132546971998
+      ],
+      [
+       "/orbit_single_ends/11.0",
+       73.42580171640721,
+       73.42846888121362,
+       3.632330684609061e-05
+      ],
+      [
+       "/orbit_single_ends/2.0",
+       21.716186888610128,
+       21.717296115043123,
+       5.107571527867436e-05
+      ],
+      [
+       "/orbit_single_ends/2.8",
+       29.170891401612984,
+       29.173089147544342,
+       7.533470042349758e-05
+      ],
+      [
+       "/orbit_single_ends/4.0",
+       39.9542074178676,
+       39.95811870296209,
+       9.788461572889218e-05
+      ],
+      [
+       "/orbit_single_ends/5.6",
+       46.698379543343,
+       46.70087465352001,
+       5.342748279384691e-05
+      ],
+      [
+       "/orbit_single_ends/8.0",
+       64.84466079509272,
+       64.84935231701304,
+       7.234493102393867e-05
+      ]
+     ],
+     "max_rel": 0.004790754956552667,
+     "status": "differs",
+     "values": 47
+    },
+    "docs/data/electron_clamp/sfa_H_M1_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 7.122295642147947e-07,
+     "status": "within",
+     "values": 118443
+    },
+    "docs/data/electron_clamp/sfa_H_M1_x0.50.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e",
+       6.818775674019247,
+       6.819289576049926,
+       7.536005399801855e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature",
+       6.23372014682351,
+       6.234711592102909,
+       0.00015902023128942997
+      ],
+      [
+       "/orbit_ensemble_end",
+       55.94373165875398,
+       55.98871634170764,
+       0.0008034598021341593
+      ],
+      [
+       "/orbit_ensemble_end_same_quadrature",
+       52.152653253983836,
+       52.16390051984969,
+       0.00021561397352896954
+      ],
+      [
+       "/orbit_single_ends/11.0",
+       73.42580171640721,
+       73.42846888121362,
+       3.632330684609061e-05
+      ],
+      [
+       "/orbit_single_ends/2.0",
+       21.716186888610128,
+       21.717296115043123,
+       5.107571527867436e-05
+      ],
+      [
+       "/orbit_single_ends/2.8",
+       29.170891401612984,
+       29.173089147544342,
+       7.533470042349758e-05
+      ],
+      [
+       "/orbit_single_ends/4.0",
+       39.9542074178676,
+       39.95811870296209,
+       9.788461572889218e-05
+      ],
+      [
+       "/orbit_single_ends/5.6",
+       46.698379543343,
+       46.70087465352001,
+       5.342748279384691e-05
+      ],
+      [
+       "/orbit_single_ends/8.0",
+       64.84466079509272,
+       64.84935231701304,
+       7.234493102393867e-05
+      ]
+     ],
+     "max_rel": 0.0008034598021341593,
+     "status": "differs",
+     "values": 47
+    },
+    "docs/data/electron_clamp/sfa_H_M1_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 7.122295642147947e-07,
+     "status": "within",
+     "values": 118443
+    },
+    "docs/data/electron_clamp/sfa_M4_refined.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 92
+    },
+    "docs/data/electron_clamp/sfa_M4_x0.35.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 39
+    },
+    "docs/data/electron_clamp/sfa_M4_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 4.586656814353773e-06,
+     "status": "within",
+     "values": 28593
+    },
+    "docs/data/electron_clamp/sfa_M4_x0.50.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 39
+    },
+    "docs/data/electron_clamp/sfa_M4_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 4.586656814353773e-06,
+     "status": "within",
+     "values": 28593
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_Ar_M1_refined.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 128
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_Ar_M1_x0.35.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 47
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_Ar_M1_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 5.95059327679337e-06,
+     "status": "within",
+     "values": 77238
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_Ar_M1_x0.50.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 47
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_Ar_M1_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 5.95059327679337e-06,
+     "status": "within",
+     "values": 77238
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_H_M1_refined.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e/0.35",
+       4.311820416584922,
+       4.312108664158024,
+       6.684608286840234e-05
+      ],
+      [
+       "/orbit_c_e/0.50",
+       6.818775674019247,
+       6.819289576049926,
+       7.536005399801855e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/midpoints",
+       4.361998299557522,
+       4.372981881733136,
+       0.0025116916723333877
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/refined",
+       4.364929154268537,
+       4.376096474994623,
+       0.0025518908894941084
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.35/registered",
+       4.681063209104026,
+       4.703596989696038,
+       0.004790754956552667
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/midpoints",
+       6.293751578842012,
+       6.294902130211861,
+       0.0001827751005575355
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/refined",
+       6.310117125831434,
+       6.311240822790872,
+       0.00017804691517706579
+      ],
+      [
+       "/orbit_c_e_same_quadrature/0.50/registered",
+       6.23372014682351,
+       6.234711592102909,
+       0.00015902023128942997
+      ],
+      [
+       "/orbit_level",
+       5.565298045302084,
+       5.565699120103975,
+       7.206189074114137e-05
+      ],
+      [
+       "/orbit_level_same_quadrature/midpoints",
+       5.327874939199766,
+       5.3339420059724985,
+       0.0011374452076791733
+      ]
+     ],
+     "max_rel": 0.004790754956552667,
+     "status": "differs",
+     "values": 128
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_H_M1_x0.35.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e",
+       4.311820416584922,
+       4.312108664158024,
+       6.684608286840234e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature",
+       4.681063209104026,
+       4.703596989696038,
+       0.004790754956552667
+      ],
+      [
+       "/orbit_ensemble_end",
+       42.62818560673149,
+       42.66286621981977,
+       0.0008128992766117852
+      ],
+      [
+       "/orbit_ensemble_end_same_quadrature",
+       43.10570750488273,
+       43.20519235346757,
+       0.0023026132546971998
+      ],
+      [
+       "/orbit_single_ends/11.0",
+       73.42580171640721,
+       73.42846888121362,
+       3.632330684609061e-05
+      ],
+      [
+       "/orbit_single_ends/2.0",
+       21.716186888610128,
+       21.717296115043123,
+       5.107571527867436e-05
+      ],
+      [
+       "/orbit_single_ends/2.8",
+       29.170891401612984,
+       29.173089147544342,
+       7.533470042349758e-05
+      ],
+      [
+       "/orbit_single_ends/4.0",
+       39.9542074178676,
+       39.95811870296209,
+       9.788461572889218e-05
+      ],
+      [
+       "/orbit_single_ends/5.6",
+       46.698379543343,
+       46.70087465352001,
+       5.342748279384691e-05
+      ],
+      [
+       "/orbit_single_ends/8.0",
+       64.84466079509272,
+       64.84935231701304,
+       7.234493102393867e-05
+      ]
+     ],
+     "max_rel": 0.004790754956552667,
+     "status": "differs",
+     "values": 47
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_H_M1_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 7.122295642147947e-07,
+     "status": "within",
+     "values": 118443
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_H_M1_x0.50.json": {
+     "added": 0,
+     "differences": 10,
+     "first": [
+      [
+       "/orbit_c_e",
+       6.818775674019247,
+       6.819289576049926,
+       7.536005399801855e-05
+      ],
+      [
+       "/orbit_c_e_same_quadrature",
+       6.23372014682351,
+       6.234711592102909,
+       0.00015902023128942997
+      ],
+      [
+       "/orbit_ensemble_end",
+       55.94373165875398,
+       55.98871634170764,
+       0.0008034598021341593
+      ],
+      [
+       "/orbit_ensemble_end_same_quadrature",
+       52.152653253983836,
+       52.16390051984969,
+       0.00021561397352896954
+      ],
+      [
+       "/orbit_single_ends/11.0",
+       73.42580171640721,
+       73.42846888121362,
+       3.632330684609061e-05
+      ],
+      [
+       "/orbit_single_ends/2.0",
+       21.716186888610128,
+       21.717296115043123,
+       5.107571527867436e-05
+      ],
+      [
+       "/orbit_single_ends/2.8",
+       29.170891401612984,
+       29.173089147544342,
+       7.533470042349758e-05
+      ],
+      [
+       "/orbit_single_ends/4.0",
+       39.9542074178676,
+       39.95811870296209,
+       9.788461572889218e-05
+      ],
+      [
+       "/orbit_single_ends/5.6",
+       46.698379543343,
+       46.70087465352001,
+       5.342748279384691e-05
+      ],
+      [
+       "/orbit_single_ends/8.0",
+       64.84466079509272,
+       64.84935231701304,
+       7.234493102393867e-05
+      ]
+     ],
+     "max_rel": 0.0008034598021341593,
+     "status": "differs",
+     "values": 47
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_H_M1_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 7.122295642147947e-07,
+     "status": "within",
+     "values": 118443
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_M4_refined.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 92
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_M4_x0.35.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 39
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_M4_x0.35_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 4.586656814353773e-06,
+     "status": "within",
+     "values": 28593
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_M4_x0.50.json": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 0.0,
+     "status": "within",
+     "values": 39
+    },
+    "src/ultrafastq/benchmarks/data/electron_clamp/sfa_M4_x0.50_spectra.npz": {
+     "added": 0,
+     "differences": 0,
+     "first": [],
+     "max_rel": 4.586656814353773e-06,
+     "status": "within",
+     "values": 28593
+    }
+   },
+   "seconds": 14149.3,
+   "status": "differs"
+  },
+  "tdse3d_kernels_and_fields": {
+   "outputs": {
+    "docs/data/tdse3d_kernels_and_fields.json": {
+     "added": 0,
+     "differences": 5,
+     "first": [
+      [
+       "/two_colour/weak_ratio",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/two_colour/weak_second_colour",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/velocity/threads_2",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/xp/numba_s",
+       229.85694434300058,
+       11.926356072999624,
+       0.9481140058348523
+      ],
+      [
+       "/xp/xp_numpy_s",
+       45.65504287499971,
+       43.82362541800012,
+       0.04011424240721623
+      ]
+     ],
+     "max_rel": 0.9481140058348523,
+     "status": "differs",
+     "values": 269
+    },
+    "src/ultrafastq/benchmarks/data/tdse3d_kernels_and_fields.json": {
+     "added": 0,
+     "differences": 5,
+     "first": [
+      [
+       "/two_colour/weak_ratio",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/two_colour/weak_second_colour",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/velocity/threads_2",
+       "missing in the rerun",
+       null,
+       null
+      ],
+      [
+       "/xp/numba_s",
+       229.85694434300058,
+       11.926356072999624,
+       0.9481140058348523
+      ],
+      [
+       "/xp/xp_numpy_s",
+       45.65504287499971,
+       43.82362541800012,
+       0.04011424240721623
+      ]
+     ],
+     "max_rel": 0.9481140058348523,
+     "status": "differs",
+     "values": 269
+    }
+   },
+   "seconds": 215.1,
+   "status": "differs"
+  }
+ }
+}

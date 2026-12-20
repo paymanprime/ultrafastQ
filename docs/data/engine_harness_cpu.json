@@ -1,0 +1,204 @@
+{
+ "backend": "numpy",
+ "engines": {
+  "continuum_solve": {
+   "asymptotic_exponent": 0.762,
+   "exponent": 0.513,
+   "peak_mb": [
+    0.384,
+    0.707,
+    1.354,
+    2.648
+   ],
+   "seconds": [
+    0.001054,
+    0.001245,
+    0.001798,
+    0.003049
+   ],
+   "sizes": [
+    60,
+    120,
+    240,
+    480
+   ],
+   "what": "one scattering state (banded solve and Coulomb matching) against the radius of the grid (a.u.)"
+  },
+  "fano_kernel": {
+   "asymptotic_exponent": -0.869,
+   "exponent": 0.299,
+   "peak_mb": [
+    0.111,
+    0.114,
+    0.118
+   ],
+   "seconds": [
+    0.014412,
+    0.023644,
+    0.017651
+   ],
+   "sizes": [
+    3,
+    5,
+    7
+   ],
+   "what": "the transient-absorption kernel with a resonance, 1 tooth, 1 delay, against n_max"
+  },
+  "kernel_source": {
+   "asymptotic_exponent": 2.129,
+   "exponent": 1.944,
+   "peak_mb": [
+    0.794,
+    1.499,
+    3.413,
+    11.554
+   ],
+   "seconds": [
+    0.017313,
+    0.053849,
+    0.220651,
+    0.965365
+   ],
+   "sizes": [
+    50,
+    100,
+    200,
+    400
+   ],
+   "what": "the connected dipole kernel of the 1D atom (256 points) against the number of source times"
+  },
+  "krylov_fixed_jax": {
+   "asymptotic_exponent": 1.203,
+   "exponent": 1.018,
+   "peak_mb": [
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "seconds": [
+    0.00169,
+    0.01579,
+    0.130059,
+    2.074254
+   ],
+   "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000
+   ],
+   "what": "one fixed-size Krylov exponential (m = 20) under jax.jit against the dimension"
+  },
+  "lanczos_expm": {
+   "asymptotic_exponent": 1.245,
+   "exponent": 1.037,
+   "peak_mb": [
+    0.935,
+    9.465,
+    96.136,
+    961.309
+   ],
+   "seconds": [
+    0.002088,
+    0.014255,
+    0.153596,
+    2.697849
+   ],
+   "sizes": [
+    1000,
+    10000,
+    100000,
+    1000000
+   ],
+   "what": "one Krylov exponential (tolerance 1e-10) of a random tridiagonal matrix against its dimension"
+  },
+  "tdse1d_cfm4_step": {
+   "asymptotic_exponent": 0.389,
+   "exponent": 0.353,
+   "peak_mb": [
+    0.255,
+    0.487,
+    0.936,
+    1.897
+   ],
+   "seconds": [
+    0.104236,
+    0.114772,
+    0.160731,
+    0.210471
+   ],
+   "sizes": [
+    256,
+    512,
+    1024,
+    2048
+   ],
+   "what": "the 1D TDSE, CFM4 with Lanczos exponentials, two steps of 0.27 a.u. against the grid points"
+  },
+  "tdse1d_split_step": {
+   "asymptotic_exponent": 1.084,
+   "exponent": 0.675,
+   "peak_mb": [
+    0.029,
+    0.056,
+    0.111,
+    0.22,
+    0.439
+   ],
+   "seconds": [
+    0.003713,
+    0.008988,
+    0.008377,
+    0.014387,
+    0.030494
+   ],
+   "sizes": [
+    256,
+    512,
+    1024,
+    2048,
+    4096
+   ],
+   "what": "the 1D TDSE, split operator, two field intervals (11 sub-steps of 0.05 a.u.) against the grid points"
+  },
+  "tdse3d_batch_jax": {
+   "asymptotic_exponent": 0.937,
+   "exponent": 1.013,
+   "peak_mb": [
+    0.419,
+    0.525,
+    1.235,
+    4.202
+   ],
+   "seconds": [
+    0.237942,
+    1.025046,
+    4.334713,
+    15.877884
+   ],
+   "sizes": [
+    1,
+    4,
+    16,
+    64
+   ],
+   "what": "the batched 3D TDSE on JAX (l_max 8, 30 a.u.), one cycle at 0.114 a.u., against the pulses in the batch"
+  }
+ },
+ "jax_device": {
+  "jax": "0.11.2",
+  "kind": "cpu",
+  "platform": "cpu"
+ },
+ "machine": {
+  "cpus": 2,
+  "machine": "x86_64",
+  "numba_threads": 2,
+  "processor": "x86_64",
+  "python": "3.13.16",
+  "system": "Linux"
+ },
+ "quick": false,
+ "repeats": 2
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "{{name}}"
+version = "0.1.0"
+description = "A medium for ultrafastQ (plugin API {{api}}), made from the plugin template"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "ultrafastq>={{library_version}}"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+viz = ["ultrafastq[viz]>={{library_version}}"]       # to draw the medium's card (registering it needs nothing)
+
+[project.entry-points."ultrafastq.plugins"]
+{{package}} = "{{package}}:register"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# The manifest of the plugin (plugin API {{api}}): `ultrafastq plugin check` and ultrafastq.plugins.contract_check read
+# it.  kind: one of the fifteen kinds of ultrafastq.plugins.PROTOCOLS; evidence: the records of the validation suite
+# (records/<key>), identities (identities/<key>) and tests (tests/<file>) that back the plugin.
+[tool.ultrafastq.plugin]
+name = "{{name}}"
+api = "{{api}}"
+kind = "medium"
+level = "gas/plateau-model"
+approximations = ["odd harmonics of equal strength", "the cutoff of the three-step model"]
+capabilities = ["batched"]
+evidence = ["records/{{package}}_cutoff", "tests/test_plugin.py"]

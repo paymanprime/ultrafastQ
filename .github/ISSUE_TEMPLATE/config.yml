@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/paymanprime/ultrafastQ/discussions
+    about: Ask how to use the library, or discuss physics and models, in GitHub Discussions.
+  - name: Security vulnerabilities
+    url: https://github.com/paymanprime/ultrafastQ/security/advisories/new
+    about: Report a vulnerability privately (SECURITY.md), not in a public issue.

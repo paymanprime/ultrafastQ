@@ -1,0 +1,46 @@
+"""The plugin against the contract of ultrafastQ's plugin API {{api}}: the manifest, the protocol, the behaviour of a
+medium, the plugin's evidence, and its card in the visual layer."""
+from pathlib import Path
+
+import pytest
+
+import {{package}}
+from ultrafastq.plugins import contract_check
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_the_plugin_keeps_the_contract():
+    {{package}}.register()
+    r = contract_check({{package}}.PlateauMedium(), manifest=ROOT / "pyproject.toml")
+    assert r["passed"], r
+
+
+def test_the_manifest_of_the_module_is_the_manifest_of_the_project():
+    from ultrafastq.plugins import read_manifest
+    assert read_manifest({{package}}) == read_manifest(ROOT / "pyproject.toml")
+
+
+def test_a_recipe_builds_the_registered_medium():
+    from ultrafastq.recipes import run_recipe
+    {{package}}.register()
+    out = run_recipe({"driver": {"type": "CoherentDriver"}, "medium": {"type": "{{package}}.PlateauMedium", "args": {"Ip": 0.5}},
+                      "intensity_wcm2": 1e14, "wavelength_nm": 800, "n_samples": 1})
+    assert out["harmonics"].size > 0 and len(out["provenance"]["recipe_hash"]) == 64
+
+
+def test_the_medium_draws_its_card():
+    pytest.importorskip("matplotlib")
+    from ultrafastq import viz
+    from ultrafastq.viz.adapters import adapter_for, registry, roles_of, scene_of
+    {{package}}.register()
+    assert adapter_for({{package}}.PlateauMedium()) is not None
+    assert registry()["{{package}}.PlateauMedium"].registered_by.startswith("{{package}}")
+    scene = scene_of({{package}}.PlateauMedium(Ip=0.6))
+    marks = {lab.source.rpartition(".")[2]: lab.provenance for lab in scene.labels() if lab.role == "param"}
+    assert marks["Ip"] == "set" and marks["fall"] == "default"           # 0.6 is passed; fall keeps the class's 2
+    text = " ".join(lab.text for lab in scene.labels())                  # the card's notes are labels too
+    assert "available at run time" in text and "cutoff" in text and "response" in text   # listed, never called
+    roles = roles_of({{package}}.PlateauMedium())
+    assert roles.takes == ("driver",) and roles.gives == ("driver", "harmonic")
+    assert viz.draw({{package}}.PlateauMedium()).figure.description

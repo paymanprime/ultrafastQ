@@ -1,0 +1,75 @@
+{
+ "sfa": {
+  "M1": {
+   "modes": 1,
+   "n_samples": 64,
+   "classical_seconds": 4.9141979520009045,
+   "two_levels": {
+    "seconds": 39.521464993000336,
+    "ratio": 8.042302198451011,
+    "evaluations_per_sample": 8.0
+   },
+   "one_level": {
+    "seconds": 20.51743296099994,
+    "ratio": 4.175133594821083,
+    "evaluations_per_sample": 4.0
+   },
+   "two_levels_on_an_eighth": {
+    "seconds": 22.66885328599892,
+    "ratio": 4.6129304328835365,
+    "evaluations_per_sample": 4.5
+   }
+  },
+  "M4": {
+   "modes": 4,
+   "n_samples": 64,
+   "classical_seconds": 5.231117023999104,
+   "two_levels_on_an_eighth": {
+    "seconds": 96.07603659699998,
+    "ratio": 18.366256414495467,
+    "evaluations_per_sample": 18.0
+   },
+   "hutchinson_4_one_level": {
+    "seconds": 42.40208573900054,
+    "ratio": 8.105742147321497,
+    "evaluations_per_sample": 8.0
+   }
+  },
+  "target": 5.0,
+  "target_met": {
+   "two_levels": false,
+   "one_level": true,
+   "two_levels_on_an_eighth": true
+  }
+ },
+ "tdse1d": {
+  "M1": {
+   "modes": 1,
+   "n_samples": 64,
+   "classical_seconds": 17.80410350300008,
+   "two_levels": {
+    "seconds": 144.6921700619987,
+    "ratio": 8.126900073211626,
+    "evaluations_per_sample": 8.0
+   },
+   "one_level": {
+    "seconds": 75.99418966400117,
+    "ratio": 4.26835249813032,
+    "evaluations_per_sample": 4.0
+   },
+   "two_levels_on_an_eighth": {
+    "seconds": 88.26155097799892,
+    "ratio": 4.957371257874704,
+    "evaluations_per_sample": 4.5
+   }
+  },
+  "target": 10.0,
+  "target_met": {
+   "two_levels": true,
+   "one_level": true,
+   "two_levels_on_an_eighth": true
+  }
+ },
+ "note": "ratios: the time of the first Laplacian at the samples, reusing the classical values there, over the time of the classical average (the response at the same samples, batched); measured on 2 cores",
+ "runtime_s": 615.4
+}

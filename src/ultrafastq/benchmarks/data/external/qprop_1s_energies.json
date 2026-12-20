@@ -1,0 +1,14 @@
+{
+ "code": "Qprop 3.2",
+ "program": "imag_prop (imaginary-time propagation), docs/long_runs/qprop/uq",
+ "potential": "Coulomb -1/r",
+ "l": 0,
+ "energies_hartree": {
+  "0.2": -0.500151,
+  "0.15": -0.500048,
+  "0.1": -0.5000094
+ },
+ "dr_note": "radial spacing dr in bohr; Qprop's Numerov grid",
+ "provenance": "the 3D hydrogen runs (docs/long_runs.md): the 1s energies Qprop's imaginary-time propagation gave at dr 0.2, 0.15 and 0.1, recorded in the report of the 3D hydrogen runs and in docs/long_runs/qprop/adapter.py (qprop_grid), where they set dr = 0.1 for every intensity range; to the digits recorded there (the full-precision value at dr 0.1, -0.5000093885365063, is in docs/data/tdse3d/ati_meta.json)",
+ "until": "literals in benchmarks/records_survey.py (tdse3d_native/energies_match_qprop_discretization)"
+}

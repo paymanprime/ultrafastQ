@@ -1,0 +1,189 @@
+{
+ "setup": "hydrogen, the pulse of the Coulomb-orbit study; the shipped study's orbits (40 x 48 forward grid per half-cycle family, Newton to 1e-9) on its 336 final momenta; the uniform sum at the folds (coulomb_quantum_orbits(caustics='uniform', pair_cells=3)); measures of cell coulomb-orbits-sfa-identity against the full-tail reference (l_max 60) and the run with the tail cut at 40 a.u.",
+ "variants": {
+  "cut0.25": {
+   "full_tail_spa": {
+    "M1": 0.1503187716838718,
+    "M2": 0.011971698113207542,
+    "M3": 0.09497191265958246,
+    "M4": 0.8053245257079352,
+    "M5": 0.20106525127112437,
+    "hellinger2_share_above_0p3": 0.23192315166305105,
+    "hellinger2_share_axis": 0.4566393174747932,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.0605259794572231,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "full_tail_uniform": {
+    "M1": 0.15040076318503684,
+    "M2": 0.011971698113207542,
+    "M3": 0.09484111536370643,
+    "M4": 0.8056140202306162,
+    "M5": 0.2009829512584978,
+    "hellinger2_share_above_0p3": 0.23184917726236118,
+    "hellinger2_share_axis": 0.4570426982525902,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.06046896933434891,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "groups_with_both_signs_of_J": 267,
+   "min_abs_J": 0.13237497177308452,
+   "mixed_pairs": {
+    "smaller_abs_J": [
+     0.2119420522866854,
+     417.7918803759392
+    ],
+    "start_time_separation": [
+     0.8996851741126761,
+     12.488910740775282
+    ]
+   },
+   "n_orbits": 3401,
+   "n_pairs": 16,
+   "p5_uniform": {
+    "M1": 0.1677422544525673,
+    "M2": 0.01368194070080862,
+    "M3": 0.09484111536370643,
+    "M4": 0.8056140202306162,
+    "M5": 0.23338900508483698,
+    "hellinger2_share_above_0p3": 0.19022804810857402,
+    "hellinger2_share_axis": 0.4846504570912746,
+    "tdse_asym": 0.07578258121722983,
+    "yield_above_0p3": {
+     "orbits": 0.06046896933434891,
+     "tdse": 0.13415895423848462
+    }
+   },
+   "r_min_cut": 0.25,
+   "seconds": 42.333667278289795,
+   "uniform_change_max": 0.009106584136117667
+  },
+  "cut0.5": {
+   "full_tail_spa": {
+    "M1": 0.1553932589705873,
+    "M2": 0.011971698113207542,
+    "M3": 0.09355293405619466,
+    "M4": 0.809724818273833,
+    "M5": 0.20789100007481362,
+    "hellinger2_share_above_0p3": 0.2616495434385978,
+    "hellinger2_share_axis": 0.4276497802799947,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.05781260267257668,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "full_tail_uniform": {
+    "M1": 0.1553931474180566,
+    "M2": 0.011971698113207542,
+    "M3": 0.09355340576824252,
+    "M4": 0.8097248784710975,
+    "M5": 0.2078910233757002,
+    "hellinger2_share_above_0p3": 0.26164937013381456,
+    "hellinger2_share_axis": 0.42764972294684384,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.05781262761046525,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "groups_with_both_signs_of_J": 219,
+   "min_abs_J": 0.13237497177308452,
+   "mixed_pairs": {
+    "smaller_abs_J": [
+     0.2119420522866854,
+     331.6583965046526
+    ],
+    "start_time_separation": [
+     1.3595645905680414,
+     12.488910740775282
+    ]
+   },
+   "n_orbits": 3212,
+   "n_pairs": 3,
+   "p5_uniform": {
+    "M1": 0.17254236081579813,
+    "M2": 0.01368194070080862,
+    "M3": 0.09355340576824252,
+    "M4": 0.8097248784710975,
+    "M5": 0.23951335540468785,
+    "hellinger2_share_above_0p3": 0.21595441973753507,
+    "hellinger2_share_axis": 0.46099856631874037,
+    "tdse_asym": 0.07578258121722983,
+    "yield_above_0p3": {
+     "orbits": 0.05781262761046525,
+     "tdse": 0.13415895423848462
+    }
+   },
+   "r_min_cut": 0.5,
+   "seconds": 33.335654973983765,
+   "uniform_change_max": 0.009106584157147686
+  },
+  "cut1": {
+   "equals_the_shipped_map": 0.0,
+   "full_tail_spa": {
+    "M1": 0.17588830667111766,
+    "M2": 0.011971698113207542,
+    "M3": 0.09434787910856995,
+    "M4": 0.8097950030985237,
+    "M5": 0.2302140921212267,
+    "hellinger2_share_above_0p3": 0.344923195393347,
+    "hellinger2_share_axis": 0.3486272617888937,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.04903416021174648,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "full_tail_uniform": {
+    "M1": 0.17588830667111766,
+    "M2": 0.011971698113207542,
+    "M3": 0.09434787910856995,
+    "M4": 0.8097950030985237,
+    "M5": 0.2302140921212267,
+    "hellinger2_share_above_0p3": 0.344923195393347,
+    "hellinger2_share_axis": 0.3486272617888937,
+    "tdse_asym": 0.08873620570495028,
+    "yield_above_0p3": {
+     "orbits": 0.04903416021174648,
+     "tdse": 0.1263780027651789
+    }
+   },
+   "groups_with_both_signs_of_J": 58,
+   "min_abs_J": 0.13237497177308424,
+   "mixed_pairs": {
+    "smaller_abs_J": [
+     0.4002024540850147,
+     52.281227007728994
+    ],
+    "start_time_separation": [
+     4.303688450584616,
+     12.488910740775282
+    ]
+   },
+   "n_orbits": 2902,
+   "n_pairs": 0,
+   "p5_uniform": {
+    "M1": 0.19239909669318675,
+    "M2": 0.01368194070080862,
+    "M3": 0.09434787910856995,
+    "M4": 0.8097950030985237,
+    "M5": 0.2578847732196236,
+    "hellinger2_share_above_0p3": 0.29445279118217105,
+    "hellinger2_share_axis": 0.3960834270310307,
+    "tdse_asym": 0.07578258121722983,
+    "yield_above_0p3": {
+     "orbits": 0.04903416021174648,
+     "tdse": 0.13415895423848462
+    }
+   },
+   "r_min_cut": 1.0,
+   "seconds": 28.712536811828613,
+   "uniform_change_max": 0.0
+  }
+ }
+}

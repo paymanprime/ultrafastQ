@@ -1,0 +1,349 @@
+<?xml version='1.0' encoding='utf-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink='http://www.w3.org/1999/xlink' width='523.157625pt' height='715.8265pt' viewBox='0 0 523.157625 715.8265' xmlns='http://www.w3.org/2000/svg' version='1.1'>
+<metadata>
+<rdf:RDF xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:cc='http://creativecommons.org/ns#' xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
+<cc:Work>
+<dc:type rdf:resource='http://purl.org/dc/dcmitype/StillImage'/>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:Agent>
+<dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+</cc:Agent>
+</dc:creator>
+</cc:Work>
+</rdf:RDF>
+</metadata>
+<defs>
+<style type='text/css'>*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g>
+<path d='M 0 715.83 L 523.16 715.83 L 523.16 0 L 0 0 z' style='fill: #ffffff'/>
+<g>
+<g id='beam:driver.out-target.in'>
+<path d='M 192.47 74.57 L 302.63 74.57 L 318.83 74.57' style='fill: none; stroke: #d55e00; stroke-opacity: 0.25; stroke-width: 6'/>
+<path d='M 192.47 74.57 L 302.63 74.57 L 318.83 74.57' style='fill: none; stroke: #d55e00; stroke-width: 2.4'/>
+</g>
+<g id='beam:target.out-detector.in'>
+<path d='M 318.83 77 L 335.03 77 L 445.19 77' style='fill: none; stroke: #d55e00; stroke-opacity: 0.25; stroke-width: 2.7'/>
+<path d='M 318.83 77 L 335.03 77 L 445.19 77' style='fill: none; stroke: #d55e00; stroke-width: 2.4'/>
+</g>
+<g id='beam:target.out-detector.in'>
+<path d='M 318.83 72.14 L 335.03 72.14 L 445.19 72.14' style='fill: none; stroke: #cc79a7; stroke-opacity: 0.25; stroke-width: 2.7'/>
+<path d='M 318.83 72.14 L 335.03 72.14 L 445.19 72.14' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 324.01 76.68 L 324.01 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 334.38 76.68 L 334.38 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 344.75 76.68 L 344.75 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 355.12 76.68 L 355.12 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 365.49 76.68 L 365.49 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 375.85 76.68 L 375.85 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 386.22 76.68 L 386.22 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 396.59 76.68 L 396.59 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 406.96 76.68 L 406.96 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 417.33 76.68 L 417.33 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 427.69 76.68 L 427.69 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 438.06 76.68 L 438.06 67.61' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+</g>
+<g id='element:driver'>
+<path d='M 114.71 74.57 L 134.15 74.57' style='fill: none; stroke: #d55e00; stroke-width: 2.4'/>
+<path d='M 153.59 70.68 L 192.47 48.65 L 192.47 100.49 L 153.59 78.46 z' style='fill: #009e73; fill-opacity: 0.2'/>
+<path d='M 153.59 70.68 L 192.47 48.65 L 192.47 100.49 L 153.59 78.46 z' style='fill: url(#h0bda068163); stroke: #009e73; stroke-width: 0.5; stroke-linecap: round'/>
+<path d='M 135.45 87.53 L 152.29 87.53 Q 153.59 87.53 153.59 86.23 L 153.59 62.91 Q 153.59 61.61 152.29 61.61 L 135.45 61.61 Q 134.15 61.61 134.15 62.91 L 134.15 86.23 Q 134.15 87.53 135.45 87.53 z' style='fill: #56b4e9; fill-opacity: 0.3; stroke: #56b4e9; stroke-width: 0.8; stroke-linecap: round'/>
+</g>
+<g id='element:target'>
+<path d='M 309.11 106.97 L 335.03 106.97 L 335.03 42.17 L 309.11 42.17 z' style='fill: #e6e6e6; stroke: #7a7a7a; stroke-width: 0.8; stroke-linecap: round'/>
+<path d='M 302.63 106.97 L 309.11 106.97 L 309.11 42.17 L 302.63 42.17 z' style='fill: #7a7a7a; stroke: #7a7a7a; stroke-width: 0.8; stroke-linecap: round'/>
+</g>
+<g id='element:target_micro'>
+<path d='M 318.31 86.39 L 321.58 83.12 L 340.08 83.12 L 336.82 86.39 z' style='fill: #7a7a7a; fill-opacity: 0.45; stroke: #7a7a7a; stroke-width: 0.8; stroke-linecap: round'/>
+<path d='M 336.82 86.39 L 340.08 83.12 L 340.08 101.63 L 336.82 104.9 z' style='fill: #7a7a7a; fill-opacity: 0.32; stroke: #7a7a7a; stroke-width: 0.8; stroke-linecap: round'/>
+<path d='M 318.31 104.9 L 336.82 104.9 L 336.82 86.39 L 318.31 86.39 z' style='fill: #7a7a7a; fill-opacity: 0.18; stroke: #7a7a7a; stroke-width: 0.8; stroke-linecap: round'/>
+<path d='M 324.03 101.77 L 330.34 90.84' style='fill: none; stroke: #5f5f5f; stroke-linecap: round'/>
+<path d='M 331.1 89.52 L 329.41 90.74 L 330.89 91.59 z' style='fill: #5f5f5f; stroke: #5f5f5f; stroke-width: 0.5; stroke-linecap: round'/>
+</g>
+<g id='element:detector'>
+<path d='M 450.37 94.01 L 491.85 94.01 Q 497.03 94.01 497.03 88.83 L 497.03 60.31 Q 497.03 55.13 491.85 55.13 L 450.37 55.13 Q 445.19 55.13 445.19 60.31 L 445.19 88.83 Q 445.19 94.01 450.37 94.01 z' style='fill: #ffffff; stroke-dasharray: 2.4,1.6; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.8; stroke-linecap: round'/>
+</g>
+<g id='element:conditions'/>
+<g id='placeholder:detector'>
+<text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #5f5f5f" x='471.1095' y='77.298539' transform='rotate(-0 471.1095 77.298539)'>?</text>
+</g>
+<path d='M 22.32 399.46 L 51.48 399.46' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #d55e00; stroke-opacity: 0.25; stroke-width: 3.6'/>
+<path d='M 98 399.46 L 127.16 399.46' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #cc79a7; stroke-opacity: 0.25; stroke-width: 3.6'/>
+<g id='legend:driver'>
+<path d='M 22.32 399.46 L 51.48 399.46' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #d55e00; stroke-width: 2.4'/>
+</g>
+<g id='legend:harmonic'>
+<path d='M 98 399.46 L 127.16 399.46' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+</g>
+<path d='M 105.77 403.35 L 105.77 395.57' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 112.58 403.35 L 112.58 395.57' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 119.38 403.35 L 119.38 395.57' clip-path='url(#p0c8e67b176)' style='fill: none; stroke: #cc79a7; stroke-width: 1.2'/>
+<path d='M 105.65 154.15 L 201.53 154.15 Q 203.47 154.15 203.47 152.21 L 203.47 143.91 Q 203.47 141.97 201.53 141.97 L 105.65 141.97 Q 103.71 141.97 103.71 143.91 L 103.71 152.21 Q 103.71 154.15 105.65 154.15 L 105.65 154.15 z' clip-path='url(#p0c8e67b176)' style='fill: none; stroke-dasharray: 2,0.75,0.5,0.75; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.5; stroke-linejoin: miter'/>
+<path d='M 116.31 168.74 L 190.87 168.74 Q 192.81 168.74 192.81 166.8 L 192.81 158.5 Q 192.81 156.56 190.87 156.56 L 116.31 156.56 Q 114.37 156.56 114.37 158.5 L 114.37 166.8 Q 114.37 168.74 116.31 168.74 L 116.31 168.74 z' clip-path='url(#p0c8e67b176)' style='fill: none; stroke-dasharray: 1.5,1; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.5; stroke-linejoin: miter'/>
+<path d='M 240.93 149.93 L 396.73 149.93 Q 398.67 149.93 398.67 147.99 L 398.67 139.69 Q 398.67 137.75 396.73 137.75 L 240.93 137.75 Q 238.99 137.75 238.99 139.69 L 238.99 147.99 Q 238.99 149.93 240.93 149.93 L 240.93 149.93 z' clip-path='url(#p0c8e67b176)' style='fill: none; stroke-dasharray: 1.5,1; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.5; stroke-linejoin: miter'/>
+<path d='M 24.72 266.89 L 243.58 266.89 Q 245.53 266.89 245.53 264.94 L 245.53 256.65 Q 245.53 254.71 243.58 254.71 L 24.72 254.71 Q 22.77 254.71 22.77 256.65 L 22.77 264.94 Q 22.77 266.89 24.72 266.89 L 24.72 266.89 z' clip-path='url(#p0c8e67b176)' style='fill: none; stroke-dasharray: 2,0.75,0.5,0.75; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.5; stroke-linejoin: miter'/>
+<path d='M 31.3 356.38 L 237 356.38 Q 238.94 356.38 238.94 354.43 L 238.94 346.14 Q 238.94 344.19 237 344.19 L 31.3 344.19 Q 29.35 344.19 29.35 346.14 L 29.35 354.43 Q 29.35 356.38 31.3 356.38 L 31.3 356.38 z' clip-path='url(#p0c8e67b176)' style='fill: none; stroke-dasharray: 2,0.75,0.5,0.75; stroke-dashoffset: 0; stroke: #5f5f5f; stroke-width: 0.5; stroke-linejoin: miter'/>
+<g id='label:driver:0'>
+<text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='116.797312' transform='rotate(-0 153.5895 116.797312)'>BSV driver¹</text>
+</g>
+<g id='label:target:0'>
+<text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='123.277312' transform='rotate(-0 318.8295 123.277312)'>material⁸</text>
+</g>
+<g id='label:detector:0'>
+<text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #5f5f5f" x='471.1095' y='110.317312' transform='rotate(-0 471.1095 110.317312)'>detector ?¹⁴</text>
+</g>
+<g id='label:conditions:0'>
+<text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='250.933312' transform='rotate(-0 134.1495 250.933312)'>conditions</text>
+</g>
+<g id='label:driver:1'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='126.9245' transform='rotate(-0 153.5895 126.9245)'>intensity = 6.9e+11 W/cm² ⁽²⁾</text>
+</g>
+<g id='label:driver:2'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='138.3995' transform='rotate(-0 153.5895 138.3995)'>λ = 1600 nm ⁽³⁾</text>
+</g>
+<g id='label:driver:3'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='150.2685' transform='rotate(-0 153.5895 150.2685)'>cycles = 12.87 derived⁴</text>
+</g>
+<g id='label:driver:4'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='165.6315' transform='rotate(-0 153.5895 165.6315)'>CEP = 0 assumed⁵</text>
+</g>
+<g id='label:driver:5'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='178.2755' transform='rotate(-0 153.5895 178.2755)'>modes M = 1 ⁽⁶⁾</text>
+</g>
+<g id='label:driver:6'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='153.5895' y='188.2005' transform='rotate(-0 153.5895 188.2005)'>statistics = degenerate⁷</text>
+</g>
+<g id='label:target:1'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='133.4045' transform='rotate(-0 318.8295 133.4045)'>species = Mg:LiNbO3 (x-cut) ⁽⁹⁾</text>
+</g>
+<g id='label:target:2'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='146.0485' transform='rotate(-0 318.8295 146.0485)'>model = phenomenological assumed¹⁰</text>
+</g>
+<g id='label:target:3'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='158.6925' transform='rotate(-0 318.8295 158.6925)'>thickness = 6 µm ⁽¹¹⁾</text>
+</g>
+<g id='label:target:4'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='169.3925' transform='rotate(-0 318.8295 169.3925)'>band gap = 4.2 eV ⁽¹²⁾</text>
+</g>
+<g id='label:target:5'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='318.8295' y='180.8675' transform='rotate(-0 318.8295 180.8675)'>medium = film¹³</text>
+</g>
+<g id='label:conditions:1'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='263.0045' transform='rotate(-0 134.1495 263.0045)'>coherent exponents = (2.8, 4.42, 3.27, 1.98) derived¹⁵</text>
+</g>
+<g id='label:conditions:2'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='276.4235' transform='rotate(-0 134.1495 276.4235)'>coherent reference fwhm = 70 fs ⁽¹⁶⁾</text>
+</g>
+<g id='label:conditions:3'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='286.3485' transform='rotate(-0 134.1495 286.3485)'>damage intensity = 3e+12 W/cm² ⁽¹⁷⁾</text>
+</g>
+<g id='label:conditions:4'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='297.0485' transform='rotate(-0 134.1495 297.0485)'>enhancement intensity = 6.9e+11 W/cm² ⁽¹⁸⁾</text>
+</g>
+<g id='label:conditions:5'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='308.052875' transform='rotate(-0 134.1495 308.052875)'>harmonic orders = (4, 5, 6, 7) ⁽¹⁹⁾</text>
+</g>
+<g id='label:conditions:6'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='318.4485' transform='rotate(-0 134.1495 318.4485)'>max photons per pulse = 2e+13 ⁽²⁰⁾</text>
+</g>
+<g id='label:conditions:7'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='329.1485' transform='rotate(-0 134.1495 329.1485)'>mean photons per pulse = 2e+12 ⁽²¹⁾</text>
+</g>
+<g id='label:conditions:8'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='340.152875' transform='rotate(-0 134.1495 340.152875)'>measured enhancement = (2.45, 7.5, 3.1, 2.07) ⁽²²⁾</text>
+</g>
+<g id='label:conditions:9'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='352.4925' transform='rotate(-0 134.1495 352.4925)'>shot exponents = (3.83, 5.98, 2.89, 3.16) derived²³</text>
+</g>
+<g id='label:conditions:10'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='365.1365' transform='rotate(-0 134.1495 365.1365)'>shot intensity range = (6e+11, 1.36e+13) W/cm² ⁽²⁴⁾</text>
+</g>
+<g id='label:conditions:11'>
+<text style="font-size: 8px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: middle; fill: #1a1a1a" x='134.1495' y='375.800875' transform='rotate(-0 134.1495 375.800875)'>spot = 30 µm ⁽²⁵⁾</text>
+</g>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #1a1a1a" x='57.96' y='401.278883' transform='rotate(-0 57.96 401.278883)'>driver</text>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #1a1a1a" x='133.63875' y='401.278883' transform='rotate(-0 133.63875 401.278883)'>harmonic</text>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='420.397633' transform='rotate(-0 22.32 420.397633)'>¹ stated: single-mode BSV, g2 = 3 (record</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='430.460133' transform='rotate(-0 22.32 430.460133)'>   rasputnyi2024: driver_g2)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='440.522633' transform='rotate(-0 22.32 440.522633)'>² stated: 0.69 TW/cm², the mean intensity of the</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='450.585133' transform='rotate(-0 22.32 450.585133)'>   enhancement measurement (Supplementary Fig.</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='460.647633' transform='rotate(-0 22.32 460.647633)'>   S2b,c; docs/data/rasputnyi2024/README.md); Fig.</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='470.710133' transform='rotate(-0 22.32 470.710133)'>   3 scans it</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='480.772633' transform='rotate(-0 22.32 480.772633)'>³ stated: 1.6 µm (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='490.835133' transform='rotate(-0 22.32 490.835133)'>   (from the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='500.897633' transform='rotate(-0 22.32 500.897633)'>⁴ derived: 25 fs (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='510.960133' transform='rotate(-0 22.32 510.960133)'>   (from the paper)) taken as the intensity FWHM of</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='521.022633' transform='rotate(-0 22.32 521.022633)'>   a sin² envelope (assumption: the envelope shape)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='531.085133' transform='rotate(-0 22.32 531.085133)'>⁵ assumption: 0 (the carrier-envelope phase is not</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='541.147633' transform='rotate(-0 22.32 541.147633)'>   stated; BSV has no defined phase)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='551.210133' transform='rotate(-0 22.32 551.210133)'>⁶ stated: single spatiotemporal mode (record</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='561.272633' transform='rotate(-0 22.32 561.272633)'>   rasputnyi2024: platform)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='571.335133' transform='rotate(-0 22.32 571.335133)'>⁷ stated: degenerate single-beam BSV (g2 = 3)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='581.397633' transform='rotate(-0 22.32 581.397633)'>⁸ stated: a solid</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='591.460133' transform='rotate(-0 22.32 591.460133)'>⁹ stated: x-cut Mg:LiNbO3 (record platform)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='601.522633' transform='rotate(-0 22.32 601.522633)'>¹⁰ assumption: phenomenological (no band model</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='611.585133' transform='rotate(-0 22.32 611.585133)'>   until)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='621.647633' transform='rotate(-0 22.32 621.647633)'>¹¹ stated: 6 µm (record rasputnyi2024:</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='631.710133' transform='rotate(-0 22.32 631.710133)'>   sample_thickness_um)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='641.772633' transform='rotate(-0 22.32 641.772633)'>¹² stated: 4.2 eV (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='651.835133' transform='rotate(-0 22.32 651.835133)'>   (from the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='661.897633' transform='rotate(-0 22.32 661.897633)'>¹³ stated: a thin film (thin by design, record</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='671.959859' transform='rotate(-0 22.32 671.959859)'>   note)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='682.022633' transform='rotate(-0 22.32 682.022633)'>¹⁴ unstated: harmonic photon numbers per order; the</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='22.32' y='692.085133' transform='rotate(-0 22.32 692.085133)'>   detection parameters are not in the record</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='420.397633' transform='rotate(-0 261.578813 420.397633)'>¹⁵ derived: the power-law exponents of the coherent</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='430.460133' transform='rotate(-0 261.578813 430.460133)'>   yields of H4-H7, fitted by the library to the</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='440.522633' transform='rotate(-0 261.578813 440.522633)'>   Source Data of Fig. 3a-d</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='450.585133' transform='rotate(-0 261.578813 450.585133)'>   (docs/data/rasputnyi2024/averaging_test.json)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='460.647633' transform='rotate(-0 261.578813 460.647633)'>¹⁶ stated: 70 fs coherent pulses of the same mean</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='470.710133' transform='rotate(-0 261.578813 470.710133)'>   intensity (qhhg.bsv_solid_hhg.RASPUTNYI (from</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='480.772633' transform='rotate(-0 261.578813 480.772633)'>   the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='490.835133' transform='rotate(-0 261.578813 490.835133)'>¹⁷ stated: 3 TW/cm² (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='500.897633' transform='rotate(-0 261.578813 500.897633)'>   (from the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='510.960133' transform='rotate(-0 261.578813 510.960133)'>¹⁸ stated: 0.69 TW/cm², the mean intensity of</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='521.022633' transform='rotate(-0 261.578813 521.022633)'>   Supplementary Fig. S2c</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='531.085133' transform='rotate(-0 261.578813 531.085133)'>¹⁹ stated: 4 to 7 (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='541.147633' transform='rotate(-0 261.578813 541.147633)'>   (from the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='551.210133' transform='rotate(-0 261.578813 551.210133)'>²⁰ stated: 2e13 (record: photon_number_span_max)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='561.272633' transform='rotate(-0 261.578813 561.272633)'>²¹ stated: 2e12 (qhhg.bsv_solid_hhg.RASPUTNYI (from</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='571.335133' transform='rotate(-0 261.578813 571.335133)'>   the paper))</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='581.397633' transform='rotate(-0 261.578813 581.397633)'>²² stated: BSV over coherent yield of H4-H7 at the</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='591.460133' transform='rotate(-0 261.578813 591.460133)'>   same mean intensity (Supplementary Fig. S2c;</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='601.522633' transform='rotate(-0 261.578813 601.522633)'>   docs/data/rasputnyi2024)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='611.585133' transform='rotate(-0 261.578813 611.585133)'>²³ derived: the exponents of the shot-resolved BSV</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='621.647633' transform='rotate(-0 261.578813 621.647633)'>   yields of H4-H7 below 2 TW/cm², fitted by the</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='631.710133' transform='rotate(-0 261.578813 631.710133)'>   library to the Source Data of Fig. 3e-h</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='641.772633' transform='rotate(-0 261.578813 641.772633)'>   (qhhg.bsv_solid_hhg.RASPUTNYI)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='651.835133' transform='rotate(-0 261.578813 651.835133)'>²⁴ stated: the shots' peak intensities of Fig. 3e-h</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='661.897633' transform='rotate(-0 261.578813 661.897633)'>   (Source Data; docs/data/rasputnyi2024)</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='671.960133' transform='rotate(-0 261.578813 671.960133)'>²⁵ stated: 30 µm (qhhg.bsv_solid_hhg.RASPUTNYI</text>
+</g>
+<g id='footnote'>
+<text style="font-size: 7px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #5f5f5f" x='261.578813' y='682.022633' transform='rotate(-0 261.578813 682.022633)'>   (from the paper))</text>
+</g>
+<g id='title'>
+<text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif; text-anchor: start; fill: #1a1a1a" x='22.32' y='30.298359' transform='rotate(-0 22.32 30.298359)'>Rasputnyi et al. 2024: single-mode BSV HHG in 6 µm x-cut Mg:LN</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id='p0c8e67b176'>
+<rect x='2.88' y='2.88' width='517.397625' height='710.0665'/>
+</clipPath>
+</defs>
+<defs>
+<pattern id='h0bda068163' patternUnits='userSpaceOnUse' x='0' y='0' width='72' height='72'>
+<rect x='0' y='0' width='73' height='73' fill='none'/>
+<path d='M -36 36 L 36 -36 M -33 39 L 39 -33 M -30 42 L 42 -30 M -27 45 L 45 -27 M -24 48 L 48 -24 M -21 51 L 51 -21 M -18 54 L 54 -18 M -15 57 L 57 -15 M -12 60 L 60 -12 M -9 63 L 63 -9 M -6 66 L 66 -6 M -3 69 L 69 -3 M 0 72 L 72 0 M 3 75 L 75 3 M 6 78 L 78 6 M 9 81 L 81 9 M 12 84 L 84 12 M 15 87 L 87 15 M 18 90 L 90 18 M 21 93 L 93 21 M 24 96 L 96 24 M 27 99 L 99 27 M 30 102 L 102 30 M 33 105 L 105 33 M 36 108 L 108 36' style='fill: #009e73; stroke: #009e73; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter'/>
+</pattern>
+</defs>
+</svg>

@@ -1,0 +1,29 @@
+# Della (Princeton), through the SLURM executor (snakemake-executor-plugin-slurm). The constraints of the cluster that
+# the 3D hydrogen ensemble runs found by hand:
+# * jobs of at most 1 h go to a quality of service that runs only 2 jobs per user, so every SLURM job asks for more
+#   than an hour (61 min);
+# * job groups are not used: the executor plugin submits a group as one SLURM job with the summed resources of its jobs
+#   (60 node jobs asked for 100 CPUs at 400 GB per CPU, which SLURM rejects at once), so
+#   every node job is its own SLURM job (group-components nodes=1);
+# * a user may have at most 1000 submitted jobs: 900 at a time;
+# * the Python module is loaded in the shell that runs snakemake (its environment passes to the jobs), before any
+#   `set -u`, which the module scripts do not survive.
+# Fill in the account; images: --config image=<release image> with --software-deployment-method apptainer.
+executor: slurm
+jobs: 900
+latency-wait: 60
+keep-going: true
+rerun-incomplete: true
+retries: 2
+printshellcmds: true
+default-resources:
+  - slurm_account=ACCOUNT
+  - slurm_partition=cpu
+  - runtime=90
+  - mem_mb_per_cpu=4000
+  - cpus_per_task=1
+set-resources:
+  - node:runtime=61
+  - coherent:runtime=61
+group-components:
+  - nodes=1

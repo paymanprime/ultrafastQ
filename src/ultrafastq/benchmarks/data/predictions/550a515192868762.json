@@ -1,0 +1,88 @@
+{
+ "id": "550a515192868762",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 47.330545033093244,
+     "name": "harmonic amplitudes (flat plateau against the single-atom SFA spectrum)",
+     "note": "73 as with SFA amplitudes (768 shots)"
+    },
+    {
+     "correlated_with": [],
+     "high": 1.0,
+     "kind": "numerical",
+     "low": 1.4570854011829084,
+     "name": "shot quadrature (768 against 1536 shots)",
+     "note": "119.4 as at 1536 shots"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.12.3",
+  "model": null,
+  "notes": "converged shot quadrature (768 shots); classical short-trajectory emission times per shot; burst-energy weighted",
+  "quantity": "std of the burst timing",
+  "question": "attosecond_timing_jitter",
+  "registered_utc": "2026-10-05T14:27:27+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "std of the attosecond burst timing (short trajectories, H13-H25)"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 150000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, single-mode BSV, <I> = 1.5e14 W/cm^2: attosecond timing jitter",
+   "medium": {
+    "kind": "gas_jet",
+    "params": {
+     "length_mm": 1.0,
+     "position_zR": 0.0,
+     "pressure_mbar": 10.0,
+     "waist_um": 30.0
+    }
+   },
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "6b758f32dc1e9597133856eb563dd93ca41f3ee7f02d21ed92160426381e0e6c",
+  "schema": 1,
+  "supersedes": {
+   "id": "63b5ae36277a3ba0",
+   "reason": "computed with a 48-shot quadrature that is not converged (110.6 as against 119-120 as at 192-1536 shots), outside the registered range; the old default of atto_interferometry.attosecond_trains.train_statistics"
+  },
+  "target_experiment": "shot-resolved attosecond streaking or RABBITT of argon harmonics H13-H25 driven by single-mode BSV",
+  "units": "as",
+  "validity": null,
+  "value": 119.9002677577686,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

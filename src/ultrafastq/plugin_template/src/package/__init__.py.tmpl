@@ -1,0 +1,79 @@
+"""{{name}}: a medium for ultrafastQ (plugin API {{api}}), made from the plugin template.
+
+The template's medium is a plateau model of high-harmonic generation: odd harmonics of equal strength up to the
+cutoff of the three-step model, N_c = (I_p + 3.17 U_p)/omega, and an exponential fall beyond it.  Replace it with your
+model; keep the response keys (ultrafastq.plugins.REQUIRED_RESPONSE_KEYS), the manifest and a validation record."""
+import numpy as np
+
+from ultrafastq.benchmarks.validation import ValidationResult
+
+__version__ = "0.1.0"
+
+#: The manifest (the same as [tool.ultrafastq.plugin] of pyproject.toml, for an installed plugin).
+PLUGIN_MANIFEST = {"name": "{{name}}", "api": "{{api}}", "kind": "medium", "level": "gas/plateau-model",
+                   "approximations": ["odd harmonics of equal strength", "the cutoff of the three-step model"],
+                   "capabilities": ["batched"], "evidence": ["records/{{package}}_cutoff", "tests/test_plugin.py"]}
+
+
+class PlateauMedium:
+    """Odd harmonics of equal strength up to the three-step cutoff, an exponential fall beyond it."""
+
+    name = "{{package}} plateau"
+    plugin_kind = "medium"
+
+    def __init__(self, Ip: float = 0.5, fall: float = 2.0):
+        self.Ip, self.fall = float(Ip), float(fall)
+
+    def cutoff(self, E0: float, omega: float) -> float:
+        """The cutoff order of the three-step model, (I_p + 3.17 U_p)/omega."""
+        return (self.Ip + 3.17 * E0**2 / (4 * omega**2)) / omega
+
+    def response(self, E0: float, omega: float, harmonic_max=None, **kwargs) -> dict:
+        nc = self.cutoff(E0, omega)
+        h = np.arange(1.0, (harmonic_max or 2 * nc + 10) + 1.0, 2.0)
+        s = np.where(h <= nc, 1.0, np.exp(-(h - nc) / self.fall)) * E0**2
+        return {"harmonics": h, "spectrum": s, "amplitude": np.sqrt(s).astype(complex), "ionization_fraction": 0.0}
+
+    def response_batch(self, E0s, omega: float, **kwargs) -> list:
+        return [self.response(e, omega, **kwargs) for e in E0s]
+
+
+class CutoffRecord:
+    """The plugin's validation record: the plateau ends at the cutoff of the three-step model (800 nm, 10^14 W/cm^2)."""
+
+    plugin_kind = "validator"
+
+    def check(self) -> list:
+        m, E0, w = PlateauMedium(), 0.0534, 0.057
+        r = m.response(E0, w)
+        expected = (0.5 + 3.17 * E0**2 / (4 * w**2)) / w
+        last = float(r["harmonics"][r["spectrum"] >= E0**2].max())
+        return [ValidationResult("{{package}}_cutoff", "plateau_ends_at_the_three_step_cutoff",
+                                 passed=bool(expected - 2.0 < last <= expected), computed=last,
+                                 expected=f"the last odd order below {expected:.2f}", kind="analytic")]
+
+
+def register_drawing() -> None:
+    """The medium's card in the visual layer (ultrafastq.viz): its glyph, the values it prints (each marked set or
+    default against the constructor) and the roles of its beam (it takes the driver and gives the driver and the
+    harmonics); the methods that need a field are listed, never called. Nothing is drawn here, and matplotlib is
+    imported only when a card is drawn (viz.draw(PlateauMedium()), or the medium in a viz.setup)."""
+    from ultrafastq import viz
+    viz.register_spec(viz.AdapterSpec(cls="{{package}}.PlateauMedium", family="media", glyph="gas_jet",
+                               fields=("Ip", "fall"), takes=("driver",), gives=("driver", "harmonic"),
+                               run_time=("cutoff", "response"), example="PlateauMedium(Ip=0.5)"))
+
+
+def register() -> dict:
+    """The entry point (ultrafastq.plugins.discover_entry_points calls it): the medium, its validation record and its
+    card.
+
+    The medium is registered as its class, as the library registers its own media, so that a recipe builds it with
+    its arguments ({"medium": {"type": "{{package}}.PlateauMedium", "args": {"Ip": 0.5}}}); the record is an instance,
+    whose ``check()`` the contract harness runs; the card is what viz.draw shows for the medium."""
+    from ultrafastq.plugins import register_plugin
+    register_plugin("medium", "{{package}}.PlateauMedium", PlateauMedium)
+    register_plugin("validator", "{{package}}_cutoff", CutoffRecord())
+    register_drawing()
+    return {"medium": "{{package}}.PlateauMedium", "validator": "{{package}}_cutoff",
+            "card": "{{package}}.PlateauMedium"}

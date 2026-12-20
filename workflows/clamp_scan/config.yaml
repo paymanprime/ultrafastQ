@@ -1,0 +1,5 @@
+# The points of the clamp scan (ultrafastq.workflows.clamp.POINTS) and the store of the responses. Override on the
+# command line: --config 'points=["H_800_16c_M1_adk"]' store=/scratch/store
+points: ["H_800_8c_M1_adk"]
+store: store
+reference: ""            # the stored points; empty: docs/data/clamp_universality of the checkout

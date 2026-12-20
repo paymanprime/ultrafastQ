@@ -1,0 +1,55 @@
+{
+ "I_sat": 263058292330896.38,
+ "rows": {
+  "0.35": {
+   "single|BSV": 403.6750558842866,
+   "single|coh": 124.22546022353714,
+   "focal|BSV": 345.9082938856015,
+   "focal|coh": 116.30272189349111,
+   "pm10|BSV": 192.22255424063113,
+   "pm10|coh": 116.30272189349111,
+   "pm1|BSV": 235.9899145299145,
+   "pm1|coh": 116.30272189349111
+  },
+  "0.5": {
+   "single|BSV": 399.6752268244576,
+   "single|coh": 162.2238362919132,
+   "focal|BSV": 391.1371301775148,
+   "focal|coh": 152.30118343195264,
+   "pm10|BSV": 196.06854372123598,
+   "pm10|coh": 152.30118343195264,
+   "pm1|BSV": 242.75885601577906,
+   "pm1|coh": 152.30118343195264
+  },
+  "0.7": {
+   "single|BSV": 403.982735042735,
+   "single|coh": 210.3756245890861,
+   "focal|BSV": 398.05991124260356,
+   "focal|coh": 197.29926035502956,
+   "pm10|BSV": 197.99153846153843,
+   "pm10|coh": 187.06892833662062,
+   "pm1|BSV": 252.14307034845496,
+   "pm1|coh": 197.0685009861933
+  }
+ },
+ "clamp_level": 401.6751413543721,
+ "c": 1.5577812236004323,
+ "single_end_at_Isat": 295.84990837068153,
+ "grid_top_end": 483.74855687047983,
+ "photons": {
+  "3.0": 2732825471489.2,
+  "4.0": 4858356393758.577,
+  "5.0": 7591181865247.775
+ },
+ "setup": {
+  "atom": "argon, closed 3p shell (ADK summed over m and two electrons per orbital) with the PPT factor",
+  "wavelength_nm": 1600,
+  "n_cycles": 13,
+  "intensity_fwhm_fs": 25.3,
+  "bsv_modes": 1,
+  "reference_source": "Rasputnyi et al., Nat. Phys. 20, 1960 (2024); Kern et al., Optica 13, 395 (2026)"
+ },
+ "c_035_070": 1.5577812236004323,
+ "level_035_070": 402.4443392504931,
+ "note_definition": "level at 0.35 and 0.5 I_sat: 401.7 (402.4 over 0.35-0.7); the ensemble ends are flat (403.7, 399.7, 404.0), so c = 1.56 under both definitions"
+}

@@ -1,0 +1,133 @@
+{
+ "description": "Native 3D TDSE (ultrafastq.tdse3d), length gauge, on the converged Qprop grids (auto_grid), hydrogen, 8-cycle sin^2 field envelope, omega 0.057 a.u., 220 samples per cycle; against the stored velocity-gauge Qprop rows (benchmarks/data/tdse3d_hydrogen.json, comparison)",
+ "library_version": "2.7.6",
+ "gauge": "length",
+ "backend": "numba, one core",
+ "rows": [
+  {
+   "I_wcm2": 100000000000000.0,
+   "native": {
+    "ground_depletion": 0.016154,
+    "ionization_r20": 0.015679,
+    "end": 27.38,
+    "plateau_db": -16.18,
+    "seconds": 127
+   },
+   "qprop": {
+    "ground_depletion": 0.016168579115886317,
+    "ionization_r20": 0.015693927269798347,
+    "end": 27.3664453125,
+    "plateau_db": -16.2338660736029
+   },
+   "relative_depletion_difference": -0.0009016943159829705,
+   "end_difference": 0.013554687499997442,
+   "plateau_difference_db": 0.053866073602900855
+  },
+  {
+   "I_wcm2": 150000000000000.0,
+   "native": {
+    "ground_depletion": 0.08503108249717595,
+    "ionization_r20": 0.08312563215566315,
+    "end": 34.125,
+    "plateau_db": -20.02701703853735,
+    "seconds": 126.09789800643921
+   },
+   "qprop": {
+    "ground_depletion": 0.08510175210012427,
+    "ionization_r20": 0.08318242751640581,
+    "end": 34.1143359375,
+    "plateau_db": -20.09838619058307
+   },
+   "relative_depletion_difference": -0.0008304130197599457,
+   "end_difference": 0.010664062499998295,
+   "plateau_difference_db": 0.07136915204572247
+  },
+  {
+   "I_wcm2": 200000000000000.0,
+   "native": {
+    "ground_depletion": 0.20662293860337433,
+    "ionization_r20": 0.20305047573902946,
+    "end": 40.625,
+    "plateau_db": -19.465490785642523,
+    "seconds": 127.78875994682312
+   },
+   "qprop": {
+    "ground_depletion": 0.20664284285787904,
+    "ionization_r20": 0.203045567635613,
+    "end": 40.6123046875,
+    "plateau_db": -19.399286896219227
+   },
+   "relative_depletion_difference": -9.632201255771466e-05,
+   "end_difference": 0.0126953125,
+   "plateau_difference_db": -0.06620388942329569
+  }
+ ],
+ "velocity_gauge": [
+  {
+   "I_wcm2": 100000000000000.0,
+   "dt": 0.025,
+   "ground_depletion": 0.016158577773039196,
+   "ionization_bound": 0.014359950526885656,
+   "ionization_r20": 0.015685521950592474,
+   "end": 27.375,
+   "plateau_db": -16.141797489187777,
+   "qprop": {
+    "ground_depletion": 0.016168579115886317,
+    "ionization_bound": 0.014347366871898859,
+    "end": 27.3664453125,
+    "plateau_db": -16.2338660736029
+   },
+   "length_gauge": {
+    "ground_depletion": 0.016154,
+    "end": 27.38,
+    "plateau_db": -16.18
+   },
+   "spectra_rms_decades_vs_length_H3_H21": 0.0033,
+   "note": "library 2.7.1, velocity gauge (exact angular rotations around a Crank-Nicolson pair step with the cusp-corrected derivative), Qprop's grid, dt 0.025 (half the rule; at 0.05 a broadband floor hides the cutoff), 220 samples per cycle, three checkpointed segments"
+  }
+ ],
+ "argon_static_rates": {
+  "F": 0.06,
+  "potential": "Tong-Lin Ar (J. Phys. B 38, 2593 (2005))",
+  "grid": "dr 0.025, r_abs 60, width 60, l_max 30, length gauge, 600 a.u. flat top",
+  "valence_energy": -0.5826711274380865,
+  "m0": {
+   "tdse": 9.19032111804916e-05,
+   "adk": 0.00014807276893220753
+  },
+  "m1": {
+   "tdse": 2.2290878152535093e-06,
+   "adk": 3.531150364880433e-06
+  },
+  "m1_over_m0": {
+   "tdse": 0.024254732632527212,
+   "adk": 0.023847398750928384
+  },
+  "closed_shell": {
+   "tdse": 0.00019272277362199724,
+   "p_state_static_rate": 0.00031027
+  },
+  "note": "ADK per orbital at the TDSE's own valence energy; the m = 1 to m = 0 ratio confirms the angular factor f(1, +-1) = 3 of library 2.6.0 (3/2 would give 0.0119)"
+ },
+ "fedvr": {
+  "hydrogen_1e14": {
+   "points": 899,
+   "elements": "2 a.u., order 10, to 200 a.u.",
+   "ground_depletion": 0.016159275939300666,
+   "ionization_bound": 0.014350857085348556,
+   "end": 27.375,
+   "plateau_db": -16.179392140500205,
+   "spectra_rms_decades_vs_numerov_H3_H21": 0.0007637522529437788,
+   "seconds": 201.2793834209442
+  },
+  "argon_closed_shell_1e14": {
+   "elements": "graded: 0.2 a.u. to 2 a.u., then up to 2 a.u., order 10, to 200 a.u. (1,025 points)",
+   "P_ground_m0": 0.9971725947719949,
+   "P_ground_m1": 0.9999327843536022,
+   "closed_shell_depletion": 0.005914133650285369,
+   "sfa_ppt_p": 0.00754921641980133,
+   "sfa_adk_p": 0.0017202137477579926,
+   "note": "8 cycles, 800 nm, length gauge, l_max 60; the first native 3D argon point"
+  }
+ }
+}

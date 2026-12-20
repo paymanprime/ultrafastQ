@@ -1,0 +1,45 @@
+{
+ "apparatus": {
+  "observable": "electron number per pulse",
+  "source": "bright squeezed vacuum and coherent pulses",
+  "target": "tungsten needle tip"
+ },
+ "conditions": {
+  "n_shots": "number of recorded pulses, determined: every probability of a histogram is an integer multiple of 1/N",
+  "recorded_pulses_estimate": {
+   "bsv": [
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0
+   ],
+   "coherent": [
+    10000.0,
+    49999.99999999999,
+    24999.999999999996,
+    49999.99999999999,
+    49999.99999999999,
+    49999.99999999999,
+    49999.99999999999,
+    49999.99999999999
+   ]
+  }
+ },
+ "date": "2024",
+ "driver": {
+  "pulse_energy": {
+   "note": "per row (axis)",
+   "unit": "nJ",
+   "value": null
+  }
+ },
+ "group": "Hommelhoff (FAU Erlangen-Nuernberg)",
+ "reference": {
+  "citation": "Heimerl et al., Nat. Phys. 20, 945 (2024)",
+  "doi": "10.1038/s41567-024-02472-6",
+  "key": "heimerl2024"
+ },
+ "schema_version": "1.0"
+}

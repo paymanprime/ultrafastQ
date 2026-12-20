@@ -1,0 +1,115 @@
+{
+ "name": "ar_1600nm_13c_ppt_p_3d",
+ "base_model": "ppt_p",
+ "ionization_potential": 0.5792,
+ "omega": 0.0285,
+ "n_cycles": 13.0,
+ "envelope": "sin2 (field)",
+ "log_knots": [
+  -3.8788744056750524,
+  -3.571441627605886,
+  -3.2640088495367197,
+  -2.9565760714675537,
+  -2.6491432933983874,
+  -2.341710515329221
+ ],
+ "log_k": [
+  0.10969605903423155,
+  -0.05560129172770117,
+  -0.22574098994948405,
+  -0.3764207575055813,
+  -0.5917105180889897,
+  -0.900647333481053
+ ],
+ "domain": {
+  "F_env_au": [
+   0.0206740827201637,
+   0.09616300916907887
+  ],
+  "omega_au": 0.0285,
+  "wavelength_nm": 1598.7157894736843,
+  "n_cycles": 13.0,
+  "pulse": "sin^2 field envelope",
+  "intensity_wcm2": [
+   60000000000000.0,
+   324530000000000.0
+  ]
+ },
+ "parent": "atoms/3d-sae",
+ "metrics": {
+  "rms_lnY": 0.011881015528391187,
+  "n_points": 10,
+  "max_rel_depletion_error_0p5_2_Isat": 0.010017358685268318,
+  "I_sat_model": 304430735975167.75,
+  "I_sat_parent": 304878270852562.44,
+  "I_sat_rel_error": -0.0014679133286318313,
+  "I_sat_base": 255034998972505.56,
+  "I_sat_base_rel_error": -0.16348581268410833,
+  "K_range": [
+   0.4063065587536951,
+   1.1159388393797922
+  ],
+  "cv_max_rel_depletion_error_0p5_2_Isat": 0.015378514493729178
+ },
+ "residuals": [
+  {
+   "I": 60000000000000.0,
+   "D_parent": 0.00011805631542505246,
+   "D_model": 0.00011686818445144631
+  },
+  {
+   "I": 72378000000000.0,
+   "D_parent": 0.0005365707783320239,
+   "D_model": 0.0005537633944586728
+  },
+  {
+   "I": 87310000000000.0,
+   "D_parent": 0.0023594671123255972,
+   "D_model": 0.00233692114211681
+  },
+  {
+   "I": 105320000000000.0,
+   "D_parent": 0.008816714039402429,
+   "D_model": 0.008779761510844253
+  },
+  {
+   "I": 127050000000000.0,
+   "D_parent": 0.029436220300164795,
+   "D_model": 0.029311353182890132
+  },
+  {
+   "I": 153260000000000.0,
+   "D_parent": 0.08711094719341617,
+   "D_model": 0.08623832558996625
+  },
+  {
+   "I": 184880000000000.0,
+   "D_parent": 0.21923455362894506,
+   "D_model": 0.21881337016558589
+  },
+  {
+   "I": 223020000000000.0,
+   "D_parent": 0.45901802078222,
+   "D_model": 0.4588938279922883
+  },
+  {
+   "I": 269030000000000.0,
+   "D_parent": 0.7525035687378894,
+   "D_model": 0.7530748885555438
+  },
+  {
+   "I": 324530000000000.0,
+   "D_parent": 0.9459723375110668,
+   "D_model": 0.9472479614402163
+  }
+ ],
+ "provenance": {
+  "source": "the headroom and replica runs (Princeton Della; ultrafastq 2.15.1; returned 2026-10-15)",
+  "parent": "native 3D argon (TDSEAtom3D, closed 3p shell, Tong-Lin), 1600 nm, 13-cycle sin^2 pulses",
+  "parent_data": "docs/long_runs/2026-10-15_headroom_replicas/data/raw/r9_6.npz",
+  "sha256": "0a6f155776f2fe6115f1ce328b03bca239771c74cb97209584d9a50aeb9300ea",
+  "fit": "strong_field.calibrate_rates (docs/long_runs/2026-10-15_headroom_replicas/analysis.py); I_sat of the parent curve from strong_field.calibration.saturation_from_curve",
+  "library": "2.21.0",
+  "date": "2026-10-17"
+ }
+}

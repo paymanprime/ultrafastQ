@@ -1,0 +1,112 @@
+{
+ "d4": {
+  "pure": {
+   "dim": 4,
+   "shots": 9000,
+   "trials": 100,
+   "delta": 0.2480329764329406,
+   "claimed_confidence": 0.95,
+   "coverage_lower_bound": 1.0,
+   "median_distance": 0.01468099350974747,
+   "max_distance": 0.027830154040538475
+  },
+  "near-pure": {
+   "dim": 4,
+   "shots": 9000,
+   "trials": 100,
+   "delta": 0.2480329764329406,
+   "claimed_confidence": 0.95,
+   "coverage_lower_bound": 1.0,
+   "median_distance": 0.08288615360913704,
+   "max_distance": 0.11899723486082532
+  },
+  "mixed": {
+   "dim": 4,
+   "shots": 9000,
+   "trials": 100,
+   "delta": 0.2480329764329406,
+   "claimed_confidence": 0.95,
+   "coverage_lower_bound": 1.0,
+   "median_distance": 0.06081998681048998,
+   "max_distance": 0.09044171876313563
+  }
+ },
+ "d2_mle_bound_pure_600": {
+  "dim": 2,
+  "shots": 600,
+  "trials": 100,
+  "delta": 0.3770756414918842,
+  "claimed_confidence": 0.95,
+  "coverage_lower_bound": 1.0,
+  "median_distance": 0.029826015332958394,
+  "max_distance": 0.07613882587668262
+ },
+ "d2": {
+  "pure|600": {
+   "shots": 600,
+   "trials": 120,
+   "delta": 0.3770756414918842,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.03604864699950642,
+   "laplace_tail_over_eta_max": 8.424991035970018e-06,
+   "laplace_tail_over_eta_median": 8.78459270125805e-08
+  },
+  "near-pure|600": {
+   "shots": 600,
+   "trials": 120,
+   "delta": 0.3770756414918842,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.008592881926071294,
+   "laplace_tail_over_eta_max": 273.98097863551453,
+   "laplace_tail_over_eta_median": 74.2655797144486
+  },
+  "mixed|600": {
+   "shots": 600,
+   "trials": 120,
+   "delta": 0.3770756414918842,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.004195027130654453,
+   "laplace_tail_over_eta_max": 32.87601741047216,
+   "laplace_tail_over_eta_median": 3.0853285059831737
+  },
+  "pure|2000": {
+   "shots": 2000,
+   "trials": 120,
+   "delta": 0.2233218696895365,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.02081269604908771,
+   "laplace_tail_over_eta_max": 1.6142986026301393e-06,
+   "laplace_tail_over_eta_median": 9.628151926993867e-08
+  },
+  "near-pure|2000": {
+   "shots": 2000,
+   "trials": 120,
+   "delta": 0.2233218696895365,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.004913013119380861,
+   "laplace_tail_over_eta_max": 106.15460736515128,
+   "laplace_tail_over_eta_median": 33.29617331585797
+  },
+  "mixed|2000": {
+   "shots": 2000,
+   "trials": 120,
+   "delta": 0.2233218696895365,
+   "claimed_confidence": 0.95,
+   "enlarged_coverage": 1.0,
+   "region_coverage": 1.0,
+   "max_distance_to_region": 0.0028733375862679306,
+   "laplace_tail_over_eta_max": 7.804975740151382,
+   "laplace_tail_over_eta_median": 2.549417936089682
+  }
+ }
+}

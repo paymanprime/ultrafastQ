@@ -1,0 +1,146 @@
+{
+ "hermitian": {
+  "variant": "hermitian",
+  "n_traj": 400,
+  "seed": 64,
+  "coupling_over_c12": 64,
+  "brownian_steps": 464,
+  "steps": {
+   "29": {
+    "steps_used": 29,
+    "photons": 2672.1521766385667,
+    "photons_se": 64.16629276783004,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9255848737466488,
+    "g2_end": 1.5805604152320358,
+    "peak_flux": 15473.584189852718,
+    "runtime_s": 22.102830912999707
+   },
+   "58": {
+    "steps_used": 58,
+    "photons": 2459.6341338725015,
+    "photons_se": 60.78233223106131,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9236332429666433,
+    "g2_end": 1.562167047072965,
+    "peak_flux": 12890.952191885895,
+    "runtime_s": 25.200588326000798,
+    "change": -212.51804276606526,
+    "pathwise_rms_change": 729.2273920197645
+   },
+   "116": {
+    "steps_used": 116,
+    "photons": 2401.511653928699,
+    "photons_se": 59.93238090311784,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9234992523664463,
+    "g2_end": 1.5620074190028699,
+    "peak_flux": 12350.7577831288,
+    "runtime_s": 32.45878322799945,
+    "change": -58.12247994380232,
+    "pathwise_rms_change": 109.50393483370877
+   },
+   "232": {
+    "steps_used": 232,
+    "photons": 2392.7086853634232,
+    "photons_se": 59.78652181684517,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.923508611520667,
+    "g2_end": 1.5610811823611044,
+    "peak_flux": 12264.698825832074,
+    "runtime_s": 42.699338304000776,
+    "change": -8.802968565275933,
+    "pathwise_rms_change": 49.463699699211105
+   },
+   "464": {
+    "steps_used": 464,
+    "photons": 2389.161630785182,
+    "photons_se": 59.616687523616086,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9235205674742231,
+    "g2_end": 1.5611495865835723,
+    "peak_flux": 12245.338060294296,
+    "runtime_s": 67.53680911900119,
+    "change": -3.5470545782413865,
+    "pathwise_rms_change": 28.57955020549694
+   }
+  }
+ },
+ "phenomenological": {
+  "variant": "phenomenological",
+  "n_traj": 400,
+  "seed": 64,
+  "coupling_over_c12": 64,
+  "brownian_steps": 464,
+  "steps": {
+   "29": {
+    "steps_used": 29,
+    "photons": 2655.3624993925805,
+    "photons_se": 57.21557761676024,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9263671952053988,
+    "g2_end": 1.6103409946955358,
+    "peak_flux": 15151.432216880567,
+    "runtime_s": 20.09220246500081
+   },
+   "58": {
+    "steps_used": 58,
+    "photons": 2440.570711675159,
+    "photons_se": 52.25263460512591,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9243071777489157,
+    "g2_end": 1.6002650856758391,
+    "peak_flux": 12556.917206972914,
+    "runtime_s": 22.58362213500004,
+    "change": -214.79178771742136,
+    "pathwise_rms_change": 738.0185449425658
+   },
+   "116": {
+    "steps_used": 116,
+    "photons": 2381.4043971542224,
+    "photons_se": 51.6376066801847,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9241692896753647,
+    "g2_end": 1.6012683223141453,
+    "peak_flux": 11998.72113213738,
+    "runtime_s": 27.8369254499994,
+    "change": -59.166314520936794,
+    "pathwise_rms_change": 104.0508526814863
+   },
+   "232": {
+    "steps_used": 232,
+    "photons": 2371.8317939679578,
+    "photons_se": 51.54439667047042,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.9241722608119107,
+    "g2_end": 1.6008129162873446,
+    "peak_flux": 11913.080554732056,
+    "runtime_s": 38.9226528220006,
+    "change": -9.572603186264587,
+    "pathwise_rms_change": 41.93865056402022
+   },
+   "464": {
+    "steps_used": 464,
+    "photons": 2369.475163032156,
+    "photons_se": 51.5073180339164,
+    "finite": true,
+    "populations_in_range": true,
+    "depletion_end": 0.924175739381736,
+    "g2_end": 1.6008673436408623,
+    "peak_flux": 11896.704607297619,
+    "runtime_s": 67.31113971899867,
+    "change": -2.356630935801604,
+    "pathwise_rms_change": 24.1870609837504
+   }
+  }
+ }
+}

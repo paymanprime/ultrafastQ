@@ -1,0 +1,24 @@
+name: Prediction registration
+description: A prediction to register before its experiment reports (benchmarks.predictions).
+labels: ["prediction"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Question or observable
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario and target experiment
+      description: The scenario preset or its fields, and the experiment that would score the prediction.
+    validations:
+      required: true
+  - type: textarea
+    id: budget
+    attributes:
+      label: Value, budget and scoring rule
+      description: The value with its statistical and systematic budget, and the rule fixed at registration (pull, interval coverage or log score).
+    validations:
+      required: true

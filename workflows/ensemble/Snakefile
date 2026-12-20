@@ -1,0 +1,64 @@
+"""Ensembles of any medium in jobs: the native 3D solver and the undepleted average.
+
+    snakemake -s workflows/ensemble/Snakefile --profile profiles/local --directory RUN --config 'points=["tdse3d_small_H_400_1c_M1"]'
+    snakemake -s workflows/ensemble/Snakefile --profile profiles/della --directory RUN accept_all
+
+Every job runs a step of ultrafastq.workflows.ensemble (library code with tests): `plan` lists every response the
+ensemble asks for, one `node` job computes each into the content-keyed store (store/), `collect` averages them by
+run_experiment from the store (results/<point>.json, equal bit for bit to the computation in one process), `accept`
+compares the point with the stored one (docs/data/ensembles/<point>.json) or reports it as new."""
+import json
+from pathlib import Path
+
+from ultrafastq.workflows import ensemble as E
+
+ROOT = Path(workflow.basedir).resolve().parents[1]           # the checkout
+configfile: str(Path(workflow.basedir) / "config.yaml")
+POINTS = config["points"]
+STORE = config.get("store", "store")
+REFERENCE = config.get("reference") or str(ROOT / "docs" / "data" / "ensembles")
+PY = "python -m ultrafastq.workflows.ensemble"
+
+wildcard_constraints:
+    point="|".join(E.POINTS),
+    k=r"\d+",
+
+
+rule all:
+    input: expand("results/{point}.json", point=POINTS)
+
+
+rule accept_all:
+    input: expand("results/{point}.accepted.json", point=POINTS)
+
+
+checkpoint plan:
+    output: "runs/{point}/plan.json"
+    resources: runtime=lambda w: E.cost_minutes(w.point, "plan")
+    shell: PY + " plan --point {wildcards.point} --out {output}"
+
+
+def _nodes(w):
+    p = json.loads(Path(checkpoints.plan.get(point=w.point).output[0]).read_text())
+    return [f"runs/{w.point}/node_{k}.json" for k in range(len(p["E0"]))]
+
+
+rule node:
+    input: "runs/{point}/plan.json"
+    output: "runs/{point}/node_{k}.json"
+    group: "nodes"
+    resources: runtime=lambda w: E.cost_minutes(w.point, "node")
+    shell: PY + " node --point {wildcards.point} --plan {input} --k {wildcards.k} --store " + STORE + " --out {output}"
+
+
+rule collect:
+    input: plan="runs/{point}/plan.json", nodes=_nodes
+    output: "results/{point}.json"
+    resources: runtime=lambda w: E.cost_minutes(w.point, "collect")
+    shell: PY + " collect --point {wildcards.point} --store " + STORE + " --out {output}"
+
+
+rule accept:
+    input: "results/{point}.json"
+    output: "results/{point}.accepted.json"
+    shell: PY + " accept --point {wildcards.point} --result {input} --reference " + REFERENCE + "/{wildcards.point}.json --out {output}"

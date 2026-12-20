@@ -1,0 +1,102 @@
+{
+ "id": "dfa484806aa94aa2",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "definition",
+     "low": 0.6020591,
+     "name": "breakdown criterion (definition range)",
+     "note": "the same mean intensity with breakdown at 3 n_c gives 0.456 and at 10 n_c 0.142"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.014378300000000066,
+     "kind": "numerical",
+     "low": 0.014378300000000066,
+     "name": "field grid of the zone-averaged spectra",
+     "note": "the 40 fields of the runs against the grid refined between 0.28 and 0.62 V/A"
+    }
+   ]
+  },
+  "certificates": [
+   {
+    "converged": true,
+    "method": "driver_ensemble",
+    "note": "the split quadrature at the critical-density field (the photoelectron and bunching runs)",
+    "observable": [
+     0.7436165,
+     0.7435055,
+     0.7435047
+    ],
+    "parameter": "n_nodes",
+    "schedule": [
+     102,
+     390,
+     774
+    ],
+    "tolerance": 0.01
+   }
+  ],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "3.1.3",
+  "model": null,
+  "notes": "zone-averaged spectra of the photoelectron and bunching runs (the 25 lines of a closed 5 x 5 transverse grid); breakdown at n_c 0.3113 V/A, the field of the converged zone average of the carrier density (256 lines for the gap offsets of 256 x 256 transverse momenta); the k_perp = 0 line's answer split at the same field is the certificate of solid_clamp_share; four modes give 0.056. The merge of the runs used the total spectra, whose intraband part comes from the shots below breakdown",
+  "quantity": "share of the above-gap interband yield beyond breakdown",
+  "question": "solid_clamp_share",
+  "registered_utc": "2026-11-20T02:50:11+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "breakdown": "carrier density at n_c (zone average, no dephasing)",
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "share of the above-gap interband yield (H9-H20) beyond breakdown",
+    "spectra": "zone average over 25 transverse k.p lines",
+    "x_over_breakdown_intensity": 0.2
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 1000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.014019507692307693,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "ZnO Gamma-M, 3.25 um, single-mode BSV at 0.2 I_bd (cluster round 8)",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "material",
+    "model": "sbe",
+    "params": {},
+    "species": "ZnO:Gamma-M"
+   }
+  },
+  "scenario_fingerprint": "6b7475085c5bd542a4b78dae0f37981f6332a6fd8d5698fbf3fbe15a7859af24",
+  "schema": 1,
+  "scoring": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "supersedes": {
+   "id": "22c6c1b278b0023e",
+   "reason": "the entry split the shots at 0.2908 V/A, the field at which a carrier density averaged over the 25 lines of a closed 5 x 5 transverse grid (both zone edges, equal weights) reaches n_c; that average is not converged: the converged zone average holds 0.69 n_c there and reaches n_c at 0.3113 V/A"
+  },
+  "target_experiment": "ZnO (Gamma-M) driven by single-mode bright squeezed vacuum at 3.25 um with a mean intensity of 0.2 of the breakdown intensity: the fraction of the above-gap harmonic yield (H9-H20) emitted in shots whose peak field exceeds the breakdown field, from shot-resolved spectra with a damage or plasma monitor",
+  "units": "",
+  "validity": null,
+  "value": 0.7436165,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

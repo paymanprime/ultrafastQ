@@ -1,0 +1,399 @@
+{
+ "note": "the line coverage of the fast tier (pytest -m 'not convergence and not crosscheck'), measured for the release by tools/coverage_report.py",
+ "coverage.py": "7.16.2",
+ "overall": 80.8,
+ "namespaces": {
+  "analysis": 93.8,
+  "api_stability": 87.4,
+  "applications": 94.9,
+  "atom_optics": 100.0,
+  "atto_interferometry": 97.9,
+  "benchmarks": 47.3,
+  "bsv_source": 94.1,
+  "capability": 98.8,
+  "casestudies": 84.5,
+  "channels": 95.0,
+  "chiral_qhhg": 96.5,
+  "citation": 100.0,
+  "cli": 62.0,
+  "conventions": 100.0,
+  "correlations": 93.0,
+  "data": 94.4,
+  "determinism": 97.6,
+  "drivers": 82.8,
+  "dynamics": 92.1,
+  "ensembles": 96.1,
+  "expdata": 94.2,
+  "expdesign": 93.8,
+  "experiment": 93.2,
+  "gaussian_multimode": 94.8,
+  "hhg_click_statistics": 96.6,
+  "hierarchy": 84.8,
+  "hybrid": 89.2,
+  "interop": 81.9,
+  "kerr_bsv": 100.0,
+  "measure": 93.9,
+  "media": 94.1,
+  "modes": 97.8,
+  "nongaussian": 96.9,
+  "numerics": 91.8,
+  "observables": 89.2,
+  "open_systems": 91.1,
+  "optimize": 98.1,
+  "paper": 53.1,
+  "parallel": 82.9,
+  "parallel_distributed": 90.6,
+  "phasespace": 90.5,
+  "photonic_time_crystal": 98.7,
+  "plugins": 82.1,
+  "povm": 93.6,
+  "propagation": 92.0,
+  "provenance": 97.1,
+  "qed": 97.4,
+  "qedhhg": 95.1,
+  "qhhg": 94.3,
+  "qo_core": 94.0,
+  "qshhg_sidebands": 96.8,
+  "quantum_streaking": 96.7,
+  "questions": 82.2,
+  "qutip_bridge": 94.2,
+  "recipes": 70.5,
+  "release": 70.8,
+  "reproduce": 72.0,
+  "resonant_hhg_entangler": 98.8,
+  "results": 100.0,
+  "router": 83.6,
+  "scenario": 93.8,
+  "semiclassical": 89.6,
+  "serialization": 95.7,
+  "solids": 93.3,
+  "sources": 86.8,
+  "states": 100.0,
+  "strong_field": 91.3,
+  "structured_light": 96.0,
+  "su11_interferometer": 92.4,
+  "symmetry": 96.7,
+  "tdse3d": 91.3,
+  "theory": 93.7,
+  "units": 98.9,
+  "uq": 93.8,
+  "utils": 86.4,
+  "viz": 98.6,
+  "workflows": 76.3,
+  "xray_qo": 97.5
+ },
+ "lines": {
+  "analysis": [
+   166,
+   177
+  ],
+  "api_stability": [
+   187,
+   214
+  ],
+  "applications": [
+   885,
+   933
+  ],
+  "atom_optics": [
+   62,
+   62
+  ],
+  "atto_interferometry": [
+   664,
+   678
+  ],
+  "benchmarks": [
+   5900,
+   12477
+  ],
+  "bsv_source": [
+   735,
+   781
+  ],
+  "capability": [
+   158,
+   160
+  ],
+  "casestudies": [
+   578,
+   684
+  ],
+  "channels": [
+   361,
+   380
+  ],
+  "chiral_qhhg": [
+   82,
+   85
+  ],
+  "citation": [
+   76,
+   76
+  ],
+  "cli": [
+   312,
+   503
+  ],
+  "conventions": [
+   21,
+   21
+  ],
+  "correlations": [
+   387,
+   416
+  ],
+  "data": [
+   218,
+   231
+  ],
+  "determinism": [
+   81,
+   83
+  ],
+  "drivers": [
+   312,
+   377
+  ],
+  "dynamics": [
+   734,
+   797
+  ],
+  "ensembles": [
+   348,
+   362
+  ],
+  "expdata": [
+   2322,
+   2464
+  ],
+  "expdesign": [
+   75,
+   80
+  ],
+  "experiment": [
+   497,
+   533
+  ],
+  "gaussian_multimode": [
+   663,
+   699
+  ],
+  "hhg_click_statistics": [
+   252,
+   261
+  ],
+  "hierarchy": [
+   252,
+   297
+  ],
+  "hybrid": [
+   683,
+   766
+  ],
+  "interop": [
+   59,
+   72
+  ],
+  "kerr_bsv": [
+   72,
+   72
+  ],
+  "measure": [
+   1075,
+   1145
+  ],
+  "media": [
+   979,
+   1040
+  ],
+  "modes": [
+   270,
+   276
+  ],
+  "nongaussian": [
+   1010,
+   1042
+  ],
+  "numerics": [
+   224,
+   244
+  ],
+  "observables": [
+   107,
+   120
+  ],
+  "open_systems": [
+   628,
+   689
+  ],
+  "optimize": [
+   106,
+   108
+  ],
+  "paper": [
+   146,
+   275
+  ],
+  "parallel": [
+   102,
+   123
+  ],
+  "parallel_distributed": [
+   48,
+   53
+  ],
+  "phasespace": [
+   306,
+   338
+  ],
+  "photonic_time_crystal": [
+   153,
+   155
+  ],
+  "plugins": [
+   391,
+   476
+  ],
+  "povm": [
+   409,
+   437
+  ],
+  "propagation": [
+   1153,
+   1253
+  ],
+  "provenance": [
+   33,
+   34
+  ],
+  "qed": [
+   228,
+   234
+  ],
+  "qedhhg": [
+   900,
+   946
+  ],
+  "qhhg": [
+   2892,
+   3067
+  ],
+  "qo_core": [
+   314,
+   334
+  ],
+  "qshhg_sidebands": [
+   92,
+   95
+  ],
+  "quantum_streaking": [
+   146,
+   151
+  ],
+  "questions": [
+   981,
+   1194
+  ],
+  "qutip_bridge": [
+   114,
+   121
+  ],
+  "recipes": [
+   43,
+   61
+  ],
+  "release": [
+   247,
+   349
+  ],
+  "reproduce": [
+   515,
+   715
+  ],
+  "resonant_hhg_entangler": [
+   164,
+   166
+  ],
+  "results": [
+   215,
+   215
+  ],
+  "router": [
+   51,
+   61
+  ],
+  "scenario": [
+   562,
+   599
+  ],
+  "semiclassical": [
+   1424,
+   1590
+  ],
+  "serialization": [
+   67,
+   70
+  ],
+  "solids": [
+   1303,
+   1396
+  ],
+  "sources": [
+   112,
+   129
+  ],
+  "states": [
+   260,
+   260
+  ],
+  "strong_field": [
+   1216,
+   1332
+  ],
+  "structured_light": [
+   504,
+   525
+  ],
+  "su11_interferometer": [
+   317,
+   343
+  ],
+  "symmetry": [
+   147,
+   152
+  ],
+  "tdse3d": [
+   1993,
+   2184
+  ],
+  "theory": [
+   1555,
+   1660
+  ],
+  "units": [
+   94,
+   95
+  ],
+  "uq": [
+   166,
+   177
+  ],
+  "utils": [
+   19,
+   22
+  ],
+  "viz": [
+   627,
+   636
+  ],
+  "workflows": [
+   578,
+   758
+  ],
+  "xray_qo": [
+   316,
+   324
+  ]
+ }
+}

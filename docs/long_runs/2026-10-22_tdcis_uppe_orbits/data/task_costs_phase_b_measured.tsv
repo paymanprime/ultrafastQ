@@ -1,0 +1,341 @@
+family	class	threads	mem_gb	checkpoint	estimated_core_hours	command	measured_hours	status	attempts	log
+pb1	long	1	8	1	303.55	python phase_b_workers.py pb1 --wavelength 1690 --coupling full --vary base --out results_phase_b/pb1/xe1690_full_base.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	long	1	8	1	303.55	python phase_b_workers.py pb1 --wavelength 1690 --coupling intra --vary base --out results_phase_b/pb1/xe1690_intra_base.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	long	1	8	1	379.21	python phase_b_workers.py pb1 --wavelength 1690 --coupling full --vary lmax --out results_phase_b/pb1/xe1690_full_lmax.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	long	1	8	1	384.80	python phase_b_workers.py pb1 --wavelength 1690 --coupling full --vary ecut --out results_phase_b/pb1/xe1690_full_ecut.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	long	1	8	1	405.08	python phase_b_workers.py pb1 --wavelength 1800 --coupling full --vary base --out results_phase_b/pb1/xe1800_full_base.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	long	1	8	1	405.08	python phase_b_workers.py pb1 --wavelength 1800 --coupling intra --vary base --out results_phase_b/pb1/xe1800_intra_base.npz	0.000	failed: OverflowError hartree_fock.py:343 (library bug; calibration 15794259, removed from list)	0	logs/uq_pb_cal_pb1-15794259.out
+pb1	short	1	4	1	1.30	python phase_b_workers.py pb1weak --model full --out results_phase_b/pb1/weak_full.npz	0.172	completed	1	logs/uq_pb_15797688_0.out
+pb1	short	1	4	1	1.30	python phase_b_workers.py pb1weak --model full_4d --out results_phase_b/pb1/weak_full_4d.npz	0.058	completed	1	logs/uq_pb_15797688_1.out
+pb1	short	1	2	0	0.07	python phase_b_workers.py pb1field --out results_phase_b/pb1/fields.json	0.019	completed	1	logs/uq_pb_15797688_2.out
+pb2	long	1	8	1	51.61	python phase_b_workers.py pb2 --x 0.35 --coupling full --vary base --out results_phase_b/pb2/ar_x0.35_full_base.npz	14.486	completed	1	logs/uq_pb_15797685_0.out
+pb2	long	1	8	1	51.61	python phase_b_workers.py pb2 --x 0.35 --coupling intra --vary base --out results_phase_b/pb2/ar_x0.35_intra_base.npz	14.037	completed	1	logs/uq_pb_15797685_1.out
+pb2	long	1	8	1	108.03	python phase_b_workers.py pb2 --x 0.5 --coupling full --vary base --out results_phase_b/pb2/ar_x0.5_full_base.npz	34.649	completed after resubmission (checkpoint)	2	logs/uq_pb_15797685_2.out;logs/uq_pb_15890667_2.out
+pb2	long	1	8	1	108.03	python phase_b_workers.py pb2 --x 0.5 --coupling intra --vary base --out results_phase_b/pb2/ar_x0.5_intra_base.npz	38.072	completed after resubmission (checkpoint)	2	logs/uq_pb_15797685_3.out;logs/uq_pb_15890667_3.out
+pb2	long	1	8	1	150.02	python phase_b_workers.py pb2 --x 0.7 --coupling full --vary base --out results_phase_b/pb2/ar_x0.7_full_base.npz	44.345	completed after resubmission (checkpoint)	2	logs/uq_pb_15797685_4.out;logs/uq_pb_15890667_4.out
+pb2	long	1	8	1	150.02	python phase_b_workers.py pb2 --x 0.7 --coupling intra --vary base --out results_phase_b/pb2/ar_x0.7_intra_base.npz	43.573	completed after resubmission (checkpoint)	2	logs/uq_pb_15797685_5.out;logs/uq_pb_15890667_5.out
+pb2	long	1	12	1	161.59	python phase_b_workers.py pb2 --x 0.5 --coupling full --vary lmax --out results_phase_b/pb2/ar_x0.5_full_lmax.npz	0.015	failed: OverflowError hartree_fock.py:343 (library bug)	1	logs/uq_pb_15797685_6.out
+pb2	long	1	8	1	151.71	python phase_b_workers.py pb2 --x 0.5 --coupling full --vary post --out results_phase_b/pb2/ar_x0.5_full_post.npz	39.527	completed after resubmission (checkpoint)	2	logs/uq_pb_15797685_7.out;logs/uq_pb_15890667_6.out
+pb3	short	1	2	0	0.24	python phase_b_workers.py pb3 --cycles 2 --lmax 30 --out results_phase_b/pb3/h3d_c2_l30.npz	0.079	completed	1	logs/uq_pb_15797688_3.out
+pb3	short	1	2	0	0.41	python phase_b_workers.py pb3 --cycles 2 --lmax 60 --out results_phase_b/pb3/h3d_c2_l60.npz	0.130	completed	1	logs/uq_pb_15797688_4.out
+pb3	short	1	2	0	0.58	python phase_b_workers.py pb3 --cycles 2 --lmax 90 --out results_phase_b/pb3/h3d_c2_l90.npz	0.209	completed	1	logs/uq_pb_15797688_5.out
+pb3	short	1	2	0	0.76	python phase_b_workers.py pb3 --cycles 8 --lmax 30 --out results_phase_b/pb3/h3d_c8_l30.npz	0.226	completed	1	logs/uq_pb_15797688_6.out
+pb3	short	1	2	0	1.44	python phase_b_workers.py pb3 --cycles 8 --lmax 60 --out results_phase_b/pb3/h3d_c8_l60.npz	0.414	completed	1	logs/uq_pb_15797688_7.out
+pb3	short	1	2	0	2.11	python phase_b_workers.py pb3 --cycles 8 --lmax 90 --out results_phase_b/pb3/h3d_c8_l90.npz	0.020	completed	1	logs/uq_pb_15797688_8.out
+pb3	short	1	2	0	0.23	python phase_b_workers.py pb3one --cycles 2 --stride 4 --out results_phase_b/pb3/one_d_c2_s4.npz	0.138	completed	1	logs/uq_pb_15797688_9.out
+pb3	short	1	2	0	3.34	python phase_b_workers.py pb3one --cycles 8 --stride 4 --out results_phase_b/pb3/one_d_c8_s4.npz	2.578	completed	1	logs/uq_pb_15797688_10.out
+pb3	short	1	2	0	0.44	python phase_b_workers.py pb3one --cycles 2 --stride 2 --out results_phase_b/pb3/one_d_c2_s2.npz	0.201	completed	1	logs/uq_pb_15797688_11.out
+pb4	short	1	1	0	0.01	python phase_b_workers.py pb4rate --out results_phase_b/pb4/rate_table_ar_adk.npz	0.000	completed	0	
+pb4	short	1	2	0	0.03	python phase_b_workers.py pb4uppe --case c10_20fs --vary base --out results_phase_b/pb4/uppe_c10_20fs_base.npz	0.026	completed	1	logs/uq_pb_15797688_13.out
+pb4	short	1	2	0	0.03	python phase_b_workers.py pb4uppe --case c10_20fs --vary fine --out results_phase_b/pb4/uppe_c10_20fs_fine.npz	0.055	completed	1	logs/uq_pb_15797688_14.out
+pb4	short	1	2	0	0.03	python phase_b_workers.py pb4uppe --case c10_40fs --vary base --out results_phase_b/pb4/uppe_c10_40fs_base.npz	0.000	completed	0	
+pb4	short	1	2	0	0.03	python phase_b_workers.py pb4uppe --case c10_40fs --vary fine --out results_phase_b/pb4/uppe_c10_40fs_fine.npz	0.025	completed	1	logs/uq_pb_15797688_16.out
+pb4	short	1	2	0	0.03	python phase_b_workers.py pb4uppe --case c10_80fs --vary base --out results_phase_b/pb4/uppe_c10_80fs_base.npz	0.000	completed	0	
+pb4	short	1	2	0	0.04	python phase_b_workers.py pb4uppe --case c10_80fs --vary fine --out results_phase_b/pb4/uppe_c10_80fs_fine.npz	0.028	completed	1	logs/uq_pb_15797688_18.out
+pb4	short	1	4	0	0.21	python phase_b_workers.py pb4uppe --case ar1bar10cm --vary base --out results_phase_b/pb4/uppe_ar1bar10cm_base.npz	0.041	completed	1	logs/uq_pb_15797688_19.out
+pb4	short	1	4	0	0.94	python phase_b_workers.py pb4uppe --case ar1bar10cm --vary fine --out results_phase_b/pb4/uppe_ar1bar10cm_fine.npz	0.023	completed	1	logs/uq_pb_15797688_20.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.01 --driver uppe --out results_phase_b/pb4/cell_p0.01_uppe.npz	1.151	completed	1	logs/uq_pb_15797688_21.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.01 --driver envelope --out results_phase_b/pb4/cell_p0.01_envelope.npz	1.142	completed	1	logs/uq_pb_15797688_22.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.015 --driver uppe --out results_phase_b/pb4/cell_p0.015_uppe.npz	1.153	completed	1	logs/uq_pb_15797688_23.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.015 --driver envelope --out results_phase_b/pb4/cell_p0.015_envelope.npz	1.202	completed	1	logs/uq_pb_15797688_24.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.025 --driver uppe --out results_phase_b/pb4/cell_p0.025_uppe.npz	1.153	completed	1	logs/uq_pb_15797688_25.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.025 --driver envelope --out results_phase_b/pb4/cell_p0.025_envelope.npz	1.152	completed	1	logs/uq_pb_15797688_26.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.04 --driver uppe --out results_phase_b/pb4/cell_p0.04_uppe.npz	1.153	completed	1	logs/uq_pb_15797688_27.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.04 --driver envelope --out results_phase_b/pb4/cell_p0.04_envelope.npz	1.153	completed	1	logs/uq_pb_15797688_28.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.06 --driver uppe --out results_phase_b/pb4/cell_p0.06_uppe.npz	1.155	completed	1	logs/uq_pb_15797688_29.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.06 --driver envelope --out results_phase_b/pb4/cell_p0.06_envelope.npz	1.153	completed	1	logs/uq_pb_15797688_30.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.1 --driver uppe --out results_phase_b/pb4/cell_p0.1_uppe.npz	1.160	completed	1	logs/uq_pb_15797688_31.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.1 --driver envelope --out results_phase_b/pb4/cell_p0.1_envelope.npz	1.150	completed	1	logs/uq_pb_15797688_32.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.15 --driver uppe --out results_phase_b/pb4/cell_p0.15_uppe.npz	1.147	completed	1	logs/uq_pb_15797688_33.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.15 --driver envelope --out results_phase_b/pb4/cell_p0.15_envelope.npz	1.149	completed	1	logs/uq_pb_15797688_34.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.25 --driver uppe --out results_phase_b/pb4/cell_p0.25_uppe.npz	1.148	completed	1	logs/uq_pb_15797688_35.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.25 --driver envelope --out results_phase_b/pb4/cell_p0.25_envelope.npz	1.156	completed	1	logs/uq_pb_15797688_36.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.4 --driver uppe --out results_phase_b/pb4/cell_p0.4_uppe.npz	1.191	completed	1	logs/uq_pb_15797688_37.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.4 --driver envelope --out results_phase_b/pb4/cell_p0.4_envelope.npz	1.212	completed	1	logs/uq_pb_15797688_38.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.6 --driver uppe --out results_phase_b/pb4/cell_p0.6_uppe.npz	0.842	completed	1	logs/uq_pb_15797688_39.out
+pb4	short	1	2	1	3.86	python phase_b_workers.py pb4cell --pressure 0.6 --driver envelope --out results_phase_b/pb4/cell_p0.6_envelope.npz	1.092	completed	1	logs/uq_pb_15797688_40.out
+pb4	short	1	1	0	0.39	python phase_b_workers.py pb4rztcheck --out results_phase_b/pb4/rztcheck.npz	0.000	completed	0	
+pb5	medium	1	4	0	6.07	python phase_b_workers.py pb5tdse --pulse field --lmax 100 --R 100 --dt 0.05 --out results_phase_b/pb5/tdse_field_l100_R100_dt0.05.npz	3.386	completed	1	logs/uq_pb_15797687_0.out
+pb5	short	1	4	0	1.95	python phase_b_workers.py pb5tdse --pulse field --lmax 60 --R 100 --dt 0.05 --out results_phase_b/pb5/tdse_field_l60_R100_dt0.05.npz	0.548	completed	1	logs/uq_pb_15797688_42.out
+pb5	medium	1	5	0	15.51	python phase_b_workers.py pb5tdse --pulse field --lmax 150 --R 100 --dt 0.05 --out results_phase_b/pb5/tdse_field_l150_R100_dt0.05.npz	9.469	completed	1	logs/uq_pb_15797685_9.out
+pb5	medium	1	4	0	6.07	python phase_b_workers.py pb5tdse --pulse field --lmax 100 --R 100 --dt 0.025 --out results_phase_b/pb5/tdse_field_l100_R100_dt0.025.npz	4.014	completed	1	logs/uq_pb_15797687_1.out
+pb5	medium	1	4	0	4.58	python phase_b_workers.py pb5tdse --pulse field --lmax 100 --R 70 --dt 0.05 --out results_phase_b/pb5/tdse_field_l100_R70_dt0.05.npz	3.336	completed	1	logs/uq_pb_15797687_2.out
+pb5	medium	1	5	0	7.66	python phase_b_workers.py pb5tdse --pulse field --lmax 100 --R 130 --dt 0.05 --out results_phase_b/pb5/tdse_field_l100_R130_dt0.05.npz	3.900	completed	1	logs/uq_pb_15797687_3.out
+pb5	medium	1	4	0	6.07	python phase_b_workers.py pb5tdse --pulse vector --lmax 100 --R 100 --dt 0.05 --out results_phase_b/pb5/tdse_vector_l100_R100_dt0.05.npz	4.210	completed	1	logs/uq_pb_15797687_4.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 0 --out results_phase_b/pb5/scts_field_library_00.npz	2.863	completed	1	logs/uq_pb_15797688_43.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 1 --out results_phase_b/pb5/scts_field_library_01.npz	3.095	completed	1	logs/uq_pb_15797688_44.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 2 --out results_phase_b/pb5/scts_field_library_02.npz	2.951	completed	1	logs/uq_pb_15797688_45.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 3 --out results_phase_b/pb5/scts_field_library_03.npz	2.961	completed	1	logs/uq_pb_15797688_46.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 4 --out results_phase_b/pb5/scts_field_library_04.npz	2.981	completed	1	logs/uq_pb_15797688_47.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 5 --out results_phase_b/pb5/scts_field_library_05.npz	2.911	completed	1	logs/uq_pb_15797688_48.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 6 --out results_phase_b/pb5/scts_field_library_06.npz	2.915	completed	1	logs/uq_pb_15797688_49.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 7 --out results_phase_b/pb5/scts_field_library_07.npz	2.930	completed	1	logs/uq_pb_15797688_50.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 8 --out results_phase_b/pb5/scts_field_library_08.npz	3.016	completed	1	logs/uq_pb_15797688_51.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 9 --out results_phase_b/pb5/scts_field_library_09.npz	2.998	completed	1	logs/uq_pb_15797688_52.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 10 --out results_phase_b/pb5/scts_field_library_10.npz	3.028	completed	1	logs/uq_pb_15797688_53.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 11 --out results_phase_b/pb5/scts_field_library_11.npz	2.921	completed	1	logs/uq_pb_15797688_54.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 12 --out results_phase_b/pb5/scts_field_library_12.npz	3.146	completed	1	logs/uq_pb_15797688_55.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 13 --out results_phase_b/pb5/scts_field_library_13.npz	3.038	completed	1	logs/uq_pb_15797688_56.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 14 --out results_phase_b/pb5/scts_field_library_14.npz	3.136	completed	1	logs/uq_pb_15797688_57.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 15 --out results_phase_b/pb5/scts_field_library_15.npz	3.063	completed	1	logs/uq_pb_15797688_58.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 16 --out results_phase_b/pb5/scts_field_library_16.npz	3.072	completed	1	logs/uq_pb_15797688_59.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 17 --out results_phase_b/pb5/scts_field_library_17.npz	3.139	completed	1	logs/uq_pb_15797688_60.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 18 --out results_phase_b/pb5/scts_field_library_18.npz	3.089	completed	1	logs/uq_pb_15797688_61.out
+pb5	short	1	4	1	2.17	python phase_b_workers.py pb5scts --pulse field --start library --task 19 --out results_phase_b/pb5/scts_field_library_19.npz	3.122	completed	1	logs/uq_pb_15797688_62.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 0 --out results_phase_b/pb5/scts_vector_library_00.npz	2.931	completed	1	logs/uq_pb_15797688_63.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 1 --out results_phase_b/pb5/scts_vector_library_01.npz	2.886	completed	1	logs/uq_pb_15797688_64.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 2 --out results_phase_b/pb5/scts_vector_library_02.npz	2.893	completed	1	logs/uq_pb_15797688_65.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 3 --out results_phase_b/pb5/scts_vector_library_03.npz	2.900	completed	1	logs/uq_pb_15797688_66.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 4 --out results_phase_b/pb5/scts_vector_library_04.npz	2.994	completed	1	logs/uq_pb_15797688_67.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 5 --out results_phase_b/pb5/scts_vector_library_05.npz	2.888	completed	1	logs/uq_pb_15797688_68.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 6 --out results_phase_b/pb5/scts_vector_library_06.npz	2.939	completed	1	logs/uq_pb_15797688_69.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start library --task 7 --out results_phase_b/pb5/scts_vector_library_07.npz	2.948	completed	1	logs/uq_pb_15797688_70.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 0 --out results_phase_b/pb5/scts_vector_etraj_00.npz	2.921	completed	1	logs/uq_pb_15797688_71.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 1 --out results_phase_b/pb5/scts_vector_etraj_01.npz	2.809	completed	1	logs/uq_pb_15797688_72.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 2 --out results_phase_b/pb5/scts_vector_etraj_02.npz	2.833	completed	1	logs/uq_pb_15797688_73.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 3 --out results_phase_b/pb5/scts_vector_etraj_03.npz	2.844	completed	1	logs/uq_pb_15797688_74.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 4 --out results_phase_b/pb5/scts_vector_etraj_04.npz	2.786	completed	1	logs/uq_pb_15797688_75.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 5 --out results_phase_b/pb5/scts_vector_etraj_05.npz	2.881	completed	1	logs/uq_pb_15797688_76.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 6 --out results_phase_b/pb5/scts_vector_etraj_06.npz	2.899	completed	1	logs/uq_pb_15797688_77.out
+pb5	short	1	4	1	2.46	python phase_b_workers.py pb5scts --pulse vector --start etraj --task 7 --out results_phase_b/pb5/scts_vector_etraj_07.npz	2.817	completed	1	logs/uq_pb_15797688_78.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.35 --potential full --task 0 --out results_phase_b/pb5/argon_x0.35_full_00.json	0.323	completed	1	logs/uq_pb_15797688_79.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.35 --potential full --task 1 --out results_phase_b/pb5/argon_x0.35_full_01.json	0.261	completed	1	logs/uq_pb_15797688_80.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.35 --potential full --task 2 --out results_phase_b/pb5/argon_x0.35_full_02.json	0.271	completed	1	logs/uq_pb_15797688_81.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.35 --potential full --task 3 --out results_phase_b/pb5/argon_x0.35_full_03.json	0.280	completed	1	logs/uq_pb_15797688_82.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.35 --potential full --task 4 --out results_phase_b/pb5/argon_x0.35_full_04.json	0.328	completed	1	logs/uq_pb_15797688_83.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 0 --out results_phase_b/pb5/argon_x0.35_screened_00.json	0.216	completed	1	logs/uq_pb_15797688_84.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 1 --out results_phase_b/pb5/argon_x0.35_screened_01.json	0.243	completed	1	logs/uq_pb_15797688_85.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 2 --out results_phase_b/pb5/argon_x0.35_screened_02.json	0.217	completed	1	logs/uq_pb_15797688_86.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 3 --out results_phase_b/pb5/argon_x0.35_screened_03.json	0.249	completed	1	logs/uq_pb_15797688_87.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 4 --out results_phase_b/pb5/argon_x0.35_screened_04.json	0.192	completed	1	logs/uq_pb_15797688_88.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 5 --out results_phase_b/pb5/argon_x0.35_screened_05.json	0.285	completed	1	logs/uq_pb_15797688_89.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 6 --out results_phase_b/pb5/argon_x0.35_screened_06.json	0.277	completed	1	logs/uq_pb_15797688_90.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 7 --out results_phase_b/pb5/argon_x0.35_screened_07.json	0.271	completed	1	logs/uq_pb_15797688_91.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 8 --out results_phase_b/pb5/argon_x0.35_screened_08.json	0.226	completed	1	logs/uq_pb_15797688_92.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 9 --out results_phase_b/pb5/argon_x0.35_screened_09.json	0.281	completed	1	logs/uq_pb_15797688_93.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 10 --out results_phase_b/pb5/argon_x0.35_screened_10.json	0.295	completed	1	logs/uq_pb_15797688_94.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.35 --potential screened --task 11 --out results_phase_b/pb5/argon_x0.35_screened_11.json	0.273	completed	1	logs/uq_pb_15797688_95.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.5 --potential full --task 0 --out results_phase_b/pb5/argon_x0.5_full_00.json	0.212	completed	1	logs/uq_pb_15797688_96.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.5 --potential full --task 1 --out results_phase_b/pb5/argon_x0.5_full_01.json	0.253	completed	1	logs/uq_pb_15797688_97.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.5 --potential full --task 2 --out results_phase_b/pb5/argon_x0.5_full_02.json	0.268	completed	1	logs/uq_pb_15797688_98.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.5 --potential full --task 3 --out results_phase_b/pb5/argon_x0.5_full_03.json	0.253	completed	1	logs/uq_pb_15797688_99.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.5 --potential full --task 4 --out results_phase_b/pb5/argon_x0.5_full_04.json	0.198	completed	1	logs/uq_pb_15797688_100.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 0 --out results_phase_b/pb5/argon_x0.5_screened_00.json	0.228	completed	1	logs/uq_pb_15797688_101.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 1 --out results_phase_b/pb5/argon_x0.5_screened_01.json	0.232	completed	1	logs/uq_pb_15797688_102.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 2 --out results_phase_b/pb5/argon_x0.5_screened_02.json	0.201	completed	1	logs/uq_pb_15797688_103.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 3 --out results_phase_b/pb5/argon_x0.5_screened_03.json	0.138	completed	1	logs/uq_pb_15797688_104.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 4 --out results_phase_b/pb5/argon_x0.5_screened_04.json	0.258	completed	1	logs/uq_pb_15797688_105.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 5 --out results_phase_b/pb5/argon_x0.5_screened_05.json	0.161	completed	1	logs/uq_pb_15797688_106.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 6 --out results_phase_b/pb5/argon_x0.5_screened_06.json	0.213	completed	1	logs/uq_pb_15797688_107.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 7 --out results_phase_b/pb5/argon_x0.5_screened_07.json	0.237	completed	1	logs/uq_pb_15797688_108.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 8 --out results_phase_b/pb5/argon_x0.5_screened_08.json	0.234	completed	1	logs/uq_pb_15797688_109.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 9 --out results_phase_b/pb5/argon_x0.5_screened_09.json	0.235	completed	1	logs/uq_pb_15797688_110.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 10 --out results_phase_b/pb5/argon_x0.5_screened_10.json	0.234	completed	1	logs/uq_pb_15797688_111.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.5 --potential screened --task 11 --out results_phase_b/pb5/argon_x0.5_screened_11.json	0.214	completed	1	logs/uq_pb_15797688_112.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.7 --potential full --task 0 --out results_phase_b/pb5/argon_x0.7_full_00.json	0.198	completed	1	logs/uq_pb_15797688_113.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.7 --potential full --task 1 --out results_phase_b/pb5/argon_x0.7_full_01.json	0.185	completed	1	logs/uq_pb_15797688_114.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.7 --potential full --task 2 --out results_phase_b/pb5/argon_x0.7_full_02.json	0.191	completed	1	logs/uq_pb_15797688_115.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.7 --potential full --task 3 --out results_phase_b/pb5/argon_x0.7_full_03.json	0.185	completed	1	logs/uq_pb_15797688_116.out
+pb5	short	1	2	0	0.46	python phase_b_workers.py pb5argon --x 0.7 --potential full --task 4 --out results_phase_b/pb5/argon_x0.7_full_04.json	0.199	completed	1	logs/uq_pb_15797688_117.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 0 --out results_phase_b/pb5/argon_x0.7_screened_00.json	0.156	completed	1	logs/uq_pb_15797688_118.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 1 --out results_phase_b/pb5/argon_x0.7_screened_01.json	0.174	completed	1	logs/uq_pb_15797688_119.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 2 --out results_phase_b/pb5/argon_x0.7_screened_02.json	0.162	completed	1	logs/uq_pb_15797688_120.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 3 --out results_phase_b/pb5/argon_x0.7_screened_03.json	0.190	completed	1	logs/uq_pb_15797688_121.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 4 --out results_phase_b/pb5/argon_x0.7_screened_04.json	0.167	completed	1	logs/uq_pb_15797688_122.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 5 --out results_phase_b/pb5/argon_x0.7_screened_05.json	0.202	completed	1	logs/uq_pb_15797688_123.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 6 --out results_phase_b/pb5/argon_x0.7_screened_06.json	0.153	completed	1	logs/uq_pb_15797688_124.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 7 --out results_phase_b/pb5/argon_x0.7_screened_07.json	0.138	completed	1	logs/uq_pb_15797688_125.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 8 --out results_phase_b/pb5/argon_x0.7_screened_08.json	0.175	completed	1	logs/uq_pb_15797688_126.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 9 --out results_phase_b/pb5/argon_x0.7_screened_09.json	0.183	completed	1	logs/uq_pb_15797688_127.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 10 --out results_phase_b/pb5/argon_x0.7_screened_10.json	0.192	completed	1	logs/uq_pb_15797688_128.out
+pb5	short	1	2	0	0.60	python phase_b_workers.py pb5argon --x 0.7 --potential screened --task 11 --out results_phase_b/pb5/argon_x0.7_screened_11.json	0.182	completed	1	logs/uq_pb_15797688_129.out
+pb6	long	4	12	1	127.40	python phase_b_workers.py pb6 --intensity 1.00e+14 --lmax 230 --out results_phase_b/pb6/attoclock_I1.00e+14_l230.npz	111.280	completed	1	logs/uq_pb_15797686_0.out
+pb6	long	4	12	1	127.40	python phase_b_workers.py pb6 --intensity 1.50e+14 --lmax 230 --out results_phase_b/pb6/attoclock_I1.50e+14_l230.npz	113.414	completed	1	logs/uq_pb_15797686_1.out
+pb6	long	4	12	1	127.40	python phase_b_workers.py pb6 --intensity 2.00e+14 --lmax 230 --out results_phase_b/pb6/attoclock_I2.00e+14_l230.npz	103.134	completed	1	logs/uq_pb_15797686_2.out
+pb6	long	4	12	1	127.40	python phase_b_workers.py pb6 --intensity 2.50e+14 --lmax 230 --out results_phase_b/pb6/attoclock_I2.50e+14_l230.npz	108.270	completed	1	logs/uq_pb_15797686_3.out
+pb6	long	4	12	1	65.39	python phase_b_workers.py pb6 --intensity 2.50e+14 --lmax 180 --out results_phase_b/pb6/attoclock_I2.50e+14_l180.npz	20.179	completed	1	logs/uq_pb_15797686_4.out
+pb6	long	4	16	1	225.42	python phase_b_workers.py pb6 --intensity 2.50e+14 --lmax 280 --out results_phase_b/pb6/attoclock_I2.50e+14_l280.npz	169.487	completed after resubmission (checkpoint)	2	logs/uq_pb_15797686_5.out;logs/uq_pb_15890668_5.out
+pb6	short	1	2	0	0.65	python phase_b_workers.py pb6ref --intensity 1.00e+14 --out results_phase_b/pb6/reference_I1.00e+14.json	0.127	completed	1	logs/uq_pb_15797688_130.out
+pb6	short	1	2	0	0.65	python phase_b_workers.py pb6ref --intensity 1.50e+14 --out results_phase_b/pb6/reference_I1.50e+14.json	0.129	completed	1	logs/uq_pb_15797688_131.out
+pb6	short	1	2	0	0.65	python phase_b_workers.py pb6ref --intensity 2.00e+14 --out results_phase_b/pb6/reference_I2.00e+14.json	0.129	completed	1	logs/uq_pb_15797688_132.out
+pb6	short	1	2	0	0.65	python phase_b_workers.py pb6ref --intensity 2.50e+14 --out results_phase_b/pb6/reference_I2.50e+14.json	0.159	completed	1	logs/uq_pb_15797688_133.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.000000e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.000e+14_c0.0000_base.npz	0.202	completed	1	logs/uq_pb_15797688_134.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.000000e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.000e+14_c0.7854_base.npz	0.179	completed	1	logs/uq_pb_15797688_135.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.000000e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.000e+14_c1.5708_base.npz	0.215	completed	1	logs/uq_pb_15797688_136.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.000000e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.000e+14_c2.3562_base.npz	0.173	completed	1	logs/uq_pb_15797688_137.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.062127e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.062e+14_c0.0000_base.npz	0.168	completed	1	logs/uq_pb_15797688_138.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.062127e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.062e+14_c0.7854_base.npz	0.202	completed	1	logs/uq_pb_15797688_139.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.062127e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.062e+14_c1.5708_base.npz	0.201	completed	1	logs/uq_pb_15797688_140.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.062127e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.062e+14_c2.3562_base.npz	0.192	completed	1	logs/uq_pb_15797688_141.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.128114e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.128e+14_c0.0000_base.npz	0.195	completed	1	logs/uq_pb_15797688_142.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.128114e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.128e+14_c0.7854_base.npz	0.294	completed	1	logs/uq_pb_15797688_143.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.128114e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.128e+14_c1.5708_base.npz	0.251	completed	1	logs/uq_pb_15797688_144.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.128114e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.128e+14_c2.3562_base.npz	0.239	completed	1	logs/uq_pb_15797688_145.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.198201e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.198e+14_c0.0000_base.npz	0.253	completed	1	logs/uq_pb_15797688_146.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.198201e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.198e+14_c0.7854_base.npz	0.295	completed	1	logs/uq_pb_15797688_147.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.198201e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.198e+14_c1.5708_base.npz	0.306	completed	1	logs/uq_pb_15797688_148.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.198201e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.198e+14_c2.3562_base.npz	0.316	completed	1	logs/uq_pb_15797688_149.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.272642e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.273e+14_c0.0000_base.npz	0.316	completed	1	logs/uq_pb_15797688_150.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.272642e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.273e+14_c0.7854_base.npz	0.317	completed	1	logs/uq_pb_15797688_151.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.272642e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.273e+14_c1.5708_base.npz	0.316	completed	1	logs/uq_pb_15797688_152.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.272642e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.273e+14_c2.3562_base.npz	0.252	completed	1	logs/uq_pb_15797688_153.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.351707e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.352e+14_c0.0000_base.npz	0.306	completed	1	logs/uq_pb_15797688_154.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.351707e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.352e+14_c0.7854_base.npz	0.236	completed	1	logs/uq_pb_15797688_155.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.351707e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.352e+14_c1.5708_base.npz	0.252	completed	1	logs/uq_pb_15797688_156.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.351707e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.352e+14_c2.3562_base.npz	0.293	completed	1	logs/uq_pb_15797688_157.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.435685e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.436e+14_c0.0000_base.npz	0.251	completed	1	logs/uq_pb_15797688_158.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.435685e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.436e+14_c0.7854_base.npz	0.253	completed	1	logs/uq_pb_15797688_159.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.435685e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.436e+14_c1.5708_base.npz	0.251	completed	1	logs/uq_pb_15797688_160.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.435685e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.436e+14_c2.3562_base.npz	0.253	completed	1	logs/uq_pb_15797688_161.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.524880e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.525e+14_c0.0000_base.npz	0.266	completed	1	logs/uq_pb_15797688_162.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.524880e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.525e+14_c0.7854_base.npz	0.245	completed	1	logs/uq_pb_15797688_163.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.524880e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.525e+14_c1.5708_base.npz	0.256	completed	1	logs/uq_pb_15797688_164.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.524880e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.525e+14_c2.3562_base.npz	0.210	completed	1	logs/uq_pb_15797688_165.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.619616e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.620e+14_c0.0000_base.npz	0.261	completed	1	logs/uq_pb_15797688_166.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.619616e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.620e+14_c0.7854_base.npz	0.219	completed	1	logs/uq_pb_15797688_167.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.619616e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.620e+14_c1.5708_base.npz	0.261	completed	1	logs/uq_pb_15797688_168.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.619616e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.620e+14_c2.3562_base.npz	0.324	completed	1	logs/uq_pb_15797688_169.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.720239e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.720e+14_c0.0000_base.npz	0.323	completed	1	logs/uq_pb_15797688_170.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.720239e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.720e+14_c0.7854_base.npz	0.326	completed	1	logs/uq_pb_15797688_171.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.720239e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.720e+14_c1.5708_base.npz	0.330	completed	1	logs/uq_pb_15797688_172.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.720239e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.720e+14_c2.3562_base.npz	0.284	completed	1	logs/uq_pb_15797688_173.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.827112e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.827e+14_c0.0000_base.npz	0.296	completed	1	logs/uq_pb_15797688_174.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.827112e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.827e+14_c0.7854_base.npz	0.316	completed	1	logs/uq_pb_15797688_175.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.827112e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.827e+14_c1.5708_base.npz	0.274	completed	1	logs/uq_pb_15797688_176.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.827112e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.827e+14_c2.3562_base.npz	0.352	completed	1	logs/uq_pb_15797688_177.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.940626e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I1.941e+14_c0.0000_base.npz	0.353	completed	1	logs/uq_pb_15797688_178.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.940626e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I1.941e+14_c0.7854_base.npz	0.239	completed	1	logs/uq_pb_15797688_179.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.940626e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I1.941e+14_c1.5708_base.npz	0.341	completed	1	logs/uq_pb_15797688_180.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.940626e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I1.941e+14_c2.3562_base.npz	0.319	completed	1	logs/uq_pb_15797688_181.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.061191e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.061e+14_c0.0000_base.npz	0.312	completed	1	logs/uq_pb_15797688_182.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.061191e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.061e+14_c0.7854_base.npz	0.361	completed	1	logs/uq_pb_15797688_183.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.061191e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.061e+14_c1.5708_base.npz	0.333	completed	1	logs/uq_pb_15797688_184.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.061191e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.061e+14_c2.3562_base.npz	0.361	completed	1	logs/uq_pb_15797688_185.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.189247e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.189e+14_c0.0000_base.npz	0.360	completed	1	logs/uq_pb_15797688_186.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.189247e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.189e+14_c0.7854_base.npz	0.329	completed	1	logs/uq_pb_15797688_187.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.189247e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.189e+14_c1.5708_base.npz	0.352	completed	1	logs/uq_pb_15797688_188.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.189247e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.189e+14_c2.3562_base.npz	0.335	completed	1	logs/uq_pb_15797688_189.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.325259e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.325e+14_c0.0000_base.npz	0.311	completed	1	logs/uq_pb_15797688_190.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.325259e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.325e+14_c0.7854_base.npz	0.337	completed	1	logs/uq_pb_15797688_191.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.325259e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.325e+14_c1.5708_base.npz	0.356	completed	1	logs/uq_pb_15797688_192.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.325259e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.325e+14_c2.3562_base.npz	0.339	completed	1	logs/uq_pb_15797688_193.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.469721e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.470e+14_c0.0000_base.npz	0.356	completed	1	logs/uq_pb_15797688_194.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.469721e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.470e+14_c0.7854_base.npz	0.296	completed	1	logs/uq_pb_15797688_195.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.469721e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.470e+14_c1.5708_base.npz	0.336	completed	1	logs/uq_pb_15797688_196.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.469721e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.470e+14_c2.3562_base.npz	0.328	completed	1	logs/uq_pb_15797688_197.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.623157e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.623e+14_c0.0000_base.npz	0.342	completed	1	logs/uq_pb_15797688_198.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.623157e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.623e+14_c0.7854_base.npz	0.344	completed	1	logs/uq_pb_15797688_199.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.623157e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.623e+14_c1.5708_base.npz	0.352	completed	1	logs/uq_pb_15797688_200.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.623157e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.623e+14_c2.3562_base.npz	0.356	completed	1	logs/uq_pb_15797688_201.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.786127e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.786e+14_c0.0000_base.npz	0.352	completed	1	logs/uq_pb_15797688_202.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.786127e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.786e+14_c0.7854_base.npz	0.368	completed	1	logs/uq_pb_15797688_203.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.786127e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.786e+14_c1.5708_base.npz	0.350	completed	1	logs/uq_pb_15797688_204.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.786127e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.786e+14_c2.3562_base.npz	0.360	completed	1	logs/uq_pb_15797688_205.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.959221e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I2.959e+14_c0.0000_base.npz	0.342	completed	1	logs/uq_pb_15797688_206.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.959221e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I2.959e+14_c0.7854_base.npz	0.353	completed	1	logs/uq_pb_15797688_207.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.959221e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I2.959e+14_c1.5708_base.npz	0.341	completed	1	logs/uq_pb_15797688_208.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 2.959221e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I2.959e+14_c2.3562_base.npz	0.341	completed	1	logs/uq_pb_15797688_209.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.143069e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I3.143e+14_c0.0000_base.npz	0.341	completed	1	logs/uq_pb_15797688_210.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.143069e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I3.143e+14_c0.7854_base.npz	0.361	completed	1	logs/uq_pb_15797688_211.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.143069e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I3.143e+14_c1.5708_base.npz	0.301	completed	1	logs/uq_pb_15797688_212.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.143069e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I3.143e+14_c2.3562_base.npz	0.328	completed	1	logs/uq_pb_15797688_213.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.338339e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I3.338e+14_c0.0000_base.npz	0.389	completed	1	logs/uq_pb_15797688_214.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.338339e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I3.338e+14_c0.7854_base.npz	0.297	completed	1	logs/uq_pb_15797688_215.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.338339e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I3.338e+14_c1.5708_base.npz	0.329	completed	1	logs/uq_pb_15797688_216.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.338339e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I3.338e+14_c2.3562_base.npz	0.328	completed	1	logs/uq_pb_15797688_217.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.545741e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I3.546e+14_c0.0000_base.npz	0.296	completed	1	logs/uq_pb_15797688_218.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.545741e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I3.546e+14_c0.7854_base.npz	0.334	completed	1	logs/uq_pb_15797688_219.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.545741e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I3.546e+14_c1.5708_base.npz	0.389	completed	1	logs/uq_pb_15797688_220.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.545741e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I3.546e+14_c2.3562_base.npz	0.286	completed	1	logs/uq_pb_15797688_221.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.766027e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I3.766e+14_c0.0000_base.npz	0.333	completed	1	logs/uq_pb_15797688_222.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.766027e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I3.766e+14_c0.7854_base.npz	0.296	completed	1	logs/uq_pb_15797688_223.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.766027e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I3.766e+14_c1.5708_base.npz	0.285	completed	1	logs/uq_pb_15797688_224.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 3.766027e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I3.766e+14_c2.3562_base.npz	0.296	completed	1	logs/uq_pb_15797688_225.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 0.0000000000 --vary base --out results_phase_b/pb7/node_I4.000e+14_c0.0000_base.npz	0.091	completed	1	logs/uq_pb_15797688_226.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 0.7853981634 --vary base --out results_phase_b/pb7/node_I4.000e+14_c0.7854_base.npz	0.334	completed	1	logs/uq_pb_15797688_227.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 1.5707963268 --vary base --out results_phase_b/pb7/node_I4.000e+14_c1.5708_base.npz	0.333	completed	1	logs/uq_pb_15797688_228.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 2.3561944902 --vary base --out results_phase_b/pb7/node_I4.000e+14_c2.3562_base.npz	0.387	completed	1	logs/uq_pb_15797688_229.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 1.000000e+14 --cep 3.1415926536 --vary base --out results_phase_b/pb7/node_I1.000e+14_c3.1416_base.npz	0.378	completed	1	logs/uq_pb_15797688_230.out
+pb7	short	1	4	0	0.37	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 3.1415926536 --vary base --out results_phase_b/pb7/node_I4.000e+14_c3.1416_base.npz	0.328	completed	1	logs/uq_pb_15797688_231.out
+pb7	short	1	4	0	0.55	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 0.0000000000 --vary lmax --out results_phase_b/pb7/node_I4.000e+14_c0.0000_lmax.npz	0.459	completed	1	logs/uq_pb_15797688_232.out
+pb7	short	1	4	0	0.72	python phase_b_workers.py pb7 --intensity 4.000000e+14 --cep 0.0000000000 --vary dt --out results_phase_b/pb7/node_I4.000e+14_c0.0000_dt.npz	0.481	completed	1	logs/uq_pb_15797688_233.out
+pb7	short	1	2	0	0.39	python phase_b_workers.py pb7sfa --out results_phase_b/pb7/sfa_table.npz	0.045	completed	1	logs/uq_pb_15797688_234.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 2.900e+11 --model plain --out results_phase_b/pb8/hbn_plain_I2.900e+11_base.npz	2.002	completed	1	logs/uq_pb_15797687_5.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.900e+11 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.900e+11_eps1_base.npz	3.339	completed	1	logs/uq_pb_15797687_6.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.900e+11 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.900e+11_eps2_base.npz	3.325	completed	1	logs/uq_pb_15797687_7.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.900e+11 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.900e+11_eps4_base.npz	3.240	completed	1	logs/uq_pb_15797687_8.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 4.101e+11 --model plain --out results_phase_b/pb8/hbn_plain_I4.101e+11_base.npz	1.758	completed	1	logs/uq_pb_15797687_9.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.101e+11 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.101e+11_eps1_base.npz	3.038	completed	1	logs/uq_pb_15797687_10.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.101e+11 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.101e+11_eps2_base.npz	2.897	completed	1	logs/uq_pb_15797687_11.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.101e+11 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.101e+11_eps4_base.npz	2.978	completed	1	logs/uq_pb_15797687_12.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 5.800e+11 --model plain --out results_phase_b/pb8/hbn_plain_I5.800e+11_base.npz	1.672	completed	1	logs/uq_pb_15797687_13.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 5.800e+11 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I5.800e+11_eps1_base.npz	2.919	completed	1	logs/uq_pb_15797687_14.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 5.800e+11 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I5.800e+11_eps2_base.npz	2.892	completed	1	logs/uq_pb_15797687_15.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 5.800e+11 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I5.800e+11_eps4_base.npz	2.911	completed	1	logs/uq_pb_15797687_16.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 8.202e+11 --model plain --out results_phase_b/pb8/hbn_plain_I8.202e+11_base.npz	1.576	completed	1	logs/uq_pb_15797687_17.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 8.202e+11 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I8.202e+11_eps1_base.npz	1.890	completed	1	logs/uq_pb_15797687_18.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 8.202e+11 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I8.202e+11_eps2_base.npz	1.898	completed	1	logs/uq_pb_15797687_19.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 8.202e+11 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I8.202e+11_eps4_base.npz	1.934	completed	1	logs/uq_pb_15797687_20.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --model plain --out results_phase_b/pb8/hbn_plain_I1.160e+12_base.npz	1.073	completed	1	logs/uq_pb_15797687_21.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.160e+12_eps1_base.npz	1.898	completed	1	logs/uq_pb_15797687_22.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.160e+12_eps2_base.npz	1.901	completed	1	logs/uq_pb_15797687_23.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.160e+12_eps4_base.npz	1.901	completed	1	logs/uq_pb_15797687_24.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 1.640e+12 --model plain --out results_phase_b/pb8/hbn_plain_I1.640e+12_base.npz	1.159	completed	1	logs/uq_pb_15797687_25.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.640e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.640e+12_eps1_base.npz	1.962	completed	1	logs/uq_pb_15797687_26.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.640e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.640e+12_eps2_base.npz	1.963	completed	1	logs/uq_pb_15797687_27.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 1.640e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I1.640e+12_eps4_base.npz	1.931	completed	1	logs/uq_pb_15797687_28.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 2.320e+12 --model plain --out results_phase_b/pb8/hbn_plain_I2.320e+12_base.npz	1.141	completed	1	logs/uq_pb_15797687_29.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.320e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.320e+12_eps1_base.npz	2.078	completed	1	logs/uq_pb_15797687_30.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.320e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.320e+12_eps2_base.npz	2.077	completed	1	logs/uq_pb_15797687_31.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 2.320e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I2.320e+12_eps4_base.npz	1.942	completed	1	logs/uq_pb_15797687_32.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 3.281e+12 --model plain --out results_phase_b/pb8/hbn_plain_I3.281e+12_base.npz	1.094	completed	1	logs/uq_pb_15797687_33.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 3.281e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I3.281e+12_eps1_base.npz	1.958	completed	1	logs/uq_pb_15797687_34.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 3.281e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I3.281e+12_eps2_base.npz	1.947	completed	1	logs/uq_pb_15797687_35.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 3.281e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I3.281e+12_eps4_base.npz	1.994	completed	1	logs/uq_pb_15797687_36.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 4.640e+12 --model plain --out results_phase_b/pb8/hbn_plain_I4.640e+12_base.npz	1.153	completed	1	logs/uq_pb_15797687_37.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.640e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.640e+12_eps1_base.npz	1.964	completed	1	logs/uq_pb_15797687_38.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.640e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.640e+12_eps2_base.npz	1.966	completed	1	logs/uq_pb_15797687_39.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 4.640e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I4.640e+12_eps4_base.npz	1.913	completed	1	logs/uq_pb_15797687_40.out
+pb8	medium	1	2	0	4.58	python phase_b_workers.py pb8exciton --intensity 6.562e+12 --model plain --out results_phase_b/pb8/hbn_plain_I6.562e+12_base.npz	1.155	completed	1	logs/uq_pb_15797687_41.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 6.562e+12 --epsilon 1 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I6.562e+12_eps1_base.npz	1.896	completed	1	logs/uq_pb_15797687_42.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 6.562e+12 --epsilon 2 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I6.562e+12_eps2_base.npz	1.977	completed	1	logs/uq_pb_15797687_43.out
+pb8	medium	1	2	0	8.18	python phase_b_workers.py pb8exciton --intensity 6.562e+12 --epsilon 4 --model excitonic --out results_phase_b/pb8/hbn_excitonic_I6.562e+12_eps4_base.npz	1.902	completed	1	logs/uq_pb_15797687_44.out
+pb8	medium	1	3	0	14.53	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --epsilon 1 --model excitonic --vary k400 --out results_phase_b/pb8/hbn_excitonic_I1.160e+12_eps1_k400.npz	3.390	completed	1	logs/uq_pb_15797687_45.out
+pb8	long	1	3	0	16.35	python phase_b_workers.py pb8exciton --intensity 1.160e+12 --epsilon 1 --model excitonic --vary dt2 --out results_phase_b/pb8/hbn_excitonic_I1.160e+12_eps1_dt2.npz	6.214	completed	1	logs/uq_pb_15797685_8.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8wannier --epsilon 1 --out results_phase_b/pb8/hbn_wannier_eps1_base.npz	0.037	completed	1	logs/uq_pb_15797688_235.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8wannier --epsilon 2 --out results_phase_b/pb8/hbn_wannier_eps2_base.npz	0.038	completed	1	logs/uq_pb_15797688_236.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8wannier --epsilon 4 --out results_phase_b/pb8/hbn_wannier_eps4_base.npz	0.040	completed	1	logs/uq_pb_15797688_237.out
+pb8	short	1	3	0	0.13	python phase_b_workers.py pb8wannier --epsilon 1 --vary onsite_half --out results_phase_b/pb8/hbn_wannier_eps1_onsite_half.npz	0.037	completed	1	logs/uq_pb_15797688_238.out
+pb8	short	1	3	0	0.13	python phase_b_workers.py pb8wannier --epsilon 1 --vary k400 --out results_phase_b/pb8/hbn_wannier_eps1_k400.npz	0.000	completed	0	
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8atom --R 1.6 --out results_phase_b/pb8/h2atom_R1.6.npz	0.119	completed	1	logs/uq_pb_15797688_240.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.6 --theta 0 --out results_phase_b/pb8/h2_R1.6_th0_base.npz	1.087	completed	1	logs/uq_pb_15797688_241.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.6 --theta 10 --out results_phase_b/pb8/h2_R1.6_th10_base.npz	1.137	completed	1	logs/uq_pb_15797688_242.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.6 --theta 20 --out results_phase_b/pb8/h2_R1.6_th20_base.npz	1.146	completed	1	logs/uq_pb_15797688_243.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.6 --theta 30 --out results_phase_b/pb8/h2_R1.6_th30_base.npz	1.143	completed	1	logs/uq_pb_15797688_244.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.6 --theta 40 --out results_phase_b/pb8/h2_R1.6_th40_base.npz	1.133	completed	1	logs/uq_pb_15797688_245.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8atom --R 1.8 --out results_phase_b/pb8/h2atom_R1.8.npz	0.119	completed	1	logs/uq_pb_15797688_246.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.8 --theta 0 --out results_phase_b/pb8/h2_R1.8_th0_base.npz	1.098	completed	1	logs/uq_pb_15797688_247.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.8 --theta 10 --out results_phase_b/pb8/h2_R1.8_th10_base.npz	1.106	completed	1	logs/uq_pb_15797688_248.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.8 --theta 20 --out results_phase_b/pb8/h2_R1.8_th20_base.npz	1.145	completed	1	logs/uq_pb_15797688_249.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.8 --theta 30 --out results_phase_b/pb8/h2_R1.8_th30_base.npz	1.210	completed	1	logs/uq_pb_15797688_250.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 1.8 --theta 40 --out results_phase_b/pb8/h2_R1.8_th40_base.npz	1.083	completed	1	logs/uq_pb_15797688_251.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8atom --R 2 --out results_phase_b/pb8/h2atom_R2.npz	0.000	completed	0	
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2 --theta 0 --out results_phase_b/pb8/h2_R2_th0_base.npz	1.141	completed	1	logs/uq_pb_15797688_253.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2 --theta 10 --out results_phase_b/pb8/h2_R2_th10_base.npz	1.141	completed	1	logs/uq_pb_15797688_254.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2 --theta 20 --out results_phase_b/pb8/h2_R2_th20_base.npz	1.196	completed	1	logs/uq_pb_15797688_255.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2 --theta 30 --out results_phase_b/pb8/h2_R2_th30_base.npz	1.132	completed	1	logs/uq_pb_15797688_256.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2 --theta 40 --out results_phase_b/pb8/h2_R2_th40_base.npz	1.089	completed	1	logs/uq_pb_15797688_257.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8atom --R 2.2 --out results_phase_b/pb8/h2atom_R2.2.npz	0.023	completed	1	logs/uq_pb_15797688_258.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.2 --theta 0 --out results_phase_b/pb8/h2_R2.2_th0_base.npz	1.141	completed	1	logs/uq_pb_15797688_259.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.2 --theta 10 --out results_phase_b/pb8/h2_R2.2_th10_base.npz	1.145	completed	1	logs/uq_pb_15797688_260.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.2 --theta 20 --out results_phase_b/pb8/h2_R2.2_th20_base.npz	1.111	completed	1	logs/uq_pb_15797688_261.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.2 --theta 30 --out results_phase_b/pb8/h2_R2.2_th30_base.npz	0.998	completed	1	logs/uq_pb_15797688_262.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.2 --theta 40 --out results_phase_b/pb8/h2_R2.2_th40_base.npz	1.122	completed	1	logs/uq_pb_15797688_263.out
+pb8	short	1	2	0	0.07	python phase_b_workers.py pb8atom --R 2.4 --out results_phase_b/pb8/h2atom_R2.4.npz	0.053	completed	1	logs/uq_pb_15797688_264.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.4 --theta 0 --out results_phase_b/pb8/h2_R2.4_th0_base.npz	0.997	completed	1	logs/uq_pb_15797688_265.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.4 --theta 10 --out results_phase_b/pb8/h2_R2.4_th10_base.npz	1.003	completed	1	logs/uq_pb_15797688_266.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.4 --theta 20 --out results_phase_b/pb8/h2_R2.4_th20_base.npz	0.990	completed	1	logs/uq_pb_15797688_267.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.4 --theta 30 --out results_phase_b/pb8/h2_R2.4_th30_base.npz	0.988	completed	1	logs/uq_pb_15797688_268.out
+pb8	short	1	2	0	0.44	python phase_b_workers.py pb8h2 --R 2.4 --theta 40 --out results_phase_b/pb8/h2_R2.4_th40_base.npz	1.042	completed	1	logs/uq_pb_15797688_269.out
+pb8	short	1	3	0	1.02	python phase_b_workers.py pb8h2 --R 2 --theta 40 --vary m14 --out results_phase_b/pb8/h2_R2_th40_m14.npz	1.564	completed	1	logs/uq_pb_15797688_270.out
+pb8	short	1	3	0	0.54	python phase_b_workers.py pb8h2 --R 2 --theta 40 --vary l60 --out results_phase_b/pb8/h2_R2_th40_l60.npz	1.479	completed	1	logs/uq_pb_15797688_271.out

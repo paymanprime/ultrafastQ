@@ -1,0 +1,32 @@
+# The labels of the repository (synced by .github/workflows/labels.yml). "good first record" marks issues that add a
+# benchmark record: a published paper's numbers, a validator with its checks and their evidence classes (CONTRIBUTING.md).
+- name: bug
+  color: d73a4a
+  description: The library contradicts its documentation or its evidence, or fails
+- name: model request
+  color: 0e8a16
+  description: A model, a route or a question for the library, with what would test it
+- name: dataset
+  color: 1d76db
+  description: Measured data contributed in uqdata 1.0 (docs/contributing_data.md)
+- name: prediction
+  color: 5319e7
+  description: A prediction registered before the data (benchmarks.predictions)
+- name: plugin
+  color: fbca04
+  description: A plugin of plugin API 1.0 (docs/plugin_api.md), announced or discussed
+- name: good first record
+  color: 7057ff
+  description: Add a benchmark record - a paper's numbers, a validator, evidence classes
+- name: documentation
+  color: 0075ca
+  description: The site, the guide, the tutorials or the docstrings
+- name: cluster
+  color: c5def5
+  description: Long runs on a cluster (docs/long_runs.md)
+- name: performance
+  color: f9d0c4
+  description: A tracked kernel slower than its baseline (opened by the nightly job)
+- name: dependencies
+  color: ededed
+  description: Updates of pinned dependencies and actions (Dependabot)

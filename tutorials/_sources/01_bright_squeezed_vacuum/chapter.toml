@@ -1,0 +1,118 @@
+number = 1
+title = "Bright squeezed vacuum"
+summary = "The library's flagship quantum driver: the photon statistics of squeezed vacuum, high-gain parametric down-conversion and its Schmidt modes, the g2 conventions, single-shot pulses, BSV as a driver in phase space and in the intensity ensemble, Kerr non-Gaussianity, SU(1,1) interferometry, photonic time crystals, twin beams and matter waves, source engineering and inverse design."
+
+[[notebooks]]
+file = "01_squeezed_vacuum_statistics"
+title = "From squeezed vacuum to bright squeezed vacuum: single-mode statistics"
+summary = "Quadrature squeezing, the even-photon-number distribution, g2 = 3 + 1/n, the chi-square intensity law of the bright limit and the moments g(n) by three routes."
+budget_s = 20
+figures = [
+    "setup:pump>degenerate_pdc@0",
+    "mechanism:phase_space@1",
+    "mechanism:photon_ladder@2",
+    "mechanism:intensity_law@4",
+]
+
+[[notebooks]]
+file = "02_schmidt_modes_and_gain_narrowing"
+title = "High-gain parametric down-conversion: Schmidt modes and gain narrowing"
+summary = "The double-Gaussian joint spectrum, its geometric Schmidt law, Bogoliubov squeezers per mode, the gain narrowing of the mode number, and two numerical solvers against the closed form."
+budget_s = 30
+figures = ["card:sources.pdc@0", "mechanism:mode_shapes@1", "mechanism:schmidt_modes@3"]
+
+[[notebooks]]
+file = "03_gain_dependent_modes_and_time_ordering"
+title = "Beyond fixed Schmidt shapes: gain-dependent modes and time ordering"
+summary = "A phase-mismatched crystal at high gain: a gain scale independent of the frequency window, reshaped modes against the fixed-shape prediction, the Magnus series, the gain-induced group delay and the twin-beam degeneracy of Bloch-Messiah."
+budget_s = 60
+figures = ["setup:pump>2_crystal@0", "result:mode_spectrum@2", "mechanism:schmidt_modes@2"]
+
+[[notebooks]]
+file = "04_g2_conventions"
+title = "The g2 of bright squeezed vacuum and the convention trap"
+summary = "Degenerate beam against one arm of a twin beam, exact values from the Gaussian state, higher orders g(n), and a source fitted to the measured g2 of Spasibko et al. that predicts their g3 and g4."
+budget_s = 20
+figures = [
+    "setup:pdc_pairs>one_arm>beam_dump@1",
+    "mechanism:photon_ladder@3",
+    "mechanism:intensity_law@4",
+    "scenario:spasibko2017@5",
+]
+
+[[notebooks]]
+file = "05_single_shot_pulses"
+title = "Single-shot BSV pulses and the photon numbers of HHG-grade sources"
+summary = "Stochastic Schmidt superpositions after Kern et al., duration jitter from mode beating, calibration to measured duration statistics and its two branches, and photons per pulse against peak intensity."
+budget_s = 150
+figures = ["scenario:kern2026@0", "mechanism:single_shots@1"]
+
+[[notebooks]]
+file = "06_bsv_driver_phase_space"
+title = "BSV as a driver: driver kinds and phase-space representations"
+summary = "The Driver interface, the phase-space state of a BSV driver, its Wigner, Husimi and positive-P draws (the P function refused), exact normally ordered moments, and stochastic temporal-mode waveforms."
+budget_s = 20
+figures = [
+    "card:BSVDriver@1",
+    "mechanism:intensity_law@1",
+    "mechanism:phase_space@2",
+    "result:drive_samples@3",
+    "result:drive_samples@3",
+    "result:drive_samples@3",
+    "result:drive_estimate@3",
+]
+
+[[notebooks]]
+file = "07_intensity_ensemble"
+title = "The intensity ensemble: nodes, strata and heavy tails"
+summary = "Gauss-Laguerre nodes against CDF strata, node error against model error, log-strata for tail moments, unequal Schmidt weights and depletion at equal g2, and the refusal of a law without finite moments."
+budget_s = 30
+figures = [
+    "mechanism:intensity_law@1",
+    "mechanism:intensity_ensemble@2",
+    "mechanism:intensity_ensemble@2",
+    "result:drive_samples@4",
+    "card:HeavyTailDriver@5",
+]
+
+[[notebooks]]
+file = "08_kerr_nongaussianity"
+title = "Kerr-induced non-Gaussianity of bright squeezed vacuum"
+summary = "The self-phase-modulation map, invariant photon statistics, the S-shaped Husimi and its small-phase laws, f-2f retrieval of the Kerr constant, and lossy BSV as a mixture of pure squeezed coherent states (Rasputnyi et al.)."
+budget_s = 20
+figures = ["setup:bsv_driver>kerr_medium>f_2f_interferometer@1", "mechanism:kerr_husimi@2"]
+
+[[notebooks]]
+file = "09_su11_interferometry"
+title = "SU(1,1) interferometry with bright squeezed vacuum"
+summary = "The Yurke dark-fringe law from the exact Gaussian chain, detection-loss tolerance by gain unbalancing (Manceau, Frascella), internal loss, and the quantum and classical Fisher information of the readouts."
+budget_s = 30
+figures = ["setup:amplifier_1>phase>amplifier_2>direct_detection@1"]
+
+[[notebooks]]
+file = "10_photonic_time_crystals"
+title = "Photonic time crystals: vacuum amplification and cluster states"
+summary = "The momentum band gap in closed form, by exact Mathieu monodromy and for a general modulation, vacuum amplification into twin beams, loss and the lasing threshold, and CV cluster states with their nullifier law (Lyubarov et al.)."
+budget_s = 20
+figures = ["mechanism:floquet_tongue@1", "mechanism:comb_graph@4"]
+
+[[notebooks]]
+file = "11_twin_beams_and_matter_waves"
+title = "Twin beams: noise reduction, heralding, polarization entanglement and matter waves"
+summary = "Number-difference squeezing behind loss, heralded sub-Poissonian light, the Stokes witness of macroscopic polarization entanglement, and atomic four-wave mixing and condensate collisions on the same Gaussian core."
+budget_s = 20
+figures = ["setup:pdc_pairs>detector_a>detector_b@1", "card:FourWaveMixingSource@4", "card:MatterWaveTwinBeams@4"]
+
+[[notebooks]]
+file = "12_source_engineering"
+title = "Engineering the source: geometries, transverse modes and pump depletion"
+summary = "The transverse Schmidt modes of a Gaussian pump against the Law-Eberly formula and their gain narrowing; three spectral knobs (an aperture, the pressure of a gas-filled fibre, a dispersive gap between two crystals); and stochastic pump depletion that pays for every pair."
+budget_s = 60
+figures = ["card:sources.pdc@0"]
+
+[[notebooks]]
+file = "13_inverse_design"
+title = "Inverse design of a BSV source"
+summary = "Registered and custom objectives over the source parameters, known-optimum recovery, a two-target design and its feasibility at HHG-grade brightness, Pareto fronts, robustness scans and a downstream SU(1,1) objective."
+budget_s = 30
+figures = ["card:sources.pdc@1", "mechanism:schmidt_modes@3"]

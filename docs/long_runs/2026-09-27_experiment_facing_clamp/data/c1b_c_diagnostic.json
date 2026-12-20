@@ -1,0 +1,16 @@
+{
+ "key": "ar1600|ppt_p|kern2026|hermite|False",
+ "excluded_points": [
+  {
+   "I": 10000000000000.0,
+   "end": 899.9791666666667
+  }
+ ],
+ "c_post_c12": 0.03679740416392067,
+ "level": 382.1369873649692,
+ "c_without_top_of_range_point": 1.331880115010623,
+ "c_range_without_top_of_range_point": [
+  1.3039537918910047,
+  1.3604045264427596
+ ]
+}

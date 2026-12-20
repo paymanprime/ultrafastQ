@@ -1,0 +1,31 @@
+{
+ "clamp_scan": {
+  "point": "H_800_8c_M1_adk",
+  "profile": "local",
+  "cores": 2,
+  "jobs": 131,
+  "by_rule": {
+   "accept": 1,
+   "coherent": 4,
+   "collect": 1,
+   "grid": 28,
+   "node": 96,
+   "stage": 1
+  },
+  "seconds": 175.4,
+  "accepted": true,
+  "values": 123,
+  "diffs": [],
+  "added": [
+   "/n_samples"
+  ],
+  "responses": 128,
+  "provenance_records": 130,
+  "reference": "docs/data/clamp_universality/H_800_8c_M1_adk.json",
+  "library_version": "2.14.4",
+  "snakemake": "9.27.0",
+  "python": "3.13.16",
+  "command": "snakemake -s workflows/clamp_scan/Snakefile --profile profiles/local --directory RUN --cores 2 accept_all",
+  "date": "2026-10-09"
+ }
+}

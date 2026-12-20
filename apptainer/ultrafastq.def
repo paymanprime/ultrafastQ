@@ -1,0 +1,20 @@
+# Apptainer definition of ultrafastq for clusters without Docker: the CPU image of a release.
+#   apptainer build --build-arg VERSION=2.14.2 ultrafastq.sif apptainer/ultrafastq.def
+#   apptainer run ultrafastq.sif version
+Bootstrap: docker
+From: ghcr.io/ultrafastq/ultrafastq:{{ VERSION }}
+
+%arguments
+    VERSION=latest
+
+%environment
+    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+
+%runscript
+    exec ultrafastq "$@"
+
+%test
+    ultrafastq version
+
+%labels
+    org.opencontainers.image.source https://github.com/paymanprime/ultrafastQ

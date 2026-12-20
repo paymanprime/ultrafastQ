@@ -1,0 +1,38 @@
+{
+ "prediction": "f5244571303aceae",
+ "registration_hash": "f5244571303aceae",
+ "score": {
+  "allowed_with_ranges": 2.872456995742342,
+  "difference": -1.6037621200350793,
+  "evidence_class": "MI",
+  "k": 2.0,
+  "library_version": "2.16.0",
+  "log_score": -35.685502307411305,
+  "measurement": {
+   "definition": "the level (mean of c_e at x = 0.35 and 0.5) of depleted SFA shots (ppt_p), alias-free, zero-range core, both directions along the axis, the scale-free end of each spectrum's falling envelope, 24 nodes of the Gamma law and 28 single shots; the uncertainty combines the orbit model's level on the same nodes and single shots (5.978) against its converged level (5.894) and the single-shot grid (0.168: half the quadrature sum of the largest changes of c_e at the two means from the registered grid and the grid with the midpoints; levels 4.288 and 4.286 on those grids)",
+   "high": 0.18786423801974048,
+   "independent_code": false,
+   "kind": "simulation",
+   "low": 0.18786423801974048,
+   "range_high": 0.0,
+   "range_low": 0.0,
+   "source": "docs/data/c3_electron_clamp/sfa_Ar_M1_refined.json (zero-range SFA, release 2.16.0)",
+   "value": 4.290598704848697
+  },
+  "notes": "the SFA at the registered configuration (MI): the model contribution of the budget, tested",
+  "outcome": "consistent within the systematic ranges",
+  "pull": -8.536814334330936,
+  "registration_id": "f5244571303aceae",
+  "relative_difference": -0.27208414409660814,
+  "scored_utc": "2026-10-11T03:17:09+00:00",
+  "scoring_rule": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "scoring_rule_source": "library default before 2.13.4 (pull, k = 2)",
+  "sigma": 0.18786423801974048,
+  "within_68": false,
+  "within_95": false,
+  "within_systematic_band": true
+ }
+}

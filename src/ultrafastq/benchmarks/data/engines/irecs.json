@@ -1,0 +1,170 @@
+{
+ "figure": {},
+ "irecs_operator": {
+  "cases": 36,
+  "dense_worst": 6.766993827379695e-14,
+  "max_ratio": 0.49876627815419156,
+  "median_ratio": 0.0754119048603143,
+  "norm_2": 78.60212977987932,
+  "products_max": 453,
+  "skew_symmetry": 0.0,
+  "taus": [
+   0.02,
+   0.12,
+   1.0
+  ],
+  "unknowns": 771
+ },
+ "production": [
+  {
+   "arnoldi_steps": 3128,
+   "bit_for_bit": true,
+   "dim_max": 15,
+   "dim_mean": 7.2688618925831205,
+   "dim_min": 1,
+   "label": "docs/tdse3d_methods.py: the 400-bohr box (theta = 0)",
+   "largest_difference": 0.0,
+   "numbers_compared": 13322,
+   "outputs": [
+    "acceleration",
+    "dipole",
+    "norm_inner",
+    "phi",
+    "populations_l0",
+    "populations_l1",
+    "populations_l2",
+    "populations_l3",
+    "t"
+   ],
+   "products": 22737,
+   "split_steps": 0
+  },
+  {
+   "arnoldi_steps": 3128,
+   "bit_for_bit": true,
+   "dim_max": 15,
+   "dim_mean": 7.2688618925831205,
+   "dim_min": 1,
+   "label": "docs/tdse3d_methods.py: irECS at theta = 0.3",
+   "largest_difference": 0.0,
+   "numbers_compared": 1992,
+   "outputs": [
+    "acceleration",
+    "dipole",
+    "norm_inner",
+    "phi",
+    "populations_l0",
+    "populations_l1",
+    "populations_l2",
+    "populations_l3",
+    "t"
+   ],
+   "products": 22737,
+   "split_steps": 0
+  },
+  {
+   "arnoldi_steps": 3128,
+   "bit_for_bit": true,
+   "dim_max": 15,
+   "dim_mean": 7.2688618925831205,
+   "dim_min": 1,
+   "label": "docs/tdse3d_methods.py: irECS at theta = 0.5",
+   "largest_difference": 0.0,
+   "numbers_compared": 2102,
+   "outputs": [
+    "acceleration",
+    "dipole",
+    "norm_inner",
+    "phi",
+    "populations_l0",
+    "populations_l1",
+    "populations_l2",
+    "populations_l3",
+    "t"
+   ],
+   "products": 22737,
+   "split_steps": 0
+  },
+  {
+   "arnoldi_steps": 3200,
+   "bit_for_bit": true,
+   "dim_max": 4,
+   "dim_mean": 2.975,
+   "dim_min": 1,
+   "label": "docs/engine_numbers_sfa.py: iSURF at 27 eV",
+   "largest_difference": 0.0,
+   "numbers_compared": 36257,
+   "outputs": [
+    "A",
+    "amplitude",
+    "dPdE",
+    "phi",
+    "surface_dphi",
+    "surface_phi",
+    "t"
+   ],
+   "products": 9520,
+   "split_steps": 0
+  }
+ ],
+ "production_all_bit_for_bit": true,
+ "random": {
+  "dense_by_kind": {
+   "dissipative": 9.765406909215386e-14,
+   "non-normal": 3.44914433068016e-14,
+   "skew-symmetric": 3.876224303738676e-14,
+   "triangular": 5.180775201309203e-14
+  },
+  "dense_worst": 9.765406909215386e-14,
+  "n": 60,
+  "seeds": 12,
+  "single": {
+   "cases": 768,
+   "max_ratio": 0.2518822817631422,
+   "max_ratio_by_kind": {
+    "dissipative": 0.25105926056664,
+    "non-normal": 0.2518822817631422,
+    "skew-symmetric": 0.20321264281069445,
+    "triangular": 0.2506970613532993
+   },
+   "median_ratio": 0.07702913538006587,
+   "min_ratio": 0.027735010338979238,
+   "split_within_m_max_40": 0
+  },
+  "split_m_max_8": {
+   "dissipative": {
+    "above_one": 0,
+    "cases": 192,
+    "max_ratio": 0.25105926056664
+   },
+   "non-normal": {
+    "above_one": 4,
+    "cases": 192,
+    "max_ratio": 1.4593818192040893
+   },
+   "skew-symmetric": {
+    "above_one": 11,
+    "cases": 192,
+    "max_ratio": 2.930408827207835
+   },
+   "triangular": {
+    "above_one": 0,
+    "cases": 192,
+    "max_ratio": 0.2898045567091713
+   }
+  },
+  "taus": [
+   0.3,
+   1.0,
+   3.0,
+   6.0,
+   "1 - 0.5i"
+  ],
+  "tolerances": [
+   0.001,
+   1e-05,
+   1e-07,
+   1e-09
+  ]
+ }
+}

@@ -1,0 +1,581 @@
+{
+ "external_build/etraj/README_etraj.md": "# eTraj.jl for ultrafastQ Phase B, PB-5 (operator build, 2026-10-18)\n\n- Code: eTraj.jl v1.0.0, https://github.com/TheStarAlight/eTraj.jl tag v1.0.0 = commit ea10ed4abfc46786b44a0e9d62be618c77dc60ba\n  (not in Julia's General registry: cloned into src_eTraj/). Julia 1.11.3 (`module load julia/1.11.3`), depot ./depot.\n- Environment: project env/ = the tag's Manifest-v1.11.toml (sha256 4556e6aa8dca5fcc6077a2d752d56c366b41305cb3c53fc52ed819f961cf21ba)\n  + Pkg.develop(path=src_eTraj; preserve=PRESERVE_ALL): no dependency version differs from the tag manifest.\n  env/Manifest.toml sha256 35808fa543f88a9e33b2638368747032cf5b9f1b6b49026a24c697792d1de847. (Running with --project=src_eTraj writes\n  \"eTraj @ nothing\" in `info`, because get_version() looks in the active project's dependencies; env/ gives \"eTraj @ 1.0.0\".)\n  PyCall built against anaconda3/2024.10's python3 (unused: hydrogen target). Lazy artifacts (MKL_jll etc.) installed on the\n  login node (compute nodes have no internet); jobs run with JULIA_PKG_OFFLINE=true.\n- Driver: run_etraj.jl (reads inputs/<mode>_<grid>.toml, written by make_params.py from families.pb5.etraj_settings, unchanged;\n  `nucl_charge` -> HydrogenLikeAtom keyword `Z`; Cos2Laser with ang_freq; output_fmt :h5). Job script run_etraj.sbatch.\n- Runs: job 15795181 (16 threads, 12m58s, 3.46 core-h): ctmc3d base/half, scts3d base, qtmc3d base, scts2d base/half ->\n  results_phase_b/external/etraj/<mode>/<grid>.h5. Calibration 15794990 (1/10 of sample_t_num); first calibration 15794570\n  failed (MKL artifact not installed, offline compute node).\n- Convergence (eTraj's own, base vs half sampling density): the merge's d_eTraj. Grid: px stored as range(-p_max, p_max, length=N)\n  as the reader's note says (bin centres used by the reader).\n",
+ "external_build/etraj/inputs/ctmc3d_base.toml": "# eTraj.jl parameters for ctmc3d/base, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 3\ntraj_phase_method = \"CTMC\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 4400\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4, 1.4]\nfinal_p_num = [141, 141, 141]\nss_kd_max = 1.0\nss_kd_num = 151\nss_kz_max = 1.0\nss_kz_num = 151\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/etraj/inputs/ctmc3d_half.toml": "# eTraj.jl parameters for ctmc3d/half, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 3\ntraj_phase_method = \"CTMC\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 2200\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4, 1.4]\nfinal_p_num = [141, 141, 141]\nss_kd_max = 1.0\nss_kd_num = 76\nss_kz_max = 1.0\nss_kz_num = 76\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/etraj/inputs/qtmc3d_base.toml": "# eTraj.jl parameters for qtmc3d/base, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 3\ntraj_phase_method = \"QTMC\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 4400\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4, 1.4]\nfinal_p_num = [141, 141, 141]\nss_kd_max = 1.0\nss_kd_num = 151\nss_kz_max = 1.0\nss_kz_num = 151\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/etraj/inputs/scts2d_base.toml": "# eTraj.jl parameters for scts2d/base, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 2\ntraj_phase_method = \"SCTS\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 20000\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4]\nfinal_p_num = [281, 281]\nss_kd_max = 1.0\nss_kd_num = 2001\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/etraj/inputs/scts2d_half.toml": "# eTraj.jl parameters for scts2d/half, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 2\ntraj_phase_method = \"SCTS\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 10000\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4]\nfinal_p_num = [281, 281]\nss_kd_max = 1.0\nss_kd_num = 1001\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/etraj/inputs/scts3d_base.toml": "# eTraj.jl parameters for scts3d/base, from families.pb5.etraj_settings (unchanged)\ninit_cond_method = \"ADK\"\ndimension = 3\ntraj_phase_method = \"SCTS\"\nrate_prefix = \"Exp\"\nsample_t_intv = [-220.46264235717845, 220.46264235717845]\nsample_t_num = 4400\ntraj_t_final = 221.46264235717845\ntraj_rtol = 1e-08\nsample_monte_carlo = false\nsample_cutoff_limit = 1e-16\nfinal_p_max = [1.4, 1.4, 1.4]\nfinal_p_num = [141, 141, 141]\nss_kd_max = 1.0\nss_kd_num = 151\nss_kz_max = 1.0\nss_kz_num = 151\n[laser]\ntype = \"Cos2Laser\"\npeak_int = 99999932468003.98\nang_freq = 0.057\ncyc_num = 4\nellip = 0.0\nazi = 0.0\ncep = 1.5707963267948966\nt_shift = 0.0\n[target]\ntype = \"HydrogenLikeAtom\"\nIp = 0.5\nnucl_charge = 1\n",
+ "external_build/luna/versions.txt": "Status `/scratch/user/ufq_pB/external_build/luna/env/Project.toml`\n  [30eb0fb0] Luna v0.6.2\nJulia Version 1.10.5\nCommit 6f3fdf7b362 (2024-08-27 14:19 UTC)\nBuild Info:\n  Official https://julialang.org/ release\nPlatform Info:\n  OS: Linux (x86_64-linux-gnu)\n  CPU: 192 \u00d7 AMD EPYC 9654 96-Core Processor\n  WORD_SIZE: 64\n  LIBM: libopenlibm\n  LLVM: libLLVM-15.0.7 (ORCJIT, znver3)\nThreads: 1 default, 0 interactive, 1 GC (on 192 virtual cores)\nEnvironment:\n  LD_PRELOAD = /scratch/user/ufq_pB/external_build/luna/depot/conda/3/x86_64/lib/libstdc++.so.6\n  JULIA_DEPOT_PATH = /scratch/user/ufq_pB/external_build/luna/depot\n",
+ "external_build/rmt/rmt_weak_check.json": {
+  "xe_weak_3targets": {
+   "convergence_box2x": {
+    "fwhm_ev": 0.6203354989188057,
+    "height_mb": -0.8775718832606856,
+    "hi_ev": 0.3590779209684456,
+    "lo_ev": -0.2612575779503601,
+    "peak_ev": -0.013232425126304292
+   },
+   "convergence_box4x_vs_box2x": {
+    "fwhm_ev": -0.026724827780014948,
+    "height_mb": 0.020890305638268103,
+    "hi_ev": -0.013686130285265108,
+    "lo_ev": 0.01303869749474984,
+    "peak_ev": 0.20747259155450593
+   },
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -2049.043008235447,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 43.087402077209504,
+    "height_mb": 44.68783323036587,
+    "hi_ev": 130.6951867081046,
+    "lo_ev": 87.60778463089508,
+    "peak_ev": 107.98056741723985
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 43.085638087979206,
+    "height_mb": 44.67025146009906,
+    "hi_ev": 130.69207232723872,
+    "lo_ev": 87.60643423925951,
+    "peak_ev": 107.98037309277323
+   },
+   "sign_from_integral": -1
+  },
+  "xe_weak_3targets_box2x": {
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -2052.995310309355,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 43.70773757612831,
+    "height_mb": 43.81026134710518,
+    "hi_ev": 131.05426462907303,
+    "lo_ev": 87.34652705294472,
+    "peak_ev": 107.96733499211355
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 43.7058605817779,
+    "height_mb": 43.79303008670299,
+    "hi_ev": 131.0511098202157,
+    "lo_ev": 87.34524923843779,
+    "peak_ev": 107.96191936981295
+   },
+   "sign_from_integral": -1
+  },
+  "xe_weak_3targets_box4x": {
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -2052.766879269068,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 43.681012748348294,
+    "height_mb": 43.83115165274345,
+    "hi_ev": 131.04057849878777,
+    "lo_ev": 87.35956575043947,
+    "peak_ev": 108.17480758366806
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 43.67924572666938,
+    "height_mb": 43.81384586794549,
+    "hi_ev": 131.03744156084662,
+    "lo_ev": 87.35819583417724,
+    "peak_ev": 108.17179234832632
+   },
+   "sign_from_integral": -1
+  },
+  "xe_weak_4d": {
+   "convergence_box2x": {
+    "fwhm_ev": 0.8383347948269204,
+    "height_mb": -1.0309046767160623,
+    "hi_ev": 0.5276116110374005,
+    "lo_ev": -0.3107231837895199,
+    "peak_ev": 1.1982160518810474
+   },
+   "convergence_box4x_vs_box2x": {
+    "fwhm_ev": -0.020916350139941642,
+    "height_mb": 0.014794787979198532,
+    "hi_ev": -0.009144442211606929,
+    "lo_ev": 0.011771907928334713,
+    "peak_ev": -0.0824190750097955
+   },
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -1528.261747013859,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 39.79093284731695,
+    "height_mb": 36.20850990367069,
+    "hi_ev": 127.45000539745297,
+    "lo_ev": 87.65907255013602,
+    "peak_ev": 104.14237150265366
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 39.78865987375124,
+    "height_mb": 36.195251566707825,
+    "hi_ev": 127.4468218525945,
+    "lo_ev": 87.65816197884325,
+    "peak_ev": 104.14229343645803
+   },
+   "sign_from_integral": -1
+  },
+  "xe_weak_4d_box2x": {
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -1531.9678576407334,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 40.62926764214387,
+    "height_mb": 35.177605226954626,
+    "hi_ev": 127.97761700849037,
+    "lo_ev": 87.3483493663465,
+    "peak_ev": 105.34058755453471
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 40.62718074238184,
+    "height_mb": 35.1644273771223,
+    "hi_ev": 127.97459299205909,
+    "lo_ev": 87.34741224967725,
+    "peak_ev": 105.33527557270742
+   },
+   "sign_from_integral": -1
+  },
+  "xe_weak_4d_box4x": {
+   "dt": 0.01,
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "integral_sign+1": -1531.7170473479982,
+   "n_samples": 100263,
+   "peak": {
+    "fwhm_ev": 40.60835129200393,
+    "height_mb": 35.192400014933824,
+    "hi_ev": 127.96847256627876,
+    "lo_ev": 87.36012127427483,
+    "peak_ev": 105.25816847952491
+   },
+   "peak_with_library_pulse_at_dipole_times": {
+    "fwhm_ev": 40.60628942363894,
+    "height_mb": 35.17923680811921,
+    "hi_ev": 127.96542145613401,
+    "lo_ev": 87.35913203249507,
+    "peak_ev": 105.25552250456377
+   },
+   "sign_from_integral": -1
+  }
+ },
+ "results_phase_b/external/luna/ar1bar10cm/luna_run.json": {
+  "case": "ar1bar10cm",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-07,
+  "seconds": 823.306906414
+ },
+ "results_phase_b/external/luna/ar1bar10cm_rtol1e-8/luna_run.json": {
+  "case": "ar1bar10cm",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-08,
+  "seconds": 1412.308389349
+ },
+ "results_phase_b/external/luna/c10_20fs/luna_run.json": {
+  "case": "c10_20fs",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-07,
+  "seconds": 9.792157731
+ },
+ "results_phase_b/external/luna/c10_40fs/luna_run.json": {
+  "case": "c10_40fs",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-07,
+  "seconds": 12.375683628
+ },
+ "results_phase_b/external/luna/c10_40fs_rtol1e-8/luna_run.json": {
+  "case": "c10_40fs",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-08,
+  "seconds": 13.054487421
+ },
+ "results_phase_b/external/luna/c10_80fs/luna_run.json": {
+  "case": "c10_80fs",
+  "julia": "1.10.5",
+  "luna_version": "0.6.2",
+  "rtol": 1e-07,
+  "seconds": 16.676068611
+ },
+ "results_phase_b/external_held/rmt/README.md": "# RMT runs held outside results_phase_b/external/rmt (operator, 2026-10-18)\n\nThese are the real RMT weak-field runs of PB-1 (xe_weak_3targets, xe_weak_4d, convergence partners, inner-region data in\n_inner/). They are held here because the PB-1 merge cannot read them with library 2.22.0:\n`families/pb1.py::_external` calls `external_outputs.rmt_absorption_cross_section`, which requires EField.<suffix> and\nexpec_z_all.<suffix> on the same time samples, but RMT (commit b8090be, source/modules/io_files.f90 line 276) writes\nthe field at mid-step times (t + delta_t/2) and the dipole at the step times. The merge then raises\n`ValueError('the dipole and the field are not on the same time samples')` and the whole pb1 family (TDCIS cells\nincluded) fails to merge (tested: PHASE_B_FAMILIES=pb1 merge). The files are RMT's own, unmodified.\n\nTo merge them once the reader accepts RMT's mid-step field (library fix, Phase C), move the run directories back:\n`mv results_phase_b/external_held/rmt/* results_phase_b/external/rmt/`.\nOperator diagnostic (field interpolated to the dipole times, library absorption_cross_section): see\nexternal_build/rmt/rmt_weak_check.json and each run_meta.json.\n",
+ "results_phase_b/external_held/rmt/xe_weak_3targets/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "convergence": {
+   "box_201.6au": {
+    "fwhm_ev": 43.087402077209504,
+    "height_mb": 44.68783323036587,
+    "hi_ev": 130.6951867081046,
+    "lo_ev": 87.60778463089508,
+    "peak_ev": 107.98056741723985
+   },
+   "box_403.2au (this run)": {
+    "fwhm_ev": 43.70773757612831,
+    "height_mb": 43.81026134710518,
+    "hi_ev": 131.05426462907303,
+    "lo_ev": 87.34652705294472,
+    "peak_ev": 107.96733499211355
+   },
+   "box_806.4au": {
+    "fwhm_ev": 43.681012748348294,
+    "height_mb": 43.83115165274345,
+    "hi_ev": 131.04057849878777,
+    "lo_ev": 87.35956575043947,
+    "peak_ev": 108.17480758366806
+   },
+   "change_201_to_403": {
+    "fwhm_ev": 0.6203354989188057,
+    "peak_ev": -0.013232425126304292
+   },
+   "change_403_to_806": {
+    "fwhm_ev": -0.026724827780014948,
+    "peak_ev": 0.20747259155450593
+   },
+   "converged": true,
+   "partners": [
+    "xe_weak_3targets_box201.6au",
+    "xe_weak_3targets_box806.4au"
+   ],
+   "rule": "peak and FWHM of sigma (60-200 eV, damping 0.005 a.u., sign from the integral) change by < 1 eV when the outer box is doubled"
+  },
+  "core_hours": 1.106,
+  "cores": 22,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_3",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 403.2,
+  "outer_pes": 20,
+  "run": "xe_weak_3targets",
+  "slurm_job": "15794675",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (L <= 1), M_L = 0; 8 channels (3 + 5)",
+  "targets": [
+   "2D (4d9 5s2 5p6)",
+   "2S (4d10 5s 5p6)",
+   "2Po (4d10 5s2 5p5)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ },
+ "results_phase_b/external_held/rmt/xe_weak_3targets_box201.6au/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "core_hours": 0.563,
+  "cores": 12,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_3",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 201.6,
+  "outer_pes": 10,
+  "role": "convergence partner of xe_weak_3targets",
+  "run": "xe_weak_3targets_box201.6au",
+  "slurm_job": "15794673",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (L <= 1), M_L = 0; 8 channels (3 + 5)",
+  "targets": [
+   "2D (4d9 5s2 5p6)",
+   "2S (4d10 5s 5p6)",
+   "2Po (4d10 5s2 5p5)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ },
+ "results_phase_b/external_held/rmt/xe_weak_3targets_box806.4au/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "core_hours": 2.345,
+  "cores": 42,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_3",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 806.4,
+  "outer_pes": 40,
+  "role": "convergence partner of xe_weak_3targets",
+  "run": "xe_weak_3targets_box806.4au",
+  "slurm_job": "15794837",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (L <= 1), M_L = 0; 8 channels (3 + 5)",
+  "targets": [
+   "2D (4d9 5s2 5p6)",
+   "2S (4d10 5s 5p6)",
+   "2Po (4d10 5s2 5p5)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ },
+ "results_phase_b/external_held/rmt/xe_weak_4d/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "convergence": {
+   "box_201.6au": {
+    "fwhm_ev": 39.79093284731695,
+    "height_mb": 36.20850990367069,
+    "hi_ev": 127.45000539745297,
+    "lo_ev": 87.65907255013602,
+    "peak_ev": 104.14237150265366
+   },
+   "box_403.2au (this run)": {
+    "fwhm_ev": 40.62926764214387,
+    "height_mb": 35.177605226954626,
+    "hi_ev": 127.97761700849037,
+    "lo_ev": 87.3483493663465,
+    "peak_ev": 105.34058755453471
+   },
+   "box_806.4au": {
+    "fwhm_ev": 40.60835129200393,
+    "height_mb": 35.192400014933824,
+    "hi_ev": 127.96847256627876,
+    "lo_ev": 87.36012127427483,
+    "peak_ev": 105.25816847952491
+   },
+   "change_201_to_403": {
+    "fwhm_ev": 0.8383347948269204,
+    "peak_ev": 1.1982160518810474
+   },
+   "change_403_to_806": {
+    "fwhm_ev": -0.020916350139941642,
+    "peak_ev": -0.0824190750097955
+   },
+   "converged": true,
+   "partners": [
+    "xe_weak_4d_box201.6au",
+    "xe_weak_4d_box806.4au"
+   ],
+   "rule": "peak and FWHM of sigma (60-200 eV, damping 0.005 a.u., sign from the integral) change by < 1 eV when the outer box is doubled"
+  },
+  "core_hours": 0.935,
+  "cores": 22,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_4d",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 403.2,
+  "outer_pes": 20,
+  "run": "xe_weak_4d",
+  "slurm_job": "15794676",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (reduced_L_max = 1; inner region built with L <= 2 because RMatrixII's rad/ham files need the s continuum, and with 4d listed after 5s, 5p so that RMatrixII treats them as core: with two full shells after the open 4d its bound energy was 0.85 h too high), M_L = 0; 3 channels (1 + 2)",
+  "targets": [
+   "2D (4d9 5s2 5p6)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ },
+ "results_phase_b/external_held/rmt/xe_weak_4d_box201.6au/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "core_hours": 0.45,
+  "cores": 12,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_4d",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 201.6,
+  "outer_pes": 10,
+  "role": "convergence partner of xe_weak_4d",
+  "run": "xe_weak_4d_box201.6au",
+  "slurm_job": "15794674",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (reduced_L_max = 1; inner region built with L <= 2 because RMatrixII's rad/ham files need the s continuum, and with 4d listed after 5s, 5p so that RMatrixII treats them as core: with two full shells after the open 4d its bound energy was 0.85 h too high), M_L = 0; 3 channels (1 + 2)",
+  "targets": [
+   "2D (4d9 5s2 5p6)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ },
+ "results_phase_b/external_held/rmt/xe_weak_4d_box806.4au/run_meta.json": {
+  "L_max": 1,
+  "absorb": {
+   "absorb_desired": true,
+   "absorption_interval": 20,
+   "note": "RMT defaults (mask from 70 % of the outermost radius)",
+   "sigma_factor": 0.2,
+   "start_factor": 0.7
+  },
+  "build": "ifx 2024.2 + Intel MPI 2021.13 + MKL 2024.2 (mpiifx/mpiicx/mpiicpx, cmake 3.30.8); external_build/rmt/rmt/build",
+  "code": "rmt",
+  "core_hours": 2.042,
+  "cores": 42,
+  "coupling_id": 1,
+  "deltaR": 0.08,
+  "delta_t": 0.01,
+  "field": "use_field_from_file (results_phase_b/pb1/fields/rmt_weak/EField.inp, sha256 beeb9a12...), frequency = intensity = 0",
+  "final_t": 1002.63,
+  "inner_dir": "_inner/inner_4d",
+  "inner_pes": 2,
+  "inner_region": {
+   "code": "RMatrixII a0311f80fdf4ad3c99b626fc6c67379a07a88c1d (gitlab.com/Uk-amor/RMT/rmatrixII), classic ifort 2021.13 build with the CMake Intel flags (the ifx build fails njsym on the bundled samples)",
+   "ek2max_ryd": 30.0,
+   "input": "_inner/<inner>/xe.inp (make_rmii_xe.py)",
+   "nrang2": 60,
+   "orbitals": "frozen Hartree-Fock orbitals of neutral Xe from the library (manybody.hartree_fock('Xe'), E = -7232.138364 h, Saito's HF limit) fitted by 20 even-tempered Slater functions r^(l+1) exp(-z r) per l (L2 errors 7e-7 to 3e-5; _inner/sto_xe.json, fit_sto_xe.py)",
+   "ra_au": 20.0
+  },
+  "model": "cis_equivalent",
+  "operator_checks": {
+   "field_deviation_over_E0": 0.00032093341565514986,
+   "sigma_route": "library manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole times (operator diagnostic, not the merge)",
+   "sign_from_integral": -1
+  },
+  "operator_note": "RMT writes EField.<suffix> at mid-step times (t + delta_t/2; io_files.f90 line 276) and the dipoles at the step times; external_outputs.rmt_absorption_cross_section requires the same samples and raises ValueError on these files (library issue, not patched).",
+  "outer_box_au": 806.4,
+  "outer_pes": 40,
+  "role": "convergence partner of xe_weak_4d",
+  "run": "xe_weak_4d_box806.4au",
+  "slurm_job": "15794838",
+  "steps": 100263,
+  "symmetries": "1Se, 1Po (reduced_L_max = 1; inner region built with L <= 2 because RMatrixII's rad/ham files need the s continuum, and with 4d listed after 5s, 5p so that RMatrixII treats them as core: with two full shells after the open 4d its bound energy was 0.85 h too high), M_L = 0; 3 channels (1 + 2)",
+  "targets": [
+   "2D (4d9 5s2 5p6)"
+  ],
+  "timesteps_per_output": 1,
+  "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)",
+  "x_last": 252
+ }
+}

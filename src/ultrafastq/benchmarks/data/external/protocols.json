@@ -1,0 +1,2164 @@
+{
+ "schema": "ultrafastq comparison protocols 1.0",
+ "note": "One protocol per IC or XR check of the validation suite: the code compared with (a key of benchmarks.independent_codes.CODES), the observables, the criterion as coded, its justification, the parameters, the convergence evidence of each side, whether the library computes in the run, and the stored references read. Kept current by a test.",
+ "not_independent": [
+  {
+   "check": "harmonic_state/fock_route_equals_the_wigner_harmonic_state",
+   "code": "qhhg.fock_sfa",
+   "class": "CF",
+   "reason": "compares two routes of the library (an internal route), not an independent code"
+  },
+  {
+   "check": "solids/band_basis_against_the_velocity_gauge",
+   "code": "solids.sbe (Wannier velocity-gauge solver)",
+   "class": "CF",
+   "reason": "compares two routes of the library (an internal route), not an independent code"
+  }
+ ],
+ "protocols": [
+  {
+   "check": "attosecond_trains/rabbitt_dressing_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "RABBITT sideband signal S(tau) = <B^dag B>, B = M_a e^(i w tau) a + M_e e^(-i w tau) a^dag"
+   ],
+   "tolerance": "worst < 1e-6, where worst = max over the three dressing states and M_e in (1.0, 0.6) of max_tau |S_QuTiP - S_lib| / max_tau S_lib (expected text '< 1e-6 of the signal')",
+   "justification": "The detail text attributes the residual to Fock-space truncation ('Largest deviation ... of the signal (Fock-space truncation)'); 1e-6 itself is not otherwise justified. The library side is the closed forms of quantum_dressing_rabbitt.",
+   "parameters": {
+    "omega": "0.057 a.u.",
+    "tau": "linspace(0, pi / omega, 181)",
+    "pathway amplitudes": "M_a = 1.0; M_e = 1.0 and 0.6",
+    "coherent": "qt.coherent_dm(60, 3.0): alpha = 3, Fock dimension 60",
+    "thermal": "qt.thermal_dm(220, 9.0): n = 9, Fock dimension 220",
+    "squeezed vacuum": "qt.squeeze(80, exp(0.7j)) |0>: r = 1, theta = 0.7, Fock dimension 80",
+    "library": "atto_interferometry.quantum_dressing.quantum_dressing_rabbitt(dressing_moments(...), tau, 0.057, M_a=1.0, M_e)"
+   },
+   "convergence": {
+    "QuTiP 5": "not stated beyond the Fock dimensions 60, 220, 80; the residual is attributed to Fock-space truncation",
+    "ultrafastq quantum_dressing_rabbitt": "closed forms (no discretization); also checked against closed-form visibilities by attosecond_trains/quantum_dressing_rabbitt_closed_forms (< 1e-4)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "atto_interferometry.quantum_dressing"
+   ]
+  },
+  {
+   "check": "backaction/conditioned_driver_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "conditioned driver shift E[n_a|click] - <n_a>, coherent driver (QuTiP vs library)",
+    "conditioned harmonic shift E[k|click] - Y, coherent driver (QuTiP vs Poisson closed form)",
+    "Fock-driver bookkeeping: driver shift + q * harmonic shift (QuTiP only)"
+   ],
+   "tolerance": "passed = poisson_dev < 0.03 and net_dev < 0.1 and fock_book < 1e-9 (expected text 'Poisson within 3 %, net within 10 % of the paid photons'; reported value net_dev), with poisson_dev = |sb_c / pois - 1|, pois = Y eta e^(-eta Y) / (1 - e^(-eta Y)); net_dev = |sa_c - lib.shift| / |lib.shift_paid_photons|; fock_book = |sa_f + q sb_f|",
+   "justification": "The detail says the QuTiP-library difference of the driver shift comes 'from orders in Y/n (n = 25 here; it vanishes for a macroscopic driver)', the background of the 10 % bound, and calls the Fock-driver identity 'exact bookkeeping' (1e-9). The 3 % Poisson bound is not justified; the detail notes that the Fock driver's counts are not Poissonian (a limitation of photon_statistics fixed), which is printed but not tested.",
+   "parameters": {
+    "Fock dimensions": "Na = 60 (driver), Nb = 8 (harmonic)",
+    "conversion": "q = 3, U = exp(-i g t (a^3 b^dag + h.c.)), g t = 0.008",
+    "click": "efficiency eta = 0.3, no-click operator (1 - eta)^n_b",
+    "drivers": "coherent |alpha = 5.0>; Fock |25>",
+    "library": "qhhg.backaction_mixture.joint_driver_harmonic_mixture(yield Yc (I / 1.5e14)^q, no ionization, q, coherent=True, n_atoms=0, mean_photons=25.0, mean_intensity_wcm2=1.5e14, Ip=0.5792, omega=0.057, eta_d=0.3)"
+   },
+   "convergence": {
+    "QuTiP 5": "not stated (Fock dimensions 60 and 8)",
+    "ultrafastq joint_driver_harmonic_mixture": "not stated; the detail says its difference from QuTiP is of order Y/n and vanishes for a macroscopic driver"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "qhhg.backaction_mixture"
+   ]
+  },
+  {
+   "check": "collective_emission/dicke_cascade_against_qutip_piqs",
+   "code": "piqs",
+   "evidence_class": "IC",
+   "observables": [
+    "superradiant intensity gamma <J+ J->(t) from full excitation"
+   ],
+   "tolerance": "max(devs) < 1e-8, devs = max_t |Re <J+ J->_PIQS(t) - I_lib(t)| / I_lib_peak for N = 6 and 20 (expected text '< 1e-8 of the peak')",
+   "justification": "The detail says the deviations are 'at the integrator's tolerance' (mesolve options atol 1e-12, rtol 1e-10). The library propagates the ladder rate equations exactly (dicke_cascade docstring: 'The exact cascade'; a matrix exponential per time step).",
+   "parameters": {
+    "N": "6 and 20 emitters",
+    "t": "linspace(0, 6.0 / N * ln(N + 1) + 2.0 / N, 301)",
+    "gamma": "1.0 (piqs.Dicke(N, collective_emission=1.0); dicke_cascade(N, 1.0, t))",
+    "initial state": "piqs.dicke(N, N / 2, N / 2), full excitation",
+    "QuTiP solver": "qt.mesolve(Dicke Liouvillian, rho0, t, e_ops=[J+ J-], options atol 1e-12, rtol 1e-10)"
+   },
+   "convergence": {
+    "QuTiP 5 PIQS": "mesolve atol 1e-12, rtol 1e-10; the residual is stated to be at the integrator's tolerance",
+    "ultrafastq qhhg.collective.dicke_cascade": "exact matrix-exponential propagation (docstring); collective_emission/dicke_cascade_exact_properties checks N = 1 against exp(-t) to < 1e-12 and the 40 photons of N = 40 to 1e-4"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "qhhg.collective"
+   ]
+  },
+  {
+   "check": "gupt2019/gaussian_quantities_agree_with_the_walrus",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "symplectic eigenvalues",
+    "mean photon numbers",
+    "logarithmic negativity (mode 0 against the rest)",
+    "loss channel (mean and covariance)",
+    "photon-number probabilities n = 0..12"
+   ],
+   "tolerance": "r['max'] < 1e-12, r['max'] = the largest of the five maximum absolute deviations (expected text 'machine precision'); if thewalrus cannot be imported the check passes with computed 0.0, expected 'skipped'",
+   "justification": "Only the expected text 'machine precision'. external.py states that the quantities are compared after converting the library's xpxp, vacuum-1/2 convention to The Walrus's xxpp, hbar = 2 convention (log-negativity: library ebits times ln 2).",
+   "parameters": {
+    "states": "6 random mixed Gaussian states, seed 0, n_modes = 2 + k % 3, thermal 0.3, squeeze 0.6, displacement 0.8 (external.random_gaussian_state)",
+    "loss": "per-mode transmissions 0.3 + 0.6 * U(0, 1); thewalrus.symplectic.loss mode by mode, hbar = 2",
+    "log-negativity": "modes_A = [0], hbar = 2",
+    "photon probabilities": "single-mode displaced squeezed state r = 0.4, alpha = 1.1; twq.probabilities(..., 13, hbar=2) against nongaussian photon_number_distribution(n_max=12)",
+    "comparison routine": "benchmarks.external.compare_thewalrus (src/ultrafastq/benchmarks/external.py:53)"
+   },
+   "convergence": {
+    "The Walrus": "not stated",
+    "ultrafastq gaussian_multimode / nongaussian": "not stated"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "A missing The Walrus gives a skipped result (expected 'skipped'), reported apart from the passed checks.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "gaussian_multimode",
+    "nongaussian.witnesses"
+   ]
+  },
+  {
+   "check": "molecules/h2plus_energy_against_pyscf",
+   "code": "pyscf",
+   "evidence_class": "IC",
+   "observables": [
+    "1s sigma_g electronic energy of H2+ at R = 2 bohr",
+    "PySCF basis-set errors against the exact energy, cc-pVDZ to aug-cc-pV5Z"
+   ],
+   "tolerance": "|E_grid - E_PySCF(aug-cc-pV5Z)| < 2e-5 hartree, with the PySCF errors against the exact energy positive and falling over cc-pVDZ, aug-cc-pVTZ, aug-cc-pVQZ, aug-cc-pV5Z; PySCF computed live when installed, the stored reference otherwise",
+   "justification": "Not stated for 2e-5. The detail says PySCF ROHF is 'exact for one electron within the basis' and 'converges from above with the basis', which the monotonicity condition encodes. The live aug-cc-pVTZ recomputation (when pyscf imports) is reported in the detail only.",
+   "parameters": {
+    "molecule": "H2+, R = 2 bohr, charges 1.0 at z = +1.0 and -1.0",
+    "library grid solver": "tdse3d.molecular.molecular_bound_states l_max 40, dr 0.00625, r_max 25.0, sigma -1.3, parity +1",
+    "PySCF reference": "stored e_electronic, method rohf, pyscf_version 2.14.0, basis aug-cc-pv5z (sequence cc-pvdz, aug-cc-pvtz, aug-cc-pvqz, aug-cc-pv5z)",
+    "exact energy": "H2PLUS_R2['1s_sigma_g'] from arXiv:1705.03608 Table I (E0 0.2298313933 Ry, Delta E 0.8701996446 Ry)"
+   },
+   "convergence": {
+    "PySCF": "stored basis sequence cc-pVDZ, aug-cc-pVTZ, aug-cc-pVQZ, aug-cc-pV5Z; the check requires it to converge from above",
+    "ultrafastq tdse3d.molecular (partial waves)": "molecular.py docstring: the l truncation is variational, the Numerov grid overbinds at the cusps, so l_max and dr must be refined together; detail of molecules/h2plus_energies_against_the_exact_solution: -2.3e-5 at l_max = 30, dr = 0.0125; +1.4e-6 at 60, 0.003125"
+   },
+   "library_computation": true,
+   "references": [
+    "pyscf_h2plus_r2"
+   ],
+   "note": "The tolerance is set by PySCF's basis error, not by the grid solver: aug-cc-pV5Z lies 1.2e-5 hartree above the exact energy (molecules/h2plus_energies_against_the_exact_solution holds the grid solver to 1e-5 against the exact solution).",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.molecular"
+   ]
+  },
+  {
+   "check": "qutip5/fock_states_and_dynamics_agree_with_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "photon-number distribution of a displaced squeezed state, n = 0..12",
+    "Wigner function of an even cat state (p = 0 cut)",
+    "Wigner function of the cat state after loss (Lindblad mesolve vs Gaussian loss of each component)"
+   ],
+   "tolerance": "displaced squeezed photon-number distribution and cat-state Wigner function < 1e-10 (machine precision); the cat state under 30% loss against the Lindblad master equation < 1e-6; a missing QuTiP gives a skipped result, not a pass",
+   "justification": "Only the expected text: machine precision for the states, 1e-6 for the master-equation comparison.",
+   "parameters": {
+    "Fock dimension": "n_fock = 60",
+    "displaced squeezed": "r = 0.4, alpha = 1.1; library photon_number_distribution n_max = 12, compared for n = 0..12",
+    "cat": "a0 = 1.5, (|a0> + |-a0>) normalized; Wigner on x = linspace(-3, 3, 13), p = 0, qutip g = sqrt(2)",
+    "loss": "eta = 0.7; mesolve with zero Hamiltonian, collapse sqrt(kappa) a, kappa = 1.0, t = 0 to -ln(eta); library SumOfGaussians.loss(eta) (computed only if that method exists; it does, nongaussian/states.py:435)",
+    "comparison routine": "benchmarks.external.compare_qutip (src/ultrafastq/benchmarks/external.py:97)"
+   },
+   "convergence": {
+    "QuTiP 5": "not stated (Fock dimension 60; mesolve default tolerances)",
+    "ultrafastq nongaussian.SumOfGaussians": "not stated"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "The state comparisons are held to 1e-10 (observed 3e-14 and 3e-16) and the master equation to 1e-6 (observed 1.9e-7).",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "nongaussian",
+    "nongaussian.witnesses"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/adk_ionization_within_factor_two",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "ground-state depletion: SFA with ADK depletion vs 3D TDSE"
+   ],
+   "tolerance": "fac <= 2.0, fac = max over the four stored intensities of max(P_ADK / P_3D, P_3D / P_ADK); P_ADK = run_experiment ionization_fraction (GasJet rate_model 'adk'), P_3D = stored ground_depletion_3d (expected text '<= 2')",
+   "justification": "not stated in the code",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "atom, pulse": "hydrogen, Ip 0.5 a.u.; omega 0.057 a.u.; 8-cycle sin^2 field envelope (GasJet.default_n_cycles; Qprop run with the library's pulse)",
+    "library": "run_experiment(CoherentDriver(), GasJet(Ip=0.5, depletion=True, rate_model='adk'), E0, 0.057, mode='intensity', pts_per_cycle=440)",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "tdse3d_hydrogen.json source: 'converged grids per intensity range'; per-parameter pairs (end, plateau, depletion) at 2e14, 7e14 and 1.2e15 W/cm^2 in docs/data/tdse3d/convergence_task3.csv",
+    "ultrafastq SFA (GasJet)": "not stated (pts_per_cycle 440)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "experiment",
+    "media.targets",
+    "semiclassical.sfa"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/ati_peaks_are_spaced_by_the_photon_energy",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "ATI peak spacing against the photon energy omega"
+   ],
+   "tolerance": "rel_a <= 0.1, rel_a = |peak_spacing_au / omega_au - 1|, both read from the stored 'ati_1e14' entry (expected text '<= 10% (0.005 a.u. energy grid)')",
+   "justification": "The expected text cites the 0.005 a.u. energy grid of the stored ATI spectrum (docs/data/tdse3d/ati_meta.json: energy_grid [0.0, 1.995, 400]); no further rationale. No library computation: Qprop's peak spacing is compared with the drive frequency.",
+   "parameters": {
+    "intensity": "1e14 W/cm^2",
+    "Qprop ATI": "i-SURFV at R = 100 a.u., l_max 60 (stored 'method'); stored peak_spacing_au 0.055, omega_au 0.057"
+   },
+   "convergence": {
+    "Qprop 3.2": "not stated for the ATI spectrum (ati_meta.json records l_max 60, dr 0.1, dt 0.05, R_surff 100.0)",
+    "ultrafastq": "not involved (stored data only)"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_ati_1e14"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_hydrogen/cutoff_ends_match_3d_adk",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "-25 dB end of the single-atom harmonic spectrum"
+   ],
+   "tolerance": "dev <= 1.0, dev = max over the four stored intensities of |end_SFA(adk) - end_3d| in harmonic orders (expected text '<= 1 order')",
+   "justification": "not stated in the code",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "atom, pulse": "hydrogen, Ip 0.5 a.u.; omega 0.057 a.u.; 8-cycle sin^2 field envelope (Qprop run with the library's pulse and measure)",
+    "library": "run_experiment(CoherentDriver(), GasJet(Ip=0.5, depletion=True, rate_model='adk'), E0, 0.057, mode='intensity', pts_per_cycle=440)",
+    "end measure": "spectrum_cutoff: 25 dB below the plateau median, plateau band (11, N_c), N_c = (Ip + 3.17 E0^2 / (4 omega^2)) / omega",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv)",
+    "ultrafastq SFA (GasJet)": "not stated (pts_per_cycle 440)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "experiment",
+    "media.targets",
+    "semiclassical.sfa"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/cutoff_ends_match_3d_ppt_exact",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "-25 dB end of the single-atom harmonic spectrum"
+   ],
+   "tolerance": "dev <= 1.0, dev = max over the four stored intensities of |end_SFA(ppt_exact) - end_3d| in harmonic orders (expected text '<= 1 order')",
+   "justification": "not stated in the code",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "atom, pulse": "hydrogen, Ip 0.5 a.u.; omega 0.057 a.u.; 8-cycle sin^2 field envelope (Qprop run with the library's pulse and measure)",
+    "library": "run_experiment(CoherentDriver(), GasJet(Ip=0.5, depletion=True, rate_model='ppt_exact'), E0, 0.057, mode='intensity', pts_per_cycle=440)",
+    "end measure": "spectrum_cutoff: 25 dB below the plateau median, plateau band (11, N_c), N_c = (Ip + 3.17 E0^2 / (4 omega^2)) / omega",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv)",
+    "ultrafastq SFA (GasJet)": "not stated (pts_per_cycle 440)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "experiment",
+    "media.targets",
+    "semiclassical.sfa",
+    "strong_field.ionization_rates"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/ppt_ionization_matches_3d",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "ground-state depletion: SFA with exact static rates and the PPT factor vs 3D TDSE"
+   ],
+   "tolerance": "rel <= 0.1, rel = max over the four stored intensities of |P_SFA(ppt_exact) / P_3D - 1|, P_3D = stored ground_depletion_3d (expected text '<= 10%')",
+   "justification": "not stated in the code",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "atom, pulse": "hydrogen, Ip 0.5 a.u.; omega 0.057 a.u.; 8-cycle sin^2 field envelope",
+    "library": "run_experiment(CoherentDriver(), GasJet(Ip=0.5, depletion=True, rate_model='ppt_exact'), E0, 0.057, mode='intensity', pts_per_cycle=440), ionization_fraction",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "'converged grids per intensity range'; depletion changes of each parameter pair at 2e14, 7e14 and 1.2e15 W/cm^2 in docs/data/tdse3d/convergence_task3.csv",
+    "ultrafastq SFA (GasJet)": "not stated (pts_per_cycle 440)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "experiment",
+    "media.targets",
+    "semiclassical.sfa",
+    "strong_field.ionization_rates"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/ppt_saturation_intensity_matches_3d",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "saturation intensity (90 % ground-state depletion)"
+   ],
+   "tolerance": "rel_s <= 0.1, rel_s = |I_sat(SFA) / I_sat_ground_wcm2(3D) - 1|; I_sat(SFA) = exp(interp(0.9, running maximum of the depletion, log I)) on geomspace(3e14, 7e14, 9) W/cm^2 (expected text '<= 10%')",
+   "justification": "not stated in the code",
+   "parameters": {
+    "library": "run_experiment(CoherentDriver(), GasJet(Ip=0.5, depletion=True, rate_model='ppt_exact'), E0, 0.057, mode='intensity', pts_per_cycle=300) at geomspace(3e14, 7e14, 9) W/cm^2",
+    "reference": "stored saturation.I_sat_ground_wcm2 = 478596339431567.75 W/cm^2 (90% ground-state depletion over the 8-cycle pulse, from the stored 3D saturation curve)",
+    "Qprop": "velocity gauge, m = 0; grid '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "'converged grids per intensity range'; parameter pairs at 2e14, 7e14 and 1.2e15 W/cm^2 in docs/data/tdse3d/convergence_task3.csv",
+    "ultrafastq SFA (GasJet)": "not stated (pts_per_cycle 300; 9-point intensity grid)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "experiment",
+    "media.targets",
+    "semiclassical.sfa",
+    "strong_field.ionization_rates"
+   ]
+  },
+  {
+   "check": "tdse3d_hydrogen/the_1d_atom_overionizes",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "ionization of the 1D soft-core atom over the 3D ground-state depletion"
+   ],
+   "tolerance": "min over the four stored rows of tdse1d_ionization / ground_depletion_3d > 2.0 (strict; expected text '> 2')",
+   "justification": "Not stated in the code. The check is of kind 'signature' (a direction, not an agreement).",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "1D": "stored 'tdse1d_ionization' (the one-dimensional soft-core atom per the detail text; the file does not record how it was computed)",
+    "3D": "stored 'ground_depletion_3d' (Qprop)"
+   },
+   "convergence": {
+    "Qprop 3.2": "'converged grids per intensity range' (tdse3d_hydrogen.json source)",
+    "1D soft-core TDSE (stored values)": "not stated",
+    "ultrafastq": "no live computation in this check"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_hydrogen/the_3d_level_is_node_stable",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "level: mean -25 dB ensemble end at 0.35 and 0.5 I_sat, against the node number",
+    "clamp factor c against the node number",
+    "extension: ensemble end minus coherent end"
+   ],
+   "tolerance": "passed = min(extension) > 40 orders (extension = end - coherent_end over the 24-, 32- and 48-node single-mode BSV ensembles at the three means) and max - min of levels['24'], levels['32'], levels['48'] < 3.0 orders and every c['24'], c['32'], c['48'] in [1.2, 1.35]; reported value: the top-level stored c. The attached certificate (levels at 16, 24, 32, 48 nodes; tolerance 1.0 order from POLICY['driver_ensemble']) has converged = |level_48 - level_32| <= 1.0, which is False, so certificate_policy.check_status reports the check 'unconverged'",
+   "justification": "Code comment: 'the individual ends scatter without converging; the mean over the three means (the level) and c are stable for 24-48 nodes'. The 3-order, 1.2-1.35 and 40-order bounds are not otherwise justified. The certificate tolerance is the policy's 1.0 order for driver ensembles (certificate_policy.py).",
+   "parameters": {
+    "ensembles": "3D hydrogen, single-mode BSV, mean intensities 1.5e14, 2.0e14, 2.5e14 W/cm^2 (mean_over_Isat 0.3134165216937431, 0.4178886955916575, 0.5223608694895718)",
+    "nodes": "16, 24, 32, 48 (the 3D hydrogen ensemble and trajectory-level runs)",
+    "level definition": "mean of the ends at 0.35 and 0.5 I_sat, interpolated between the computed means 0.313, 0.418, 0.522 (stored level_definition)"
+   },
+   "convergence": {
+    "Qprop 3.2": "grid: convergence_note (end < 0.001 order under l_max, r_abs, dr, dt at 2e14, 7e14, 1.2e15 W/cm^2; strongest 24-node node 1.34e15 W/cm^2 at l_max 200, dt 0.005: l_max 250 changes the end by 0.000, dt 0.01 -> 0.005 by 0.125 orders). Nodes: node_convergence_clamp note: the ends scatter by 5-9 orders between 16, 24, 32 and 48 nodes without converging; level and c stable for 24-48 nodes (H90.4-92.5, c 1.256-1.288). Certificate: not converged",
+    "ultrafastq": "no live computation in this check"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_native/energies_match_qprop_discretization",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "1s energy of hydrogen on the Numerov grid at dr 0.2, 0.15, 0.1"
+   ],
+   "tolerance": "dev < 1e-6 a.u., dev = max over dr in (0.2, 0.15, 0.1) of |E_1s(native) - E_1s(Qprop)| (expected text '< 1e-6 a.u.')",
+   "justification": "Not stated at the check. The native grid uses the scheme of Qprop with its l = 0 corner correction reproduced from the Qprop adapter (tdse3d/grid.py docstring), so the check is a parity test of the same discretization.",
+   "parameters": {
+    "native": "tdse3d.bound_states(RadialGrid(dr, 200.0, 1.0), Coulomb(), 0), lowest state",
+    "dr": "0.2, 0.15, 0.1",
+    "Qprop values": "-0.500151, -0.500048, -0.5000094 a.u. (imaginary-time 1s energies; literals at records_survey.py:4146, recorded in docs/long_runs/qprop/adapter.py:75-76)"
+   },
+   "convergence": {
+    "Qprop 3.2": "the adapter comment records that dr 0.2 and 0.15 lie outside the spec's 1e-4 and that dr 0.1 (-0.5000094) is used in every range",
+    "ultrafastq tdse3d (native)": "tdse3d_native/energy_convergence_orders: error ratio for halving dr 14-18 for 1s (fourth order) and 6-10 for 2p (third order)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_1s_energies"
+   ],
+   "note": "The native grid reproduces Qprop's Numerov scheme, so this is a parity test of the same discretization by two codes.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.states"
+   ]
+  },
+  {
+   "check": "tdse3d_native/qprop_row_1e14_depletion",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "ground-state depletion at 1e14 W/cm^2"
+   ],
+   "tolerance": "|dep| < 0.01, dep = P_native / ground_depletion_3d - 1 (expected text 'within 1 %')",
+   "justification": "Not stated at the check (detail: 'length gauge against Qprop's velocity gauge'). The same numbers, end 0.1 orders absolute and depletion 0.01 relative, are the convergence tolerances of POLICY['tdse3d'] ('3D TDSE (native, Qprop)', 'the convergence pairs of the 3D hydrogen runs, automated') in certificate_policy.py; the check does not reference them. Stored native results (docs/data/tdse3d_native_rows.json, library 2.7.6) give relative_depletion_difference -0.0009016943159829705 at 1e14.",
+   "parameters": {
+    "pulse": "1e14 W/cm^2, E0 = sqrt(1e14 / 3.50944758e16) a.u., omega 0.057 a.u., LibraryPulse 8 cycles",
+    "native": "TDSE3D length gauge (default), Coulomb, auto_grid(1e14): l_max 60, dr 0.1, width 100, dt 0.05, r_abs max(100, 3 alpha), imag_ampl 100; pts_per_cycle 220",
+    "Qprop": "velocity gauge, m = 0; stored row I_wcm2 1e14, grid '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05"
+   },
+   "convergence": {
+    "Qprop 3.2": "'converged grids per intensity range'; parameter pairs at 2e14 (the top of the grid band used at 1e14), 7e14 and 1.2e15 W/cm^2 in docs/data/tdse3d/convergence_task3.csv",
+    "ultrafastq tdse3d (native)": "auto_grid rules 'by intensity band (the 3D hydrogen runs and 3D hydrogen ensemble runs)' (rules.py docstring); no convergence run in this check"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.propagate",
+    "tdse3d.solver"
+   ]
+  },
+  {
+   "check": "tdse3d_native/qprop_row_1e14_end",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "-25 dB end of the harmonic spectrum at 1e14 W/cm^2"
+   ],
+   "tolerance": "|end| < 0.1 harmonic order, end = end_native - end_3d, end_native = spectrum_cutoff(..., plateau_band=(11.0, stored N_c)) (expected text 'within 0.1 order')",
+   "justification": "Not stated at the check (detail: '-25 dB end, plateau H11-N_c'). The same number, end 0.1 orders absolute, is the convergence tolerance of POLICY['tdse3d'] in certificate_policy.py; the check does not reference it. Stored native results (docs/data/tdse3d_native_rows.json, library 2.7.6) give end_difference 0.013554687499997442 at 1e14. rules.py: the native velocity gauge at dt 0.025 gives end 27.38 against Qprop's 27.37.",
+   "parameters": {
+    "pulse": "1e14 W/cm^2, E0 = sqrt(1e14 / 3.50944758e16) a.u., omega 0.057 a.u., LibraryPulse 8 cycles",
+    "native": "TDSE3D length gauge (default), Coulomb, auto_grid(1e14): l_max 60, dr 0.1, width 100, dt 0.05, r_abs max(100, 3 alpha), imag_ampl 100; pts_per_cycle 220",
+    "end measure": "spectrum_cutoff, 25 dB drop, plateau band (11.0, N_c), stored N_c 20.965642125916776",
+    "Qprop": "velocity gauge, m = 0; stored end_3d 27.3664453125"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2",
+    "ultrafastq tdse3d (native)": "auto_grid rules 'by intensity band (the 3D hydrogen runs and 3D hydrogen ensemble runs)' (rules.py docstring); no convergence run in this check"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.propagate",
+    "tdse3d.solver"
+   ]
+  },
+  {
+   "check": "tdse3d_native/qprop_row_1e14_plateau",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "plateau level (dB) at 1e14 W/cm^2"
+   ],
+   "tolerance": "|pl| < 0.5 dB, pl = plateau_level_db(native, 1e14) - stored plateau_db (expected text 'within 0.5 dB')",
+   "justification": "Not stated in the code (POLICY['tdse3d'] has no plateau entry). Stored native results (docs/data/tdse3d_native_rows.json, library 2.7.6) give plateau_difference_db 0.053866073602900855 at 1e14.",
+   "parameters": {
+    "pulse": "1e14 W/cm^2, E0 = sqrt(1e14 / 3.50944758e16) a.u., omega 0.057 a.u., LibraryPulse 8 cycles",
+    "native": "TDSE3D length gauge (default), Coulomb, auto_grid(1e14): l_max 60, dr 0.1, width 100, dt 0.05, r_abs max(100, 3 alpha), imag_ampl 100; pts_per_cycle 220",
+    "plateau measure": "numerics.spectra.plateau_level_db: spectrum above H3 in dB relative to its maximum, 5-point moving average, median over H11 to N_c",
+    "Qprop": "velocity gauge, m = 0; stored plateau_db -16.2338660736029"
+   },
+   "convergence": {
+    "Qprop 3.2": "plateau changes of each parameter pair at 2e14, 7e14 and 1.2e15 W/cm^2 in docs/data/tdse3d/convergence_task3.csv",
+    "ultrafastq tdse3d (native)": "auto_grid rules 'by intensity band (the 3D hydrogen runs and 3D hydrogen ensemble runs)' (rules.py docstring); no convergence run in this check"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.propagate",
+    "tdse3d.solver"
+   ]
+  },
+  {
+   "check": "tdse3d_clamp_factor/argon_ends_at_the_finest_step_lie_beyond_the_cutoff",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "-25 dB single-atom end of argon (m = 0, dipole route) minus the classical cutoff N_c"
+   ],
+   "tolerance": "all(0 < end - N_c < 15) over the stored intensities >= 6e14 W/cm^2, end = saturation.single_atom_ends.m0_dipole, N_c = (0.5792 + 3.17 (I / 3.50944758e16) / (4 * 0.057^2)) / 0.057; reported value max(end - N_c) (expected text '0-15 orders beyond N_c')",
+   "justification": "Not stated for the window. The spectrum_cutoff docstring (semiclassical/sfa.py) says the -25 dB 'drop' end of a coherent-driver SFA spectrum lies ~7 orders beyond the three-step law. The cut I >= 6e14 W/cm^2 keeps the four intensities run at dt 0.01 (detail) and excludes the ends pinned at the top of the harmonic range, 399.9375 (stored b2a_single_atom_ends_at_top; stored status: velocity-gauge time-step artefact below 6e14 W/cm^2).",
+   "parameters": {
+    "intensities": "6.355343e14, 7.855125e14, 9.708836e14, 1.2e15 W/cm^2 (the stored intensities >= 6e14)",
+    "Qprop argon": "Tong-Lin potential, velocity gauge, dr 0.0125, dt 0.01 for 6e14-1.2e15 (stored dt_by_band)",
+    "cutoff": "Ip 0.5792 a.u., omega 0.057 a.u., Ip + 3.17 Up"
+   },
+   "convergence": {
+    "Qprop 3.2": "the acceptance of the Qprop noble-gas runs (cluster_results_round4.md section 2.1): dr 0.0125 within energy_tol 0.004 of the dr/2 value; field-free stationarity at dt 0.05, 0.02, 0.01; status provisional (velocity-gauge time-step artefact below 6e14 W/cm^2)",
+    "ultrafastq": "no library engine (the cutoff formula is written inline)"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_saturation/argon_energy_matches_the_native_fedvr",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "3p energy of Tong-Lin argon"
+   ],
+   "tolerance": "|E_3p(Qprop, dr 0.00625) - E_3p(native FE-DVR)| <= 5e-4 a.u. (expected text '<= 5e-4 a.u.')",
+   "justification": "Not stated at the check. The report of the Qprop noble-gas runs (docs/long_runs/2026-10-03_qprop_noble_gases/data/cluster_results_round4.md, section 2.1) records Qprop's acceptance tolerance energy_tol 0.004 (dr 0.0125 against dr/2); tests/test_tdse3d.py:441 asserts the computed deviation < 2e-4.",
+   "parameters": {
+    "Qprop": "stored energies_3p['0.00625'] = -0.5797407387646015 a.u. (Tong-Lin; the argon runs used dr 0.0125)",
+    "native": "TongLin('Ar') (Ip 0.5792), FEDVRGrid(graded_elements(60.0, inner=2.0, h_inner=0.2, h_outer=2.0), 10), l = 1, k = 1, sigma = -Ip"
+   },
+   "convergence": {
+    "Qprop 3.2": "stored energies_3p at dr 0.05, 0.025, 0.0125, 0.00625: -0.6006857099841278, -0.5826711274382292, -0.5800870758044744, -0.5797407387646015; the compared value is the finest",
+    "ultrafastq tdse3d.fedvr": "not stated"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "tdse3d.fedvr"
+   ]
+  },
+  {
+   "check": "tdse3d_saturation/argon_ppt_p_saturates_below_the_3d_atom",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "argon saturation intensity: stored library ppt_p I_sat over the 3D closed-shell I_sat"
+   ],
+   "tolerance": "ratio = I_sat(library ppt_p, computed in the run) / I_sat(3D closed shell, stored) < 1 (the stored I_sat confirmed within 0.4 % by the native solver, the native 3D TDSE runs)",
+   "justification": "Not stated; labelled provisional. Stored status: 'provisional: the low-intensity depletion and the ends below 6e14 W/cm^2 carry a velocity-gauge time-step artefact (native diagnostic)'; the detail adds that the 3D curve carries the artefact below about 5e14 W/cm^2.",
+   "parameters": {
+    "library (stored)": "library_models.ppt_p.I_sat = 322613763292088.7 W/cm^2 (adk: 496521999037549.0, detail only)",
+    "3D (stored)": "saturation.I_sat_closed_shell = 410274319836304.5 W/cm^2 (Tong-Lin argon, m = 0 and 1, velocity gauge, dr 0.0125)",
+    "intensities": "16 stored intensities from 5e13 to 1.2e15 W/cm^2"
+   },
+   "convergence": {
+    "Qprop 3.2": "status provisional (velocity-gauge time-step artefact in the low-intensity depletion; see tdse3d_saturation/the_velocity_gauge_artefact_is_reproduced_natively)",
+    "ultrafastq (stored ppt_p)": "not stated; the library value is stored, not recomputed"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "The library's saturation intensity is computed in the run (semiclassical.clamp_theory.saturation_intensity, 8-cycle sin^2 pulse at 800 nm, 90% depletion), not read from the value stored with the Qprop noble-gas runs (ultrafastq 2.4.44), so that a regression of the library fails the check.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py",
+   "engines": [
+    "semiclassical.clamp_theory",
+    "strong_field.ionization_rates"
+   ]
+  },
+  {
+   "check": "tdse3d_clamp_factor/importance_replicas_agree_at_035",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "replica spread of the 3D ensemble end at 0.35 I_sat"
+   ],
+   "tolerance": "sp <= 1.0 order, sp = hydrogen_importance.means['0.35'].replica_spread (stored 0.0) (expected text '<= 1 order'); the spreads at 0.50 and 0.70 I_sat are only printed",
+   "justification": "The 1-order bound is the replica-agreement criterion of the specification (the report of the Qprop noble-gas runs: 'all replicas within 1 order: False'); not otherwise justified.",
+   "parameters": {
+    "mean": "0.35 I_sat, mean_I 167510000000000.0 W/cm^2",
+    "replica_ends": "88.98609375000001, 88.98609375000001 (two replicas)",
+    "nodes": "importance-stratified, one point per stratum; Qprop velocity gauge on the hydrogen grid (stored note)"
+   },
+   "convergence": {
+    "Qprop 3.2": "replicas accepted at 0.35 only (0.50: spread 7.123886718749986, 0.70: 8.623652343749995, accepted false; all_replicas_accepted false); convergence_pair_at_cap accepted, but its end (199.9375) is at the top of the harmonic range",
+    "ultrafastq": "no live computation in this check"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "XR. The two replicas at 0.35 I_sat have identical ends (88.986 both): they are not independent samples, so the check's premise fails; its replica certificate is invalid and the check is unconverged. At 0.50 and 0.70 I_sat the replicas spread by 7.1 and 8.6 orders.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_clamp_factor/importance_stratified_c_lies_in_the_node_band",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "clamp factor c from importance-stratified nodes against the node band of the trajectory-level runs"
+   ],
+   "tolerance": "min(band) <= c <= max(band), c = hydrogen_importance.summary.c, band = round3_midpoint_nodes.c (16, 24, 32, 48 nodes) (expected text 'within the midpoint-node band ... (16-48 nodes)')",
+   "justification": "Not stated in the code; the report of the Qprop noble-gas runs says that their result 'lies inside that range' of the stratified ends of the trajectory-level runs.",
+   "parameters": {
+    "c": "stored summary.c = 1.2715970750839216 (level 91.42321289062501 at 0.35 and 0.5 I_sat)",
+    "band": "stored round3_midpoint_nodes.c = 1.327, 1.26, 1.288, 1.256",
+    "means": "0.35, 0.50, 0.70 I_sat (mean_I 167510000000000.0, 239300000000000.0, 335020000000000.0 W/cm^2)"
+   },
+   "convergence": {
+    "Qprop 3.2": "the 0.50 I_sat end entering c comes from replicas that fail the 1-order agreement (spread 7.123886718749986, accepted false)",
+    "ultrafastq": "no live computation in this check"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "XR. c uses the combined ends at 0.35 and 0.50 I_sat, whose replicas spread by 7.1 orders at 0.50 (and are identical at 0.35): unconverged by its replica certificate; the photoelectron and bunching runs rerun them.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_clamp_factor/the_3d_extension_is_largest_at_the_lowest_mean",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "extension of the 3D ensemble end over coherent light at 0.35, 0.50, 0.70 I_sat"
+   ],
+   "tolerance": "ext[0.35] > ext[0.50] > ext[0.70], a strict ordering of the stored summary.extension (expected text 'falls from 0.35 to 0.7 I_sat'); reported value ext[0.35]",
+   "justification": "not stated in the code (an ordering, no numeric tolerance)",
+   "parameters": {
+    "extension": "stored 52.74175781250001, 47.867519531250004, 43.368222656250005 orders",
+    "means": "0.35, 0.50, 0.70 I_sat (mean_I 167510000000000.0, 239300000000000.0, 335020000000000.0 W/cm^2)"
+   },
+   "convergence": {
+    "Qprop 3.2": "replicas at 0.50 and 0.70 I_sat not accepted (spreads 7.123886718749986, 8.623652343749995), larger than the steps between the extensions",
+    "ultrafastq": "no live computation in this check"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "XR. The steps between the three extensions (4.9 and 4.5 orders) are smaller than the replica spreads at 0.50 and 0.70 I_sat (7.1 and 8.6 orders): unconverged by its replica certificate.",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "independent_codes/lindblad_steady_state_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "rho_ee",
+    "rho_gg",
+    "Re rho_eg",
+    "Im rho_eg"
+   ],
+   "tolerance": "max |rho_lib - rho_QuTiP| over all four density-matrix elements (populations and coherences) and four parameter sets (resonant, saturated, detuned with dephasing, opposite detuning) < 1e-10",
+   "justification": "Both codes take the null vector of the same 4x4 Liouvillian with backward-stable dense or sparse factorizations (library: LAPACK eig of its row-major superoperator; QuTiP: LU solve with a trace condition). The forward error is ~ eps ||L|| / spectral gap ~ 1e-15 (measured <= 4e-16). 1e-10 leaves five orders of magnitude for platform and BLAS differences, while a convention error (basis order, Om vs Om/2, detuning sign, dephasing rate) moves elements by more than 1e-2. Both codes also match the analytic optical-Bloch steady state to ~1e-16, which pins the conventions.",
+   "parameters": {
+    "cases": "[{\"gamma\": 1.0, \"rabi\": 1.0, \"detuning\": 0.0, \"dephasing\": 0.0}, {\"gamma\": 1.0, \"rabi\": 5.0, \"detuning\": 0.0, \"dephasing\": 0.0}, {\"gamma\": 1.0, \"rabi\": 2.0, \"detuning\": 1.5, \"dephasing\": 0.3}, {\"gamma\": 1.0, \"rabi\": 0.7, \"detuning\": -2.0, \"dephasing\": 0.5}]",
+    "model": "\"H = De s+s- + (Om/2) sx, sqrt(G) s-, dephasing gphi\"",
+    "qutip": "\"steadystate(H, c_ops), default method 'direct'\""
+   },
+   "convergence": {
+    "ultrafastq": "null vector of the 4x4 Liouvillian (dense eig): forward error ~ eps ||L|| / gap ~ 1e-15; matches the analytic optical-Bloch steady state to 1e-16",
+    "QuTiP 5": "steadystate (LU solve with a trace condition); matches the analytic steady state to 1e-16"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_open.compare_steady_state); value reported: max_abs_deviation",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_open.py",
+   "engines": [
+    "open_systems.generators"
+   ]
+  },
+  {
+   "check": "independent_codes/resonance_fluorescence_g2_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "g2(tau)"
+   ],
+   "tolerance": "max |g2_lib(tau) - g2_QuTiP(tau)| over 201 delays in [0, 10]/G and two parameter sets (weak resonant drive; strong detuned drive with dephasing) < 1e-8",
+   "justification": "The library propagates the regression equation with exact matrix exponentials (error ~1e-14). QuTiP integrates it with its adaptive Adams method at atol 1e-12 and rtol 1e-10, so the difference is QuTiP's global integration error, a few times rtol: measured 6e-10 at rtol 1e-10 and 3e-8 at rtol 1e-8 (deviation_vs_integrator_tolerance), so it follows the integrator. 1e-8 = 100 rtol leaves a margin of about 15. Om -> Om/2 or gphi -> 2 gphi changes g2 by 0.6 and 0.09. g2 is even in De, so the detuning sign is pinned by the steady-state and spectrum checks.",
+   "parameters": {
+    "cases": "[{\"gamma\": 1.0, \"rabi\": 0.5, \"detuning\": 0.0, \"dephasing\": 0.0}, {\"gamma\": 1.0, \"rabi\": 3.0, \"detuning\": 1.0, \"dephasing\": 0.25}]",
+    "taus": "[0.0, 10.0, 201]",
+    "qutip": "\"coherence_function_g2(H, None, taus, c_ops, s-, solver='me'), atol 1e-12, rtol 1e-10\""
+   },
+   "convergence": {
+    "ultrafastq": "exact matrix exponentials of the regression equation (~1e-14)",
+    "QuTiP 5": "mesolve (Adams, atol 1e-12, rtol 1e-10): the deviation follows rtol, 6e-10 at 1e-10 and 3e-8 at 1e-8 (deviation_vs_integrator_tolerance)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_open.compare_g2); value reported: max_abs_deviation",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_open.py",
+   "engines": [
+    "open_systems.correlations",
+    "open_systems.generators"
+   ]
+  },
+  {
+   "check": "independent_codes/mollow_spectrum_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "incoherent spectrum S(w), normalized to its peak"
+   ],
+   "tolerance": "max |S_lib(w)/max S_lib - S_QuTiP(w)/max S_QuTiP| over 801 frequencies in [-10, 10] G and two strong-drive cases (Om = 5 G: the resonant 1:3:1 triplet and an asymmetric detuned, dephased triplet) < 1e-3",
+   "justification": "QuTiP's exponential-series solver sums the Liouvillian's Lorentzians exactly (~1e-12). The library takes 2 Re of the Fourier integral by the trapezoid rule on tau in [0, 30/G] with step h = 0.025/G. Its error is the frequency-independent Euler-Maclaurin offset (h^2/6)|Re C_c'(0)| plus a truncation term ~ exp(-G_min T). Together they are <= 6e-5 of the peak (computed in the result as quadrature_error_estimate; measured 6e-5), so 1e-3 leaves more than 10x margin. A frequency mirror or detuning-sign error gives 0.4 (a mirrored spectrum, the error this comparison detects), Om -> Om/2 gives 0.75, and gphi -> 2 gphi gives 0.2.",
+   "parameters": {
+    "cases": "[{\"gamma\": 1.0, \"rabi\": 5.0, \"detuning\": 0.0, \"dephasing\": 0.0}, {\"gamma\": 1.0, \"rabi\": 5.0, \"detuning\": 2.0, \"dephasing\": 0.5}]",
+    "omegas": "[-10.0, 10.0, 801]",
+    "taus": "[0.0, 30.0, 1201]",
+    "tau_step": "0.025",
+    "qutip": "\"spectrum(H, w, c_ops, s+, s-, solver='es'): exact Lorentzian sum, <s+><s-> subtracted\""
+   },
+   "convergence": {
+    "ultrafastq": "trapezoid rule on tau in [0, 30/G], step 0.025/G: a-priori error <= 6e-5 of the peak (quadrature_error_estimate), observed 5.6e-5",
+    "QuTiP 5": "exponential-series solution: the exact sum of the Liouvillian's Lorentzians (~1e-12)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_open.compare_spectrum); value reported: max_abs_deviation",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_open.py",
+   "engines": [
+    "open_systems.correlations"
+   ]
+  },
+  {
+   "check": "independent_codes/quantum_jump_trajectories_against_qutip_mesolve",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "<P_e>(t) at t = 0.5, 1, 2, 3, 4 /G"
+   ],
+   "tolerance": "|<P_e>_trajectories(t) - <P_e>_QuTiP(t)| <= 4 standard errors of the trajectory mean at t = 0.5, 1, 2, 3, 4 /G (240 trajectories from |e>, Om = 2 G, De = 0.5 G, dt = 0.0125/G)",
+   "justification": "mesolve at atol 1e-12, rtol 1e-10 is exact on this scale, so the deviation is the Monte-Carlo error of the trajectory mean plus the first-order time-step bias of the library's jump / no-jump split. That bias is computed exactly here by a renewal recursion: it is O(dt), ~0.2 dt G in P_e, and at dt = 0.0125/G it is <= 0.2 SE (time_step_bias, max_bias_over_se). The tolerance is therefore statistical. With approximately Gaussian z at five times, P(any |z| > 4) ~ 3e-4. Om -> Om/2 gives |z| ~ 8 even with 60 trajectories. P_e(t) is even in De.",
+   "parameters": {
+    "gamma": "1.0",
+    "rabi": "2.0",
+    "detuning": "0.5",
+    "dephasing": "0.0",
+    "initial_state": "\"|e>\"",
+    "t_max": "4.0",
+    "dt": "0.0125",
+    "n_trajectories": "240",
+    "seed": "0",
+    "qutip": "\"mesolve(H, |e><e|, t, c_ops), atol 1e-12, rtol 1e-10\""
+   },
+   "convergence": {
+    "ultrafastq": "first-order jump/no-jump split: its time-step bias, computed exactly by a renewal recursion, is <= 0.2 standard errors at dt = 0.0125/G (time_step_bias); 240 trajectories, seed 0",
+    "QuTiP 5": "mesolve at atol 1e-12, rtol 1e-10, exact on this scale"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_open.compare_trajectories); value reported: max_abs_z",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_open.py",
+   "engines": [
+    "open_systems.evolve"
+   ]
+  },
+  {
+   "check": "independent_codes/photon_subtracted_and_added_squeezed_vacuum_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "P(n), n <= 20",
+    "W(x, p) at 24 points",
+    "Biswas-Agarwal W(x, p)",
+    "<n>",
+    "success weight"
+   ],
+   "tolerance": "Wigner values, Biswas-Agarwal closed form, <n> and success weights within 1e-10; P(n), n <= 20, within the library's quadrature bound (computed per state; 4.9e-12 here); 3 squeezings x {subtracted, added}",
+   "justification": "The library's Wigner function, <n> and weights are closed forms, and QuTiP's exact operators at N = 140 differ by < 1e-13 from N = 180, so agreement is at round-off and 1e-10 allows round-off headroom.  The library's P(n) is a trapezoid quadrature on a +-6 sigma square.  Its error is the omitted integral, bounded by 2 pi max|W_n| int_out|W|, which is evaluated for each state.  The comparison also verifies the squeeze convention S_lib(r, theta) = qutip.squeeze(-r e^{i theta}) at three angles.",
+   "parameters": {
+    "cases (r, theta)": "[[0.6, 0.0], [0.6, 0.9], [0.85, -1.2]]",
+    "operations": "[\"subtract\", \"add\"]",
+    "N_qutip": "140",
+    "n_max": "20",
+    "x": "[-2.0, -0.7, 0.0, 0.3, 1.1, 2.4]",
+    "p": "[-1.3, 0.0, 0.45, 1.6]",
+    "convention": "\"S_lib(r, theta) = qutip.squeeze(N, -r exp(i theta)); W: qutip.wigner(g = sqrt 2).T\""
+   },
+   "convergence": {
+    "ultrafastq": "photon-number quadrature bound 3.9e-12 (sets the P(n) tolerance)",
+    "QuTiP 5": "Fock truncation 140 vs 180: 5e-15"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_fock.compare_photon_subtracted_added_squeezed_vacuum); value reported: worst_ratio",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_fock.py",
+   "engines": [
+    "nongaussian",
+    "nongaussian.witnesses"
+   ]
+  },
+  {
+   "check": "independent_codes/click_heralded_gaussian_state_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "herald probability",
+    "heralded P(n), n <= 15",
+    "heralded W(x, p) at 20 points",
+    "heralded <n>",
+    "two-mode input mean and covariance"
+   ],
+   "tolerance": "herald probability, Wigner values, <n> and the two-mode input moments within 1e-10; P(n), n <= 15, within the library's quadrature bound (computed per state; 6.5e-9 here); 3 cases (seeded and squeezed twin beams, eta = 0.5-1)",
+   "justification": "Both sides are exact representations of the same state, Gaussian conditioning on one side and the Fock-space POVM on the other.  QuTiP's truncation changes the results by < 1e-11 from N = 40 to 48, so 1e-10 holds for the closed-form quantities.  The library's P(n) carries the domain truncation of its +-6 sigma quadrature square (up to 2e-9 here), bounded per state; The Walrus agrees with QuTiP to 1e-14 on these P(n).  Finding: in the U^dag a U convention of its single-mode squeezer (= qutip.squeeze(+r)), the library's two_mode_squeezer_symplectic implements exp[r(a^dag b^dag - a b)], the inverse of the exp[r(a_i a_j - h.c.)] its docstring states (opposite sign of the x_a x_b correlation).",
+   "parameters": {
+    "cases (r, beta, r_idler, efficiency)": "[[0.6, \"(0.5+0.2j)\", 0.3, 0.7], [0.5, \"0.0\", 0.0, 1.0], [0.8, \"(-0-0.4j)\", 0.0, 0.5]]",
+    "N_qutip": "40",
+    "n_max": "15",
+    "x": "[-1.5, -0.4, 0.0, 0.6, 1.8]",
+    "p": "[-1.1, 0.0, 0.35, 1.4]",
+    "convention": "\"library two-mode squeezer = exp[r(a^dag b^dag - a b)]; squeezer_symplectic(r) = qutip.squeeze(+r); click POVM 1 - (1 - eta)^n on the idler\""
+   },
+   "convergence": {
+    "ultrafastq": "photon-number quadrature bound 6.5e-9 (sets the P(n) tolerance)",
+    "QuTiP 5": "Fock truncation 40 vs 48: 8e-12, with auto_tidyup off (its default biased the heralded mean by -3e-11)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_fock.compare_click_heralded_state); value reported: worst_ratio",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_fock.py",
+   "engines": [
+    "gaussian_multimode",
+    "nongaussian.heralding"
+   ]
+  },
+  {
+   "check": "independent_codes/jaynes_cummings_floquet_gap_against_qutip_floquet",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "folded quasi-energy gap",
+    "signed gap eps_e - eps_g mod omega_L",
+    "Stark-shifted (unfolded) gap"
+   ],
+   "tolerance": "the Richardson-extrapolated (400, 800 steps) folded, signed and unfolded dressed gaps within 1e-9 omega_eg at F = 0.05-0.27, and the observed convergence order 2 +- 0.05; the default 400-step error (~1.4e-6) is reported",
+   "justification": "The library's one-period propagator is a second-order midpoint product, so its error is C dt^2.  Richardson extrapolation removes that term and leaves O(dt^4) ~ 3e-11.  QuTiP's quasi-energies change by 6e-14 between solver tolerances 1e-11 and 1e-13.  The tolerance of 1e-9 therefore has 30x headroom.  A wrong Hamiltonian would be off by >= 1e-3 (dropping the counter-rotating terms shifts the gap by 1e-3 to 3e-2 here) and a wrong branch by omega_L = 0.2.  The order test confirms that the default-step deviation is the scheme's discretization error and nothing else.",
+   "parameters": {
+    "omega_eg": "1.0",
+    "omega_l": "0.2",
+    "dipole": "1.0",
+    "fields": "[0.05, 0.12, 0.2, 0.27]",
+    "n_steps": "[400, 800]",
+    "qutip": "\"FloquetBasis(H, T), vern9 atol = rtol = 1e-13\"",
+    "convention": "\"QuTiP |e> = basis(2, 0), sigma_- = sigmam(); library |g> = index 0; gaps are basis independent\""
+   },
+   "convergence": {
+    "ultrafastq": "second-order time step removed by Richardson extrapolation from two steps; the observed order is 2 within 0.05",
+    "QuTiP 5": "FloquetBasis: 5.7e-14 between tolerances 1e-11 and 1e-13"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_fock.compare_jc_floquet_gap); value reported: worst_ratio",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_fock.py",
+   "engines": [
+    "qedhhg"
+   ]
+  },
+  {
+   "check": "independent_codes/jaynes_cummings_driven_cavity_against_qutip_sesolve",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "final atom-photon state",
+    "n_3, n_5",
+    "<a_3>, <a_5>",
+    "P_e",
+    "atom-light entropy",
+    "dipole <d>(t)"
+   ],
+   "tolerance": "the Richardson-extrapolated (dt0/2, dt0/4) final state, photon numbers, mean fields, excited population, atom-light entropy and dipole series within 1e-9, and the observed order 2 +- 0.05; the deviations at the library default dt0 = 2 pi/60 are reported",
+   "justification": "Both sides use the same Hamiltonian in the same truncated space, so the only differences are the library's O(dt^2) midpoint error, which extrapolation removes, and the ODE error of QuTiP's vern9 (spread ~2e-11 between tolerances 1e-12 and 1e-14).  The O(dt^4) remainder estimated from the convergence ratio is ~1e-10 for the (dt0/2, dt0/4) pair, so 1e-9 is ~10x the combined estimate.  For the (dt0, dt0/2) pair the estimate is 1.4e-9, which is why that pair is not used for the state.  QuTiP's default Adams integrator stalls at ~1e-8 here and is not used.",
+   "parameters": {
+    "omega_eg": "1.0",
+    "omega_l": "0.2",
+    "rabi": "0.2",
+    "mode_orders": "[3, 5]",
+    "mode_couplings": "[0.02, 0.02]",
+    "fock_cutoff": "4",
+    "n_cycles": "4.0",
+    "dt": "[0.10471975511965977, 0.05235987755982988, 0.02617993877991494]",
+    "qutip": "\"sesolve, vern9 atol = rtol = 1e-14\"",
+    "convention": "\"QuTiP |g> = basis(2, 1), sigma = sigmam(); library |g> = index 0; lab frame on both sides\""
+   },
+   "convergence": {
+    "ultrafastq": "Richardson extrapolation of the second-order propagator (remainder estimate 9e-11)",
+    "QuTiP 5": "sesolve: 1.6e-11 between tolerances 1e-12 and 1e-14"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_fock.compare_jc_driven_propagation); value reported: worst_ratio",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_fock.py",
+   "engines": [
+    "qedhhg"
+   ]
+  },
+  {
+   "check": "independent_codes/hybrid_matter_field_states_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "entanglement entropy (bits)",
+    "electron energy comb",
+    "reduced field density matrix",
+    "heralded P(n) and g2",
+    "ionization probability",
+    "conditional field density matrix, <x>, Var x"
+   ],
+   "tolerance": "entanglement entropies, reduced density matrices, energy comb, heralded photon statistics, ionization probability and conditional driver moments within 1e-10 (3 PINEM and 2 back-action cases)",
+   "justification": "The Hamiltonian, truncation and initial state are the same on both sides and both exponentiate exactly.  The library composes 200 steps of a time-independent H, by Krylov or dense expm, and QuTiP uses expm, so the residual is round-off (<= 1.2e-13 in the state on the Krylov path, <= 1e-12 in the entropies).  1e-10 leaves ~100x headroom.",
+   "parameters": {
+    "pinem_cases (g, alpha, n_sidebands, n_fock)": "[[\"0.35\", 1.2, 6, 20], [\"0.6\", null, 5, 12], [\"(0.23026524850072128+0.09735458557716263j)\", 1.5, 7, 20]]",
+    "ion_cases (g_ion, kappa, n_fock, t_end)": "[[0.05, 0.3, 30, 1.0], [0.3, 0.6, 30, 1.0]]",
+    "qutip": "\"(-i H t).expm(), ptrace, entropy_vn(base = 2), qdiags, position, coherent(method = 'analytic')\"",
+    "convention": "\"matter (x) field ordering on both sides; ladder b|k> = |k-1>; neutral = index 0, ionized = 1\""
+   },
+   "convergence": {
+    "ultrafastq": "exact linear algebra in the truncated space",
+    "QuTiP 5": "matrix exponential, ptrace and entropy_vn in the same space; its coherent operator differs from the analytic coherent state by 2.3e-7 (reported), outside the compared quantities"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (qutip_fock.compare_hybrid_matter_field_states); value reported: worst_ratio",
+   "source": "src/ultrafastq/benchmarks/independent/qutip_fock.py",
+   "engines": [
+    "hybrid"
+   ]
+  },
+  {
+   "check": "independent_codes/twin_beam_heralding_agrees_with_the_walrus_hafnians",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "joint photon-number probability P(n_A, n_B = h) of lossy twin beams (hhg_click_statistics.heralded_interorder_stats)",
+    "herald probability P(n_B = h)",
+    "heralded seed distribution x herald probability of the QSHHG Fock herald (qshhg_sidebands.projective_state_engineering('fock_herald')) on a one-lower-sideband network"
+   ],
+   "tolerance": "max |P_lib(n_A, n_B = h) - P_TW| < 1e-12 for n_A < 12, h <= 4 (three lossy twin beams) and for the one-lower-sideband QSHHG network (n_A < 20); herald probabilities within 1e-12; the QSHHG route refuses the three-lower-sideband network",
+   "justification": "Both sides are exact: the library's binomial ladder truncates at 60 photons (weight tanh^122(0.9) < 1e-18) and The Walrus's hafnian recursion is exact up to round-off; the observed agreement is ~4e-16, so 1e-12 leaves three orders of headroom for round-off and still fails any convention or model error (losses applied to the wrong arms move the joint probabilities by 4e-2 to 7e-2, reported as control_swapped_arm_losses).  On the three-lower-sideband QSHHG network the TMSV ladder is wrong at O(1) (the heralded seed is further amplified), and the route refuses the network.",
+   "parameters": {
+    "cases (r, eta_A, eta_B)": "[[0.6, 1.0, 1.0], [0.6, 0.7, 0.5], [0.9, 0.55, 0.8]]",
+    "heralds": "[0, 1, 2, 3, 4]",
+    "cutoff": "12",
+    "library n_max": "60",
+    "sideband_gain": "0.5",
+    "sideband_eta (seed detector)": "0.8",
+    "sideband_cutoff": "20",
+    "refused network": "\"sideband_modes(gain, orders=(11, 13, 15)): three lower sidebands\""
+   },
+   "convergence": {
+    "ultrafastq": "closed-form binomial ladder truncated at 60 photons (weight < 1e-18)",
+    "The Walrus": "hafnian recursion, exact up to round-off"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (walrus.compare_twin_beam_heralding); value reported: max",
+   "source": "src/ultrafastq/benchmarks/independent/walrus.py",
+   "engines": [
+    "hhg_click_statistics",
+    "qshhg_sidebands"
+   ]
+  },
+  {
+   "check": "independent_codes/click_probabilities_agree_with_the_walrus_torontonian",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "joint click-pattern probabilities of the 4-mode resonant-HHG comb (qhhg.HarmonicState.condition_on_click / condition_on_vacuum / vacuum_probability)",
+    "joint click-pattern probabilities of the displaced rank-3 multipath comb",
+    "click-number distribution of a 4-detector multiplexed array (povm.from_click_detector via HarmonicState.detect; hhg_click_statistics.click_histogram)"
+   ],
+   "tolerance": "max |P_lib - P_TW| < 1e-12 for all 16 click patterns of the resonant comb (eta = 1, 0.6) and of the displaced multipath comb (eta = 0.8); for the 4-detector multiplexed click distribution (POVM route and click_histogram, eta = 0.7) max_k |P_lib(k) - P_TW(k)| - w/(1 - w) < 1e-12 with w <= 1e-10 the photon-number weight the library's Fock truncation drops (reported); input P(n), n <= 40, within 1e-12",
+   "justification": "Both sides are exact linear algebra on the same Gaussian state (Gaussian conditioning on vacuum projections vs inclusion-exclusion over vacuum probabilities inside the Torontonian); observed agreement ~1e-15 absolute, ~1.5e-13 relative on pattern probabilities >= 1e-3, so 1e-12 absolute covers round-off with margin.  The multiplexed routes act on P(n) truncated at a finite photon number: HarmonicState.detect stops once the dropped weight w is <= 1e-10 and returns probabilities summing to 1 - w, which bounds |P_lib(k) - P(k)| by w (observed: raw deviation 1.9e-12 against w = 2.0e-12 for the resonant comb's mode 2; with P(n) to 100 photons the same POVM agrees to 1.4e-15), so these routes are held to 1e-12 beyond w rather than to a looser absolute tolerance.",
+   "parameters": {
+    "comb": "\"entangled_harmonic_state(orders 11-17, coupling_pair 0.6, coupling_coherent 0.8)\"",
+    "comb_etas": "[1.0, 0.6]",
+    "multipath": "\"multipath_harmonic_state(3 slices, chirp 5e-6, coupling_pair 0.8) displaced by the entangled_harmonic_state amplitudes (coupling_coherent 0.8)\"",
+    "multipath_takagi_values": "[1.1033829309244179, 0.19324529054452672, 0.0171755397530841]",
+    "multipath_eta": "0.8",
+    "n_detectors": "4",
+    "multiplexed_eta": "0.7",
+    "multiplexed_modes": "[0, 2]",
+    "n_max_histogram": "60"
+   },
+   "convergence": {
+    "ultrafastq": "Gaussian conditioning on vacuum projections (exact); the multiplexed routes drop a photon-number weight w <= 1e-10, reported and allowed for",
+    "The Walrus": "loop Torontonian, exact up to round-off"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (walrus.compare_click_probabilities); value reported: max",
+   "source": "src/ultrafastq/benchmarks/independent/walrus.py",
+   "engines": [
+    "hhg_click_statistics",
+    "measure.detectors",
+    "povm.adapters",
+    "qhhg.harmonic_state",
+    "resonant_hhg_entangler"
+   ]
+  },
+  {
+   "check": "independent_codes/photon_number_moments_agree_with_the_walrus",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "photon-number covariance Cov(n_i, n_j) (gaussian_multimode.intensity_covariance)",
+    "g2(i, j) (gaussian_multimode.cross_g2; qhhg.HarmonicState.g2_matrix)",
+    "single-mode variance and g2 (hhg_click_statistics.gaussian_photon_statistics, gaussian_counting_statistics)",
+    "total-beam g2 and photon number of BSV (bsv_source.g2_and_modenumber on bogoliubov_evolve)"
+   ],
+   "tolerance": "relative deviation < 1e-12 of Cov(n_i, n_j), g2(i, j), single-mode variances and g2, and the total-beam g2 of BSV, over the lossy resonant comb, the multipath comb, the seeded lossy SU(1,1) output, the Mollow-pair comb and two BSV beams",
+   "justification": "Closed-form Gaussian moments (Wick/Isserlis) on both sides; the observed deviation is ~5e-15 relative (round-off, amplified in g2 by the division by <n_i><n_j>, with <n> down to 0.06).  1e-12 keeps two orders of headroom; the unpermuted-ordering control moves the covariance by 0.9 relative.",
+   "parameters": {
+    "states": "[\"resonant_comb_lossy\", \"multipath_comb\", \"seeded_su11\", \"mollow_pair_comb\"]",
+    "losses on the resonant comb": "[0.7, 0.75, 0.8, 0.85]",
+    "seeded_su11": "{\"r1\": 0.6, \"phi\": 0.4, \"seed\": \"0.8+0.3j\", \"unbalance\": 1.4, \"eta_internal\": 0.85, \"eta_detection\": 0.7}",
+    "bsv": "{\"gain\": 1.2, \"pump_sigma\": 1.0, \"phasematch_sigma\": 0.4, \"n_modes\": 5, \"n_k\": [2.278473583482753, 0.28864612598177924, 0.04937153592483493, 0.00894938322982486, 0.001639779488052771]}"
+   },
+   "convergence": {
+    "ultrafastq": "closed-form Gaussian moments (Wick/Isserlis)",
+    "The Walrus": "closed-form photon-number moments"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (walrus.compare_photon_number_moments); value reported: max",
+   "source": "src/ultrafastq/benchmarks/independent/walrus.py",
+   "engines": [
+    "bsv_source.source",
+    "gaussian_multimode",
+    "hhg_click_statistics",
+    "resonant_hhg_entangler",
+    "su11_interferometer.advanced"
+   ]
+  },
+  {
+   "check": "independent_codes/fock_conditioned_statistics_agree_with_the_walrus_loop_hafnians",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "P(n_h = n) and joint P(m_driver, n_h = n), n = 0, 1 (qed.harmonic_conditioning.condition_on_harmonic + nongaussian.photon_number_distribution)",
+    "P(click) and joint P(m_signal, click) for a bucket click on three idlers (nongaussian.heralding.herald_click)",
+    "P(no click / click) and joint P(m_0, outcome) of a comb mode conditioned on another (qhhg.HarmonicState.condition_on_vacuum / condition_on_click + photon_distribution)"
+   ],
+   "tolerance": "max |P_lib(m, outcome) - P_TW(m, outcome)| < 1e-12 for m <= 8 and outcome probabilities within 1e-12: Fock projection n = 0, 1 of the driver-harmonic state, bucket click on three idlers of the multipath comb, vacuum/click conditioning of a comb mode",
+   "justification": "Both sides are exact up to quadrature/round-off: the library's Laguerre-Wigner overlap on a 601-point grid is spectrally accurate for these widths (refinement to 801 points changes P(m) by < 1e-15, reported as grid_refinement) and its Fock conversion of single-mode Gaussians works in an enlarged basis; observed agreement <= 2e-15 absolute.  1e-12 covers round-off and the grid error with margin.",
+   "parameters": {
+    "n_max": "8",
+    "herald_eta": "0.7",
+    "n_grid": "601",
+    "driver": "{\"r\": 0.5, \"symplectic_eigenvalue\": 0.6, \"angle\": 0.3, \"mean\": \"0.8+0.3j\"}",
+    "transfer": "\"L = 0.6 R(0.4)\"",
+    "harmonic_mean": "\"0.1-0.2j\"",
+    "comb": "\"displaced multipath comb (see multipath_comb)\""
+   },
+   "convergence": {
+    "ultrafastq": "Laguerre-Wigner overlap on a 601-point grid, spectrally accurate (801 points change P(m) by < 1e-15, grid_refinement)",
+    "The Walrus": "loop hafnians, exact up to round-off"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "benchmarks/independent (walrus.compare_fock_conditioning); value reported: max",
+   "source": "src/ultrafastq/benchmarks/independent/walrus.py",
+   "engines": [
+    "nongaussian.heralding",
+    "qed.harmonic_conditioning",
+    "qhhg.harmonic_state"
+   ]
+  },
+  {
+   "check": "tdse3d_against_qprop/native_saturation_matches_qprop",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "saturation intensity (90 % ground-state depletion) of 3D hydrogen, 800 nm, 8-cycle sin^2 pulse"
+   ],
+   "tolerance": "|I_sat(native) / I_sat(Qprop curve) - 1| <= 0.01, both read from docs/long_runs/2026-10-09_native_tdse3d/data/derived.json (r7_10.saturation)",
+   "justification": "The specification of the native 3D TDSE runs (docs/long_runs/2026-10-09_native_tdse3d/specification.md) states I_sat at 90 % depletion against 4.79e14 W/cm^2 within 1 % before the runs.",
+   "parameters": {
+    "curve": "141 intensities, the native solver at each; Qprop's curve of the 3D hydrogen runs (benchmarks/data/tdse3d_hydrogen.json)",
+    "definition": "90 % depletion at the end of the pulse"
+   },
+   "convergence": {
+    "Qprop 3.2": "the convergence notes of tdse3d_hydrogen.json",
+    "ultrafastq": "ultrafastq 2.8.2 on the cluster (the native 3D TDSE runs): TDSEAtom3D, length or velocity gauge, grid='auto' (the Qprop grid rules), output at 220 samples per cycle; the convergence pairs (l_max, dt) at 1.9e14 W/cm^2 change the depletion by 2e-4 relative and the end by 0"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/native_rows_match_qprop_at_220_samples",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "ground-state depletion",
+    "-25 dB end",
+    "plateau level (dB)"
+   ],
+   "tolerance": "depletion within 0.5 % (relative) at every row; end within 0.1 order and plateau within 0.2 dB at every row whose end is not capped",
+   "justification": "The native rows of ultrafastq 2.7.0 met 0.1 % in depletion, 0.01 order in the end and 0.07 dB (docs/data/tdse3d_native_rows.json); the tolerances are those of the 3D TDSE policy (0.1 order) and a margin for the velocity gauge.",
+   "parameters": {
+    "rows": "2.5e14 W/cm^2 length and velocity gauge, 2.0e14 and 1.5e14 velocity gauge; 800 nm, 8 cycles"
+   },
+   "convergence": {
+    "Qprop 3.2": "the comparison rows of tdse3d_hydrogen.json (the 3D hydrogen runs)",
+    "ultrafastq": "ultrafastq 2.8.2 on the cluster (the native 3D TDSE runs): TDSEAtom3D, length or velocity gauge, grid='auto' (the Qprop grid rules), output at 220 samples per cycle; the convergence pairs (l_max, dt) at 1.9e14 W/cm^2 change the depletion by 2e-4 relative and the end by 0"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/native_node_ensembles_match_qprop",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "-25 dB end of the single-mode BSV ensembles on Qprop's stored Gauss nodes"
+   ],
+   "tolerance": "max |end(native) - end(Qprop)| <= 0.2 order over the ensembles whose native end is not capped",
+   "justification": "The specification of the native 3D TDSE runs states 'against the stored ends within 0.2 order' before the runs.",
+   "parameters": {
+    "ensembles": "16 nodes at 0.5, 0.75, 1.0, 1.5, 2.0, 2.5e14 W/cm^2 and 24 nodes at 1e14 W/cm^2 (the stored node sets)"
+   },
+   "convergence": {
+    "Qprop 3.2": "node sets of the 3D hydrogen ensemble and trajectory-level runs (the node convergence itself is the check tdse3d_hydrogen/the_3d_level_is_node_stable)",
+    "ultrafastq": "ultrafastq 2.8.2 on the cluster (the native 3D TDSE runs): TDSEAtom3D, length or velocity gauge, grid='auto' (the Qprop grid rules), output at 220 samples per cycle; the convergence pairs (l_max, dt) at 1.9e14 W/cm^2 change the depletion by 2e-4 relative and the end by 0; ends at the output Nyquist order are capped and not compared"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/native_photoelectrons_match_qprop",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "photoelectron yield over 0.005-2 a.u.",
+    "ATI peak spacing",
+    "energy at which the spectrum falls below 1e-3 of its maximum"
+   ],
+   "tolerance": "yield within 5 %, peak spacing within 3 % of omega, the 1e-3 energy within 10 %",
+   "justification": "The specification of the native 3D TDSE runs (tSURFF) names the three observables and 'peak spacing within 1 % of omega'; the stored Qprop spacing itself lies 3.5 % below omega on its 0.005 a.u. grid, so 3 % is used for the native one, and 5 and 10 % for the two integrals of the tail.",
+   "parameters": {
+    "intensity": "1e14 W/cm^2, 8 cycles, velocity gauge, l_max 60, surface at 100 a.u., 1000 a.u. after the pulse"
+   },
+   "convergence": {
+    "Qprop 3.2": "i-SURFV at R = 100 a.u., l_max 60 (ati_meta.json)",
+    "ultrafastq": "tSURFF (native), the settings of the specification"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_ati_1e14"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_saturation/argon_length_gauge_saturation_confirms_the_velocity_gauge",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "closed-shell saturation intensity of argon (Tong-Lin)",
+    "P(m = 1) at 6.4e14-1.2e15 W/cm^2"
+   ],
+   "tolerance": "I_sat within 2 % and |P(m = 1, native) - P(m = 1, Qprop)| <= 0.015 at the four intensities above 6e14 W/cm^2",
+   "justification": "The Qprop noble-gas runs' velocity-gauge curve carries a time-step artefact below about 5e14 W/cm^2 (SM, the Qprop noble-gas runs), so its I_sat was provisional; above 6e14 W/cm^2 Qprop ran at dt 0.01, where the artefact is below 0.015 in P(m = 1) (the Qprop noble-gas runs' own step test).",
+   "parameters": {
+    "native": "length gauge, FE-DVR (graded elements 0.2/2 a.u., order 10), 18 intensities 3e13-1.5e15 W/cm^2",
+    "Qprop": "velocity gauge, dr 0.0125, dt 0.05/0.03/0.01 (the Qprop noble-gas runs)"
+   },
+   "convergence": {
+    "Qprop 3.2": "time step 0.01 above 6e14 W/cm^2 only",
+    "ultrafastq": "the stop-checks of the native argon runs: valence energy -0.57969 a.u."
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_round4"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "independent_codes/pnr_povm_agrees_with_the_walrus",
+   "code": "thewalrus",
+   "evidence_class": "IC",
+   "observables": [
+    "photon-count distribution P(k), k <= 40, of an ideal-resolution PNR detector of efficiency eta (povm.from_pnr through qhhg.HarmonicState.detect)"
+   ],
+   "tolerance": "max |P_lib(k) - P_TW(k)| - w < 1e-12 over every mode of the resonant and multipath combs and eta = 1, 0.6, 0.3, with w <= 1e-10 the photon-number weight the library's truncation drops",
+   "justification": "Both sides are exact: binomial thinning of the mode's photon-number distribution (the POVM's efficiency pre-channel) against the pure-loss channel on the covariance and hafnians; the observed agreement is about 1e-13 before and 3e-16 beyond the truncation weight, so 1e-12 covers round-off while a convention error moves probabilities by more than 1e-3.",
+   "parameters": {
+    "states": "the resonant comb (entangled_harmonic_state, orders 11-17, coupling_pair 0.6, coupling_coherent 0.8) and the multipath comb (multipath_harmonic_state, 3 slices) of benchmarks.independent.walrus",
+    "detector": "measure.detectors.PNRDetector(efficiency=eta, resolution_sigma=0): the identity assignment matrix",
+    "The Walrus": "thewalrus.quantum.reduced_gaussian, thewalrus.symplectic.loss, thewalrus.quantum.probabilities(cutoff=41, hbar=2)"
+   },
+   "convergence": {
+    "The Walrus 0.22": "hafnians exact up to round-off; cutoff 41 photons",
+    "ultrafastq HarmonicState.detect": "the photon-number distribution truncated once the dropped weight is <= 1e-10, which bounds the deviation and is subtracted"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "in place of comparisons with Strawberry Fields",
+   "source": "src/ultrafastq/benchmarks/independent/detectors_qed.py",
+   "engines": [
+    "povm.adapters",
+    "qhhg.harmonic_state"
+   ]
+  },
+  {
+   "check": "independent_codes/homodyne_povm_agrees_with_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "homodyne distribution P(x_theta) of the efficiency- and overlap-limited POVM (povm.from_homodyne through HarmonicState.detect)",
+    "the same on the signal of a twin beam conditioned on an idler click (HarmonicState.condition_on_click)",
+    "the click probability"
+   ],
+   "tolerance": "max |P_lib - P_QuTiP| / max P_QuTiP < 1e-7 (displaced squeezed thermal states) and < 1e-9 (heralded signal); herald probability within 1e-10",
+   "justification": "The library's marginals are closed forms (Gaussian, or a signed sum of Gaussians); QuTiP's states are truncated at 120 and 40 photons and made lossy by an ODE at rtol 1e-11. Observed: 7.5e-9 (the truncation of QuTiP's squeeze operator; 2e-5 at 70 photons) and 2.4e-11; a convention error in the phase, the vacuum variance or the efficiency moves the marginals by more than 1e-2.",
+   "parameters": {
+    "Gaussian states": "(x0, p0, r, phi, n_th) = (1.2, -0.7, 0.6, 0.4, 0.3) and (0, 1.5, 0.9, -0.9, 0); efficiency and mode overlap (1, 1) and (0.7, 0.9); theta = 0, pi/4, pi/2, 2",
+    "heralded state": "twin beam r = 0.6 (Schmidt sum to 40 photons), idler click at efficiency 1 and 0.8, homodyne efficiency 1 and 0.7, theta = 0",
+    "grid": "x in [-7, 7], 281 points",
+    "QuTiP": "displace, squeeze, thermal_dm; mesolve of D[a] to t = -ln(eta); rotation exp(-i theta n); <x|rho|x> from the Hermite functions of the Fock basis"
+   },
+   "convergence": {
+    "QuTiP 5": "Fock truncation 120 photons (7.5e-9 against 2e-5 at 70); mesolve at atol 1e-13, rtol 1e-11",
+    "ultrafastq HarmonicState.detect": "closed forms"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "in place of comparisons with Strawberry Fields",
+   "source": "src/ultrafastq/benchmarks/independent/detectors_qed.py",
+   "engines": [
+    "povm.adapters",
+    "qhhg.harmonic_state"
+   ]
+  },
+  {
+   "check": "independent_codes/open_qed_engine_agrees_with_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "the norm absorbed by the ionization sink (qedhhg.HarmonicModeQED.propagate)",
+    "the two-mode photon state conditioned on no jump, without and with photon loss (open_systems.qed_adapter.OpenHarmonicQED.trajectories)",
+    "the photon-only master equation after a sink jump (photon_master_equation)"
+   ],
+   "tolerance": "absorbed norm within 1e-3 (relative); no-jump photon numbers within 1e-4 (kappa = 0) and 2e-3 (kappa = 0.05); photon density-matrix elements within 1e-6 and 1e-4; the photon-only master equation within 1e-8",
+   "justification": "QuTiP integrates the continuous equations at rtol 1e-10 (sesolve with the effective non-Hermitian Hamiltonian of the sink jumps sqrt(2 W(x)) |sink><x|, W = -ln(mask)/dt, and of the photon losses sqrt(kappa) a); the library's error is its splitting, measured by the step dt/2 at the same rates (about 5e-5 for the norm, 2e-5 for the photon numbers, 8e-4 with photon loss, a first-order split with kappa dt = 1e-3).",
+   "parameters": {
+    "problem": "ModelAtom(ElectronGrid(length=32.4, spacing=0.8), absorber_width=8, coupling=0.05), 4e14 W/cm^2, one cycle at 800 nm (omega 0.057), orders 3 and 5, Fock cutoff 1, dt = 0.02",
+    "photon loss": "kappa = (0.05, 0.05)",
+    "master equation": "a random two-mode density matrix (Fock cutoff 2), mode frequencies 0.2 and 0.35, kappa (0.03, 0.01), t = 40",
+    "QuTiP": "the spectral kinetic matrix of the library's grid, the potential with the dipole self-energy, the driver and the coupling as array coefficients on 20001 times; sesolve (atol 1e-12, rtol 1e-10, normalize_output False); mesolve (atol 1e-13, rtol 1e-12)"
+   },
+   "convergence": {
+    "QuTiP 5": "adaptive integration at rtol 1e-10",
+    "ultrafastq OpenHarmonicQED": "the change from dt = 0.02 to 0.01 at the same absorption and loss rates, reported with the result"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "the open-system QED engine had no independent-code check",
+   "source": "src/ultrafastq/benchmarks/independent/detectors_qed.py",
+   "engines": [
+    "open_systems.qed_adapter",
+    "qedhhg.harmonic_modes"
+   ]
+  },
+  {
+   "check": "independent_codes/sbe_velocity_gauge_agrees_with_cued",
+   "code": "cued",
+   "evidence_class": "IC",
+   "observables": [
+    "current along the field j(t) of the two-band Dirac model (solids.sbe.sbe_velocity_gauge) against CUED's stored j_E_dir, tests 01 and 02 (2001 of 40001 time points each)"
+   ],
+   "tolerance": "r['max'] < 2e-4, r['max'] = the larger of the two tests' max_t |j_lib - j_CUED| / max_t |j_CUED|",
+   "justification": "The library's step is half CUED's (0.05 fs); the deviation falls with the library's step as a second-order splitting does (8.5e-5, 2.2e-5, 7e-6 at 1, 1/2, 1/4 of CUED's step), so 2e-4 leaves an order of magnitude above the discretization and fails any error of model, field, damping or current definition (CUED's subtracted valence term is as large as the current).",
+   "parameters": {
+    "model": "H = 0.1974 (k_y sigma_x - k_x sigma_y) a.u. (benchmarks.independent.cued_sbe.DiracContinuum)",
+    "mesh": "CUED's rect_mesh: 0.5 a.u. along x, 0.1 a.u. across, cell centres, Nk1 x Nk2 = 2 x 2 and 5 x 2",
+    "field": "E0 exp(-t^2/sigma^2) sin(2 pi f t) along x with CUED's unit conversions",
+    "damping": "T1 = 1000 fs to the initial occupations, T2 = 1 fs on the coherences, in the instantaneous band basis",
+    "current": "-sum_k w Tr[rho dH/dk] plus the filled valence band's velocity at k + A, times dk_E dk_o/(2 pi)^2",
+    "comparison routine": "benchmarks.independent.cued_sbe.compare_sbe_velocity_gauge"
+   },
+   "convergence": {
+    "CUED": "its ODE solver at dt = 0.05 fs (the regression references of its repository)",
+    "ultrafastq solids.sbe": "deviation 8.5e-5, 2.2e-5, 7e-6 at 1, 1/2, 1/4 of CUED's step"
+   },
+   "library_computation": true,
+   "references": [
+    "cued_dirac_velocity"
+   ],
+   "note": "Stored outputs of an independent code with a library computation in the run: class IC (the program's rule).",
+   "source": "src/ultrafastq/benchmarks/independent/cued_sbe.py",
+   "engines": [
+    "solids.sbe"
+   ]
+  },
+  {
+   "check": "quantum_orbits/coulomb_correction_halves_the_plateau_mismatch",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "rms over the odd harmonics from H9 to the cutoff of the dB difference of the peak heights (the maximum within +-0.5 orders), the mean difference removed: plane-wave SFA and Coulomb-corrected SFA against the 3D spectra"
+   ],
+   "tolerance": "ratio < 0.55, ratio = max over the four stored intensities of rms(Coulomb-corrected) / rms(plane wave)",
+   "justification": "The criterion stated before the comparison asks the Coulomb corrections to halve the SFA's mismatch with 3D before its 3 dB target; 0.55 allows for the measure's sensitivity to single peaks (the 400 and 600 points per cycle runs differ by at most 0.007 dB).",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "atom, pulse": "hydrogen, Ip 0.5 a.u.; omega 0.057 a.u.; 8-cycle sin^2 field envelope (Qprop run with the library's pulse)",
+    "library": "sfa_dipole_response and semiclassical.coulomb_sfa.coulomb_corrected_response (0.057, 0.5, n_cycles=8, pts_per_cycle=400, depletion=True, rate_model='ppt_exact'); peak_height_rms",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv); the spectra of docs/data/tdse3d/task3_spectra_I_*.csv are the acceleration route of those runs",
+    "ultrafastq SFA": "400 against 600 points per cycle: the rms changes by at most 0.004 dB (plane wave) and 0.007 dB (Coulomb-corrected) (docs/data/coulomb_sfa.json, summary)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_methods.py",
+   "engines": [
+    "semiclassical.sfa",
+    "semiclassical.coulomb_sfa"
+   ]
+  },
+  {
+   "check": "quantum_orbits/coulomb_corrected_sfa_within_3_db_of_3d",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "the same rms of the odd-harmonic peak heights (H9 to the cutoff, mean removed): Coulomb-corrected SFA against the 3D spectra"
+   ],
+   "tolerance": "max over the four stored intensities of rms(Coulomb-corrected) < 3.0 dB",
+   "justification": "The target stated for the Coulomb-corrected SFA before the comparison; the check fails (3.03-3.30 dB) and is a recorded failure (validation.RECORD_KNOWN_FAILURES)",
+   "parameters": {
+    "intensities": "1.0e14, 1.5e14, 2.0e14, 2.5e14 W/cm^2 (stored comparison rows)",
+    "library": "semiclassical.coulomb_sfa.coulomb_corrected_response (pts_per_cycle=400, depletion=True, rate_model='ppt_exact')",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv); the spectra of docs/data/tdse3d/task3_spectra_I_*.csv are the acceleration route of those runs",
+    "ultrafastq SFA": "400 against 600 points per cycle: at most 0.007 dB"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "a recorded failure",
+   "source": "src/ultrafastq/benchmarks/records_methods.py",
+   "engines": [
+    "semiclassical.coulomb_sfa"
+   ]
+  },
+  {
+   "check": "cylindrical_qed/cylindrical_electron_reproduces_3d_ionization",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "ionization (the probability beyond r = 20 at the end of the pulse) of the cylindrical electron over the stored ionization_r20_3d of Qprop"
+   ],
+   "tolerance": "max over 1e14 and 2.5e14 W/cm^2 of |P_cyl / P_3D - 1| < 0.2",
+   "justification": "The criterion stated before the comparison (within 20 % of the 3D atom), where the 1D soft-core atom is off by factors of 2-12",
+   "parameters": {
+    "intensities": "1.0e14 and 2.5e14 W/cm^2",
+    "atom, pulse": "hydrogen, the core parameter fitted to I_p = 0.5; omega 0.057 a.u.; 8-cycle sin^2 field envelope",
+    "library": "qedhhg.cylindrical.CylindricalAtom(CylindricalGrid(rho_max=50, z_max=80, spacing=0.25)).propagate(sin2_pulse(I, 0.057, 8), dt=0.05)",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv); the spectra of docs/data/tdse3d/task3_spectra_I_*.csv are the acceleration route of those runs",
+    "ultrafastq cylindrical": "spacing 0.25 against 0.2 at 1e14 and 2.5e14 W/cm^2: the ionization changes by 0.4 and 1.1 % (docs/data/cylindrical_electron.json)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_methods.py",
+   "engines": [
+    "qedhhg.cylindrical"
+   ]
+  },
+  {
+   "check": "cylindrical_qed/cylindrical_electron_reproduces_3d_plateau_peaks",
+   "code": "qprop",
+   "evidence_class": "IC",
+   "observables": [
+    "rms over the odd harmonics from H3 to the cutoff of the dB difference of the peak heights, the mean removed: the cylindrical electron's radiated spectrum (Ehrenfest acceleration) against Qprop's"
+   ],
+   "tolerance": "max over 1e14 and 2.5e14 W/cm^2 of the rms < 3.0 dB",
+   "justification": "The same measure and target as the Coulomb-corrected SFA (3 dB), where the 1D soft-core atom misses the peaks by 5-6 dB",
+   "parameters": {
+    "intensities": "1.0e14 and 2.5e14 W/cm^2",
+    "library": "the cylindrical run of the ionization check; qedhhg.cylindrical.radiated_spectrum; semiclassical.coulomb_sfa.peak_height_rms",
+    "Qprop": "velocity gauge, m = 0; grids '<=2e14': l_max 60, dr 0.1, r_abs 100, width 100, dt 0.05; '2-6e14': l_max 100, dr 0.1, r_abs max(100, 3 alpha), width 150, dt 0.03"
+   },
+   "convergence": {
+    "Qprop 3.2": "convergence_note: the -25 dB end moves by < 0.001 order under l_max, r_abs, dr and dt variations at 2e14, 7e14 and 1.2e15 W/cm^2 (docs/data/tdse3d/convergence_task3.csv); the spectra of docs/data/tdse3d/task3_spectra_I_*.csv are the acceleration route of those runs",
+    "ultrafastq cylindrical": "spacing 0.25 against 0.2: the rms changes by at most 0.15 dB (docs/data/cylindrical_electron.json)"
+   },
+   "library_computation": true,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_methods.py",
+   "engines": [
+    "qedhhg.cylindrical"
+   ]
+  },
+  {
+   "check": "tdse3d_against_qprop/ensembles_with_the_output_by_the_headroom_match_qprop",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "-25 dB end of the two single-mode BSV ensembles on Qprop's stored Gauss nodes that the native 3D TDSE runs capped (2.0 and 2.5e14 W/cm^2)"
+   ],
+   "tolerance": "max |end(native) - end(Qprop)| <= 0.2 order over the two ensembles",
+   "justification": "The headroom and replica runs (docs/long_runs/2026-10-15_headroom_replicas/specification.md) rerun the two ensembles that the native 3D TDSE runs capped, with the output sampled by the headroom, against the same stored ends and with the same tolerance (0.2 order), stated before the runs.",
+   "parameters": {
+    "ensembles": "16 nodes at 2.0 and 2.5e14 W/cm^2 (the stored node sets)",
+    "output": "sampled by the headroom 1.3 (N_c + 30) of the strongest node"
+   },
+   "convergence": {
+    "Qprop 3.2": "node sets of the 3D hydrogen ensemble and trajectory-level runs (the node convergence itself is the check tdse3d_hydrogen/the_3d_level_is_node_stable)",
+    "ultrafastq": "ultrafastq 2.15.1 on the cluster (the headroom and replica runs): TDSEAtom3D, grid='auto' (the Qprop grid rules), output by the headroom; the ends measured again with the library's end measure (docs/long_runs/2026-10-15_headroom_replicas/analysis.py)"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/velocity_rows_with_the_output_by_the_headroom_match_qprop",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "-25 dB end",
+    "ground-state depletion"
+   ],
+   "tolerance": "end within 0.1 order and depletion within 0.5 % (relative) at the three velocity-gauge rows",
+   "justification": "The tolerances of the native 3D TDSE runs for the rows (the 3D TDSE policy's 0.1 order and 0.5 % in depletion), applied to the rows that the native 3D TDSE runs capped or sampled too coarsely, stated before the runs of the headroom and replica runs.",
+   "parameters": {
+    "rows": "1.5, 2.0 and 2.5e14 W/cm^2, velocity gauge, 800 nm, 8 cycles",
+    "output": "sampled by the headroom"
+   },
+   "convergence": {
+    "Qprop 3.2": "the comparison rows of tdse3d_hydrogen.json (the 3D hydrogen runs)",
+    "ultrafastq": "ultrafastq 2.15.1 on the cluster (the headroom and replica runs): TDSEAtom3D, velocity gauge, grid='auto', output by the headroom; the ends measured again with the library's end measure"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3"
+   ],
+   "note": "XR: stored outputs read without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/qprop_references_reproduce",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "-25 dB end and depletion of the four comparison rows",
+    "1s energies at dr 0.2, 0.15, 0.1",
+    "the ATI run's yields"
+   ],
+   "tolerance": "ends within 0.01 order, depletions and 1s energies equal to the stored ones at their printed precision, the ATI yields equal",
+   "justification": "The photoelectron and bunching runs (docs/long_runs/2026-10-10_bunching_photoelectrons/specification.md) rerun the stored Qprop references from their recorded commands and input decks: a rebuild that reproduces them confirms the stored outputs, so the precision of the stored files is the tolerance.",
+   "parameters": {
+    "rows": "1.0, 1.5, 2.0, 2.5e14 W/cm^2, 800 nm, 8 cycles",
+    "build": "Qprop 3.2 from its tarball with the recorded flags (the headroom and replica runs of 2026-10-15)"
+   },
+   "convergence": {
+    "Qprop 3.2": "the grids of the stored runs",
+    "ultrafastq": "no library computation: the rerun's outputs are compared with the stored ones"
+   },
+   "library_computation": false,
+   "references": [
+    "qprop_hydrogen_rounds1_3",
+    "qprop_1s_energies",
+    "qprop_hydrogen_ati_1e14"
+   ],
+   "note": "XR: Qprop's own outputs, rerun and compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/records_survey.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/native_and_qprop_harmonics_within_1db",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "odd-harmonic peak heights (dB) from the threshold to N_c"
+   ],
+   "tolerance": "rms of the dB difference of the peaks, after the mean, at most 1 dB in every configuration (the rule that makes a configuration usable for qrs-3d-harmonics)",
+   "justification": "The specification of the QRS, SCID and GPU runs (docs/long_runs/2026-10-14_qrs_scid_gpu/specification.md) stated the usable rule before the runs: the native partners within 1 dB and Qprop within 1 dB, so that a 3 dB cell rests on converged, code-independent harmonics.",
+   "parameters": {
+    "configurations": "He at 800 nm (4 and 6e14 W/cm^2) and 1600 nm (2 and 3e14), Ar at 800 nm (1.5 and 2e14) and 1600 nm (0.8 and 1.2e14); length gauge, sin^2 pulses",
+    "Qprop": "Qprop 3.2 with the driver of the QRS, SCID and GPU runs (qprop/pa2_driver), dt/2 at 1600 nm; l_max 250 (He) and 150 (Ar) at 1600 nm in S7"
+   },
+   "convergence": {
+    "Qprop 3.2": "dt/2 against dt (1.05 dB at He 1600 nm 2e14) and dt/4 (0.27 dB); l_max 120 to 150 for Ar at 1600 nm 0.8e14 (0.09 dB)",
+    "ultrafastq": "ultrafastq 2.20.0 and 2.22.0: the native FE-DVR solver with l_max and dt partners (<= 0.89 dB)"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/qrs_scid_gpu.py"
+  },
+  {
+   "check": "tdse3d_against_scid/native_agrees_with_scid_tdse",
+   "code": "scid",
+   "evidence_class": "XR",
+   "observables": [
+    "odd-harmonic peak heights (dB) over H9-N_c",
+    "ground-state population after the pulse"
+   ],
+   "tolerance": "at most 1 dB rms over H9-N_c and 1 % (relative) in the ground-state population at 1.0, 1.5, 2.0 and 2.5e14 W/cm^2",
+   "justification": "The specification of the QRS, SCID and GPU runs stated the cell scid-3d-live before the runs: a live SAE code written independently of the library, run on the same pulses, with the tolerance of the 3D level's other code-to-code cells.",
+   "parameters": {
+    "pulses": "hydrogen, 800 nm, 8-cycle sin^2, 1.0-2.5e14 W/cm^2",
+    "SCID-TDSE": "velocity gauge (it has no length-gauge propagator), uniform grid dr 0.2, l_max 60 (100 at 2.5e14)"
+   },
+   "convergence": {
+    "SCID-TDSE": "dt/2 (P_ground 5.7e-6) and l_max 150 (1.6e-13) at 2.5e14 W/cm^2",
+    "ultrafastq": "ultrafastq 2.20.0 on the cluster: the native solver with the grid rules of the Qprop campaigns"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/qrs_scid_gpu.py"
+  },
+  {
+   "check": "uppe_against_luna/uppe_against_luna",
+   "code": "luna",
+   "evidence_class": "XR",
+   "observables": [
+    "on-axis peak intensity along 21 positions",
+    "pulse energy along them",
+    "on-axis spectral intensity at the exit"
+   ],
+   "tolerance": "C10 (20, 40, 80 fs): dI <= 2e-4, dU <= 2e-5, dS <= 0.2 dB; the 1-bar 10-cm argon cell: 0.02, 1e-3, 1 dB",
+   "justification": "The specification of the TDCIS, UPPE and orbit runs stated the cases and tolerances before the runs: the envelope-limit cases of cell uppe-envelope-limit at the precision of the library's own convergence partners, and a strongly nonlinear cell at the precision of a propagation code's comparison.",
+   "parameters": {
+    "Luna.jl": "v0.6.2, TransRadial (N 48 and 256, R 3.61e-4 and 5.67e-4 m), rtol 1e-7 with 1e-8 partners",
+    "ultrafastq": "propagation.uppe, field-resolved, Kerr, plasma and losses"
+   },
+   "convergence": {
+    "Luna.jl 0.6.2": "rtol 1e-7 against 1e-8: dI moves by 1.19e-3 at c10_40fs (the case incomplete by the partner rule)",
+    "ultrafastq": "ultrafastq 2.22.0 on the cluster: the library's partners move dI by at most 1.8e-5"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/tdcis_uppe_orbits.py"
+  },
+  {
+   "check": "uppe_against_luna/envelope_limit_against_luna_at_rtol_1e7",
+   "code": "luna",
+   "evidence_class": "XR",
+   "observables": [
+    "the on-axis peak-intensity difference against the envelope driver at 20, 40 and 80 fs"
+   ],
+   "tolerance": "|dI(40 fs)/dI(20 fs) - 1/2| <= 0.15 (the envelope limit: the difference falls as 1/(omega0 T))",
+   "justification": "Cell uppe-envelope-limit's envelope limit found the library's UPPE approaching the envelope driver as 1/(omega0 T) (ratio 0.53 per halving); the specification of the TDCIS, UPPE and orbit runs asked the same of Luna.jl, with a tolerance stated before the runs.",
+   "parameters": {
+    "cases": "C10 at 20, 40, 80 fs",
+    "Luna.jl": "v0.6.2 at rtol 1e-7"
+   },
+   "convergence": {
+    "Luna.jl 0.6.2": "its rtol partner at 40 fs moves dI by 1.19e-3",
+    "ultrafastq": "ultrafastq 2.22.0: ratio 0.527"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/tdcis_uppe_orbits.py"
+  },
+  {
+   "check": "coulomb_orbits_against_3d/orbits_against_etraj",
+   "code": "etraj",
+   "evidence_class": "XR",
+   "observables": [
+    "forward-backward asymmetry of the direct electrons",
+    "<cos^2 theta> of the direct electrons"
+   ],
+   "tolerance": "|X_lib - X_eTraj| <= 3 sqrt(se_lib^2 + d_eTraj^2) for the four measures of the 3D CTMC and 2D SCTS maps with eTraj.jl's ADK start",
+   "justification": "The specification of the TDCIS, UPPE and orbit runs stated the rule before the runs: the library's error from the jackknife over its tasks and eTraj.jl's from its half-density grid.",
+   "parameters": {
+    "eTraj.jl": "v1.0.0 (tag commit ea10ed4a), Julia 1.11.3; ctmc3d, scts2d with base and half sampling",
+    "maps": "hydrogen, 800 nm, the orbits' momentum grid"
+   },
+   "convergence": {
+    "eTraj.jl 1.0.0": "base against half sampling density",
+    "ultrafastq": "ultrafastq 2.22.0 on the cluster: jackknife errors over 8 tasks"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/tdcis_uppe_orbits.py"
+  },
+  {
+   "check": "tdcis_xenon_hhg/rmt_cross_sections_scored",
+   "code": "rmt",
+   "evidence_class": "XR",
+   "observables": [
+    "peak and FWHM of xenon's photoabsorption cross-section over 60-200 eV (the giant 4d resonance)"
+   ],
+   "tolerance": "the peak within 5 eV and the FWHM within 10 eV of the shipped TDCIS curves (full: three ionic targets, cell tdcis-xenon-giant-resonance; full_4d: the 4d target alone, cell tdcis-single-orbital), RMT converged in its box (the peak and the FWHM move by less than 1 eV when the outer box is doubled)",
+   "justification": "The specification of the TDCIS, UPPE and orbit runs stated the cells and their tolerances before the runs: a width of the resonance of about 40 eV and the measured position known to a few eV, so that 5 and 10 eV separate a code that reproduces the interchannel physics from one that does not.",
+   "parameters": {
+    "RMT": "git b8090be with RMatrixII a0311f8: L_max 1, the targets 4d^-1, 5s^-1, 5p^-1 (or 4d^-1), frozen Hartree-Fock orbitals of the library fitted by Slater functions, inner radius 20 a.u., outer box 403.2 a.u. (partners 201.6 and 806.4), dt 0.01, the library's weak pulse from file",
+    "cross-section": "the operator's: manybody.tdcis.absorption_cross_section on RMT's dipole with RMT's field interpolated to the dipole's times, damping 0.005 a.u., the sign that makes the integral positive",
+    "TDCIS": "the shipped weak-pulse curves (manybody.tdcis), reproduced by the TDCIS, UPPE and orbit runs within 0.004 and 0.06 eV"
+   },
+   "convergence": {
+    "RMT b8090be": "the outer box 403.2 against 806.4 a.u.: the peak moves by +0.21 eV (three targets) and -0.08 eV (4d), the FWHM by -0.03 and -0.02 eV",
+    "ultrafastq": "the TDCIS curves of ultrafastq 2.21.0, reproduced on the cluster with ultrafastq 2.22.0"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation; the merge of the specification rereads the runs with the reader of ultrafastq 2.23.0 (the xenon, RMT and absorber runs)",
+   "source": "src/ultrafastq/benchmarks/long_runs/tdcis_uppe_orbits.py"
+  },
+  {
+   "check": "photoelectron_orbits_etraj/ctmc_with_etraj_start_against_etraj",
+   "code": "etraj",
+   "evidence_class": "IC",
+   "observables": [
+    "forward-backward asymmetry of the direct electrons (0.02 a.u. <= E <= 2 U_p)",
+    "<cos^2 theta> of the direct electrons"
+   ],
+   "tolerance": "|X_lib - X_eTraj| <= 3 sqrt(se_lib^2 + d_eTraj^2) for both measures: se_lib the jackknife error over the run's 8 chunks, d_eTraj eTraj.jl's change from its half-density grid",
+   "justification": "The rule of the TDCIS, UPPE and orbit runs for the same maps (stated before the runs), applied to orbits the library computes in the run: the library's sampling error and eTraj.jl's own discretization error are the two errors of the comparison.",
+   "parameters": {
+    "pulse": "hydrogen (Ip 0.5), 800 nm (omega 0.057), 1e14 W/cm^2, eTraj.jl's four-cycle cos^2 pulse defined by its vector potential (strong_field.orbits.Sin2Pulse(definition='vector_potential'))",
+    "library": "strong_field.orbits.scts_ensemble(exit='etraj'): eTraj.jl's ADK start (tunnel exit and the ADK weight with the transverse width of eTraj.jl's CTMC), Coulomb potential, 8 chunks of 12500 orbits (seed 20261023); binned on eTraj.jl's grid by benchmarks.independent.external_outputs.orbits_on_etraj_grid (incoherent mode)",
+    "eTraj.jl": "v1.0.0 (tag commit ea10ed4a), Julia 1.11.3, ctmc3d on its 141^3 grid of +-1.4 a.u. (results_phase_b/external/etraj/ctmc3d/base.h5, sha256 8958436c376d...), run on the cluster in the TDCIS, UPPE and orbit runs; the measures from docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/raw/etraj_maps.npz by docs/long_runs/2026-10-22_tdcis_uppe_orbits/analysis.py",
+    "measures": "both maps converted to dP/dE dOmega on the comparison cells (86 energies to 0.85 a.u., 41 cos theta) by external_outputs.etraj_to_tsurff_map, then cell coulomb-orbits-sfa-identity's measures (records_engines_atoms._orbits_measures)"
+   },
+   "convergence": {
+    "eTraj.jl 1.0.0": "base against half sampling density on the cluster: the asymmetry moves by 0.0065 and <cos^2 theta> by 0.0022",
+    "ultrafastq": "the run's 1e5 orbits carry jackknife errors of about 0.004 (asymmetry) and 0.0015 (<cos^2 theta>) over its 8 chunks; the 4e8 orbits of the TDCIS, UPPE and orbit runs on the cluster (the bundle's sampler of eTraj.jl's start) gave 0.3530 and 0.6706 with jackknife errors of 1e-4"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "IC: the photoelectrons' first check with the library computing in the run against an independent code's stored output; the XR check coulomb_orbits_against_3d/orbits_against_etraj compares the stored outputs of both",
+   "source": "src/ultrafastq/benchmarks/records_orbits_sources.py",
+   "engines": [
+    "strong_field.orbits",
+    "benchmarks.independent.external_outputs"
+   ]
+  },
+  {
+   "check": "molecular_channels/n2_single_centre_hartree_fock_documented",
+   "code": "pyscf",
+   "evidence_class": "IC",
+   "observables": [
+    "N2's closed-shell Hartree-Fock energy",
+    "its valence orbital energies (sigma and pi)"
+   ],
+   "tolerance": "the single-centre expansion's energy at the largest l_max (12) within 0.01 hartree of PySCF's",
+   "justification": "0.01 hartree is the order of the basis-set error of the cc-pVTZ reference (its Hartree-Fock energy lies about 0.01 hartree above the Hartree-Fock limit). A single-centre expansion converges slowly for nuclei off the centre (haCC's Gaussian shells avoid it); the check records how far the library's side of cell molecular-channels-trecx lies from the converged Gaussian-basis value at the l_max of the workstation (0.90 hartree at l_max 8, 0.54 at 12), which the independent-code runs (l_max 12-20) continue. The check fails and is kept as a recorded failure.",
+   "parameters": {
+    "molecule": "N2, bond 2.0744 bohr along z",
+    "library": "manybody.molecular_channels: closed-shell Hartree-Fock of a single-centre FE-DVR expansion with PySCF's frozen 1s cores, l_max 8 (e_cut 60) and 12 (e_cut 100)",
+    "PySCF": "RHF/cc-pVTZ (pyscf 2.14.0), computed in the part docs/engine_numbers_molecules_uq.py molecular_channels"
+   },
+   "convergence": {
+    "PySCF": "cc-pVTZ",
+    "ultrafastq": "l_max 8 to 12: 0.904 to 0.542 hartree above PySCF's energy"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "IC: documented, the library's side of cell molecular-channels-trecx against a converged Gaussian-basis value",
+   "source": "src/ultrafastq/benchmarks/records_engines_molecules_uq.py",
+   "engines": [
+    "manybody.molecular_channels"
+   ]
+  },
+  {
+   "check": "molecular_channels/single_centre_channels_against_trecx_hacc",
+   "code": "trecx",
+   "evidence_class": "IC",
+   "observables": [
+    "helium's ionization and harmonic spectrum (H3-H13, length form) in haCC's 400-nm pulse",
+    "N2's and CO's yields and harmonics H3-H9 (documented)"
+   ],
+   "tolerance": "helium: the yield within 10 % and the harmonics within 3 dB rms of tRecX's haCC (cell molecular-channels-trecx); N2 and CO documented",
+   "justification": "The specification of the independent-code runs (docs/long_runs/2026-11-03_independent_codes/specification.md) stated the criteria before the runs: 10 % in the yield and 3 dB in the harmonics separate a channel model that carries the core's response from one that does not.",
+   "parameters": {
+    "tRecX": "haCC with the COLUMBUS data of the systems (built by the operator at a recorded commit)",
+    "library": "manybody.molecular_channels in the cos^2 vector potential of 16.5 cycles (the intensity's FWHM 6 cycles), helium at l_max 4 and 8, N2 and CO at 12, 16 and 20"
+   },
+   "convergence": {
+    "tRecX": "its own controls as the paper's examples state them",
+    "ultrafastq": "l_max 16 against 20 (N2, CO), 4 against 8 (He)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "IC: pending, a recorded failure until tRecX's runs are available",
+   "source": "src/ultrafastq/benchmarks/records_engines_molecules_uq.py",
+   "engines": [
+    "manybody.molecular_channels"
+   ]
+  },
+  {
+   "check": "tddft_adapters/tddft_against_octopus_or_salmon",
+   "code": "octopus",
+   "evidence_class": "IC",
+   "observables": [
+    "neon's and argon's photoabsorption cross-sections at 27-82 eV from a kick",
+    "argon's harmonics H3-H21 in the library's pulse"
+   ],
+   "tolerance": "documented (cell tddft-tdcis: the exchange-correlation difference of TDDFT from TDCIS and the 3D SAE); Octopus and SALMON within 10 % rms of each other in the cross-section",
+   "justification": "The specification of the independent-code runs (docs/long_runs/2026-11-03_independent_codes/specification.md) states the comparison before the runs; TDDFT and TDCIS differ in exchange and correlation, so the cell records the difference rather than a tolerance.",
+   "parameters": {
+    "Octopus and SALMON": "the inputs of benchmarks.independent.runners: an atom in a sphere of 20 bohr (40 for the pulse), spacing 0.3 bohr, LDA; a kick of 0.005 a.u. for 1,000 a.u.; the library's pulse (0.0534 a.u., 800 nm, four cycles, sin^2)",
+    "library": "manybody.tdcis with the valence holes and full coupling; the 3D SAE of the Tong-Lin potential"
+   },
+   "convergence": {
+    "Octopus": "the sphere 20 against 40 bohr for the pulse",
+    "ultrafastq": "TDCIS's cross-sections in both forms"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "IC: pending, a recorded failure until the Octopus and SALMON runs are available",
+   "source": "src/ultrafastq/benchmarks/records_engines_molecules_uq.py",
+   "engines": [
+    "manybody.tdcis",
+    "benchmarks.independent.tddft_outputs"
+   ]
+  },
+  {
+   "check": "tdcis_xenon_hhg/rmt_and_tdcis_harmonics_within_3db",
+   "code": "rmt",
+   "evidence_class": "XR",
+   "observables": [
+    "xenon's harmonic yields over 30-150 eV in 5 eV bins (length and velocity forms)"
+   ],
+   "tolerance": "rms over the bins of the dB difference of the length-form yields after the mean difference, at most 3 dB (model cis_equivalent)",
+   "justification": "The specification of the TDCIS, UPPE and orbit runs stated the cell and its tolerance before the runs: RMT in its TDCIS-equivalent model with the library's pulse tests TDCIS's interchannel coupling in a strong field, and 3 dB separates spectra of the same physics from different ones at the giant resonance.",
+   "parameters": {
+    "RMT": "git b8090be (gitlab.com/Uk-amor/RMT/rmt), model cis_equivalent: L_max 120 (both parities, M_L = 0), outer box 245.12 a.u., dt 0.01 a.u., 116,525 steps on 128 ranks (230 core-h); its dipole read by external_outputs.read_rmt, its sign fixed by its weak-pulse runs",
+    "TDCIS": "manybody.tdcis with interchannel coupling (full) and the Hartree-Fock core of ultrafastq 2.23.0, Pabst and Santra's 1.69 um pulse (ultrafastq 2.24.0 on the cluster)"
+   },
+   "convergence": {
+    "RMT b8090be": "no partner run: a larger L_max or outer region is a requested long run (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md, What remains)",
+    "ultrafastq": "ultrafastq 2.24.0 on the cluster: the e_cut partner (20 against 15 a.u.) moves the yields by 1.5-2.6 dB, the l_max 150 partner by at most 0.36 dB"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/xenon_rmt_absorbers.py"
+  },
+  {
+   "check": "tdcis_xenon_hhg/rmt_ground_population_agrees",
+   "code": "rmt",
+   "evidence_class": "XR",
+   "observables": [
+    "xenon's ground-state population at the end of the 1.69 um pulse"
+   ],
+   "tolerance": "RMT's population within 1 % (relative) of TDCIS's",
+   "justification": "The same model (cis_equivalent) with the same pulse depletes the same ground state: the population at the end tests that both codes ran the same physics before their spectra are compared. The 1 % was chosen with the re-analysis, after the runs.",
+   "parameters": {
+    "RMT": "git b8090be (gitlab.com/Uk-amor/RMT/rmt), model cis_equivalent: L_max 120 (both parities, M_L = 0), outer box 245.12 a.u., dt 0.01 a.u., 116,525 steps on 128 ranks (230 core-h); its dipole read by external_outputs.read_rmt, its sign fixed by its weak-pulse runs",
+    "TDCIS": "manybody.tdcis with interchannel coupling (full) and the Hartree-Fock core of ultrafastq 2.23.0, Pabst and Santra's 1.69 um pulse (ultrafastq 2.24.0 on the cluster)"
+   },
+   "convergence": {
+    "RMT b8090be": "no partner run: a larger L_max or outer region is a requested long run (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md, What remains)",
+    "ultrafastq": "ultrafastq 2.24.0 on the cluster: the e_cut partner (20 against 15 a.u.) moves the yields by 1.5-2.6 dB, the l_max 150 partner by at most 0.36 dB"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/xenon_rmt_absorbers.py"
+  },
+  {
+   "check": "uppe_against_luna/envelope_cell_decided_at_rtol_1e9",
+   "code": "luna",
+   "evidence_class": "XR",
+   "observables": [
+    "on-axis peak intensity along 21 positions",
+    "pulse energy along them",
+    "on-axis spectral intensity at the exit"
+   ],
+   "tolerance": "C10 (20, 40, 80 fs) with Luna.jl at rtol 1e-9: dI <= 2e-4, dU <= 2e-5, dS <= 0.2 dB, counted when Luna.jl's 1e-10 run moves each measure by at most a quarter of its tolerance",
+   "justification": "the TDCIS, UPPE and orbit runs found the UPPE and Luna.jl 1.7e-3 apart in intensity on the cases of cell uppe-envelope-limit, the size of Luna.jl's own rtol step; the specification of the xenon, RMT and absorber runs stated before the runs that the cell is decided at rtol 1e-9 when the 1e-10 partner shows Luna.jl converged.",
+   "parameters": {
+    "Luna.jl": "v0.6.2, TransRadial with the driver of the TDCIS, UPPE and orbit runs, rtol 1e-8, 1e-9 and 1e-10 on the three cases of cell uppe-envelope-limit (nine runs on the cluster)",
+    "ultrafastq": "propagation.uppe, field-resolved, Kerr, plasma and losses (ultrafastq 2.22.0 on the cluster, the stored outputs of the TDCIS, UPPE and orbit runs)"
+   },
+   "convergence": {
+    "Luna.jl 0.6.2": "rtol 1e-10 against 1e-9 moves dI by 1.7-2.7e-4, more than a quarter of the tolerance: not shown converged at 1e-9",
+    "ultrafastq": "ultrafastq 2.22.0 on the cluster: the library's partners move dI by at most 1.8e-5"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/xenon_rmt_absorbers.py"
+  },
+  {
+   "check": "uppe_against_luna/envelope_limit_against_luna_at_rtol_1e9",
+   "code": "luna",
+   "evidence_class": "XR",
+   "observables": [
+    "the on-axis peak-intensity difference against the envelope driver at 20, 40 and 80 fs"
+   ],
+   "tolerance": "|dI(40 fs)/dI(20 fs) - 1/2| <= 0.15 (the envelope limit: the difference falls as 1/(omega0 T))",
+   "justification": "Cell uppe-envelope-limit's envelope limit and the stated the measure before the runs; at rtol 1e-7 Luna.jl's floor masked it, so the xenon, RMT and absorber runs repeats it at rtol 1e-9.",
+   "parameters": {
+    "cases": "C10 at 20, 40 and 80 fs",
+    "Luna.jl": "v0.6.2 at rtol 1e-9, with 1e-10 partners"
+   },
+   "convergence": {
+    "Luna.jl 0.6.2": "the ratio is 0.511 at rtol 1e-9 and 0.509 at 1e-10",
+    "ultrafastq": "ultrafastq 2.22.0: ratio 0.527"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/xenon_rmt_absorbers.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/codes_within_1db_with_the_wider_absorber",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "odd-harmonic peak heights (dB) over the plateau, H21-H97"
+   ],
+   "tolerance": "rms of the dB difference of the peaks, after the mean, at most 1 dB (the rule of the QRS, SCID and GPU runs that makes a configuration usable for qrs-3d-harmonics)",
+   "justification": "The QRS, SCID and GPU runs found argon at 1600 nm 1.10 dB apart between the native solver and Qprop with an absorber 100 a.u. wide; the specification of the xenon, RMT and absorber runs widened the absorber to 200 a.u. in both codes to test whether it caused the difference, with the rule of the QRS, SCID and GPU runs stated before the runs.",
+   "parameters": {
+    "configuration": "Ar at 1600 nm, 0.8e14 W/cm^2, 8 cycles, length gauge, sin^2 pulse",
+    "Qprop": "Qprop 3.2 with the driver of the QRS, SCID and GPU runs and an absorber 200 a.u. wide (pa2_qprop_r11.py: --width 200), dt/2",
+    "ultrafastq": "the native FE-DVR 3D TDSE (ultrafastq 2.24.0 on the cluster): l_max 120, dr 0.1, dt 0.0459 a.u., the absorber 200 a.u. wide"
+   },
+   "convergence": {
+    "Qprop 3.2": "the absorber 200 against 100 a.u. wide moves the peaks by 3e-4 dB",
+    "ultrafastq": "the absorber 200 against 100 a.u. wide moves the peaks by 6e-4 dB"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/xenon_rmt_absorbers.py"
+  },
+  {
+   "check": "molecular_channels_against_trecx/trecx_field_read_back",
+   "code": "trecx",
+   "evidence_class": "XR",
+   "observables": [
+    "the vector potential Apot[0] and the field of tRecX's Laser file against the library's cos^2 pulse"
+   ],
+   "tolerance": "the field read back (E = -Field[0]) within 1e-6 of the largest field of the library's E = -dA/dt (chosen with the re-analysis)",
+   "justification": "The comparison of cell molecular-channels-trecx first checks that tRecX ran the library's pulse (check_fields_agree, 1 %); the operator found that tRecX writes the field to Laser as +dA/dt, the opposite sign of the library's, so the bundle's reader would have failed that check by a factor 2. The pulse check with tRecX itself tests the reader.",
+   "parameters": {
+    "tRecX": "github.com/tRecX-project/tRecX fd6da40 (2025-06-30), its one-dimensional tutorial system (06TimeProp) with the laser cos2, 2e14 W/cm^2, 8.25 OptCyc, 400 nm, peakTime 8.25 OptCyc, phiCEO pi, written every 1/64 optical cycle (every fourth row kept)",
+    "ultrafastq": "A = -(E0/w) cos^2(pi s/T) sin(w s), s = t - T/2, T = 16.5 optical cycles (the haCC pulse of the independent-code runs)"
+   },
+   "convergence": {
+    "tRecX fd6da40": "the file's own Field[0] against the centred difference of Apot[0]: 7e-3 at the kept rows' step (the difference's error)",
+    "ultrafastq": "closed form"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: a stored output of tRecX compared with the library's pulse formula, without a library computation of the dynamics",
+   "source": "src/ultrafastq/benchmarks/long_runs/independent_codes.py"
+  },
+  {
+   "check": "heralding/split_squeezed_vacuum_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "the count's probability p(n) and the transmitted port's photon distribution P(k | n) for n = 0-3 counts in the reflected port"
+   ],
+   "tolerance": "worst < 1e-5 over n = 0-3 of max_k |P_lib(k | n) - P_QuTiP(k | n)| and |p_lib(n) - p_QuTiP(n)| (expected text '< 1e-5')",
+   "justification": "QuTiP's side truncates both modes at 40 Fock states (a squeezed vacuum of one mean photon: the probability beyond 40 photons is below 1e-6); the library's harmonic mixture is exact in its Gaussian moments, so the tolerance bounds QuTiP's truncation.",
+   "parameters": {
+    "squeezed vacuum": "S(r e^{i pi})|0>, r = squeezing_for_nbar(1.0) (one mean photon)",
+    "beam splitter": "transmission T = 0.8, the reflected port counted at efficiency 0.7",
+    "QuTiP": "Fock dimension 40 per mode: squeeze, the beam-splitter unitary exp(theta (a^dag b - a b^dag)), the loss and count POVM sum_k C(k, n) eta^n (1 - eta)^(k - n) |k><k|, partial trace",
+    "library": "nongaussian.heralding.condition_mixture(HarmonicMixture of the split state, mode 1, 'pnr', n, efficiency=0.7)"
+   },
+   "convergence": {
+    "QuTiP 5": "the Fock dimension 40 (stated); the residual is the truncation",
+    "ultrafastq condition_mixture": "closed-form Gaussian moments; checked against Fock states from a two-mode squeezed vacuum (heralding/tmsv_counts_give_fock_states)"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "",
+   "source": "src/ultrafastq/benchmarks/records_detection.py",
+   "engines": [
+    "nongaussian.heralding"
+   ]
+  },
+  {
+   "check": "realistic_detectors/heralding_through_a_realistic_counter_against_qutip",
+   "code": "qutip",
+   "evidence_class": "IC",
+   "observables": [
+    "the recorded count's probability and the heralded mode's photon distribution for 1 and 2 recorded counts"
+   ],
+   "tolerance": "dev < 1e-6 of max over the counts of |p_lib - p_QuTiP| and max_k |P_lib(k | n) - P_QuTiP(k | n)| (expected text '< 1e-6')",
+   "justification": "QuTiP's side truncates at 40 Fock states for r = 0.6 (tanh^2 r = 0.29: the probability beyond 40 photons is below 1e-20) and builds the counter's POVM from the same response matrix, so the residual is round-off; 1e-6 leaves room for the response matrix's own discretization, which both sides share.",
+   "parameters": {
+    "state": "two-mode squeezed vacuum, r = 0.6",
+    "counter": "efficiency 0.8, povm.pnr_response_matrix(PNRDetector(efficiency=1.0, resolution_sigma=0.3), 12, crosstalk=0.05, saturation=8)",
+    "QuTiP": "Fock dimension 40: the POVM sum_k [sum_j Bin(j; k, eta) R[n, j]] |k><k| on the heralding mode, partial trace",
+    "library": "nongaussian.heralding.condition_mixture(HarmonicMixture, mode 1, 'pnr', n, efficiency=0.8, response=R)"
+   },
+   "convergence": {
+    "QuTiP 5": "the Fock dimension 40 (stated)",
+    "ultrafastq condition_mixture": "closed-form Gaussian moments with the response's mixture of count projectors"
+   },
+   "library_computation": true,
+   "references": [],
+   "note": "the response matrix R is computed by the library and given to both sides: the comparison tests the conditioning, not the detector model (whose checks are the closed forms of realistic_detectors)",
+   "source": "src/ultrafastq/benchmarks/records_detection.py",
+   "engines": [
+    "nongaussian.heralding",
+    "povm"
+   ]
+  },
+  {
+   "check": "uppe_against_luna/envelope_cell_against_luna_at_rtol_1e11",
+   "code": "luna",
+   "evidence_class": "XR",
+   "observables": [
+    "on-axis peak intensity along 21 positions",
+    "pulse energy along them",
+    "on-axis spectral intensity at the exit"
+   ],
+   "tolerance": "C10 (20, 40, 80 fs) with Luna.jl at rtol 1e-11: dI <= 2e-4, dU <= 2e-5, dS <= 0.2 dB, and Luna.jl's 1e-12 run within a quarter of each tolerance of its 1e-11 run",
+   "justification": "At rtol 1e-9 Luna.jl's own convergence was not shown (its 1e-10 run moved the intensity by more than a quarter of the tolerance); the specification of the convergence-partner runs (docs/long_runs/2026-11-29_convergence_partners/specification.md, family F3-1) stated before the runs that the cell is decided at 1e-11 with a 1e-12 partner, at the tolerances of the earlier comparisons.",
+   "parameters": {
+    "Luna.jl": "v0.6.2, TransRadial with the driver of the earlier runs, rtol 1e-11 and 1e-12 on the three cases of cell uppe-envelope-limit (six runs on the cluster)",
+    "ultrafastq": "propagation.uppe, field-resolved, Kerr, plasma and losses, with its convergence partner (ultrafastq 3.1.3 on the cluster)"
+   },
+   "convergence": {
+    "Luna.jl 0.6.2": "rtol 1e-12 against 1e-11 moves dI by 2.5-3.1e-5, dU by 1.4-1.6e-7 and the exit spectrum by at most 1.3e-4 dB: within a quarter of each tolerance",
+    "ultrafastq": "the library's partners move dI by 1.3-1.8e-5"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/convergence_partners.py"
+  },
+  {
+   "check": "tdcis_xenon_hhg/rmt_and_tdcis_within_3db_with_converged_partners",
+   "code": "rmt",
+   "evidence_class": "XR",
+   "observables": [
+    "xenon's harmonic yields over 30-150 eV in 5 eV bins (length form)"
+   ],
+   "tolerance": "rms over the bins of the dB difference of the length-form yields after the mean difference, at most 3 dB, counted when each code's partners move its bins by at most 1 dB (model cis_equivalent)",
+   "justification": "The earlier comparison (6.0 dB) had no partner of RMT and a TDCIS energy cutoff that moved its yields by 1.5-2.6 dB; the specification of the convergence-partner runs (docs/long_runs/2026-11-29_convergence_partners/specification.md, families F2-1 and F2-2) stated before the runs that the comparison counts with partners of both codes within 1 dB.",
+   "parameters": {
+    "RMT": "git b8090be (gitlab.com/Uk-amor/RMT/rmt), model cis_equivalent: L_max 120 (both parities, M_L = 0), outer box 245.12 a.u.; the base run (dt 0.01 a.u., outer spacing 0.08 a.u.), half the time step, and half the outer spacing at a quarter of the step (230, 314 and 1,273 core-h on 128 ranks)",
+    "TDCIS": "manybody.tdcis with interchannel coupling (holes 4d, 5s, 5p; l_max 120) at energy cutoffs of 25 and 30 hartree in Pabst and Santra's 1.69 um pulse (ultrafastq 3.1.3 on the cluster)"
+   },
+   "convergence": {
+    "RMT b8090be": "half the time step moves its bins by 0.03 dB, half the outer radial spacing by 0.07 dB",
+    "ultrafastq": "the energy cutoff 25 against 30 hartree moves the length-form bins by 1.36 dB (1 dB stated): not converged in the cutoff, so the comparison (5.26 dB after a mean of -10.8 dB) is a limit of validity"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation; a limit of validity (benchmarks.limits)",
+   "source": "src/ultrafastq/benchmarks/long_runs/convergence_partners.py"
+  },
+  {
+   "check": "tddft_lines/octopus_and_salmon_within_10pct",
+   "code": "octopus",
+   "evidence_class": "XR",
+   "observables": [
+    "neon's and argon's photoabsorption cross-sections at 27-82 eV from a kick",
+    "the acceptance of each run: the ground state's outer p shell, the energy after the kick"
+   ],
+   "tolerance": "the relative rms of the two codes' cross-sections at most 0.10, with both runs accepted: the outer p shell degenerate within 1e-4 hartree, the two codes' p levels within 5e-3 hartree, the energy conserved after the kick within 1 % of what the kick gave",
+   "justification": "The specification of the convergence-partner runs (docs/long_runs/2026-11-29_convergence_partners/specification.md, family F5-1) stated the 10 % before the runs. The acceptance of a run was stated after them, from what the two codes wrote about their own runs: a comparison of cross-sections tests the codes only when each run is a sound run of the same atom.",
+   "parameters": {
+    "Octopus and SALMON": "Octopus 15.1 and SALMON 2.2.2 from the inputs of benchmarks.independent.runners: an atom in a sphere of 20 bohr, spacing 0.3 bohr, LDA (Perdew-Zunger), PseudoDojo norm-conserving pseudopotentials; a kick of 0.005 a.u. followed for 1,000 a.u. at a step of 0.025 a.u."
+   },
+   "convergence": {
+    "Octopus 15.1": "accepted: neon's and argon's outer p shells are degenerate (p levels -0.4971 and -0.3817 hartree); no partner in the spacing",
+    "SALMON 2.2.2": "not accepted: neon's p level lies 1.0e-2 hartree above Octopus's and its energy drifts by 12 % of what the kick gave; argon's p shell is split by 6e-3 hartree and its energy drifts by 17 times what the kick gave. The ground states were repeated at four grid spacings (tddft_lines/octopus_and_salmon_p_levels_within_5_millihartree)"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation; repeated by the ground states at four grid spacings (benchmarks.limits.REPEATED)",
+   "source": "src/ultrafastq/benchmarks/long_runs/convergence_partners.py"
+  },
+  {
+   "check": "tddft_lines/octopus_ground_states_at_the_pseudopotentials_levels",
+   "code": "octopus",
+   "evidence_class": "XR",
+   "observables": [
+    "the outer s and p levels of neon's and argon's ground states",
+    "the acceptance of each ground state: the self-consistency converged, the outer p shell degenerate"
+   ],
+   "tolerance": "every ground state accepted (the outer p shell degenerate within 1e-4 hartree), and the s and p levels within 5e-4 hartree of the all-electron levels the pseudopotentials were fitted to, at spacings of 0.2 and 0.15 bohr",
+   "justification": "A norm-conserving pseudopotential reproduces the all-electron valence levels of its reference configuration by construction, so a code that runs the pseudopotential converges to them; the ONCVPSP records of the PseudoDojo table list them. The acceptance was stated before the runs (docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/specification.md, family F5-2); the 5e-4 hartree, a tenth of the tolerance between the two codes, was stated after them. It bounds what the grid at 0.2 bohr and the functional leave: the tables were generated with the correlation of Perdew and Wang, the runs used Perdew and Zunger's, which moves neon's levels by 1e-4 hartree.",
+   "parameters": {
+    "Octopus": "Octopus 15.1 and SALMON 2.2.2 from the inputs of benchmarks.independent.runners (ultrafastq 3.2.0): an atom in a sphere (Octopus) or a cubic box (SALMON) of radius 20 bohr at grid spacings of 0.3, 0.25, 0.2 and 0.15 bohr, LDA (Perdew-Zunger), the PseudoDojo norm-conserving pseudopotentials ONCVPSP-LDA-PDv0.4 (Ne.psp8, Ar.psp8; the same files in both codes), self-consistency to a density change of 1e-9",
+    "reference": "the all-electron scalar-relativistic levels of the ONCVPSP generation records (Ne 2s -1.327223, 2p -0.497366; Ar 3s -0.891654, 3p -0.381626 hartree)"
+   },
+   "convergence": {
+    "Octopus 15.1": "from 0.2 to 0.15 bohr the levels move by 1.3e-4 (Ne 2s), 7.5e-5 (Ne 2p), 2.5e-5 (Ar 3s) and 1.4e-5 hartree (Ar 3p); every self-consistency converged in 27 to 43 iterations",
+    "reference": "the radial solution of the pseudo-atoms with the generation's functional reproduces the records' levels within 8e-7 (Ne) and 4e-6 hartree (Ar)"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of the code compared with published generation records without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/ladder_and_tddft_ground_states.py"
+  },
+  {
+   "check": "tddft_lines/octopus_and_salmon_p_levels_within_5_millihartree",
+   "code": "octopus",
+   "evidence_class": "XR",
+   "observables": [
+    "the outer p levels of neon's and argon's ground states in the two codes"
+   ],
+   "tolerance": "the two codes' outer p levels within 5e-3 hartree at spacings of 0.2 and 0.15 bohr (the tolerance of benchmarks.independent.runners.compare_kicks: a tenth of an eV is 3.7e-3 hartree)",
+   "justification": "The outer p level is the ionization threshold of the kick response, so two codes' cross-sections are compared only when their levels agree. The specification (docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/specification.md, family F5-2) stated before the runs that an atom whose levels differ by more than 5e-3 hartree at both 0.2 and 0.15 bohr gets no kicks and that the comparison is then a limit of validity of the kind agreement.",
+   "parameters": {
+    "Octopus and SALMON": "Octopus 15.1 and SALMON 2.2.2 from the inputs of benchmarks.independent.runners (ultrafastq 3.2.0): an atom in a sphere (Octopus) or a cubic box (SALMON) of radius 20 bohr at grid spacings of 0.3, 0.25, 0.2 and 0.15 bohr, LDA (Perdew-Zunger), the PseudoDojo norm-conserving pseudopotentials ONCVPSP-LDA-PDv0.4 (Ne.psp8, Ar.psp8; the same files in both codes), self-consistency to a density change of 1e-9"
+   },
+   "convergence": {
+    "Octopus 15.1": "accepted at the four spacings; its levels lie within 2.4e-4 hartree of the pseudopotentials' own at 0.2 and 0.15 bohr",
+    "SALMON 2.2.2": "its levels lie 1.0e-2 (neon) and 4.3e-2 hartree (argon) above Octopus's at every spacing, and move by less than 1e-3 hartree with the spacing: the difference is not a discretization error. SALMON 2.2.2 takes the local potential of a psp8 file as zero beyond the file's table (3.99 bohr) in an isolated system; the radial pseudo-atom with that cut reproduces its levels (tddft_lines/radial_pseudo_atom_accounts_for_both_codes). Its runs at 0.15 bohr gave no result (its restart writer stops for an odd number of grid points), its argon's p shell is split by 2.8e-3 to 6.1e-3 hartree, and two of its self-consistencies did not converge in 300 iterations"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation; a limit of validity (benchmarks.limits)",
+   "source": "src/ultrafastq/benchmarks/long_runs/ladder_and_tddft_ground_states.py"
+  },
+  {
+   "check": "tddft_lines/radial_pseudo_atom_accounts_for_both_codes",
+   "code": "octopus",
+   "evidence_class": "XR",
+   "observables": [
+    "the outer s and p levels of neon's and argon's ground states in the two codes and in the radial pseudo-atom, with the local potential continued as -Z_ion/r beyond its table and with the potential zero there"
+   ],
+   "tolerance": "the radial levels with the potential cut at the table's end within 2e-3 hartree of SALMON's at every spacing whose self-consistency converged; the radial levels with the Coulomb tail within 5e-4 hartree of Octopus's at spacings of 0.2 and 0.15 bohr",
+   "justification": "Stated after the runs, to test the reading of SALMON 2.2.2's source that explains the two codes' difference: its continuation of a pseudopotential beyond the table fills the columns of the angular channels, and a psp8 file's local potential is kept in another column. If that reading holds, one radial calculation with the same files and functional gives both codes' levels, each with its treatment of the potential beyond 3.99 bohr; 2e-3 hartree is below a fifth of the smaller of the two differences (1.0e-2 hartree, neon), and 5e-4 hartree is the tolerance of Octopus against the pseudopotentials' levels.",
+   "parameters": {
+    "Octopus and SALMON": "Octopus 15.1 and SALMON 2.2.2 from the inputs of benchmarks.independent.runners (ultrafastq 3.2.0): an atom in a sphere (Octopus) or a cubic box (SALMON) of radius 20 bohr at grid spacings of 0.3, 0.25, 0.2 and 0.15 bohr, LDA (Perdew-Zunger), the PseudoDojo norm-conserving pseudopotentials ONCVPSP-LDA-PDv0.4 (Ne.psp8, Ar.psp8; the same files in both codes), self-consistency to a density change of 1e-9",
+    "radial pseudo-atom": "docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/local.py: the Kohn-Sham equations of the closed-shell pseudo-atom on the table's radial grid (step 0.01 bohr, to 20 bohr), fourth-order stencils, the file's projectors and model core density, LDA (Perdew-Zunger)"
+   },
+   "convergence": {
+    "radial pseudo-atom": "its stencils reproduce the oscillator's levels and a Gaussian charge's potential within 2e-9; with the generation's functional it reproduces the pseudopotentials' all-electron levels within 8e-7 (Ne) and 4e-6 hartree (Ar)",
+    "SALMON 2.2.2": "neon: 1.3e-3, 3.1e-4 and 3.6e-5 hartree from the cut pseudo-atom at 0.3, 0.25 and 0.2 bohr; argon: 1.9e-3 and 1.6e-3 hartree at 0.3 and 0.25 bohr (at 0.2 bohr its self-consistency did not converge)",
+    "Octopus 15.1": "neon 1.2e-4 and 4.2e-5 hartree, argon 2.1e-5 and 4.0e-5 hartree from the pseudo-atom with the Coulomb tail at 0.2 and 0.15 bohr"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared with a radial solution of the same pseudo-atoms, without a library computation",
+   "source": "src/ultrafastq/benchmarks/long_runs/ladder_and_tddft_ground_states.py"
+  },
+  {
+   "check": "tdse3d_against_qprop/codes_within_1db_at_half_the_radial_step",
+   "code": "qprop",
+   "evidence_class": "XR",
+   "observables": [
+    "odd-harmonic peak heights (dB) over the plateau, H21-H97"
+   ],
+   "tolerance": "rms of the dB difference of the peaks, after the mean, at most 1 dB (the rule that makes a configuration usable for qrs-3d-harmonics)",
+   "justification": "The earlier runs found argon at 1600 nm 1.10 dB apart between the native solver and Qprop, with absorbers of 100 and of 200 a.u. and with Qprop at l_max 120 and 150; the specification of the convergence-partner runs (docs/long_runs/2026-11-29_convergence_partners/specification.md, family F1-3) halved Qprop's radial step, the one parameter of the comparison without a partner, with the rule stated before the runs.",
+   "parameters": {
+    "configuration": "Ar at 1600 nm, 0.8e14 W/cm^2, 8 cycles, length gauge, sin^2 pulse",
+    "Qprop": "Qprop 3.2 with the driver of the earlier runs, radial step 0.00625 a.u. (half the earlier one), l_max 120, the absorber 200 a.u. wide",
+    "ultrafastq": "the native FE-DVR 3D TDSE (ultrafastq 3.1.3 on the cluster): l_max 120, dt 0.0459 a.u., the absorber 200 a.u. wide"
+   },
+   "convergence": {
+    "Qprop 3.2": "half the radial step moves the peaks by 0.16 dB; its initial energy lies 5e-5 hartree below the FE-DVR one",
+    "ultrafastq": "the native run is unchanged from its earlier run (0.0 dB); its earlier partners in l_max (150) and the time step (half) moved the peaks by 0.10 and 0.04 dB: both codes are converged at the 0.2 dB level, and the comparison (1.11 dB, at most 3.9 dB at H81) is a limit of validity"
+   },
+   "library_computation": false,
+   "references": [],
+   "note": "XR: stored outputs of both codes compared without a library computation; a limit of validity (benchmarks.limits)",
+   "source": "src/ultrafastq/benchmarks/long_runs/convergence_partners.py"
+  }
+ ]
+}

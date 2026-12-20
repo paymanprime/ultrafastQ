@@ -1,0 +1,13 @@
+# The build context of the images (docker/): sources, not caches or builds
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.hypothesis
+*.egg-info
+build
+dist
+docs/_build
+paper/_build
+.git

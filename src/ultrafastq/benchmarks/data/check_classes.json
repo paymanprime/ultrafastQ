@@ -1,0 +1,5514 @@
+{
+"ansari2017/matched_gate_selectivity_exceeds_record": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"ansari2017/mismatched_gate_loses_selectivity": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"ansari2017/multi_output_gates_are_orthogonal": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"apparatus_models/calibration_routes_agree_on_a_synthetic_source": {
+"kind": "synthetic",
+"parameter_source": "chosen: efficiency 0.43"
+},
+"apparatus_models/duration_and_mode_number_priors_integrate_exactly": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"apparatus_models/electron_counter_thinning_is_binomial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"apparatus_models/focal_average_of_a_constant_is_the_focal_volume": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"apparatus_models/heimerl_named_alternatives": {
+"kind": "signature",
+"parameter_source": "paper: Heimerl et al. 2024 (uqdata dataset heimerl2024)"
+},
+"apparatus_models/intensity_calibration_reproduces_lognormal_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"apparatus_models/joint_nuisance_marginalization_is_exact_for_products": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"apparatus_models/spectrometer_response_conserves_area_and_sets_the_resolution": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"arend2025/electron_photon_correlation_violates_cauchy_schwarz": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"arend2025/energy_loss_heralds_the_photon_number": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"arend2025/hanbury_brown_twiss_simulation_agrees_with_the_formula": {
+"kind": "synthetic",
+"parameter_source": "illustrative"
+},
+"arend2025/heralded_efficiency_returns_the_detector_efficiency": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"arend2025/loss_cannot_fake_the_antibunching": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"arend2025/one_quantum_heralds_a_single_photon": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"arend2025/spontaneous_and_driven_ladders_differ": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"arend2025/unheralded_light_is_poissonian": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"argon_kraken/spin_orbit_branching_is_statistical": {
+"kind": "reference",
+"parameter_source": "published: the paper's channel amplitudes sqrt(2/3) and 1/sqrt(3)"
+},
+"argon_kraken/two_channel_purity_model_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"atomic_kernel_3d/kernel_converged_in_l_max": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1 dB rms (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"attoclock_3d/attoclock_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"attoclock_3d/norm_at_most_one": {
+"kind": "analytic",
+"parameter_source": "probability conservation, 1e-12 stated before the runs (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"attosecond_trains/attochirp_against_lopez_martens_2005": {
+"kind": "reference",
+"parameter_source": "paper: Lopez-Martens et al., PRL 94, 033001 (2005)"
+},
+"attosecond_trains/attochirp_scales_inversely_with_intensity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"attosecond_trains/bsv_driver_jitters_the_attosecond_bursts": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm"
+},
+"attosecond_trains/classical_cutoff_of_the_short_branch": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"attosecond_trains/cutoff_against_lopez_martens_2005": {
+"kind": "reference",
+"parameter_source": "paper: Lopez-Martens et al., PRL 94, 033001 (2005)"
+},
+"attosecond_trains/depleted_train_statistics_converge": {
+"kind": "signature",
+"parameter_source": "chosen: the scenario of prediction 550a5151 (argon-bsv)"
+},
+"attosecond_trains/depletion_moves_strong_trains_to_the_leading_edge": {
+"kind": "signature",
+"parameter_source": "chosen: the scenario of prediction 550a5151 (argon-bsv)"
+},
+"attosecond_trains/quantum_dressing_rabbitt_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"attosecond_trains/rabbitt_dressing_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (Fock-space states and operators)"
+},
+"attosecond_trains/weak_shot_train_is_unchanged_by_depletion": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"avenhaus2010/click_estimator_saturates_at_higher_flux": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"avenhaus2010/coherent_light_stays_poissonian": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"avenhaus2010/thermal_g2_and_g3_from_clicks_at_low_flux": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"ayuso2019/dissymmetry_sign_flips_with_enantiomer": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"ayuso2019/handedness_flips_under_mirror": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"ayuso2019/locally_chiral_light_beats_magnetic_dipole_chirality": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"ayuso2019/matched_amplitudes_give_complete_discrimination": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"ayuso2019/the_field_pseudoscalar_needs_an_elliptical_two_colour_field": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"ayuso2019/the_molecular_pseudoscalar_flips_under_reflection": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ayuso2019/the_orientation_average_leaves_one_sixth_of_the_pseudoscalar": {
+"kind": "synthetic",
+"parameter_source": "n/a"
+},
+"backaction/bsv_selection_reverses_the_conditional_shift": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm"
+},
+"backaction/cat_fidelity_equals_the_wigner_overlap": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/coherent_driver_selection_offsets_p_over_q": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/conditioned_driver_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (exact Fock-space dynamics)"
+},
+"backaction/conditioned_kitten_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/fixed_driver_diagnostic": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm"
+},
+"backaction/fixed_driver_length_scales_inversely_with_density": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/fixed_driver_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/fixed_number_driver_conditional_shift": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/fluctuating_driver_keeps_the_kitten_only_in_its_own_frame": {
+"kind": "signature",
+"parameter_source": "chosen: amplitude spread 50, shift 1"
+},
+"backaction/fluctuating_driver_washes_out_the_kitten": {
+"kind": "signature",
+"parameter_source": "chosen: kittens with d = 1"
+},
+"backaction/one_slab_is_the_joint_mixture": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/p_marginal_invariant_under_shot_mixing": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/per_realization_energy_balance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"backaction/slab_bookkeeping_is_exact": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"beaulieu2017/attosecond_delays_are_resolvable": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"beaulieu2017/pecd_is_linear_in_the_enantiomeric_excess": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"beaulieu2017/sub_percent_excess_needs_tens_of_millions_of_electrons": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"beaulieu2017/the_chiral_delay_changes_sign_with_the_enantiomer": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"beaulieu2017/the_delay_is_a_sideband_phase": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/decoherence_is_fastest_inside_the_second_pulse": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/electron_and_ion_purities_coincide": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"berkane2025/half_period_delay_entangles_electron_and_ion": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/leading_schmidt_modes_are_interleaved_combs": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"berkane2025/morse_ion_reproduces_the_vibrational_period": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/purity_between_pulses_is_the_single_pulse_value": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"berkane2025/retrieval_without_the_ion_is_exact": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"berkane2025/retrieved_rate_follows_the_pulse_intensity": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"berkane2025/schmidt_weights_follow_the_reported_table": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/single_pulse_leaves_a_nearly_pure_photoelectron": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"berkane2025/spectrum_alone_hides_the_entanglement": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"berkhout2010/angular_fisher_is_four_l_squared": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"berkhout2010/eigenmode_lands_in_its_port": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bicircular_leakage2026/classical_limit_is_dark": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"bicircular_leakage2026/forbidden_intensity_linear_in_variance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"blumekohout2012/bound_approaches_its_asymptotic_form": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"blumekohout2012/chi_squared_region_attains_the_nominal_coverage": {
+"kind": "calibrated",
+"parameter_source": "chosen"
+},
+"blumekohout2012/error_ellipsoid_leaks_outside_the_state_space": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"blumekohout2012/guaranteed_coverage_costs_region_size": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"blumekohout2012/maximum_likelihood_state_is_the_region_centre": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"blumekohout2012/probability_ratio_reduces_to_the_likelihood_ratio": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"blumekohout2012/region_shrinks_with_more_data": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"blumekohout2012/robust_region_never_undercovers": {
+"kind": "calibrated",
+"parameter_source": "chosen"
+},
+"blumekohout2012/robust_threshold_exceeds_the_chi_squared_one": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"bocklage2024/excitation_is_held_while_the_coupling_is_off": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"bocklage2024/excitation_is_retrieved": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"bojer2025/antibunching_vanishes_with_the_number_of_excitations": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"bojer2025/closed_form_matches_the_many_body_state": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"bojer2025/destructive_interference_superbunches_a_chain": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"bojer2025/disorder_enhances_superbunching": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"bojer2025/generalized_structure_factor_counts_distinct_emitters": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"bojer2025/intensity_and_bunching_are_anticorrelated": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"bojer2025/single_emitter_is_perfectly_antibunched": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"bojer2025/strong_driving_restores_chaotic_light": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"bojer2025/two_level_emitters_depart_from_classical_scatterers": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"bondani2007/nrf_below_one": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"bondani2007/nrf_is_one_minus_eta_at_0.3": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bondani2007/nrf_is_one_minus_eta_at_0.6": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bondani2007/nrf_is_one_minus_eta_at_0.9": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"borzsonyi2008/refractivity_Ar": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"borzsonyi2008/refractivity_He": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"borzsonyi2008/refractivity_Ne": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"bouskila2026/delay_tunes_the_dichroism_at_the_wave_packet_frequencies": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"bouskila2026/dichroism_follows_sin_2theta": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bouskila2026/enantiomer_and_rotation_sense_flip_the_sign": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bouskila2026/pecd_equals_twice_the_forward_backward_asymmetry": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bouskila2026/pulse_train_has_no_instantaneous_optical_chirality": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"bouskila2026/single_linear_polarization_gives_no_dichroism": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"bouskila2026/the_reference_turning_angle_gives_a_signal": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"bouskila2026/train_handedness_lives_in_the_delay": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"brida2010/loss_never_makes_it_super_poissonian": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"brida2010/sub_shot_noise_at_70_percent": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"casacio2021/snr_gain_equals_squeezing_factor": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"chiral_channels_under_noise/amplitude_and_phase_noise_protects_every_channel": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"chiral_channels_under_noise/even_harmonic_noise_opens_the_chiral_channels": {
+"kind": "signature",
+"parameter_source": "chosen: omega + 3 omega synthetic chiral light"
+},
+"chiral_channels_under_noise/first_order_within_the_full_field": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"chiral_channels_under_noise/odd_harmonic_noise_cannot_open_even_chiral_channels": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"chong2020/stov_l0_separable": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"chong2020/stov_l1_schmidt_number_two": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"christandl2012/coverage_bound_for_two_qubits": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"christandl2012/dimension_sets_the_shot_cost": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"christandl2012/enlargement_formula_and_its_inverse": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"christandl2012/published_constants_reproduce_the_quoted_enlargement": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"christandl2012/the_enlargement_shrinks_as_data_accumulate": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"christandl2012/the_guarantee_covers_every_state": {
+"kind": "synthetic",
+"parameter_source": "illustrative"
+},
+"christandl2012/the_guarantee_is_conservative": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"christandl2012/the_heuristic_variant_is_smaller": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"christandl2012/the_laplace_ellipsoid_falls_short_of_the_weight": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"christandl2012/the_region_shrinks_while_the_cost_stays_polynomial": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"christandl2012/the_region_weight_is_computed_exactly_for_a_qubit": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"clamp_factor_estimators/cep_moves_c_at_1600nm_by_at_most_0p05": {
+"kind": "signature",
+"parameter_source": "chosen: the experiment-facing ensembles at four CEPs (the native 3D TDSE runs of 2026-10-09)"
+},
+"clamp_factor_estimators/dense_median_c_at_1000_cycles": {
+"kind": "signature",
+"parameter_source": "chosen: documented (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"clamp_factor_estimators/p_shell_correction_moves_c_within_the_uncertainty": {
+"kind": "signature",
+"parameter_source": "chosen: the library's clamp factors before and after the p-shell correction (the native 3D TDSE runs of 2026-10-09)"
+},
+"clamp_factor_estimators/peak_envelope_c_lies_below_the_median_c": {
+"kind": "signature",
+"parameter_source": "chosen: the library's unbiased clamp factors with two end measures (the native 3D TDSE runs of 2026-10-09)"
+},
+"clamp_factor_estimators/stratified_and_qmc_intervals_cover_the_reference": {
+"kind": "signature",
+"parameter_source": "chosen: a brute-force reference of 1e4 plain shots (the native 3D TDSE runs of 2026-10-09)"
+},
+"clamp_factor_estimators/tdse1d_c_within_0p1_of_the_derived": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 0.1, against the derivation from the headroom and replica runs (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"clamp_factor_estimators/trajectory_importance_sampling_is_unbiased": {
+"kind": "signature",
+"parameter_source": "chosen: a brute-force reference of 1e4 waveforms (the native 3D TDSE runs of 2026-10-09)"
+},
+"clamp_factor_estimators/trajectory_level_c_with_the_corrected_rates": {
+"kind": "reproduction",
+"parameter_source": "the library's own runs of the experiment-facing clamp runs and headroom and replica runs (the p-shell rates before and after their correction)"
+},
+"clamp_factor_estimators/windowed_kernel_is_certified_for_long_pulses": {
+"kind": "signature",
+"parameter_source": "chosen: the full SFA kernel as the limit of the windowed one (docs/long_runs/2026-10-09_native_tdse3d/windows.py)"
+},
+"collective_emission/a_common_driver_keeps_the_statistics": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/a_short_dilute_jet_radiates_the_focal_integral": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/absorption_limited_yield_of_constant_1999": {
+"kind": "reference",
+"parameter_source": "paper: Constant et al. 1999; Major and Varju, J. Phys. B 54, 224002 (2021)"
+},
+"collective_emission/collective_source_cumulant_scaling": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/collective_squeezing_follows_the_single_emitter": {
+"kind": "signature",
+"parameter_source": "chosen: power-law response"
+},
+"collective_emission/dicke_cascade_against_qutip_piqs": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 PIQS (collective master equation)"
+},
+"collective_emission/dicke_cascade_exact_properties": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/focal_node_sum_converges_to_the_exact_focal_integral": {
+"kind": "arithmetic",
+"parameter_source": "n/a"
+},
+"collective_emission/g2_rises_as_the_jet_leaves_the_focus": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm, 30-um focus, 0.1 bar"
+},
+"collective_emission/half_maximum_rule_of_constant_1999": {
+"kind": "reference",
+"parameter_source": "paper: Constant et al. 1999; Major and Varju, J. Phys. B 54, 224002 (2021)"
+},
+"collective_emission/one_schmidt_mode_for_a_shape_preserving_response": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/phase_matching_without_plasma_keeps_the_statistics": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"collective_emission/plasma_phase_matching_lowers_the_macroscopic_g2": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm, thin jet"
+},
+"collective_emission/superradiant_peak_grows_as_n_squared": {
+"kind": "signature",
+"parameter_source": "chosen: Dicke ladder"
+},
+"collective_emission/the_dipole_phase_spreads_the_emission_over_modes": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm"
+},
+"consistency_matrix/1d_3d_ends": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); the stored native 3D runs"
+},
+"consistency_matrix/gamma_pdc_moments": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); both at Spasibko et al.'s measured g2 = 2.97"
+},
+"consistency_matrix/orbit_sfa_c_peak_envelope_16_32": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); the target of 5 % rms against the native 3D TDSE runs' unbiased c (docs/clamp_theory.py)"
+},
+"consistency_matrix/sfa_3d_ends": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); the SFA computed in the run"
+},
+"consistency_matrix/sfa_ppt_exact_3d_peaks": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); the stored native 3D runs"
+},
+"consistency_matrix/tdse1d_3d_peaks": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); the stored native 3D runs"
+},
+"consistency_matrix/thin_jet_rz": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); both models computed in the run"
+},
+"consistency_matrix/thin_target_propagation": {
+"kind": "signature",
+"parameter_source": "chosen: the library's levels against each other at the parameters of the cell (hierarchy.consistency); Parseval in the thin limit"
+},
+"constant1999/absorption_limited_saturation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"constant1999/design_criteria_half_max": {
+"kind": "analytic",
+"parameter_source": "paper: 3 L_abs, 5 L_abs"
+},
+"constant1999/plasma_dispersion_limits_the_bsv_extension": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"coulomb_orbits_against_3d/classical_argon_plateau_at_2pct_precision": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a factor 3 at 2 % precision (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"coulomb_orbits_against_3d/full_tail_tdse_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a tenth of the cell's tolerances (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"coulomb_orbits_against_3d/orbits_against_etraj": {
+"kind": "reference",
+"parameter_source": "external reference: the library's Coulomb orbits (ultrafastq 2.22.0 on the cluster) against eTraj.jl v1.0.0 run on the cluster, stored outputs, no library computation"
+},
+"coulomb_orbits_caustics/full_tail_reference_reproduces_the_cluster": {
+"kind": "reproduction",
+"parameter_source": "the run of the same settings (ultrafastq 2.22.0 on the cluster)"
+},
+"coulomb_orbits_caustics/uniform_sum_is_the_airy_integral": {
+"kind": "analytic",
+"parameter_source": "n/a: the Airy integral"
+},
+"cutoff_fluctuations2026/coherent_reference_and_sub_sql_witness": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"cutoff_fluctuations2026/fano_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"cutoff_fluctuations2026/linear_transduction_holds_above_one_knee_step": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"cutoff_fluctuations2026/ponderomotive_bound_on_the_slope": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"cylindrical_qed/cylindrical_electron_reproduces_3d_ionization": {
+"kind": "reference",
+"parameter_source": "independent code: Qprop 3.2 (stored 3D runs of hydrogen, benchmarks/data/tdse3d_hydrogen.json)"
+},
+"cylindrical_qed/cylindrical_electron_reproduces_3d_plateau_peaks": {
+"kind": "reference",
+"parameter_source": "independent code: Qprop 3.2 (stored 3D spectra of hydrogen, docs/data/tdse3d)"
+},
+"cylindrical_qed/cylindrical_ground_state_is_hydrogen": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"cylindrical_qed/cylindrical_qed_amplitude_is_the_classical_dipole_at_first_order": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"dada2011/cglmp_value_d2": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"dada2011/cglmp_value_d3": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"dada2011/cglmp_value_d4": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"dada2011/violation_grows_with_dimension": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"dahan2020/bessel_law_at_bright_field": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"dahan2020/comb_width_grows_with_coupling": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"defienne2018/correlation_recovered_after_sensor_subtraction": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"defienne2018/no_correlation_manufactured_on_the_null": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"delapena2025qed/electron_photon_entanglement_falls_with_photon_number": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"delapena2025qed/initial_state_photon_statistics": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"delapena2025qed/model_parameters_match_the_reference": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"delapena2025qed/multi_trajectory_ehrenfest_only_partly_reproduces_the_squeezing": {
+"kind": "signature",
+"parameter_source": "paper; the assignment of its s (its Eq. (9), not its text) chosen after the comparison"
+},
+"delapena2025qed/phase_squeezing_suppresses_the_plateau": {
+"kind": "signature",
+"parameter_source": "paper; the assignment of its s (its Eq. (9), not its text) chosen after the comparison"
+},
+"delapena2025qed/semiclassical_limit_converges_with_photon_number": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"delapena2025qed/squeezed_state_conventions_are_consistent": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"delapena2026/bsv_rabi_reaches_kappa_exp_xi": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"delapena2026/collective_emission_suppresses_the_fluctuation_share": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"delapena2026/negativity_volume_invariant_under_squeezing_map": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"delapena2026/perturbative_fundamental_g2_is_three": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"delapena2026/semiclassical_ensemble_equals_joint_propagation": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"delapena2026/single_mode_statistics_need_two_quanta_per_mode": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"delapena2026/the_coherent_part_reproduces_the_branch_ensemble": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"delapena2026/the_emitter_fluctuations_carry_much_of_the_emission": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"delapena2026/the_gap_to_the_branch_ensemble_does_not_close_with_coupling": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"delapena2026/the_single_emitter_share_depends_on_the_emitter": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"delapena2026/two_wigner_routes_agree": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"delapena2026/wigner_negativity_emerges_and_accumulates": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"delapena2026entanglement/an_atom_emits_a_dipole_fluctuation_share": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"delapena2026entanglement/cavity_and_pulse_parameters_match_the_reference": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"delapena2026entanglement/correlation_measures_need_a_fourth_order_propagator": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"delapena2026entanglement/focal_average_is_a_log_uniform_mixture": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"delapena2026entanglement/harmonics_are_strongly_bunched": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"delapena2026entanglement/modes_are_filled_by_the_drive_not_by_the_vacuum": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"delapena2026entanglement/photon_number_scales_with_the_square_of_the_coupling": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"delapena2026entanglement/the_cauchy_schwarz_ratio_converges_in_the_fock_cutoff": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"detector_metrology/background_limited_certification_is_refused": {
+"kind": "signature",
+"parameter_source": "chosen: realistic analyser"
+},
+"detector_metrology/certification_budget_against_monte_carlo": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"detector_metrology/classical_detector_noise_does_not_certify_vacuum": {
+"kind": "signature",
+"parameter_source": "chosen: heavy classical noise"
+},
+"detector_metrology/eos_budget_against_monte_carlo": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"detector_metrology/ideal_balanced_detector_reproduces_eos": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"detector_metrology/ideal_spectrometer_reproduces_the_certification": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"detector_metrology/shot_noise_dilutes_the_eos_squeezing_advantage": {
+"kind": "signature",
+"parameter_source": "chosen: 2 % vacuum excess"
+},
+"echternkamp2016/a_two_level_qubit_leaks_into_the_ladder": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"echternkamp2016/antiphased_fields_undo_each_other": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"echternkamp2016/free_propagation_gives_talbot_revivals": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"echternkamp2016/phase_jitter_washes_out_the_fringes": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"echternkamp2016/ramsey_fringes_follow_the_bessel_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"echternkamp2016/sequential_interactions_compose_additively": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/absorption_shift_scales_inversely_with_the_amplitude": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/bsv_driver_entangles_more_electrons": {
+"kind": "signature",
+"parameter_source": "chosen: argon, 800 nm, a 1 um mode"
+},
+"electron_light_entanglement/bsv_driver_needs_fewer_shots": {
+"kind": "signature",
+"parameter_source": "chosen: 1e9 atoms, a convex ionization law"
+},
+"electron_light_entanglement/coupled_electron_and_light_are_entangled": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/epr_product_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/event_budget_certifies_at_its_confidence": {
+"kind": "synthetic",
+"parameter_source": "chosen: kappa = 0.08, k = 2"
+},
+"electron_light_entanglement/many_electron_entropy_matches_two_directions": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/momentum_resolved_coincidences_witness_nothing": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"electron_light_entanglement/small_shift_entropy_of_the_light": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"elkouss2016/chsh_game_probabilities": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"elkouss2016/rounds_needed_depend_on_the_violation": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"elkouss2016/the_gaussian_pvalue_overstates_significance": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"elkouss2016/the_pvalue_falls_at_the_chernoff_rate": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"emulators/cokriging_corrects_the_high_fidelity_gp": {
+"kind": "signature",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"emulators/emulated_cep_intensity_average_within_its_error": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"emulators/log_gp_covers_the_adk_average": {
+"kind": "signature",
+"parameter_source": "two standard deviations, the coverage criterion of the emulators"
+},
+"emulators/pce_gives_the_ishigami_sobol_indices": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"emulators_at_scale/cokriging_within_2sigma": {
+"kind": "signature",
+"parameter_source": "documented: two standard deviations (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"emulators_at_scale/designs_16_32_within_2sigma": {
+"kind": "signature",
+"parameter_source": "documented: two standard deviations (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"emulators_at_scale/log_gp_within_2sigma_all": {
+"kind": "signature",
+"parameter_source": "set after the runs: two standard deviations, the emulators' criterion, for the log-space emulator (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"emulators_at_scale/pce_within_2sigma_64": {
+"kind": "signature",
+"parameter_source": "stated before the runs: two standard deviations (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"engines_adapters/etraj_bins_keep_the_collected_probability": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_adapters/etraj_outputs_read_back_in_julia_order": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_adapters/etraj_stored_axis_lies_below_the_bins": {
+"kind": "analytic",
+"parameter_source": "published: eTraj.jl, src/TrajectorySimulation.jl (master, read 2026-10-13)"
+},
+"engines_adapters/luna_dispersed_pulse_meets_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_adapters/luna_outputs_read_back_bit_for_bit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_adapters/luna_radial_field_meets_the_hankel_pair": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_adapters/registered_runs_verify": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_adapters/rmt_harmonic_amplitudes_meet_closed_forms": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_adapters/rmt_outputs_read_back_bit_for_bit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_adapters/trecx_conversions_meet_closed_forms": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_adapters/trecx_tables_read_back_bit_for_bit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/argon_cooper_minimum": {
+"kind": "signature",
+"parameter_source": "published: Tong and Lin, J. Phys. B 38, 2593 (2005)"
+},
+"engines_continuum/coulomb_waves_have_no_short_range_phase": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/length_and_acceleration_forms_agree": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/qrs_hydrogen_equals_coulomb_sfa": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/qrs_identity_with_plane_waves": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/seaton_threshold_phase_equals_the_quantum_defect": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_continuum/stobbe_cross_section_of_hydrogen": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_dephasing/distance_dephasing_constant_rate_is_the_uniform_operator": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_dephasing/every_variant_has_the_coherent_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_dephasing/jitter_ensemble_is_inhomogeneous_dephasing": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_dephasing/reduced_operator_removes_the_crossing_floor": {
+"kind": "signature",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_dephasing/wannier_dephasing_agrees_with_the_houston_gauge": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_excitonic/exciton_line_is_the_linearized_eigenvalue": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_excitonic/excitonic_without_interaction_is_the_sbe": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_excitonic/two_dimensional_1s_binding_is_four_rydberg": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_fano/continuum_off_is_the_2190_kernel": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_fano/continuum_pseudo_states_carry_the_continuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_fano/oscillator_strengths_sum_to_one": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_fano/two_electron_wave_packet_beats_at_1p2_fs": {
+"kind": "signature",
+"parameter_source": "published energies (Domke et al. 1996); model dark-state coupling"
+},
+"engines_fano/weak_ir_gives_the_fano_line_with_its_q": {
+"kind": "analytic",
+"parameter_source": "published: Domke et al., PRA 53, 1424 (1996) (via arXiv:1709.07639, Table 1)"
+},
+"engines_krylov/arnoldi_estimate_bounds_the_error": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_krylov/arnoldi_expm_equals_the_dense_exponential": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_krylov/irecs_shared_step_reproduces_the_private_step": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_manybody/channel_tsurff_gives_first_order_photoionization": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_manybody/hf_xenon_reproduces_the_hartree_fock_limit": {
+"kind": "reference",
+"parameter_source": "published: S. L. Saito, At. Data Nucl. Data Tables 95, 836 (2009), as listed in Table 1 of arXiv:2108.05850"
+},
+"engines_manybody/one_electron_tdcis_is_the_sae_tdse": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_manybody/one_electron_tdcis_meets_the_grid_tdse_and_the_continuum_states": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_manybody/spin_orbital_form_with_zero_splitting_is_the_singlet_form": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_manybody/xenon_giant_resonance_needs_interchannel_coupling": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/manybody.json (docs/engine_numbers_atoms_media.py manybody)"
+},
+"engines_manybody/zero_polarizability_is_the_sae_run_bit_for_bit": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_nondipole/backpropagation_recovers_known_exits": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_nondipole/circular_joint_maximum_one_third_above_the_coherent_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_nondipole/circular_longitudinal_maximum_is_the_coherent_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_nondipole/coulomb_free_attoclock_has_zero_offset": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_nondipole/linear_offset_is_klaiber_ip_over_3c": {
+"kind": "analytic",
+"parameter_source": "published: Klaiber, Yakaboylu and Hatsagortsyan, PRA 87, 023418 (2013)"
+},
+"engines_nondipole/nondipole_amplitude_converges_as_one_over_c": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_nondipole/nondipole_dipole_limit_is_the_closed_form_sfa": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_nondipole/zero_range_rate_is_the_static_rate": {
+"kind": "analytic",
+"parameter_source": "published: Klaiber, Yakaboylu and Hatsagortsyan, PRA 87, 023417 (2013), Eq. 15"
+},
+"engines_numerics/adaptive_steps_meet_the_tolerance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_numerics/isurf_gives_first_order_photoionization": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_numerics/krylov_defect_bound_holds": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_numerics/magnus_schemes_have_their_orders": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_numerics/split_operator_error_is_second_order": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_numerics/window_operator_finds_the_populations": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_orbits/classical_argon_plateau_within_a_factor_3_of_3d": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/orbits_argon.json (docs/engine_numbers_atoms_media.py orbits_argon); the 3D TDSE of the photoelectron and bunching runs"
+},
+"engines_orbits/kepler_map_and_phase_equal_long_integration": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_orbits/quantum_orbits_approach_the_sfa_as_z_ln_z": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_orbits/quantum_orbits_equal_the_saddle_point_sfa_for_zero_charge": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_orbits/saddle_point_sfa_within_second_order_of_the_numerical_sfa": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_orbits/scts_without_charge_is_the_simple_man_drift": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_orbits/shipped_orbit_runs_are_reproduced_live": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/orbits.json (docs/engine_numbers_atoms_media.py orbits)"
+},
+"engines_orbits/subbarrier_coulomb_factor_is_the_adk_factor": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_pearcey/pearcey_closed_forms_at_the_origin": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_pearcey/pearcey_obeys_its_differential_equations": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_pearcey/thimbles_at_large_arguments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_pearcey/thimbles_give_airy_through_the_stokes_line": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_pearcey/uniform_cluster_follows_the_two_colour_grid": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_pearcey/uniform_error_falls_as_one_over_lambda_through_the_cusp": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_pearcey/uniform_is_exact_for_a_quartic_phase": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_qrs_molecular/h2plus_minimum_documented": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/h2plus/h2plus_r2_gated.npz (docs/h2plus_hhg.py gated)"
+},
+"engines_qrs_molecular/mo_adk_reduces_to_landau_lifshitz": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_qrs_molecular/molecular_qrs_identity_with_plane_waves": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_qrs_molecular/molecular_qrs_reduces_to_atomic_hydrogen": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_qrs_molecular/two_centre_zeros_follow_the_interference_conditions": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_qrs_molecular/two_channel_interference_minima": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_response_table/exact_coefficient_is_the_sfa_amplitude": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_response_table/focal_average_is_the_direct_sum": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_response_table/grid_round_trip_and_band_yields": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_response_table/held_out_intensities_within_the_estimate": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_response_table/nodes_reproduced_and_cep_antiperiodic": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_response_table/sfa_direct_cell": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/response_table.json (docs/engine_numbers_atoms_media.py response_table)"
+},
+"engines_response_table/thin_target_cell": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/response_table.json (docs/engine_numbers_atoms_media.py response_table)"
+},
+"engines_sampling/control_variate_factor": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/drive_gamma_law_cell": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/drive_orderings_exact": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/drive_plain_is_library_samplers": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_sampling/drive_vacuum_convention": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/log_strata_k_half": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/rao_wu_bootstrap": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/tail_moment_coverage": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sampling/temporal_mode_gamma_law": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source/driven_kernel_is_hermitian_and_positive": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source/field_free_kernel_is_the_sum_over_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_source/gaussian_state_is_physical": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source/weak_coupling_matches_exact_two_mode_qed": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/accumulator_route_at_every_step_does_not_alias": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/accumulator_route_equals_the_kernel_route": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/aliasing_floor_of_the_source_times": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/source3d.json (docs/engine_numbers_atoms_media.py source3d)"
+},
+"engines_source3d/driven_kernel_is_a_covariance": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/field_free_kernel_is_the_sum_over_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_source3d/kernel_mean_is_the_solver_dipole": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/operation_count_is_linear_in_the_source_times": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_source3d/stack_reproduces_the_solver": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_source3d/upper_triangle_is_the_backward_propagation": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/coherent_part_of_the_kernel_route_is_the_classical_emission": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/ensemble_route_is_outside_its_domain_for_the_atoms_photons": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/every_registered_source_satisfies_the_protocol": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/kernel_and_exact_routes_agree_on_the_atom": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/regression_route_is_the_kernel_route": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/the_check_refuses_sources_that_break_the_protocol": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/the_route_chooser_follows_the_capability": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_sources_protocol/two_level_kernel_route_agrees_with_its_exact_joint_route": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/ata_ghost_matches_the_resolved_transmission": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/l_curve_curvature_is_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_stochastic/l_curve_within_a_decade_of_the_optimum": {
+"kind": "synthetic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/noise_free_inversion_is_exact": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/partial_covariance_removes_the_pulse_energy_background": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/sase_shots_are_thermal": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_stochastic/tikhonov_matches_its_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_stochastic/transfer_resolves_below_the_instrument": {
+"kind": "synthetic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_thick_crystals/dielectric_identities": {
+"kind": "analytic",
+"parameter_source": "published: Zelmon, Small and Jundt, J. Opt. Soc. Am. B 14, 3319 (1997); Kato, Tanno and Umemura, Appl. Opt. 52, 2325 (2013)"
+},
+"engines_thick_crystals/nonlinear_energy_balance": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_thick_crystals/pml_reflects_below_minus_100_db": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_thick_crystals/shg_lithium_niobate_phase_matching": {
+"kind": "analytic",
+"parameter_source": "published: Zelmon, Small and Jundt, J. Opt. Soc. Am. B 14, 3319 (1997) (index); Shoji, Kondo, Kitamoto, Shirane and Ito, J. Opt. Soc. Am. B 14, 2268 (1997), Table 6 (d33)"
+},
+"engines_thick_crystals/thg_phase_matching": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_thick_crystals/thick_equals_film": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_thick_crystals/thick_slab_matches_fresnel": {
+"kind": "analytic",
+"parameter_source": "published: Zelmon, Small and Jundt, J. Opt. Soc. Am. B 14, 3319 (1997); Kato, Tanno and Umemura, Appl. Opt. 52, 2325 (2013)"
+},
+"engines_uniform/complex_cutoff_follows_lewenstein": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_uniform/orbit_cells_rescored_with_uniform_tails": {
+"kind": "reference",
+"parameter_source": "shipped: docs/data/clamp_theory.json (uniform_rescore; docs/clamp_theory.py uniform)"
+},
+"engines_uniform/stokes_multiplier_switches_the_subdominant_term": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_uniform/uniform_lines_follow_the_grid_through_the_cutoff": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uniform/uniform_pair_is_exact_for_the_airy_integral": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_uniform/uniform_tail_is_the_orbit_models_airy_tail_in_the_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"engines_uppe/collisional_plasma_transfer_function": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uppe/energy_theorem_and_drift_energy": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uppe/envelope_limit_cell": {
+"kind": "reference",
+"parameter_source": "stored: benchmarks/data/engines/uppe.json (docs/engine_numbers_atoms_media.py uppe)"
+},
+"engines_uppe/gaussian_beam_follows_the_angular_spectrum": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uppe/group_delay_and_chirp_in_argon": {
+"kind": "analytic",
+"parameter_source": "published: Borzsonyi et al., Appl. Opt. 47, 4856 (2008)"
+},
+"engines_uppe/kerr_plane_wave_is_the_steepened_carrier": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uppe/plasma_blue_shift": {
+"kind": "analytic",
+"parameter_source": "chosen: representative parameters stated in the check"
+},
+"engines_uppe/sellmeier_refractivity_at_800nm": {
+"kind": "reference",
+"parameter_source": "published: Borzsonyi et al., Appl. Opt. 47, 4856 (2008)"
+},
+"etpa_bounds/claim_above_bound_is_flagged": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"etpa_bounds/time_scales_as_inverse_cross_section_squared_at_high_background": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"expansion_routes_fixed_field/exact_solution_converged_in_the_step": {
+"kind": "signature",
+"parameter_source": "chosen: 1 %"
+},
+"expansion_routes_fixed_field/per_step_mask_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"expansion_routes_fixed_field/routes_meet_the_exact_at_h3_h5": {
+"kind": "reference",
+"parameter_source": "independent method: the exact electron-photon solution (qedhhg.SingleModeQED)"
+},
+"fang2026cvtomography/coherence_separates_a_wavepacket_from_an_ensemble": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"fang2026cvtomography/counting_noise_degrades_the_reconstruction_gracefully": {
+"kind": "synthetic",
+"parameter_source": "illustrative"
+},
+"fang2026cvtomography/the_four_phase_inversion_is_exact": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"fang2026cvtomography/the_projection_returns_a_physical_state": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"farley2025/added_noise_cancels_from_the_third_cumulant": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"farley2025/junction_noise_limits": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"farley2025/third_cumulant_is_vacuum_dominated": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"farley2025/zero_point_residue": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"feist2022/energy_loss_heralds_photons": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"feist2022/one_loss_heralds_one_photon": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"ferrie2014/self_guided_estimate_converges": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"field_objects/driver_round_trips_to_round_off": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"field_objects/multimode_gaussian_and_vacuum_share": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"field_objects/spectra_units_and_modes_round_trip": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"field_objects/tangent_map_equals_the_exact_linear_map": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"fleischer2014/helicity_alternates": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"fleischer2014/orders_3k_forbidden": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"frascella2021/gain_inferred_at_50pct_loss": {
+"kind": "inference",
+"parameter_source": "paper: k, eta_det, ~3 dB; inferred: r1"
+},
+"frascella2021/tolerance_to_87pct": {
+"kind": "signature",
+"parameter_source": "paper: max loss; chosen: r1, k"
+},
+"frasinski1989/correlated_channels_light_up": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"frasinski1989/partial_covariance_removes_the_common_fluctuation": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"gaharwar2026/a_coherent_loop_picks_up_twice_its_area": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gaharwar2026/geometry_departs_from_the_coherent_state_at_small_shifts": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"gaharwar2026/the_cat_phase_follows_its_photon_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gaharwar2026/the_metric_is_the_photon_number_variance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gonoskov2025/action_follows_the_dipole_expansion": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gonoskov2025/co_radiating_emitters_amplify_nonclassicality": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gonoskov2025/constant_dipole_leaves_the_light_coherent": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"gonoskov2025/higher_order_nonlinearity_makes_the_wigner_function_negative": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gonoskov2025/independent_emitters_dilute_bunching_as_one_over_n": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gonoskov2025/integrated_absolute_wigner_is_one_plus_twice_the_negativity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gonoskov2025/linear_dipole_is_a_pure_symplectic_shear": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"gonoskov2025/response_classification_follows_the_expansion": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gonzalezmonge2025/a_single_classical_field_is_recovered_for_many_photons": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"gonzalezmonge2025/diagonal_approximation_error_falls_as_one_over_photon_number": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gonzalezmonge2025/diagonal_marginal_of_the_positive_p_is_the_husimi_function": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gonzalezmonge2025/few_photons_show_revivals_the_husimi_average_cannot": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gonzalezmonge2025/free_space_hhg_needs_about_1e11_photons": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"gonzalezmonge2025/past_the_collapse_the_diagonal_approximation_fails": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gonzalezmonge2025/photon_number_scales_with_mode_volume": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gonzalezmonge2025/revival_time_grows_with_photon_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"goodrich2023/accidentals_break_the_formal_estimator_but_not_the_fit": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"goodrich2023/accidentals_exceed_pairs_before_energy_and_momentum_selections": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"goodrich2023/certification_time_follows_the_margin": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"goodrich2023/conjugate_photons_share_the_phase_matching_constant": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"goodrich2023/degenerate_emission_angle_matches_the_reference": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"goodrich2023/detector_edge_cuts_match_the_reported_energies": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"goodrich2023/eisenberger_cross_section_is_the_inverted_parabola": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"goodrich2023/geometric_pair_acceptance_bounds_the_detected_fraction": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"goodrich2023/ghost_imaging_time_at_the_record_rate": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"goodrich2023/pixellation_inflates_the_witness": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"goodrich2023/the_covariance_takes_minutes_at_the_reported_rate": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"goodrich2023/the_epr_product_is_the_inverse_schmidt_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gorlach2020/classical_limit_and_scaling": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"gorlach2020/driver_harmonic_correlation": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gorlach2020/ensemble_reproduces_traced_numbers_not_correlations": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"gorlach2020/husimi_validity_edge": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gorlach2020/product_state_identity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gorlach2023/yield_tracks_quadrature_variance": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"gorobtsov2018/mode_number_from_measured_contrast": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"gorobtsov2018/sase_contrast_is_inverse_mode_number": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gorobtsov2018/seeded_contrast_is_below_sase": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"gothelf2025/planner_allows_mean_photons_on_positive_p": {
+"kind": "reference",
+"parameter_source": "n/a"
+},
+"gothelf2025/planner_refuses_squeezing_on_positive_p": {
+"kind": "reference",
+"parameter_source": "n/a"
+},
+"gothelf2025crystal/broad_drivers_leave_the_perturbative_regime_first": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/coherent_and_fock_spectra_coincide": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/cutoff_follows_the_reach_of_the_radial_distribution": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/generated_field_inherits_the_driver_character": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/husimi_moments_are_antinormally_ordered": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gothelf2025crystal/intraband_current_has_only_odd_harmonics": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/perturbative_harmonics_carry_the_nth_order_correlation": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gothelf2025crystal/thermal_and_bsv_reach_much_higher_harmonics": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"gothelf2026app/a_classical_mixture_can_neither_squeeze_nor_antibunch": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gothelf2026app/a_single_coherent_component_carries_no_fluctuation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gothelf2026app/the_approximation_drops_the_squeezing_a_library_emitter_has": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"gothelf2026app/the_criterion_rejects_claims_below_the_error": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"gothelf2026app/the_emitted_field_inherits_the_classicality": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"gothelf2026app/the_error_grows_with_pulse_duration_and_emitter_number": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"guitter2025/a_gaussian_fit_barely_sees_a_flat_background": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"guitter2025/accidentals_grow_linearly_with_the_window": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"guitter2025/camera_presets_match_the_reference": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"guitter2025/formal_threshold_is_about_one_percent_accidentals": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"guitter2025/formal_variances_fail_even_at_the_shortest_windows": {
+"kind": "calibrated",
+"parameter_source": "paper"
+},
+"guitter2025/subtraction_certifies_at_every_window": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"gupt2019/gaussian_quantities_agree_with_the_walrus": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus"
+},
+"haber2017/strong_coupling_oscillates": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"haber2017/weak_coupling_decays_monotonically": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"habibovic2025/bsv_enhances_a_k_photon_rate_by_the_double_factorial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"habibovic2025/bsv_ionizes_more_than_thermal_light": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"habibovic2025/channel_closing_enhancements_are_shared": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"habibovic2025/husimi_average_overstates_k_photon_yields": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"habibovic2025/the_photoelectron_spectrum_broadens": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"habibovic2026/the_displacement_pulls_towards_coherent_light": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"habibovic2026/the_squeeze_amplitude_raises_it": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"habibovic2026/zero_displacement_is_bright_squeezed_vacuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_sources_from_tables/exact_source_reading_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"harmonic_sources_from_tables/table_in_a_thin_target_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented (the table)"
+},
+"harmonic_sources_from_tables/table_sources_meet_the_direct_sources": {
+"kind": "analytic",
+"parameter_source": "internal route: the time-resolved sources of the same (r, z, t) level at every point (not an independent code); the tolerance chosen before the run (5 %)"
+},
+"harmonic_state/bsv_driver_inheritance_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/coherent_driver_gives_coherent_harmonics": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/driver_harmonic_correlation_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/few_mode_engine_moments_agree": {
+"kind": "arithmetic",
+"parameter_source": "n/a"
+},
+"harmonic_state/fock_route_equals_the_wigner_harmonic_state": {
+"kind": "analytic",
+"parameter_source": "internal route: qhhg.fock_sfa, the exact Fock solution of the same model (not an independent code)"
+},
+"harmonic_state/fock_route_excess_is_the_driver_vacuum_noise": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/gaussian_heralding_matches_nongaussian_heralding": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/gaussian_state_identities_in_both_representations": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/hhg_cat_construction_and_its_limits": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/homodyne_conditioning_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/linearized_view_reproduces_the_isserlis_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/loss_channel_on_gaussian_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/mode_mismatch_is_loss_plus_vacuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/normal_order_correction_remainder_falls_as_1_over_n_squared": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/one_photon_wigner_negativity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/parity_of_gaussian_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/pnr_crosstalk_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/spasibko2017_bsv_over_thermal_enhancement_theory": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"harmonic_state/spasibko2017_fourth_harmonic_bunching_theory": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"harmonic_state/thermal_driver_inheritance_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"harmonic_state/wigner_negativity_under_loss": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"hbn_excitons/hbn_excitons_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"heimerl2024/bsv_fano_10.4nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_12.1nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_13.4nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_14.9nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_16.5nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_18.2nJ": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_fano_chi2": {
+"kind": "summary",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors"
+},
+"heimerl2024/bsv_nonlinearity_order": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: the slope of the BSV means"
+},
+"heimerl2024/bsv_tail_ge30_electrons": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: M and the compression scale, to the six Fano factors (the tail is not used in the fit)"
+},
+"heimerl2024/coherent_light_cannot_reach_the_extreme_events": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"heimerl2024/coherent_nonlinearity_order": {
+"kind": "quantitative",
+"parameter_source": "paper: Source Data; fitted: the slope of the coherent means"
+},
+"heimerl2024/electron_bunching": {
+"kind": "signature",
+"parameter_source": "chosen: order"
+},
+"heimerl2024/extreme_event_poisson_likelihood": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"heimerl2024/extreme_event_probability": {
+"kind": "signature",
+"parameter_source": "paper: mean, threshold; chosen: order, tail floor"
+},
+"heimerl2024/mode_number_tailors_the_electron_distribution": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"heimerl2024/photon_statistics_is_imprinted_on_the_electrons": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"heimerl2024/poissonian_contrast": {
+"kind": "analytic",
+"parameter_source": "paper: mean, threshold"
+},
+"heimerl2025/cutoff_exponent_reference": {
+"kind": "reference",
+"parameter_source": "chosen"
+},
+"heimerl2025/postselected_cutoffs_grow_with_photon_number": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"heimerl2025/sharp_edge_only_under_postselection": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"henke1993/sigma_Ar_26eV": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"henke1993/sigma_Ar_cooper_48eV": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"heralding/click_matches_the_heralded_tmsv": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"heralding/driver_energy_post_selects_the_response": {
+"kind": "signature",
+"parameter_source": "chosen: a power-law response and 1 % resolution"
+},
+"heralding/harmonic_count_gives_negative_binomial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"heralding/homodyne_is_the_schur_complement": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"heralding/moment_mixtures_are_refused": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"heralding/split_squeezed_vacuum_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (Fock-space beam splitter, loss and projection)"
+},
+"heralding/thermal_driver_count_gives_negative_binomial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"heralding/tmsv_counts_give_fock_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"horoshko2019/multi_pair_pairwise_degeneracy": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"horoshko2019/physical_source_degeneracy": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"horoshko2019/resolved_basis_is_arm_localized": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"horoshko2019/twin_beam_eigenvalue_multiplicity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"horsley2025/adiabatic_replacement_jumps_but_stepanov_does_not": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"horsley2025/memory_term_matters_only_for_fast_modulation": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"horsley2025/modulated_coupling_permittivity_jumps_at_a_step": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"horsley2025/modulated_reservoir_permittivity_is_continuous": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"horsley2025/modulated_reservoir_tends_to_stepanov_as_damping_vanishes": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"horsley2025/noise_settles_above_the_new_equilibrium": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"horsley2025/reservoir_noise_correlates_across_the_step_at_mirror_times": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"horsley2025/unmodulated_noise_obeys_the_fluctuation_dissipation_theorem": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/any_outcome_converges_to_the_same_state": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"imai2026/counter_rotating_terms_make_a_ghz_like_cat": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/finite_resolution_crossover_time": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/heralded_qfi_saturates_at_the_dicke_value": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/heralding_prepares_the_zero_dicke_state": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"imai2026/large_n_formula_matches_the_exact_qfi": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/preparation_time_falls_as_one_over_sqrt_photon_number": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"imai2026/success_probability_falls_as_one_over_sqrt_n": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"imai2026/unconditional_dynamics_stays_classical": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"imai2026/weighted_qfi_scales_as_n_to_the_three_halves": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"independent_codes/click_heralded_gaussian_state_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (two-mode Fock space: two-mode squeezing by sesolve, click POVM 1 - (1 - eta)^n, ptrace)"
+},
+"independent_codes/click_probabilities_agree_with_the_walrus_torontonian": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus (threshold-detection probabilities of displaced Gaussian states by the loop Torontonian, thewalrus.threshold_detection_prob)"
+},
+"independent_codes/fock_conditioned_statistics_agree_with_the_walrus_loop_hafnians": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus (Fock-basis probabilities of displaced Gaussian states by loop hafnians, thewalrus.quantum.probabilities / density_matrix_element)"
+},
+"independent_codes/homodyne_povm_agrees_with_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (the states built in Fock space, the loss by mesolve, the marginal from the Fock basis)"
+},
+"independent_codes/hybrid_matter_field_states_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (matrix exponential of the matter-field Hamiltonian, ptrace, entropy_vn, projection)"
+},
+"independent_codes/jaynes_cummings_driven_cavity_against_qutip_sesolve": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (sesolve of the driven atom with two quantized harmonic modes, ptrace, entropy_vn)"
+},
+"independent_codes/jaynes_cummings_floquet_gap_against_qutip_floquet": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (FloquetBasis quasi-energies and Floquet modes of the driven two-level atom)"
+},
+"independent_codes/lindblad_steady_state_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (steadystate of the Lindblad master equation)"
+},
+"independent_codes/mollow_spectrum_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (spectrum, exponential-series solution of the stationary Lindblad correlation <s+(tau) s-(0)>)"
+},
+"independent_codes/open_qed_engine_agrees_with_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (sesolve with the effective non-Hermitian Hamiltonian of the sink and photon-loss jumps; mesolve for the photon-only master equation)"
+},
+"independent_codes/photon_number_moments_agree_with_the_walrus": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus (photon-number covariance and moments of Gaussian states, thewalrus.quantum.photon_number_covmat / photon_number_moment)"
+},
+"independent_codes/photon_subtracted_and_added_squeezed_vacuum_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (destroy/create applied to squeeze(-r e^{i theta}) |0>, Fock-space P(n), wigner, expect)"
+},
+"independent_codes/pnr_povm_agrees_with_the_walrus": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus (photon-number probabilities of the lossy reduced Gaussian state by hafnians, thewalrus.quantum.probabilities with thewalrus.symplectic.loss)"
+},
+"independent_codes/quantum_jump_trajectories_against_qutip_mesolve": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (mesolve of the Lindblad master equation)"
+},
+"independent_codes/resonance_fluorescence_g2_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (coherence_function_g2: quantum regression theorem integrated by mesolve)"
+},
+"independent_codes/sbe_velocity_gauge_agrees_with_cued": {
+"kind": "reference",
+"parameter_source": "independent code: CUED (stored regression outputs of its tests 01 and 02, the two-band Dirac model in the velocity gauge; Wilhelm et al., Phys. Rev. B 103, 125419 (2021))"
+},
+"independent_codes/twin_beam_heralding_agrees_with_the_walrus_hafnians": {
+"kind": "reference",
+"parameter_source": "independent code: The Walrus (photon-number probabilities of mixed two-mode Gaussian states by hafnians, thewalrus.quantum.probabilities)"
+},
+"ionic_coherence_ata/absorption_beats_with_the_fine_structure_period": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ionic_coherence_ata/beat_depths_retrieve_the_degree_of_coherence": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ionic_coherence_ata/tdcis_krypton_coherence_documented": {
+"kind": "signature",
+"parameter_source": "documented: reduced partial-wave cutoffs; the measured 0.63 (Goulielmakis et al. 2010) is the cluster's comparison"
+},
+"iskhakov2012/classical_reference_is_far_above_one": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"iskhakov2012/log_negativity_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"iskhakov2012/stokes_nrf_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"iskhakov2012/witness_survives_brightness": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"iskhakov2016/conditional_fano_limits": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"iskhakov2016/fano_bounded_by_loss": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"iskhakov2016/heralding_efficiency_inference": {
+"kind": "inference",
+"parameter_source": "paper"
+},
+"jaskula2010/sub_poissonian_number_difference": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"jaskula2010/sub_poissonian_survives_40_percent_detection": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"jeng2025/bessel_comb_is_normalized_and_unitary": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"jeng2025/coupling_inferred_from_the_reported_width": {
+"kind": "inference",
+"parameter_source": "paper"
+},
+"jeng2025/dispersion_compresses_the_comb_into_a_train": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"jeng2025/phase_resolved_spectra_single_out_the_pure_comb": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"jeng2025/reported_train_width_matches_the_quoted_duration": {
+"kind": "calibrated",
+"parameter_source": "paper"
+},
+"jeng2025/the_comb_carries_pure_phase_before_dispersion": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"jeng2025/wigner_marginals_match_the_density_matrix": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"jeng2025/wigner_ridge_is_the_instantaneous_energy": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"jiang2026/effective_nonlinearity_of_boost": {
+"kind": "inference",
+"parameter_source": "paper"
+},
+"jiang2026/keldysh_regime_at_published_conditions": {
+"kind": "reference",
+"parameter_source": "paper: 1,580 nm, 1e13 W/cm^2 (Methods)"
+},
+"jiang2026/moment_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"jiang2026/tunnelling_boost_tail_ordering": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"kern2026/duration_std": {
+"kind": "calibrated",
+"parameter_source": "fitted: gain, t_char"
+},
+"kern2026/durations_fit_on_two_branches": {
+"kind": "calibrated",
+"parameter_source": "fitted: phase-matching width, t_char"
+},
+"kern2026/mean_duration": {
+"kind": "calibrated",
+"parameter_source": "fitted: gain, t_char"
+},
+"koll2022/purity_varies_monotonically_with_the_control_parameter": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"korolkova2002/bright_twin_beams_are_polarization_squeezed": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"korolkova2002/coherent_light_sits_at_the_shot_noise_level": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lange2024correlation/closed_shell_condition": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2024correlation/correlation_is_hermitian": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2024correlation/interaction_switches_on_fluctuations": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2024correlation/uncorrelated_limit_is_exactly_coherent": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2024noninteger/floquet_ladder_predicts_noninteger_lines": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2024noninteger/peak_classifier": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2024noninteger/propagator_unitarity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2024noninteger/zero_field_floquet_identity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025exciton/exciton_binds_with_interaction": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2025exciton/free_limit_has_no_connected_current_fluctuations": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025exciton/free_limit_matches_the_bloch_band_source": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025exciton/interaction_switches_on_squeezing_at_the_exciton": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2025exciton/interaction_turns_on_the_kernel": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2025exciton/mott_chain_is_an_order_two_source": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025exciton/nyquist_alias_identity_and_guard": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025exciton/zero_interaction_regression": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025hierarchy/decision_table_is_complete": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025hierarchy/markov_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2025hierarchy/markov_validity_edge": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2026ssh/edge_energy_scaling": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lange2026ssh/size_dependent_discrimination": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2026ssh/squeezing_near_gap_both_phases": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lange2026ssh/winding_and_edge_states": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lantz2008/excess_noise_factor_squared_is_two": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"lantz2008/thresholding_gives_click_statistics_with_counting_loss": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lemieux2025/seed_sideband_entanglement": {
+"kind": "signature",
+"parameter_source": "chosen: r, orders"
+},
+"lemieux2025/super_bunched_cascade": {
+"kind": "analytic",
+"parameter_source": "paper: M = 1 model"
+},
+"lemos2014/visibility_tracks_the_idler_transmission": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lewenstein1994/cutoff_law_3p17": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein1994/plain_spa_fails_where_saddles_coalesce": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"lewenstein1994/spa_orbit_amplitudes_vs_periodic_sfa": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein1994/spa_short_long_relative_phase": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein1994/spa_total_spectrum_vs_periodic_sfa": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein2021/conditioned_cat_negativity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein2021/kitten_wigner_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein2021/negativity_volume_witness": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lewenstein2021/photon_subtracted_negativity_invariant": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liscidini2013/counting_noise_falls_with_seed_power": {
+"kind": "synthetic",
+"parameter_source": "illustrative"
+},
+"liscidini2013/either_arm_may_be_seeded": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liscidini2013/schmidt_number_exact_without_phase": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liscidini2013/schmidt_number_matches_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liscidini2013/stimulated_scan_recovers_the_modulus": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liscidini2013/stimulated_tomography_is_blind_to_pump_chirp": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"lita2008/mean_preserved_by_resolution_blur": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"lita2008/photon_number_peaks_resolved": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"liu2025double/fluctuations_smear_the_knee": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"liu2025double/quantum_light_opens_double_ionization_at_lower_mean_intensity": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"liu2025double/the_coherent_knee_opens_at_the_recollision_threshold": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"liu2025double/the_ratio_is_raised_below_the_threshold": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"liu2026/coherent_limit_vacuum_term": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"liu2026/inheritance_linear_response": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"liu2026/moment_ordering_squeezed_vacuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liu2026/validity_edge_large_fluctuations": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"liu2026_ionization/coherent_driver_has_no_boost": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liu2026_ionization/effective_intensity_matches_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"liu2026_ionization/measured_heavy_tail_makes_the_boost_cutoff_set": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"liu2026_ionization/mode_number_inference_round_trip": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"liu2026_ionization/thermal_moment_ratio_is_the_factorial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"liu2026_ionization/tunnelling_boost_follows_the_local_nonlinearity": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lundeen2009/efficiency_recovered": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"lundeen2009/povm_reconstructed_from_coherent_probes": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"lyons2018/single_photons_show_a_full_dip": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lyons2018/timing_sensitivity_scales_with_the_inverse_coherence_time": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lyu2026/bloch_nonlinearity_saturates_in_the_plateau": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lyu2026/coherent_driver_transfers_no_bunching": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"lyu2026/cross_correlation_map_is_symmetric_and_bunched": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lyu2026/g2_is_strictly_increasing_in_the_nonlinearity": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lyu2026/independent_drivers_show_no_cross_correlation": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"lyu2026/measured_g2_inverts_to_the_nonlinearity": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"lyu2026/predicted_g2_turns_over_while_the_reference_does_not": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"lyu2026/squeezed_driver_g2_is_three_at_unit_nonlinearity": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"lyu2026/thermal_harmonic_g2_is_the_central_binomial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"lyubarov2025/cluster_nullifier_law": {
+"kind": "analytic",
+"parameter_source": "chosen: r"
+},
+"lyubarov2025/mathieu_gap_growth": {
+"kind": "analytic",
+"parameter_source": "paper: delta"
+},
+"lyubarov2025/photon_spectrum_across_the_gap": {
+"kind": "analytic",
+"parameter_source": "chosen: delta, T"
+},
+"lyubarov2025/ptc_pairs_as_quantum_channels": {
+"kind": "signature",
+"parameter_source": "chosen: T = 0.9"
+},
+"macroscopic_rzt/interpolated_reading_reproduces_the_headroom_runs": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 1e-6 relative at every order, against the headroom and replica runs' runs"
+},
+"macroscopic_rzt/propagated_driver_keeps_the_ends": {
+"kind": "signature",
+"parameter_source": "chosen: the propagated driver against the analytic focus (the native 3D TDSE runs of 2026-10-09)"
+},
+"macroscopic_rzt/rzt_reproduces_the_peak_model_for_coherent_drivers": {
+"kind": "signature",
+"parameter_source": "chosen: the (r, z, t) level (the native 3D TDSE runs of 2026-10-09) against the peak-intensity model on the same configurations"
+},
+"macroscopic_rzt/shots_below_the_threshold_have_no_yield": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.15.1, the headroom and replica runs)"
+},
+"mair2001/oam_conserved_pairwise": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mair2001/pairs_are_entangled_not_product": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"manceau2017/first_stage_gain_inferred": {
+"kind": "inference",
+"parameter_source": "paper: k, eta_det, 2.3 dB; inferred: r1"
+},
+"manceau2017/internal_transmission_inferred": {
+"kind": "inference",
+"parameter_source": "paper: k, eta_det, 2.3 dB; chosen: r1 = 1; inferred: eta_int"
+},
+"manceau2017/protection_in_fisher_language": {
+"kind": "signature",
+"parameter_source": "paper: eta_det; chosen: r1"
+},
+"manceau2019/hill_estimator_recovers_the_exponent": {
+"kind": "synthetic",
+"parameter_source": "paper"
+},
+"manceau2019/indefinite_mean_at_measured_exponent": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"manceau2019/sample_mean_diverges": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"manceau2019/truncated_moments_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mao2026/bsv_pushes_harder_than_coherent_light_at_equal_intensity": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"mao2026/bsv_radiation_pressure_approaches_two_thirds": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"mao2026/coherent_radiation_pressure_is_linear": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"mao2026/ionization_potential_sets_the_bsv_prefactor": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"mao2026/photon_number_parity_selects_complementary_combs": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"mao2026/saddle_value_converges_on_the_exact_average": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"mao2026/tunneling_selects_two_opposite_field_amplitudes": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"maxwell2022/bias_of_the_average_reported": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"maxwell2022/entanglement_survives_focal_averaging": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"maxwell_bloch/emitters_against_the_exact_cascade": {
+"kind": "reference",
+"parameter_source": "independent method: the exact cascaded master equation (propagation.maxwell_bloch.cascaded_exact)"
+},
+"maxwell_bloch/g2_is_two": {
+"kind": "analytic",
+"parameter_source": "stated before the runs: the criterion of the check"
+},
+"maxwell_bloch/linear_regime_against_the_two_point_closure": {
+"kind": "analytic",
+"parameter_source": "stated before the runs: the criterion of the check"
+},
+"maxwell_bloch_cascade_domain/hermitian_cascade_excess_is_not_the_step": {
+"kind": "signature",
+"parameter_source": "documented domain: three standard errors"
+},
+"maxwell_bloch_cascade_domain/hermitian_noise_is_exact_for_one_emitter": {
+"kind": "reference",
+"parameter_source": "independent method: the exact cascaded master equation (cascaded_exact)"
+},
+"maxwell_bloch_cascade_domain/strong_coupling_converges_in_the_step": {
+"kind": "signature",
+"parameter_source": "chosen: 0.5 % (the step error of the photons)"
+},
+"maxwell_bloch_gain/output_shorter_than_pump_hermitian": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a prediction (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"maxwell_bloch_gain/output_shorter_than_pump_phenomenological": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a prediction (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"maxwell_bloch_gain/saturation_broadening_hermitian": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a prediction (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"maxwell_bloch_gain/saturation_broadening_phenomenological": {
+"kind": "signature",
+"parameter_source": "stated before the runs: a prediction (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"mccormick2007/cascading_adds_gain": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"mccormick2007/squeezing_db_from_fitted_efficiency": {
+"kind": "calibrated",
+"parameter_source": "fitted"
+},
+"mcculler2020/ellipse_rotates_by_90_degrees_across_the_detuning": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"mcculler2020/rotation_is_lossless": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"milosevic2026thermal/rare_strong_shots_carry_the_ionization": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"milosevic2026thermal/the_ionization_gain_is_largest_far_from_saturation": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"milosevic2026thermal/the_plateau_reaches_beyond_ten_up": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"milosevic2026thermal/thermal_light_enhances_a_k_photon_rate_by_k_factorial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecular_channels/atom_single_centre_channels_are_tdcis": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecular_channels_against_trecx/he_converged_in_l_max_20_24": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 2 % and 0.1 dB (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"molecular_channels_against_trecx/library_runs_sound": {
+"kind": "analytic",
+"parameter_source": "probability conservation with an absorber (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"molecular_channels_against_trecx/n2_co_converged_in_l_max": {
+"kind": "signature",
+"parameter_source": "chosen with the re-analysis: 2 % and 0.1 dB (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"molecular_channels_against_trecx/trecx_field_read_back": {
+"kind": "reference",
+"parameter_source": "external reference: tRecX (github.com/tRecX-project/tRecX, fd6da40) run by the operator on its one-dimensional tutorial system with the library's haCC pulse (the pulse check), its Laser file read by external_outputs.trecx_laser_field, stored outputs, no library computation of the dynamics"
+},
+"molecules/angular_matrix_elements": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/bound_free_dipole_against_grid_quadrature": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/dyson_pole_strengths_obey_the_sum_rule": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/h2plus_energies_against_the_exact_solution": {
+"kind": "reference",
+"parameter_source": "paper: arXiv:1705.03608 (exact H2+ energies)"
+},
+"molecules/h2plus_energy_against_pyscf": {
+"kind": "reference",
+"parameter_source": "independent code: PySCF (ROHF, Gaussian basis sets)"
+},
+"molecules/multi_trajectory_spectra_scatter_the_minimum": {
+"kind": "signature",
+"parameter_source": "chosen: H2+ R = 2, 780 nm"
+},
+"molecules/multipole_expansion_reproduces_the_coulomb_potential": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/plane_wave_pecd_vanishes_after_orientation_averaging": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/rotatory_strengths_mirror_origin_and_achiral_limits": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/split_propagator_converges": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/squeezing_angle_steers_the_even_harmonics_of_h2plus": {
+"kind": "signature",
+"parameter_source": "chosen: H2+ R = 2, 780 nm"
+},
+"molecules/tilted_propagator_is_rotationally_invariant": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/two_centre_minimum_against_van_der_zwan_lein_2010": {
+"kind": "reference",
+"parameter_source": "paper: van der Zwan and Lein, arXiv:1006.1824 (2010)"
+},
+"molecules/vacuum_seeded_forbidden_channel": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"molecules/wigner_route_exact_for_linear_response": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mor2026/covariance_is_the_sum_of_quadrature_covariances": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mor2026/dressed_kernel_is_linear_response_without_ir": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mor2026/generated_field_is_a_deterministic_multiple_of_the_input": {
+"kind": "signature",
+"parameter_source": "chosen: Xe comb (800 nm, 1e14 W/cm^2, BSV 1e9 W/cm^2), He dressed at 2e12 W/cm^2, linewidth 20 meV, N L = 0.2 a.u."
+},
+"mor2026/helium_levels_and_dipoles": {
+"kind": "reference",
+"parameter_source": "published: NIST ASD He I singlet levels; Drake's 1s2-1s2p oscillator strength 0.2761647"
+},
+"mor2026/mean_signal_is_the_covariance_for_half_integer_harmonics": {
+"kind": "signature",
+"parameter_source": "chosen: Xe comb (800 nm, 1e14 W/cm^2, BSV 1e9 W/cm^2), He dressed at 2e12 W/cm^2, linewidth 20 meV, N L = 0.2 a.u."
+},
+"mor2026/normalized_histograms_collapse_over_delay": {
+"kind": "signature",
+"parameter_source": "chosen: Xe comb (800 nm, 1e14 W/cm^2, BSV 1e9 W/cm^2), He dressed at 2e12 W/cm^2, linewidth 20 meV, N L = 0.2 a.u."
+},
+"mor2026/retrieval_returns_the_interfering_component": {
+"kind": "signature",
+"parameter_source": "chosen: Xe comb (800 nm, 1e14 W/cm^2, BSV 1e9 W/cm^2), He dressed at 2e12 W/cm^2, linewidth 20 meV, N L = 0.2 a.u."
+},
+"mor2026/shot_amplitudes_and_time_domain_reconstruction": {
+"kind": "signature",
+"parameter_source": "chosen: Xe comb (800 nm, 1e14 W/cm^2, BSV 1e9 W/cm^2), He dressed at 2e12 W/cm^2, linewidth 20 meV, N L = 0.2 a.u."
+},
+"mor2026/toy_limit_retrieval_from_fitted_amplitudes": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"mps_bond_dimension/bond_converged_1e-3": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1e-3 (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"nandi2024/a_two_level_ion_bounds_the_entanglement": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"nandi2024/entanglement_grows_as_the_doublet_resolves": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"nandi2024/fermi_parameters_give_the_reported_rabi_cycle": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"nandi2024/strong_dressing_leaves_a_maximally_mixed_ion": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"nandi2024/the_doublet_splitting_follows_the_field": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"nasr2003/quantum_resolution_immune_to_dispersion": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"ndagano2020/independent_pixels_do_not": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"ndagano2020/pair_pixels_show_correlation": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"neufeld2019/allowed_harmonics_are_chirality_independent": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2019/excess_sensitivity_per_photon_against_dichroism": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"neufeld2019/forbidden_harmonics_vanish_for_achiral_and_racemic_media": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2019/forbidden_orders_follow_from_the_dynamical_symmetry_group": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2019/one_spectrum_returns_the_enantiomeric_excess": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2019/the_helicity_reveals_the_handedness": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2019/the_reported_contrast_sets_an_excess_floor": {
+"kind": "arithmetic",
+"parameter_source": "n/a"
+},
+"neufeld2023topology/only_edge_physics_is_flagged_as_discriminating": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"neufeld2023topology/the_bulk_bands_cannot_see_the_winding": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"neufeld2023topology/the_four_flagged_signatures": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"neufeld2023topology/the_topology_records_carry_the_caveat": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"nondipole_3d/m_pm1_populations_follow_one_over_c_squared": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"nondipole_3d/magnetic_half_of_the_photon_momentum": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"nondipole_3d/momentum_balance_at_800nm_against_the_partial_waves": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"nondipole_3d/photoelectron_share_3d_against_the_sfa": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"nondipole_3d/photon_momentum_identity_converges_with_the_partial_waves": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"nuclear_motion_sih4/displaced_oscillators_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"oberender2026/distinct_phases_make_the_map_complete_but_ill_conditioned": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"oberender2026/four_bases_of_two_phases_fix_at_most_4d_parameters": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"oberender2026/no_global_stability_as_the_problem_grows": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"oberender2026/the_data_are_diagonals_in_different_bases": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"oberender2026/the_positivity_constraint_regularizes": {
+"kind": "synthetic",
+"parameter_source": "paper"
+},
+"oberender2026/without_the_constraint_the_solution_is_not_a_state": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"pdc_depletion/depletion_shortens_the_tail": {
+"kind": "signature",
+"parameter_source": "chosen: three Schmidt modes, pumps of 1e5-300 photons"
+},
+"pdc_depletion/gaussian_kernel_gives_the_law_eberly_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"pdc_depletion/oam_sectors_match_a_cartesian_decomposition": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"pdc_depletion/pump_pays_for_every_pair": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"pdc_depletion/undepleted_shots_reproduce_squeezed_vacuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"peng2006/adk_overestimates_the_exact_static_rates": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"perez2015/aperture_gives_a_single_mode_beam": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"perez2015/beamlike_brightness_gain": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"perez2015/dispersionless_gap_identity_and_reshaping": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"perez2015/fibre_phase_matching_tightens_with_pressure": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"photoelectron_orbits_etraj/ctmc_with_etraj_start_against_etraj": {
+"kind": "reference",
+"parameter_source": "independent code: eTraj.jl v1.0.0 run on the cluster, its stored 3D CTMC map against the library's orbits computed in the run"
+},
+"photoelectron_orbits_etraj/etraj_reference_reproduces_the_merge": {
+"kind": "reproduction",
+"parameter_source": "the merge of eTraj.jl's runs (the TDCIS, UPPE and orbit runs, ultrafastq 2.22.0 on the cluster)"
+},
+"photoelectron_plateau_3d/absorber_rule_2p5_suffices": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.1 decade (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md; the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"photoelectron_plateau_3d/converged_grids_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 3 % and 20 % (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"photoelectron_plateau_3d/coulomb_tail_factor_survives_the_cut_at_10_au": {
+"kind": "signature",
+"parameter_source": "stated before the runs: the cut at 10 a.u. (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs), S8)"
+},
+"photoelectron_plateau_3d/coulomb_tail_measure_decided_by_the_surface_partner": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 20 % (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs), S8)"
+},
+"photoelectron_plateau_3d/design_limits_explain_the_undetermined_c_e": {
+"kind": "signature",
+"parameter_source": "chosen: the grids and time steps of the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) against the alias condition"
+},
+"photoelectron_plateau_3d/length_gauge_yields_at_most_one": {
+"kind": "analytic",
+"parameter_source": "probability conservation (the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs))"
+},
+"photoelectron_plateau_3d/median_at_2p8_isat_converged_in_l_max": {
+"kind": "signature",
+"parameter_source": "chosen: 0.01 decade (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"photoelectron_plateau_3d/single_shot_ends_rise_with_the_intensity": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs)"
+},
+"photoelectron_plateau_3d/velocity_gauge_needs_half_the_step": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) at the grid's step and its half"
+},
+"photoelectron_plateau_3d/wider_absorber_reproduces_the_converged_grid": {
+"kind": "reproduction",
+"parameter_source": "chosen: 3 % and 0.01 decade, against the converged-plateau runs (the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"photoelectron_plateau_3d/yields_at_most_one_on_converged_grids": {
+"kind": "analytic",
+"parameter_source": "probability conservation (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"photoelectron_plateau_3d/yields_at_most_one_to_0p8_isat": {
+"kind": "analytic",
+"parameter_source": "probability conservation (the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs))"
+},
+"photoelectrons/argon_length_gauge_tsurff_on_fedvr": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/ati_comb_at_n_omega_minus_ip_minus_up": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/bsv_ensemble_estimators_reproduce_the_exact_yield": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/electron_clamp_coherent_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/electron_clamp_is_partial": {
+"kind": "signature",
+"parameter_source": "chosen: orbit model (strong_field.electron_clamp)"
+},
+"photoelectrons/electron_clamp_quadrature_converged": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/length_gauge_tsurff_equals_velocity_gauge": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photoelectrons/orbit_model_against_the_sfa_single_shots": {
+"kind": "signature",
+"parameter_source": "chosen: stored SFA single shots (docs/sfa_electron_clamp.py)"
+},
+"photoelectrons/rescattering_plateau_end_follows_the_cutoff_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"photon_momentum_share/l_max_converged_1e14": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.02 (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"photon_momentum_share/l_max_converged_2e14": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.02 (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"photon_momentum_share/m_max_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.01 (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"photon_momentum_share/momentum_balance_1pct": {
+"kind": "analytic",
+"parameter_source": "stated before the runs: 1 % (docs/long_runs/2026-11-03_independent_codes/specification.md; the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"photon_momentum_share/share_against_the_sfa": {
+"kind": "signature",
+"parameter_source": "documented, no tolerance: the 3D TDSE against the nondipole SFA (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"pittman1995/classical_mimic_has_half_the_visibility": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"pizzi2023/full_correlation_removes_the_dilution": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"pizzi2023/independent_limit_is_the_coherence_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"pizzi2023/interruption_controls_the_statistics": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"pooser2020/advantage_is_the_detected_squeezing": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"positive_p_depletion/continued_depletion_is_the_real_model_on_the_real_section": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"positive_p_depletion/cycle_averaged_rate_matches_the_instantaneous_ionization": {
+"kind": "signature",
+"parameter_source": "chosen: 2 %"
+},
+"positive_p_depletion/depletion_lowers_the_squeezed_vacuum_average": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"positive_p_depletion/normal_order_shift_falls_with_the_photon_number": {
+"kind": "signature",
+"parameter_source": "chosen: 1e-2"
+},
+"positive_p_depletion/positive_p_with_depletion_reports_no_average": {
+"kind": "signature",
+"parameter_source": "n/a"
+},
+"positive_p_depletion/split_p_with_depletion_converges": {
+"kind": "signature",
+"parameter_source": "the route's certificate (tolerance 1e-4)"
+},
+"positive_p_gauge/bilinear_average_exists_only_in_the_minimal_gauge": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"positive_p_gauge/minimal_gauge_converges_where_the_average_exists": {
+"kind": "signature",
+"parameter_source": "chosen: the positive-P setup of the normal-order correction runs with a one-cycle window"
+},
+"positive_p_gauge/minimal_gauge_is_the_least_spread_factor": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"positive_p_gauge/multi_cycle_returns_defeat_quadrature": {
+"kind": "signature",
+"parameter_source": "chosen: the positive-P setup of the normal-order correction runs"
+},
+"positive_p_gauge/positive_p_agrees_with_the_real_field_route": {
+"kind": "signature",
+"parameter_source": "chosen: the positive-P functional of the normal-order correction runs with a one-cycle window, 4 cycles"
+},
+"positive_p_gauge/split_p_route_has_the_minimal_gauge_domain": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"poyatos1996/steady_state_is_the_target": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"ppt1966/barrier_suppression_intensities": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ppt1966/p_shell_rate_of_argon_is_twice_the_s_state_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ppt1966/the_multiphoton_limit_is_a_power_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ppt1966/the_nonadiabatic_correction_moves_saturation_little": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"ppt1966/the_quasi_static_rate_fails_in_the_multiphoton_regime": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ppt1966/the_tunnelling_limit_is_adk": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"prabhu2026/allowed_helicity_alternation": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"prabhu2026/bicircular_selection_rule": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"prabhu2026/chi_square_limit_of_activated_g2": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"prabhu2026/classical_floor_falls_with_the_pulse_length": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"prabhu2026/forbidden_order_activation": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"prabhu2026/inversion_keeps_h3_near_its_floor": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"prabhu2026/squeezed_fluctuations_open_the_forbidden_orders": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"prabhu2026/the_classical_forbidden_orders_are_a_numerical_floor": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"predictions/clamp_factor__2814fb9860110e88": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_100c_M1_adk"
+},
+"predictions/clamp_factor__3421f90893836831": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_1000c_M1_adk"
+},
+"predictions/clamp_factor__8c63705961f38379": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_100c_M1_ppt"
+},
+"predictions/clamp_factor__b912d6fdfeceeddf": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_1000c_M1_ppt"
+},
+"predictions/clamp_factor__d8b921b08121c142": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_300c_M1_adk"
+},
+"predictions/clamp_factor__e2aab1294b8769af": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_300c_M1_ppt"
+},
+"predictions/electron_clamp_factor__0ab3efdf7e89f36a": {
+"kind": "signature",
+"parameter_source": "chosen: docs/data/electron_clamp/sfa_H_M1_refined.json"
+},
+"predictions/electron_clamp_factor__37b400f9506afb82": {
+"kind": "signature",
+"parameter_source": "chosen: docs/data/electron_clamp/sfa_Ar_M1_refined.json"
+},
+"predictions/electron_clamp_factor__97206c75e0c1b105": {
+"kind": "signature",
+"parameter_source": "chosen: docs/data/electron_clamp/sfa_H_M1_refined.json"
+},
+"predictions/electron_clamp_factor__f5244571303aceae": {
+"kind": "signature",
+"parameter_source": "chosen: docs/data/electron_clamp/sfa_Ar_M1_refined.json"
+},
+"predictions/saturation_intensity__0c1cf93640311a0c": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_1000c_M1_adk"
+},
+"predictions/saturation_intensity__1c79dd9ad6cee150": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_100c_M1_ppt"
+},
+"predictions/saturation_intensity__5b2a6b252c36e295": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_1000c_M1_ppt"
+},
+"predictions/saturation_intensity__d76cb6ef1e07b20c": {
+"kind": "signature",
+"parameter_source": "chosen: clamp_long_pulses.json, H_800_300c_M1_ppt"
+},
+"propagation_closed_forms/cycle_averaged_adk_tends_to_the_tunnelling_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"propagation_closed_forms/cycle_averaged_ppt_is_the_flat_top_average": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"propagation_closed_forms/dispersion_broadens_a_gaussian_pulse_as_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"propagation_closed_forms/energy_is_conserved_and_ionization_is_booked": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"propagation_closed_forms/kerr_phase_is_self_phase_modulation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"propagation_closed_forms/rzt_source_phase_follows_q_times_the_gouy_phase": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"qed_expansion_routes/driver_loses_the_photons_of_the_ionized_fraction": {
+"kind": "analytic",
+"parameter_source": "energy conservation, post hoc (the library's own runs (ultrafastq 2.15.1, the headroom and replica runs))"
+},
+"qed_expansion_routes/exact_amplitudes_converged_in_the_step": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1 % (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md; the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"qed_expansion_routes/expansion_converges_at_low_orders_with_109_photons": {
+"kind": "signature",
+"parameter_source": "chosen: the expansion routes against the exact SingleModeQED of the library (the native 3D TDSE runs of 2026-10-09; not an independent code)"
+},
+"qed_expansion_routes/expansion_converges_at_low_orders_with_196_photons": {
+"kind": "reference",
+"parameter_source": "independent method: the exact electron-photon solution (qedhhg.SingleModeQED; the library's own runs (ultrafastq 2.15.1, the headroom and replica runs))"
+},
+"qed_expansion_routes/h3_h5_within_10pct_with_784_photons": {
+"kind": "reference",
+"parameter_source": "independent method: the exact electron-photon solution (qedhhg.SingleModeQED; the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"qed_mode_chain/chain_mapping_is_exact": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"qed_mode_chain/harmonic_modes_radiates_nothing_without_a_drive": {
+"kind": "signature",
+"parameter_source": "chosen: 1e-15 (the stationary ground state)"
+},
+"qed_mode_chain/mps_is_the_dense_chain": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"qed_mode_chain/sixteen_modes_converge_in_the_bond_dimension": {
+"kind": "signature",
+"parameter_source": "chosen: 3e-3"
+},
+"qed_mode_chain/sixteen_modes_react_back_on_the_electron": {
+"kind": "signature",
+"parameter_source": "documented"
+},
+"qed_mode_chain/tdvp_converges_at_second_order": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"qed_mode_chain/two_modes_reproduce_harmonic_modes": {
+"kind": "reference",
+"parameter_source": "independent method: the grid propagator of qedhhg.harmonic_modes (fourth-order Trotter)"
+},
+"qed_mode_chain/weak_coupling_gives_the_classical_current": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"quantum_driver_bunching/depletion_clamps_the_3d_bunching_at_120_samples": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) against the local undepleted SFA (docs/data/harmonic_statistics)"
+},
+"quantum_driver_bunching/depletion_clamps_the_3d_bunching_at_400_samples": {
+"kind": "signature",
+"parameter_source": "chosen: the undepleted SFA's smallest g2 (the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs))"
+},
+"quantum_driver_bunching/g2_at_120_samples_inside_the_400_sample_interval": {
+"kind": "reproduction",
+"parameter_source": "the library's own runs: the photoelectron and bunching runs (120 samples per cycle) and the 400-sample bunching runs (the headroom)"
+},
+"quantum_driver_bunching/low_order_amplitudes_hold_at_120_samples": {
+"kind": "signature",
+"parameter_source": "chosen: 10 % at H3-H5 (the library's own runs (ultrafastq 2.15.1, the headroom and replica runs))"
+},
+"quantum_driver_bunching/no_squeezing_in_any_model_at_120_samples": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) and the local models on the same driver samples"
+},
+"quantum_driver_bunching/no_squeezing_in_any_model_at_400_samples": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs)"
+},
+"quantum_driver_bunching/tdse1d_g2_within_0p62_of_3d_at_400_samples": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.62, the local SFA-1D spread (the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs))"
+},
+"quantum_driver_bunching/tdse1d_g2_within_the_model_spread_at_120_samples": {
+"kind": "signature",
+"parameter_source": "post hoc: the tolerance from the local SFA-1D spread, set after the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) returned"
+},
+"quantum_light_orbit_weights/bsv_average_of_the_tunnelling_yield": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"quantum_light_orbit_weights/intensity_moments_of_the_drivers": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"quantum_orbits/births_solve_the_tunnelling_saddle_equation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"quantum_orbits/branch_resolved_clamp_factor_at_long_pulses": {
+"kind": "signature",
+"parameter_source": "chosen: the hydrogen points of the normal-order correction runs (ADK)"
+},
+"quantum_orbits/closed_form_pulse_matches_its_integrals": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"quantum_orbits/coulomb_correction_halves_the_plateau_mismatch": {
+"kind": "reference",
+"parameter_source": "independent code: Qprop 3.2 (stored 3D spectra of hydrogen, 800 nm, 8 cycles, docs/data/tdse3d)"
+},
+"quantum_orbits/coulomb_recombination_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"quantum_orbits/orbit_clamp_factor_matches_the_grid": {
+"kind": "signature",
+"parameter_source": "chosen: hydrogen, 800 nm, ADK, 8 and 16 cycles"
+},
+"quantum_orbits/plateau_and_ends_match_the_grid_sfa": {
+"kind": "signature",
+"parameter_source": "chosen: hydrogen at 800 and 1600 nm, 8-100 cycles"
+},
+"quantum_orbits/short_and_long_branches_add_to_all": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"qutip5/fock_states_and_dynamics_agree_with_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5"
+},
+"rainbow_kraken2025/fidelity_grows_with_the_subdiagonals_resolved": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"rainbow_kraken2025/single_scan_reaches_the_record_fidelity_with_enough_subdiagonals": {
+"kind": "synthetic",
+"parameter_source": "chosen"
+},
+"rasputnyi2024/bsv_averaging_preserves_the_power_law_exponent": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"rasputnyi2024/bsv_driver_g2": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"rasputnyi2024/heavy_intensity_tail": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"rasputnyi2024/husimi_average_equals_the_moment_enhancement": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"rasputnyi2024/measured_enhancement_is_below_the_statistical_ceiling": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"rasputnyi2024/one_bsv_measurement_spans_the_whole_power_dependence": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"rasputnyi2024/rare_events_reach_beyond_the_damage_threshold": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"rasputnyi2024/super_poissonian_harmonics": {
+"kind": "signature",
+"parameter_source": "chosen: I^5 response"
+},
+"rasputnyi2024/superbunching_matches_the_double_factorial": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"rasputnyi2026/deterministic_s_shape": {
+"kind": "signature",
+"parameter_source": "paper: N, duration; chosen: gamma"
+},
+"rasputnyi2026/mixture_decomposition_and_negativity": {
+"kind": "analytic",
+"parameter_source": "chosen: r, eta"
+},
+"rasputnyi2026/squeezed_coherent_mixture": {
+"kind": "analytic",
+"parameter_source": "chosen: r, eta"
+},
+"realistic_detectors/crosstalk_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"realistic_detectors/heralding_through_a_realistic_counter_against_qutip": {
+"kind": "reference",
+"parameter_source": "independent code: QuTiP 5 (Fock-space loss, a counter's response and projection)"
+},
+"realistic_detectors/homodyne_mismatch_and_excess_noise": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"realistic_detectors/saturation_caps_and_conserves": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"records_at_scale/chain_matches_the_star_at_cutoff_6": {
+"kind": "analytic",
+"parameter_source": "stated before the runs: 1e-4 at the cutoff 6: the chain is a unitary change of the modes (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"records_at_scale/krypton_coherence_converged_in_the_energy_cutoff": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.01 and 5 % (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"records_at_scale/phase_squeezing_lowers_the_plateau": {
+"kind": "reference",
+"parameter_source": "stated before the runs: a ratio below 0.9; de la Pena et al. (2025), at the reference's settings; the assignment of the reference's s (its Eq. (9), not its text) was chosen after the runs"
+},
+"records_at_scale/squeezed_driver_plateau_converged_in_the_step": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.1 decade (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"reddy2020/calibration_requirements_declared": {
+"kind": "reference",
+"parameter_source": "n/a"
+},
+"reddy2020/loss_confusion_equals_thinning": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"rego2019/crossing_slope_matches_the_harmonic_oam_comb": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"rego2019/oam_runs_from_q_l1_to_q_l2": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"rego2019/self_torque_sign_follows_l2_minus_l1": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"rego2019/single_driver_conserves_oam": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"reproduction_at_scale/batched_kernels_scale": {
+"kind": "signature",
+"parameter_source": "chosen: 8 times on 32 threads (ultrafastq perf run, the headroom and replica runs)"
+},
+"reproduction_at_scale/container_runs_the_smoke_records_with_2_24_0": {
+"kind": "reproduction",
+"parameter_source": "the Apptainer image built from the library's wheel, on the cluster (the xenon, RMT and absorber runs)"
+},
+"reproduction_at_scale/gpu_batch_matches_the_compiled_batch": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 1e-12 and 1e-11 (one GPU of the cluster)"
+},
+"reproduction_at_scale/gpu_engines_agree_with_the_cpu": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 1e-10 and 1e-9 (the library's own runs (ultrafastq 2.20.0, the QRS, SCID and GPU runs; the converged-plateau runs with 2.22.0))"
+},
+"reproduction_at_scale/rule_orders_in_the_manifest": {
+"kind": "reproduction",
+"parameter_source": "n/a: the orders of the manifest, for the reads level 2 found on the cluster (the xenon, RMT and absorber runs)"
+},
+"reproduction_at_scale/velocity_kernels_bit_identical_on_a_node": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: bit for bit (an exclusive node of the cluster)"
+},
+"reproduction_at_scale/workflows_accept_on_the_cluster_with_2_24_0": {
+"kind": "reproduction",
+"parameter_source": "the workflows on the cluster with profiles/della (ultrafastq 2.24.0, the xenon, RMT and absorber runs)"
+},
+"response_tables_3d/held_out_within_the_table_error": {
+"kind": "signature",
+"parameter_source": "stated before the runs: the 95 % quantile at most 1 (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"response_tables_3d/norm_and_depletion": {
+"kind": "signature",
+"parameter_source": "stated before the runs: norm <= 1 and depletion < 0.7 (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"retrieval/amortized_posterior_covers_the_truth": {
+"kind": "synthetic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"retrieval/retrieval_is_the_linear_gaussian_posterior": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"retrieval/synthetic_data_recovered_within_their_posterior_widths": {
+"kind": "synthetic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"riveradean2022/absorbed_photons_follow_energy_conservation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2022/an_undepleted_classical_driver_leaves_no_entanglement": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"riveradean2022/opposite_directions_form_an_effective_qubit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2022/physical_coupling_sets_the_entanglement": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"riveradean2022/the_electron_current_entangles_the_light": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"riveradean2022/unbalanced_emission_limits_the_entanglement": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2024bloch/below_saturation_a_stronger_field_moves_the_state_towards_coherent": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/conditioned_fundamental_runs_from_single_photon_to_coherent": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2024bloch/fundamental_is_more_entangled_without_dephasing": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/interband_emission_dominates_between_the_gap_extremes": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/intraband_motion_dominates_the_fundamental_displacement": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/maximal_fundamental_entanglement_matches_the_reported_value": {
+"kind": "calibrated",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/reported_fidelity_pairs_are_self_consistent": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/short_dephasing_resolves_the_harmonic_comb": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2024bloch/wigner_negativity_fades_as_the_displacement_grows": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2024bloch/zno_bands_follow_table_one": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"riveradean2025/classical_limit_fade": {
+"kind": "signature",
+"parameter_source": "chosen: nbar"
+},
+"riveradean2025/fluctuation_induced_witness": {
+"kind": "analytic",
+"parameter_source": "chosen: r"
+},
+"riveradean2025/forbidden_activation_and_growth": {
+"kind": "signature",
+"parameter_source": "chosen: nbar, r"
+},
+"riveradean2025/squeezed_cd_sensitivity": {
+"kind": "signature",
+"parameter_source": "chosen: r"
+},
+"riveradean2025ati/amplitude_squeezing_displacement_does_not_grow_for_earlier_ionization": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2025ati/ionization_purity_oscillates_at_twice_the_laser_frequency": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"riveradean2025ati/mean_field_displacement_is_not_the_zero_squeezing_limit": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2025ati/squeezing_enhances_the_coupling_exponentially": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2025ati/strong_squeezing_vector_potentials": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"riveradean2025ati/stronger_squeezing_widens_the_purity_bounds": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"riveradean2025ati/without_squeezing_ionization_leaves_the_field_pure": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"riveradean2025mtef/routes_agree_where_applicable": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/absorbed_harmonic_saturates_within_the_medium": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/absorption_caps_the_squeezing_of_the_absorbed_harmonic": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/bsv_coherence_converged_in_the_intensity_nodes": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/bsv_decoherence_with_length": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/channel_composition_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"riveradean2026/coherent_driver_loses_the_energy_of_its_ionization": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/coherent_driver_stays_pure": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"riveradean2026/harmonic_below_the_ionization_threshold_is_not_absorbed": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/harmonic_of_one_node_follows_the_constant_formula": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"riveradean2026/narrow_distribution_decoheres_less": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/node_phases_fan_out_along_the_medium": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/phase_mismatch_bounds_the_unabsorbed_harmonic": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026/squeezing_of_the_unabsorbed_harmonic_grows_with_the_medium": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026_erasure/cat_amplitude_grows_with_the_erased_photons": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"riveradean2026_erasure/one_erased_photon_heralds_an_odd_cat": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"rohlsberger2010/adiabatic_regime_holds": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"rohlsberger2010/collective_lamb_shift_exceeds_ten_gamma0": {
+"kind": "signature",
+"parameter_source": "fitted"
+},
+"rohlsberger2010/superradiant_width_fitted": {
+"kind": "calibrated",
+"parameter_source": "fitted"
+},
+"rohlsberger2012/second_ensemble_opens_a_transparency_dip": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"rohlsberger2012/transparency_deepens_with_the_control_coupling": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"roslund2014/linear_cluster_nullifiers_below_shot_noise": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"roslund2014/six_supermodes_resolved_with_decreasing_squeezing": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"ruberti2024/spin_resolved_chsh_reaches_the_quantum_bound": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"sbe_grids_and_films/batched_shots_equal_their_single_runs": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sbe_grids_and_films/film_radiates_the_sbe_current_as_a_sheet": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sbe_grids_and_films/film_transmission_matches_the_closed_form_slab": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sbe_grids_and_films/published_band_models_at_high_symmetry_points": {
+"kind": "reference",
+"parameter_source": "published: Vogl, Hjalmarson and Dow (1983); Ribeiro and Peres (2011); Castro Neto et al. (2009); Liu et al., Phys. Rev. B 88, 085433 (2013), Table II"
+},
+"sbe_grids_and_films/step_control_meets_its_tolerance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sbe_grids_and_films/symmetry_reduced_grid_gives_the_full_current": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"scaling_laws/certification_ratio_is_the_small_signal_limit": {
+"kind": "analytic",
+"parameter_source": "closed form: the event count of the variance test (casestudies.certification_criterion)"
+},
+"scaling_laws/clamp_level_lies_below_the_stored_ends_by_the_end_offset": {
+"kind": "signature",
+"parameter_source": "chosen: a law of theory.laws inside its domain against the library's model computed in the run (the native 3D TDSE runs' unbiased levels; the end offset stated in the main text)"
+},
+"scaling_laws/collective_share_against_the_n_emitter_monte_carlo": {
+"kind": "signature",
+"parameter_source": "chosen: a law of theory.laws inside its domain against the library's model computed in the run (the explicit N-emitter Monte Carlo)"
+},
+"scaling_laws/depletion_time_clamp_against_the_unbiased_c": {
+"kind": "signature",
+"parameter_source": "chosen: a law of theory.laws inside its domain against the library's model computed in the run (the native 3D TDSE runs' unbiased c)"
+},
+"scaling_laws/ordering_error_against_the_exact_husimi_average": {
+"kind": "analytic",
+"parameter_source": "closed form: Gaussian moments of squeezed vacuum (Isserlis) and exact quadrature"
+},
+"scaling_laws/quantum_cutoff_against_the_sfa": {
+"kind": "signature",
+"parameter_source": "chosen: a law of theory.laws inside its domain against the library's model computed in the run (the undepleted SFA)"
+},
+"scaling_laws/saturation_rate_at_the_computed_saturation": {
+"kind": "signature",
+"parameter_source": "chosen: a law of theory.laws inside its domain against the library's model computed in the run (cycle-averaged ADK, 90 % depletion)"
+},
+"scaling_laws/three_step_cutoff_from_classical_returns": {
+"kind": "analytic",
+"parameter_source": "closed form: the classical return energy of electrons born at rest"
+},
+"scts_qi_hydrogen/flux_bookkeeping_of_the_starts": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"scts_qi_hydrogen/spectra_against_tsurff_documented": {
+"kind": "signature",
+"parameter_source": "chosen: documented"
+},
+"semenov2006/a_warm_absorber_turns_squeezing_into_excess_noise": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"semenov2006/both_baths_enter_rate_weighted": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"semenov2006/comparable_losses_cap_the_output_at_3_db": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"semenov2006/critically_coupled_cavity_absorbs_everything": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"semenov2006/intracavity_field_stays_within_3_db_while_the_output_can_exceed_it": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"semenov2006/output_squeezing_is_capped_by_the_escape_efficiency": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"semenov2006/resonant_leaky_cavity_is_a_beam_splitter": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"semenov2006/squeezing_bandwidth_is_set_by_the_linewidth": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"semenov2006/unwanted_loss_erodes_outgoing_nonclassicality": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"sennary2025/a_quarter_turn_switches_amplitude_and_phase_squeezing": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sennary2025/only_the_right_quadrature_reads_the_encoding": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sennary2025/the_band_supports_femtosecond_quantum_pulses": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"sennary2025/the_kerr_shear_squeezes_below_vacuum": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sennary2025/the_shear_alone_does_not_squeeze_the_amplitude": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sennary2025/the_uncertainty_follows_the_waveform": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sharapova2020/bogoliubov_identity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sharapova2020/gain_dependence_of_modes": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sharapova2020/lowgain_limit_of_the_solver": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"sharapova2020/lowgain_schmidt_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sharapova2020/separable_source_identity": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shelby1986/gawbs_phase_noise_degrades_squeezing": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"shelby1986/squeezing_survives_moderate_gawbs": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"shonfeld2026/action_alone_misses_the_lines": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shonfeld2026/edge_safe_partition_follows_the_orbits": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shonfeld2026/even_harmonics_are_the_phase_sensitive_probe": {
+"kind": "signature",
+"parameter_source": "chosen: Kr, 800 nm, 1e14 W/cm^2, signal 0.9 eV, BSV 1e9 W/cm^2 per arm (the preprint's parameters were not machine-readable)"
+},
+"shonfeld2026/family_g2_follow_the_cell_laws": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shonfeld2026/grid_expansion_is_exact_to_the_kept_order": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shonfeld2026/joint_reconstruction_suppresses_fluctuations": {
+"kind": "signature",
+"parameter_source": "chosen: Kr, 800 nm, 1e14 W/cm^2, signal 0.9 eV, BSV 1e9 W/cm^2 per arm (the preprint's parameters were not machine-readable)"
+},
+"shonfeld2026/signal_idler_amplitude_correlation": {
+"kind": "signature",
+"parameter_source": "chosen: Kr, 800 nm, 1e14 W/cm^2, signal 0.9 eV, BSV 1e9 W/cm^2 per arm (the preprint's parameters were not machine-readable)"
+},
+"shonfeld2026/stationary_phase_train_where_saddles_isolate": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shonfeld2026/tmbsv_samples_have_the_squeezed_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"shwartz2012/pair_rate_follows_phase_matching": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"silane_vibronic_coherence/modes_by_symmetry": {
+"kind": "analytic",
+"parameter_source": "the degeneracies of the tetrahedral group's vibrations (a1 + e + 2 t2)"
+},
+"silane_vibronic_coherence/multimode_beat_in_bracket": {
+"kind": "reference",
+"parameter_source": "Matselyukh et al., Nat. Phys. 18, 1206 (2022): 1.31-1.39 fs; the multimode harmonic model"
+},
+"silane_vibronic_coherence/no_imaginary_frequency": {
+"kind": "analytic",
+"parameter_source": "a minimum of the RHF surface (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"silane_vibronic_coherence/the_bases_bracket_the_measurement": {
+"kind": "reference",
+"parameter_source": "Matselyukh et al., Nat. Phys. 18, 1206 (2022); EOM-CCSD (PySCF) in two bases on the cluster"
+},
+"singh2026/asymmetry_enhancement_grows_with_the_nonlinearity": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"singh2026/asymmetry_vanishes_without_a_coherent_second_colour": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"singh2026/classical_second_colour_matches_up_to_cubic_order": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"sloan2023/breaking_the_symmetry_opens_every_q": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2023/degenerate_pair_angle_is_the_cherenkov_angle": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"sloan2023/heralded_photon_is_an_attosecond_pulse_train": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"sloan2023/hhg_keeps_the_odd_harmonic_rule": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2023/hom_dip_at_zero_delay": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"sloan2023/many_stripes_and_high_dimensional_entanglement": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2023/pair_probability_is_half_the_hhg_product": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"sloan2023/pairs_obey_the_even_q_selection_rule": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2023/per_particle_pair_probability_in_range": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"sloan2023/plasma_cancels_the_neutral_term_at_a_critical_ionization": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sloan2023/primary_cutoff_is_the_hhg_cutoff": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"sloan2023/the_emission_angle_closes_the_mismatch": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sloan2023/the_neutral_term_scales_with_pressure": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sloan2023/the_optimum_meets_the_absorption_limited_criteria": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sloan2023/the_pair_absorption_length_is_the_harmonic_mean": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sloan2023/vacuum_pair_matching_is_automatic": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sloan2025/collective_pair_rate_reaches_thousands_per_shot": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2025/conditioning_on_the_driver_entangles_the_harmonic_pair": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"sloan2025/pair_witnesses_match_the_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sloan2025/shared_classical_noise_is_not_entanglement": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"sloan2025/shot_budget_certifies_the_violation": {
+"kind": "synthetic",
+"parameter_source": "illustrative"
+},
+"sloan2025/shot_budget_scales_with_the_inverse_square_of_the_violation": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sloan2025/single_emitter_pairs_are_rare": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"sloan2025/thermal_noise_kills_the_pair_at_the_predicted_threshold": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"sofer2019/heralded_xray_photons_are_sub_poissonian": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"solid_zone_average/breakdown_field_matches_the_line_estimate": {
+"kind": "signature",
+"parameter_source": "chosen: the critical-density fields in the analysis of the library's own runs (the photoelectron and bunching runs) against the transverse average at twice the sampling"
+},
+"solid_zone_average/interband_end_meets_the_band_ceiling": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) against the band model's maximum gap"
+},
+"solid_zone_average/shares_converge_in_the_nodes": {
+"kind": "analytic",
+"parameter_source": "quadrature convergence of the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs)'s re-merge"
+},
+"solid_zone_average/zone_average_keeps_the_interband_share": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) against the certified answer of solid_clamp_share (k_perp = 0 line)"
+},
+"solids/band_basis_against_the_velocity_gauge": {
+"kind": "analytic",
+"parameter_source": "internal route: the Wannier velocity-gauge solver (solids.sbe), the same model in another gauge, basis and k grid (not an independent code)"
+},
+"solids/beyond_breakdown_shots_carry_the_bsv_extension": {
+"kind": "signature",
+"parameter_source": "chosen: ZnO, Table I"
+},
+"solids/breakdown_precedes_the_band_ceiling": {
+"kind": "signature",
+"parameter_source": "chosen: ZnO, Table I"
+},
+"solids/bulk_boundary_correspondence": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/edges_carry_the_topological_harmonic_response": {
+"kind": "signature",
+"parameter_source": "chosen: Haldane model"
+},
+"solids/haldane_chern_phase_diagram": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/hall_response_is_tknn": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/interband_emission_dominates_above_the_gap": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"solids/kane_mele_spin_chern_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/perturbative_limit_of_the_solid_response": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/rasputnyi_bsv_from_the_coherent_single_shot_response": {
+"kind": "summary",
+"parameter_source": "paper: Source Data Fig. 3 (CC BY 4.0); one shared fitted factor"
+},
+"solids/thin_film_absorption_limit": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/thin_film_maker_fringes": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/two_band_limit_reproduces_the_reference_solver": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"solids/zno_effective_mass_against_measurements": {
+"kind": "reference",
+"parameter_source": "paper: m* = 0.24 m_e (Makino et al., arXiv:cond-mat/0507009, Table I)"
+},
+"solids/zone_average_and_dephasing_set_the_carrier_density": {
+"kind": "signature",
+"parameter_source": "chosen: ZnO, Table I"
+},
+"spasibko2017/bsv_g2": {
+"kind": "quantitative",
+"parameter_source": "paper"
+},
+"spasibko2017/bsv_g3": {
+"kind": "quantitative",
+"parameter_source": "paper"
+},
+"spasibko2017/bsv_g4": {
+"kind": "quantitative",
+"parameter_source": "paper"
+},
+"spasibko2017/bsv_gn_chi2": {
+"kind": "summary",
+"parameter_source": "paper"
+},
+"spasibko2017/bsv_gn_marginalized_over_the_participation": {
+"kind": "summary",
+"parameter_source": "paper"
+},
+"spasibko2017/bsv_gn_through_source_model": {
+"kind": "summary",
+"parameter_source": "paper"
+},
+"spasibko2017/enhancement_chi2": {
+"kind": "summary",
+"parameter_source": "paper"
+},
+"spasibko2017/enhancement_n2": {
+"kind": "quantitative",
+"parameter_source": "paper"
+},
+"spasibko2017/enhancement_n3": {
+"kind": "quantitative",
+"parameter_source": "paper"
+},
+"spasibko2017/enhancement_n4": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"spasibko2017/fhg_bunching_ideal_bsv": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"stammer2025/a_single_emitter_is_antibunched": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2025/a_single_resonant_emitter_radiates_mostly_incoherently": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2025/coherent_part_is_the_semiclassical_spectrum": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"stammer2025/coherent_part_keeps_the_odd_harmonic_rule": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2025/dipole_correlation_splits_into_coherent_and_incoherent": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2025/harmonic_emission_has_first_order_coherence": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"stammer2025/many_emitters_make_the_spectrum_coherent": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"stammer2025/many_emitters_restore_classical_statistics": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2026_antibunching/antibunching_is_a_few_emitter_observable": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2026_antibunching/dilution_and_shot_scaling": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"stammer2026_antibunching/loss_invariance_of_g2": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_antibunching/witness_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_streaking/certifies_where_g2_blind": {
+"kind": "signature",
+"parameter_source": "chosen: nbar, M"
+},
+"stammer2026_streaking/phase_retrieval_round_trip": {
+"kind": "reproduction",
+"parameter_source": "paper: (phi, theta, r)"
+},
+"stammer2026_streaking/squeezed_reference_field_sensing": {
+"kind": "signature",
+"parameter_source": "chosen: r"
+},
+"stammer2026_symmetry/classical_selection_rule": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_symmetry/fluctuations_open_the_orders_3j": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_symmetry/helicity_of_the_allowed_orders": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_symmetry/helicity_zero_channel_linear_in_variance": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026_symmetry/materials_differ_in_the_allowed_set": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"stammer2026_symmetry/opened_orders_of_a_response_with_the_crystal_symmetry": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026bec/a_condensate_of_definite_number_emits_a_nearly_pure_state": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stammer2026bec/condensate_fraction_follows_the_trap_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026bec/forward_emission_does_not_distinguish_configurations": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026bec/grand_canonical_condensate_fluctuations_mix_the_state": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stammer2026bec/mixedness_peaks_near_the_critical_temperature": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stammer2026bec/mixing_destroys_squeezing_only_through_displacement_spread": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"stammer2026bec/thermal_configurations_mix_the_harmonic_state": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stammer2026bec/weak_mixing_follows_the_amplitude_spread": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"statistical_protocols/bootstrap_intervals_cover_for_matched_importance_shots": {
+"kind": "synthetic",
+"parameter_source": "chosen: synthetic experiments with an exact truth"
+},
+"statistical_protocols/node_certificate_bounds_the_error_where_the_policy_is_met": {
+"kind": "synthetic",
+"parameter_source": "chosen: synthetic experiments with an exact truth"
+},
+"statistical_protocols/prediction_scores_cover_at_the_nominal_rates": {
+"kind": "synthetic",
+"parameter_source": "chosen: synthetic experiments with an exact truth"
+},
+"statistical_protocols/trajectory_standard_errors_cover": {
+"kind": "synthetic",
+"parameter_source": "chosen: synthetic experiments with an exact truth"
+},
+"stenquist2025/even_envelopes_hide_the_entanglement_from_coincidences": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stenquist2025/odd_envelopes_make_the_channels_identifiable": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"stenquist2025/the_odd_envelope_has_zero_area": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"suman2026jc/dressed_state_shift_matches_second_order_theory": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"suman2026jc/driven_two_level_atom_emits_odd_harmonics": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"suman2026jc/harmonics_become_nonclassical_near_the_resonance": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"suman2026jc/inter_harmonic_cauchy_schwarz_violation": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"suman2026jc/mean_field_matches_the_coherent_state_of_equation_one": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"suman2026jc/multiphoton_resonance_located_three_ways": {
+"kind": "analytic",
+"parameter_source": "illustrative"
+},
+"suman2026jc/photon_number_scales_with_the_square_of_the_coupling": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"suman2026jc/the_coherent_baseline_misses_the_photon_number": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"supermodes/frame_compression_at_pump_amplitude_100": {
+"kind": "signature",
+"parameter_source": "stated before the runs: the criterion of the check"
+},
+"supermodes/gaussian_limit_is_gaussian_multimode": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"supermodes/phase_space_methods_at_short_times": {
+"kind": "reference",
+"parameter_source": "independent method: the exact Fock evolution"
+},
+"supermodes/supermodes_meet_the_fock_core": {
+"kind": "reference",
+"parameter_source": "independent method: the exact Fock-space evolution of the same Hamiltonian (qhhg.supermodes.fock_evolve)"
+},
+"supermodes/tdvp_without_truncation_is_exact": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"tan2008/six_db_exponent_advantage": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"taylor2013/measurement_rate_gain_near_squeezing_factor": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"tdcasscf/casscf_ladder_against_the_exact_helium": {
+"kind": "reference",
+"parameter_source": "published: Puchalski et al., Phys. Rev. A 101, 022505 (2020) (alpha); the nonrelativistic helium energy"
+},
+"tdcasscf/frozen_orbital_singles_are_tdcis": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdcasscf/one_orbital_is_tdhf": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"tdcasscf_ladder/active_spaces_converged_in_the_step": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1e-3 (the library's own runs (ultrafastq 3.2.0, the ladder and ground-state runs))"
+},
+"tdcasscf_ladder/cas_2_5_converged_in_the_step": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1e-3 (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"tdcasscf_ladder/energies_descend_the_ladder": {
+"kind": "analytic",
+"parameter_source": "the variational principle against helium's exact energy (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"tdcasscf_ladder/norm_at_most_1_with_the_norm_balance": {
+"kind": "analytic",
+"parameter_source": "stated before the runs: 1 + 1e-12: unitarity with an absorber (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"tdcasscf_ladder/runs_accepted_with_the_step_on_the_resolved_modes": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1e-3 (the bound of TDCASSCF.propagate) and 1 + 1e-12 (the library's own runs (ultrafastq 3.2.0, the ladder and ground-state runs))"
+},
+"tdcasscf_ladder/step_converged_1e-3": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1e-3 (the library's own runs (ultrafastq 2.25.0, the independent-code runs))"
+},
+"tdcis_argon_channels/channel_runs_physical": {
+"kind": "analytic",
+"parameter_source": "probability conservation, stated before the runs (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"tdcis_argon_channels/l_max_partner_within_tolerance": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 15 % (the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdcis_xenon_hhg/e_cut_partners_within_1db": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1 dB (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"tdcis_xenon_hhg/hartree_fock_kernel_finite_at_high_multipoles": {
+"kind": "analytic",
+"parameter_source": "n/a: the boundary term in extended precision"
+},
+"tdcis_xenon_hhg/rmt_cross_sections_scored": {
+"kind": "reference",
+"parameter_source": "external reference: the shipped TDCIS curves of xenon (which the weak-pulse runs reproduce within 0.06 eV) against RMT (git b8090be) run on the cluster: the operator's cross-sections of its base runs, stored outputs, no library computation"
+},
+"tdcis_xenon_hhg/rmt_field_is_the_library_pulse": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 1e-3 of E0 (RMT on the cluster)"
+},
+"tdcis_xenon_hhg/rmt_ground_population_agrees": {
+"kind": "reference",
+"parameter_source": "external reference: TDCIS of xenon with interchannel coupling (ultrafastq 2.24.0 on the cluster) against RMT (git b8090be, model cis_equivalent) run on the cluster with the same pulse: RMT's dipole read by external_outputs.read_rmt, its sign fixed by its weak-pulse runs, stored outputs; 1 % chosen"
+},
+"tdcis_xenon_hhg/rmt_reader_accepts_the_mid_step_field": {
+"kind": "synthetic",
+"parameter_source": "chosen: a synthetic RMT run with the mid-step field"
+},
+"tdcis_xenon_hhg/rmt_strong_field_run_feasible": {
+"kind": "reproduction",
+"parameter_source": "the run as specified, within the limit of 20,000 core-h (RMT on the cluster)"
+},
+"tdcis_xenon_hhg/runs_at_2p2_um_below_saturation": {
+"kind": "signature",
+"parameter_source": "stated before the runs: at least half the ground state (the library's own runs (ultrafastq 3.1.3, the convergence-partner runs))"
+},
+"tdcis_xenon_hhg/strong_field_runs_numerically_sound": {
+"kind": "analytic",
+"parameter_source": "probability conservation and the Krylov bound, stated before the runs (the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdcis_xenon_hhg/weak_route_reproduces_the_shipped_curves": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: 1 eV and 2 eV against the shipped curves (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"tddft_adapters/kick_cross_section_meets_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"tddft_adapters/octopus_and_salmon_files_round_trip": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tddft_adapters/runners_write_the_cell_cases": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"tddft_lines/octopus_ground_states_at_the_pseudopotentials_levels": {
+"kind": "reference",
+"parameter_source": "external reference: the all-electron levels of the ONCVPSP records of the PseudoDojo table ONCVPSP-LDA-PDv0.4 (van Setten et al., Comput. Phys. Commun. 226, 39 (2018)); Octopus 15.1, run on the cluster; the acceptance of a ground state (1e-4 hartree) stated before the runs, the tolerance 5e-4 hartree stated after the runs"
+},
+"tddft_lines/radial_pseudo_atom_accounts_for_both_codes": {
+"kind": "reference",
+"parameter_source": "external references: Octopus 15.1 and SALMON 2.2.2, run on the cluster, against the radial solution of the same pseudo-atoms (docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/local.py); stated after the runs: 2e-3 and 5e-4 hartree"
+},
+"tddft_lines/runner_inputs_valid": {
+"kind": "reproduction",
+"parameter_source": "the settings Octopus 15.1 and SALMON 2.2.2 rejected on the cluster, against the runners' inputs"
+},
+"tddft_lines/six_lines_ran_and_read_back": {
+"kind": "reproduction",
+"parameter_source": "stated before the runs: every line runs; Octopus 15.1 and SALMON 2.2.2 on the cluster"
+},
+"tdse3d_against_qprop/absorber_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 0.5 dB (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md; the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdse3d_against_qprop/capped_ends_lie_beyond_the_output_headroom": {
+"kind": "signature",
+"parameter_source": "chosen: the output sampling of the native 3D TDSE runs' workers (220 per cycle) against the headroom"
+},
+"tdse3d_against_qprop/ensembles_with_the_output_by_the_headroom_match_qprop": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.15.1, the headroom and replica runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_qprop/native_node_ensembles_match_qprop": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.8.2, the native 3D TDSE runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_qprop/native_partners_within_1db": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 1 dB (the library's own runs (ultrafastq 2.20.0, the QRS, SCID and GPU runs; the converged-plateau runs with 2.22.0))"
+},
+"tdse3d_against_qprop/native_photoelectrons_match_qprop": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.8.2, the native 3D TDSE runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_qprop/native_rows_match_qprop_at_220_samples": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.8.2, the native 3D TDSE runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_qprop/native_saturation_matches_qprop": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.8.2, the native 3D TDSE runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_qprop/qprop_references_reproduce": {
+"kind": "reproduction",
+"parameter_source": "external reference: Qprop 3.2 rebuilt on the cluster from its tarball with the recorded commands (the headroom and replica runs of 2026-10-15) against its stored outputs, no library computation"
+},
+"tdse3d_against_qprop/velocity_rows_with_the_output_by_the_headroom_match_qprop": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.15.1, the headroom and replica runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_against_scid/native_agrees_with_scid_tdse": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.20.0 on the cluster) against SCID-TDSE (commit 4efacf32) run on the cluster, stored outputs, no library computation"
+},
+"tdse3d_against_scid/scid_converged": {
+"kind": "signature",
+"parameter_source": "chosen: 1e-4 in the ground population (SCID-TDSE's partners)"
+},
+"tdse3d_clamp_factor/argon_ends_at_the_finest_step_lie_beyond_the_cutoff": {
+"kind": "reference",
+"parameter_source": "external reference: Qprop 3.2 stored outputs of the Qprop noble-gas runs, no library computation"
+},
+"tdse3d_clamp_factor/hydrogen_c_stable_across_eight_replicas": {
+"kind": "signature",
+"parameter_source": "chosen: c within +-0.1 (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs), the 400-sample bunching runs)"
+},
+"tdse3d_clamp_factor/hydrogen_c_stable_across_four_replicas": {
+"kind": "signature",
+"parameter_source": "chosen: c within +-0.1 (the library's own runs (ultrafastq 2.15.1, the headroom and replica runs))"
+},
+"tdse3d_clamp_factor/hydrogen_level_certified_by_eight_replicas": {
+"kind": "signature",
+"parameter_source": "chosen: the certificate policy's tolerance of the end, one order (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs), the 400-sample bunching runs)"
+},
+"tdse3d_clamp_factor/strong_node_at_1p16e15_certified": {
+"kind": "signature",
+"parameter_source": "stated before the runs: both partners within 0.1 order of the base, measured alike (the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdse3d_clamp_factor/xenon_c_in_the_band_from_replicas_3_and_4": {
+"kind": "signature",
+"parameter_source": "chosen: the band of the single-mode models (the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdse3d_clamp_factor/xenon_c_in_the_band_from_two_replicas": {
+"kind": "signature",
+"parameter_source": "chosen: the band of the single-mode models (the library's own runs (ultrafastq 2.22.0, the converged-plateau runs))"
+},
+"tdse3d_clamp_factor/xenon_level_certified_by_four_replicas": {
+"kind": "signature",
+"parameter_source": "stated before the runs: the certificate policy's one order for the larger replicas (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md; the library's own runs (ultrafastq 2.24.0, the xenon, RMT and absorber runs))"
+},
+"tdse3d_hydrogen/adk_ionization_within_factor_two": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_hydrogen/ati_peaks_are_spaced_by_the_photon_energy": {
+"kind": "reference",
+"parameter_source": "external reference: Qprop 3.2 stored outputs (this work), no library computation"
+},
+"tdse3d_hydrogen/cutoff_ends_match_3d_adk": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_hydrogen/cutoff_ends_match_3d_ppt_exact": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_hydrogen/ppt_ionization_matches_3d": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_hydrogen/ppt_saturation_intensity_matches_3d": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_hydrogen/the_1d_atom_overionizes": {
+"kind": "signature",
+"parameter_source": "external reference: Qprop 3.2 stored outputs (this work) against the library's stored 1D TDSE ionization, no library computation"
+},
+"tdse3d_hydrogen/the_depletion_time_argument_gives_c": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"tdse3d_kernels_and_fields/bsv_electron_number_bunching": {
+"kind": "analytic",
+"parameter_source": "chosen: 2 % (the perturbative moment ratio)"
+},
+"tdse3d_kernels_and_fields/bsv_quadrature_converged_in_the_nodes": {
+"kind": "signature",
+"parameter_source": "chosen: 1e-3"
+},
+"tdse3d_kernels_and_fields/bsv_two_photon_peak_enhancement": {
+"kind": "analytic",
+"parameter_source": "chosen: 2 % (the perturbative moment ratio)"
+},
+"tdse3d_kernels_and_fields/cyclic_reduction_solves_the_crank_nicolson_systems": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_kernels_and_fields/fast_velocity_kernel_is_bit_identical": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_kernels_and_fields/orthogonal_two_colour_selection_rules": {
+"kind": "signature",
+"parameter_source": "chosen: 5e-3 and 5e-2 at 10 cycles; the dynamical symmetry"
+},
+"tdse3d_kernels_and_fields/parallel_two_colour_matches_the_linear_solver": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_kernels_and_fields/velocity_kernel_timing_documented": {
+"kind": "signature",
+"parameter_source": "documented (a measured timing)"
+},
+"tdse3d_kernels_and_fields/weak_second_colour_gives_first_order_even_harmonics": {
+"kind": "analytic",
+"parameter_source": "chosen: 2 % (first order in the second colour)"
+},
+"tdse3d_kernels_and_fields/xp_batch_matches_the_numba_batch": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/adjoint_gradient_equals_finite_differences": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/batched_shots_equal_their_single_runs": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/bicircular_selection_rules_and_helicities": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/circular_driver_keeps_only_the_fundamental": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/irecs_absorbs_an_outgoing_wavepacket": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/irecs_bound_states_are_exact_and_scaling_invariant": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/irecs_strong_field_against_a_large_box": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/jax_backend_agrees_with_numba": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_methods/polarized_solver_symmetries": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tdse3d_native/energies_match_qprop_discretization": {
+"kind": "reference",
+"parameter_source": "independent code: Qprop 3.2 imaginary-time 1s energies (stored reference qprop_1s_energies)"
+},
+"tdse3d_native/energy_convergence_orders": {
+"kind": "analytic",
+"parameter_source": "closed form: -1/(2 n^2)"
+},
+"tdse3d_native/gauge_invariance_acceleration": {
+"kind": "analytic",
+"parameter_source": "gauge invariance"
+},
+"tdse3d_native/gauge_invariance_depletion": {
+"kind": "analytic",
+"parameter_source": "gauge invariance"
+},
+"tdse3d_native/norm_conserved_length_gauge": {
+"kind": "analytic",
+"parameter_source": "unitarity"
+},
+"tdse3d_native/norm_conserved_velocity_gauge": {
+"kind": "analytic",
+"parameter_source": "unitarity"
+},
+"tdse3d_native/one_photon_rate_matches_stobbe": {
+"kind": "analytic",
+"parameter_source": "closed form: Stobbe cross-section of H(1s)"
+},
+"tdse3d_native/qprop_row_1e14_depletion": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_native/qprop_row_1e14_end": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_native/qprop_row_1e14_plateau": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), this work"
+},
+"tdse3d_native/static_rate_matches_exact_F0.08": {
+"kind": "analytic",
+"parameter_source": "exact static rates of hydrogen (strong_field.ionization_rates)"
+},
+"tdse3d_native/static_rate_matches_exact_F0.10": {
+"kind": "analytic",
+"parameter_source": "exact static rates of hydrogen (strong_field.ionization_rates)"
+},
+"tdse3d_native/tsurff_beta_one_photon": {
+"kind": "analytic",
+"parameter_source": "closed form: beta = 2 for 1s -> p"
+},
+"tdse3d_native/tsurff_one_photon_peak": {
+"kind": "analytic",
+"parameter_source": "energy conservation: omega - Ip"
+},
+"tdse3d_native/tsurff_yield_balance": {
+"kind": "analytic",
+"parameter_source": "probability conservation"
+},
+"tdse3d_native/vector_potential_reproduces_field": {
+"kind": "analytic",
+"parameter_source": "closed form"
+},
+"tdse3d_saturation/argon_energy_matches_the_native_fedvr": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), the Qprop noble-gas runs; Tong-Lin potential"
+},
+"tdse3d_saturation/argon_length_gauge_saturation_confirms_the_velocity_gauge": {
+"kind": "reference",
+"parameter_source": "external reference: the native 3D TDSE (ultrafastq 2.8.2, the native 3D TDSE runs) against Qprop 3.2 (the 3D hydrogen ensemble runs and Qprop noble-gas runs), stored outputs, no library computation"
+},
+"tdse3d_saturation/argon_ppt_p_saturates_below_the_3d_atom": {
+"kind": "reference",
+"parameter_source": "independent code: 3D TDSE (Qprop 3.2), the Qprop noble-gas runs (its I_sat confirmed by the native solver in the native 3D TDSE runs); the library's saturation intensity computed in the run"
+},
+"tdse3d_saturation/calibrated_maps_reproduce_their_3d_curves": {
+"kind": "signature",
+"parameter_source": "fitted: the packaged calibration maps against the native 3D curves they were fitted to (the native 3D TDSE runs of 2026-10-09)"
+},
+"tdse3d_saturation/ends_measured_below_saturation_at_1600_nm": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.15.1, the headroom and replica runs)"
+},
+"tdse3d_saturation/ppt_p_saturates_below_the_3d_noble_gases": {
+"kind": "signature",
+"parameter_source": "chosen: the library's native 3D TDSE (the native 3D TDSE runs of 2026-10-09) against its ppt_p rate computed in the run (not an independent code)"
+},
+"tdse3d_saturation/saturation_unchanged_by_the_headroom_points": {
+"kind": "reproduction",
+"parameter_source": "the library's own runs: the native 3D TDSE runs (ultrafastq 2.8.2) and the headroom and replica runs"
+},
+"tdse3d_saturation/the_800_nm_map_transfers_to_1600_nm": {
+"kind": "signature",
+"parameter_source": "chosen: 2 % in I_sat and 5 % in depletion, stated before the runs (the library's own runs (ultrafastq 2.15.1, the headroom and replica runs))"
+},
+"tdse3d_saturation/the_8_cycle_map_predicts_other_pulses": {
+"kind": "signature",
+"parameter_source": "chosen: the 8-cycle, 800 nm map against native 3D curves it was not fitted to (the native 3D TDSE runs of 2026-10-09)"
+},
+"tdse3d_saturation/the_velocity_gauge_artefact_is_reproduced_natively": {
+"kind": "signature",
+"parameter_source": "chosen: the native solver at Qprop's grid and step"
+},
+"tdse3d_saturation/the_velocity_gauge_depletion_error_falls_with_the_step": {
+"kind": "signature",
+"parameter_source": "chosen: the native solver at Qprop's grid and step"
+},
+"tdse3d_saturation/tong_lin_levels_against_the_measured_ionization_potentials": {
+"kind": "reference",
+"parameter_source": "paper: measured ionization potentials as tabulated by Tong and Lin, J. Phys. B 38, 2593 (2005)"
+},
+"terrasson2026/asymmetric_band_follows_from_a_symmetric_efficiency_uncertainty": {
+"kind": "calibrated",
+"parameter_source": "paper"
+},
+"terrasson2026/bright_channel_implies_lower_efficiency": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"terrasson2026/bright_squeezing_exceeds_earlier_pulsed_reports": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"terrasson2026/efficiency_needed_for_six_decibels": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"terrasson2026/measured_and_generated_squeezing_imply_one_efficiency": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"terrasson2026/microscopy_gain_and_dose_saving": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"theidel2024/cauchy_schwarz_violation_multipath": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"theidel2024/displaced_squeezed_state": {
+"kind": "signature",
+"parameter_source": "chosen: synthetic dipole, coupling 1.5e-4"
+},
+"theidel2024/low_schmidt_number": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theidel2024/rank_one_state_at_cauchy_schwarz_boundary": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theidel2026/heralded_sub_poissonian": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"theidel2026/qng_depth_near_bound": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"theidel2026/qng_witnessed": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"thekkadath2024/commuting_generators_no_correction": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"thekkadath2024/gain_induced_group_delay": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"thekkadath2024/magnus2_improves_on_first_order": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"thekkadath2024/magnus_ratio_linear_in_gain": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/autodiff_laplacians_of_polynomials_are_exact": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/autodiff_sfa_functional_and_its_laplacian": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/certificates_converge_and_flag_exhausted_schedules": {
+"kind": "arithmetic",
+"parameter_source": "n/a"
+},
+"theory_core/collective_decomposition_against_the_monte_carlo": {
+"kind": "signature",
+"parameter_source": "chosen: 50 random driver samples and emitter phases"
+},
+"theory_core/continued_sfa_is_holomorphic": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/continued_sfa_is_the_sfa_on_the_real_section": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/field_map_complex_field_is_real_on_the_real_section": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/harmonic_mixture_is_exact_for_a_beam_splitter": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/husimi_quadrature_gives_the_antinormal_moment": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/hutchinson_laplacian_is_exact_for_a_diagonal_hessian": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/jet_reproduces_the_propagation_level": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/jet_share_obeys_the_generalized_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/moyal_series_terminates_for_k_photon_observables": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/multimode_truncated_wigner_is_exact_for_quadratic_dynamics": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/open_qed_without_jumps_is_the_closed_engine": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/positive_p_samples_reproduce_normal_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/second_order_closure_against_third_order_cumulants": {
+"kind": "signature",
+"parameter_source": "chosen: the paper's two-level emitter (gap 8 omega, Rabi frequency 2 omega, two-cycle flat pulse), coupling 5e-3, 192 branches"
+},
+"theory_core/third_order_diagnostic_flags_the_kerr_failure": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"theory_core/wigner_series_reproduces_thermal_moments": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tip_emission/multiphoton_limit_of_metal_emission": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tip_emission/operating_point_stays_ambiguous_with_bandwidth": {
+"kind": "signature",
+"parameter_source": "chosen: tungsten, 1600 nm, 9 % bandwidth (25 fs)"
+},
+"tip_emission/strong_field_limit_of_metal_emission": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tip_emission/surface_reflection_raises_the_effective_nonlinearity": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"tip_emission/tip_statistics_multiphoton_limit_is_the_gamma_mixed_poisson_law": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"topology_statistics2026/counting_estimator_closed_forms": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"topology_statistics2026/dark_mode_divergence_is_visible": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"topology_statistics2026/invariant_matches_the_closed_form": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"topology_statistics2026_cavity/cavity_reduces_to_free_space": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"topology_statistics2026_cavity/no_fluctuations_gives_a_coherent_state": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"topology_statistics2026_cavity/output_coupling_trade": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"trajectory_estimators/equal_weight_draws_unchanged": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"trajectory_estimators/stratified_and_qmc_importance_reduce_the_spread": {
+"kind": "signature",
+"parameter_source": "chosen: 0.1 and 0.2"
+},
+"trajectory_estimators/twin_beam_and_unequal_weight_estimators_are_unbiased": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"tsang2016/direct_imaging_loses_information_as_the_sources_merge": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"tsang2016/mode_sorting_keeps_a_quarter_per_sigma_squared": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"tse2019/generated_and_detected_squeezing_imply_the_losses": {
+"kind": "inference",
+"parameter_source": "paper"
+},
+"tse2019/range_gain_gives_the_reported_detection_rate": {
+"kind": "arithmetic",
+"parameter_source": "paper"
+},
+"tse2019/the_range_gains_less_than_the_shot_noise": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"tse2019/the_source_is_nearly_pure": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"two_centre_minimum_3d/aligned_minimum_reproduced": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs) against the local aligned runs (molecules)"
+},
+"two_centre_minimum_3d/minimum_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: two orders (the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs))"
+},
+"two_colour_even_harmonics/induced_even_harmonics_are_the_2w_response": {
+"kind": "signature",
+"parameter_source": "chosen: the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs), the phase average of the difference to the eps = 0 run"
+},
+"two_colour_even_harmonics/measurement_linear_windowed_and_converged": {
+"kind": "signature",
+"parameter_source": "stated before the runs: 10 %, 20 % and 20 % (the library's own runs (ultrafastq 2.16.0, the 400-sample bunching runs))"
+},
+"two_colour_even_harmonics/norm_conserved": {
+"kind": "analytic",
+"parameter_source": "unitarity (the library's own runs (ultrafastq 2.12.9, the photoelectron and bunching runs))"
+},
+"ulanov2015/amplification_restores_entanglement": {
+"kind": "signature",
+"parameter_source": "illustrative"
+},
+"ulanov2015/the_amplified_state_is_an_equivalent_squeezed_state": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ulanov2015/the_amplifier_is_bounded_by_normalizability": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"ulanov2015/the_effective_channel_is_better": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"uppe_against_luna/envelope_cell_against_luna_at_rtol_1e11": {
+"kind": "reference",
+"parameter_source": "external reference: Luna.jl at relative tolerances of 1e-11 and 1e-12, run on the cluster; stated before the runs: 2e-4, 2e-5 and 0.2 dB"
+},
+"uppe_against_luna/envelope_limit_against_luna_at_rtol_1e9": {
+"kind": "reference",
+"parameter_source": "external reference: the library's UPPE (ultrafastq 2.22.0 on the cluster) against Luna.jl v0.6.2 at rtol 1e-8, 1e-9 and 1e-10 run on the cluster with the driver of the TDCIS, UPPE and orbit runs, stored outputs, no library computation"
+},
+"uppe_against_luna/gas_cell_band": {
+"kind": "signature",
+"parameter_source": "chosen: documented (the library's own runs (ultrafastq 2.22.0, the TDCIS, UPPE and orbit runs))"
+},
+"vector_tdcis/argon_bell_value_reduced_documented": {
+"kind": "signature",
+"parameter_source": "documented (converged: 0.05 and 10 %)"
+},
+"vector_tdcis/circular_field_is_the_3d_tdse": {
+"kind": "reference",
+"parameter_source": "independent method: the 3D TDSE in all (l, m) (tdse3d.polarized), its split-step order"
+},
+"vector_tdcis/helicities_are_mirror_images": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"vector_tdcis/z_field_is_the_m_conserving_tdcis": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"vibronic_sih4/diagonal_model_is_the_harmonic_layer": {
+"kind": "reference",
+"parameter_source": "independent method: nuclear_motion.HarmonicSurfaces"
+},
+"vibronic_sih4/jahn_teller_couplings_are_the_holes": {
+"kind": "signature",
+"parameter_source": "documented: 10 % (the EOM-CCSD scans of the independent-code runs)"
+},
+"vibronic_sih4/mode_groups_converged_in_the_basis": {
+"kind": "signature",
+"parameter_source": "chosen: 1e-2"
+},
+"vibronic_sih4/mpo_is_the_vibronic_hamiltonian": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"vibronic_sih4/mps_follows_the_dense_vector": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"vibronic_sih4/shared_hole_keeps_the_coherence": {
+"kind": "signature",
+"parameter_source": "chosen: 0.75"
+},
+"vogel2000/squeezed_vacuum_has_a_negative_minor": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"vogel2000/thermal_and_coherent_light_do_not": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"vrakking2021/single_channel_ion_is_pure": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"vrakking2021/two_channels_with_distinct_electron_spectra_mix_the_ion": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"wang2025/carrier_phase_noise_is_path_blind": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"wang2025/intensity_noise_selects_the_short_path": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"wang2025/long_path_phase_is_most_intensity_sensitive": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"wang2025/positive_p_marginal_matches_equation_18": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"wang2025/positive_p_marginal_of_a_coherent_state_has_unit_width": {
+"kind": "analytic",
+"parameter_source": "paper"
+},
+"wang2025/quadrature_noise_of_amplitude_squeezed_light_barely_distinguishes_the_paths": {
+"kind": "signature",
+"parameter_source": "paper"
+},
+"wang2025/quadrature_variances_match_table_one": {
+"kind": "reference",
+"parameter_source": "paper"
+},
+"xuv_tdcis_and_sbe_methods/admm_nonnegative_and_sparse": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"xuv_tdcis_and_sbe_methods/arnoldi_keeps_the_inner_norm_of_irecs": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"xuv_tdcis_and_sbe_methods/capillary_eh11_loss_and_coupling": {
+"kind": "analytic",
+"parameter_source": "published: Marcatili and Schmeltzer (1964); Abrams (1972); Malitson (1965)"
+},
+"xuv_tdcis_and_sbe_methods/henke_f1_from_f2_by_kramers_kronig": {
+"kind": "reference",
+"parameter_source": "published: the Henke tables (CXRO), f1 and f2 as tabulated"
+},
+"xuv_tdcis_and_sbe_methods/irecs_tdcis_cross_sections_of_hydrogen": {
+"kind": "analytic",
+"parameter_source": "n/a"
+},
+"xuv_tdcis_and_sbe_methods/irecs_tdcis_of_neon_against_the_cap": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"xuv_tdcis_and_sbe_methods/sbe_hartree_term": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"xuv_tdcis_and_sbe_methods/supercell_sbe_is_the_k_space_sbe": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"xuv_tdcis_and_sbe_methods/velocity_gauge_tdcis_of_one_electron_is_the_length_gauge": {
+"kind": "analytic",
+"parameter_source": "chosen: the parameters stated in the check"
+},
+"yi2025/bridge_generates_squeezing": {
+"kind": "signature",
+"parameter_source": "chosen: kappa_p, kappa_c"
+},
+"yi2025/genuine_cs_violation_multipath": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"yi2025/near_resonant_strongest": {
+"kind": "signature",
+"parameter_source": "chosen: Omega, Delta grid"
+},
+"yi2025/pump_control_growth": {
+"kind": "signature",
+"parameter_source": "chosen"
+},
+"yi2025/single_squeezed_supermode": {
+"kind": "analytic",
+"parameter_source": "chosen: coupling_pair"
+},
+"zhang2026/order_zero_splitting_is_half_normal": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"zhang2026/rms_splitting_is_rabi_times_sqrt_two_n_plus_one": {
+"kind": "analytic",
+"parameter_source": "chosen"
+},
+"zhang2026/splitting_grows_with_the_ati_order": {
+"kind": "signature",
+"parameter_source": "chosen"
+}
+}

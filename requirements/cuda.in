@@ -1,0 +1,3 @@
+# The GPU environment of the CUDA image (docker/Dockerfile.cuda), on top of the validation environment.
+jax[cuda12]>=0.4
+cupy-cuda12x>=13

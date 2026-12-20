@@ -1,0 +1,28 @@
+{
+ "axes": {
+  "order": {
+   "unit": "",
+   "values": [
+    2.0,
+    3.0,
+    4.0
+   ]
+  }
+ },
+ "counting": [
+  0.002,
+  0.003,
+  0.007
+ ],
+ "description": "g^(n) of the post-selected pseudo-coherent source (Methods)",
+ "digitization": null,
+ "kind": "measured",
+ "name": "pseudocoherent_g_n",
+ "systematic": null,
+ "unit": "",
+ "values": [
+  1.01,
+  1.02,
+  1.1
+ ]
+}

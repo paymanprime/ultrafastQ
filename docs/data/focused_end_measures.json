@@ -1,0 +1,1641 @@
+{
+ "source": "docs/focused_end_measures.py",
+ "band_db": [
+  20.0,
+  30.0,
+  0.5
+ ],
+ "800nm": {
+  "closed shell (ppt_p)|0.35|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 54.11146875,
+    "falling_envelope": 49.737562499999996,
+    "band": 52.52853125
+   },
+   "full": {
+    "crossing": 53.98649999999999,
+    "falling_envelope": 49.9875,
+    "band": 52.82607589285714
+   }
+  },
+  "closed shell (ppt_p)|0.35|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 27.243187499999998,
+    "falling_envelope": 25.368656249999997,
+    "band": 27.612142857142857
+   },
+   "full": {
+    "crossing": 27.243187499999998,
+    "falling_envelope": 25.368656249999997,
+    "band": 27.534781249999998
+   }
+  },
+  "closed shell (ppt_p)|0.5|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 52.23693749999999,
+    "falling_envelope": 51.7370625,
+    "band": 54.2364375
+   },
+   "full": {
+    "crossing": 54.2364375,
+    "falling_envelope": 52.23693749999999,
+    "band": 54.51612946428571
+   }
+  },
+  "closed shell (ppt_p)|0.5|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 35.7410625,
+    "falling_envelope": 35.366156249999996,
+    "band": 35.77081696428571
+   },
+   "full": {
+    "crossing": 35.616093750000005,
+    "falling_envelope": 35.2411875,
+    "band": 35.71130803571428
+   }
+  },
+  "closed shell (ppt_p)|0.7|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 55.986,
+    "falling_envelope": 53.98649999999999,
+    "band": 55.34925446428573
+   },
+   "full": {
+    "crossing": 56.36090625,
+    "falling_envelope": 54.11146875,
+    "band": 55.7896205357143
+   }
+  },
+  "closed shell (ppt_p)|0.7|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 42.364406249999995,
+    "falling_envelope": 41.73956249999999,
+    "band": 42.4774732142857
+   },
+   "full": {
+    "crossing": 42.239437499999994,
+    "falling_envelope": 41.2396875,
+    "band": 42.34060267857142
+   }
+  },
+  "closed shell (ppt_p)|0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 48.237937499999994,
+    "falling_envelope": 46.11346874999999,
+    "band": 47.785669642857144
+   },
+   "full": {
+    "crossing": 49.9875,
+    "falling_envelope": 47.86303124999999,
+    "band": 49.136522321428565
+   }
+  },
+  "closed shell (ppt_p)|0.35|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 27.243187499999998,
+    "falling_envelope": 26.7433125,
+    "band": 27.237236607142854
+   },
+   "full": {
+    "crossing": 27.243187499999998,
+    "falling_envelope": 26.7433125,
+    "band": 27.22533482142857
+   }
+  },
+  "closed shell (ppt_p)|0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 51.986999999999995,
+    "falling_envelope": 48.237937499999994,
+    "band": 51.27884374999999
+   },
+   "full": {
+    "crossing": 52.111968749999996,
+    "falling_envelope": 49.737562499999996,
+    "band": 51.99890178571429
+   }
+  },
+  "closed shell (ppt_p)|0.5|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 31.7420625,
+    "falling_envelope": 31.242187499999996,
+    "band": 31.938441964285715
+   },
+   "full": {
+    "crossing": 31.61709375,
+    "falling_envelope": 31.242187499999996,
+    "band": 31.87893303571429
+   }
+  },
+  "closed shell (ppt_p)|0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 56.11096875,
+    "falling_envelope": 55.7360625,
+    "band": 54.52803125
+   },
+   "full": {
+    "crossing": 53.98649999999999,
+    "falling_envelope": 52.111968749999996,
+    "band": 53.974598214285706
+   }
+  },
+  "closed shell (ppt_p)|0.7|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 38.36540624999999,
+    "falling_envelope": 37.86553125,
+    "band": 38.395160714285716
+   },
+   "full": {
+    "crossing": 38.2404375,
+    "falling_envelope": 37.86553125,
+    "band": 38.34160267857143
+   }
+  },
+  "closed shell (ppt_p)|0.35|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 54.361406249999995,
+    "falling_envelope": 53.98649999999999,
+    "band": 55.31354910714286
+   },
+   "full": {
+    "crossing": 54.361406249999995,
+    "falling_envelope": 53.98649999999999,
+    "band": 55.718209821428566
+   }
+  },
+  "closed shell (ppt_p)|0.35|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 29.2426875,
+    "falling_envelope": 28.742812499999996,
+    "band": 28.909437499999996
+   },
+   "full": {
+    "crossing": 29.11771875,
+    "falling_envelope": 27.618093749999993,
+    "band": 28.87373214285714
+   }
+  },
+  "closed shell (ppt_p)|0.5|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 54.61134374999999,
+    "falling_envelope": 54.2364375,
+    "band": 58.27709374999999
+   },
+   "full": {
+    "crossing": 54.61134374999999,
+    "falling_envelope": 54.2364375,
+    "band": 58.84242857142857
+   }
+  },
+  "closed shell (ppt_p)|0.5|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 35.7410625,
+    "falling_envelope": 35.366156249999996,
+    "band": 35.77676785714285
+   },
+   "full": {
+    "crossing": 35.616093750000005,
+    "falling_envelope": 35.366156249999996,
+    "band": 35.71130803571428
+   }
+  },
+  "closed shell (ppt_p)|0.7|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 54.7363125,
+    "falling_envelope": 54.361406249999995,
+    "band": 59.75886607142857
+   },
+   "full": {
+    "crossing": 62.35940624999999,
+    "falling_envelope": 54.361406249999995,
+    "band": 60.2646919642857
+   }
+  },
+  "closed shell (ppt_p)|0.7|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 41.489625,
+    "falling_envelope": 40.489875,
+    "band": 41.39441071428572
+   },
+   "full": {
+    "crossing": 41.36465625,
+    "falling_envelope": 40.489875,
+    "band": 41.30514732142857
+   }
+  },
+  "closed shell (ppt_p)|0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 49.862531249999996,
+    "falling_envelope": 47.988,
+    "band": 49.58283928571429
+   },
+   "full": {
+    "crossing": 50.2374375,
+    "falling_envelope": 48.362906249999995,
+    "band": 50.51712946428571
+   }
+  },
+  "closed shell (ppt_p)|0.35|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 27.11821875,
+    "falling_envelope": 26.493374999999997,
+    "band": 26.94564285714285
+   },
+   "full": {
+    "crossing": 27.11821875,
+    "falling_envelope": 25.7435625,
+    "band": 26.933741071428564
+   }
+  },
+  "closed shell (ppt_p)|0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 53.86153125,
+    "falling_envelope": 50.11246875,
+    "band": 54.34950446428572
+   },
+   "full": {
+    "crossing": 52.111968749999996,
+    "falling_envelope": 50.11246875,
+    "band": 53.409263392857135
+   }
+  },
+  "closed shell (ppt_p)|0.5|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 31.492125,
+    "falling_envelope": 31.117218749999996,
+    "band": 31.765866071428572
+   },
+   "full": {
+    "crossing": 31.492125,
+    "falling_envelope": 31.117218749999996,
+    "band": 31.75991517857143
+   }
+  },
+  "closed shell (ppt_p)|0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 60.60984375,
+    "falling_envelope": 59.98499999999999,
+    "band": 60.925241071428566
+   },
+   "full": {
+    "crossing": 60.60984375,
+    "falling_envelope": 58.2354375,
+    "band": 60.41941517857142
+   }
+  },
+  "closed shell (ppt_p)|0.7|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 38.36540624999999,
+    "falling_envelope": 37.990500000000004,
+    "band": 38.53798214285715
+   },
+   "full": {
+    "crossing": 38.36540624999999,
+    "falling_envelope": 37.990500000000004,
+    "band": 38.490375
+   }
+  },
+  "s-state ADK|0.35|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 68.2329375,
+    "falling_envelope": 63.984,
+    "band": 67.88183482142857
+   },
+   "full": {
+    "crossing": 66.35840625,
+    "falling_envelope": 64.483875,
+    "band": 68.55428571428573
+   }
+  },
+  "s-state ADK|0.35|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 37.61559375,
+    "falling_envelope": 37.11571875,
+    "band": 37.63939732142857
+   },
+   "full": {
+    "crossing": 37.490624999999994,
+    "falling_envelope": 37.11571875,
+    "band": 37.562035714285706
+   }
+  },
+  "s-state ADK|0.5|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 70.2324375,
+    "falling_envelope": 65.85853125,
+    "band": 70.42881696428573
+   },
+   "full": {
+    "crossing": 70.98225,
+    "falling_envelope": 64.10896875,
+    "band": 70.18483035714286
+   }
+  },
+  "s-state ADK|0.5|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 42.61434375,
+    "falling_envelope": 42.239437499999994,
+    "band": 42.75716517857142
+   },
+   "full": {
+    "crossing": 42.61434375,
+    "falling_envelope": 42.239437499999994,
+    "band": 42.763116071428556
+   }
+  },
+  "s-state ADK|0.7|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 72.60684375000001,
+    "falling_envelope": 66.2334375,
+    "band": 74.30879910714285
+   },
+   "full": {
+    "crossing": 74.35640624999999,
+    "falling_envelope": 67.983,
+    "band": 74.08861607142856
+   }
+  },
+  "s-state ADK|0.7|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 56.36090625,
+    "falling_envelope": 54.486374999999995,
+    "band": 56.50372767857142
+   },
+   "full": {
+    "crossing": 56.36090625,
+    "falling_envelope": 54.361406249999995,
+    "band": 56.34305357142856
+   }
+  },
+  "s-state ADK|0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 62.23443749999999,
+    "falling_envelope": 59.98499999999999,
+    "band": 63.06161160714286
+   },
+   "full": {
+    "crossing": 62.23443749999999,
+    "falling_envelope": 59.86003124999999,
+    "band": 62.31774999999999
+   }
+  },
+  "s-state ADK|0.35|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 33.36665625,
+    "falling_envelope": 32.991749999999996,
+    "band": 33.47377232142856
+   },
+   "full": {
+    "crossing": 33.36665625,
+    "falling_envelope": 32.991749999999996,
+    "band": 33.42021428571427
+   }
+  },
+  "s-state ADK|0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 66.483375,
+    "falling_envelope": 65.98349999999999,
+    "band": 67.92349107142857
+   },
+   "full": {
+    "crossing": 66.10846875,
+    "falling_envelope": 64.2339375,
+    "band": 67.75091517857143
+   }
+  },
+  "s-state ADK|0.5|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 40.73981249999999,
+    "falling_envelope": 40.364906250000004,
+    "band": 41.02545535714286
+   },
+   "full": {
+    "crossing": 40.73981249999999,
+    "falling_envelope": 40.364906250000004,
+    "band": 40.98975
+   }
+  },
+  "s-state ADK|0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 70.2324375,
+    "falling_envelope": 66.483375,
+    "band": 71.66660267857144
+   },
+   "full": {
+    "crossing": 70.98225,
+    "falling_envelope": 69.85753125,
+    "band": 72.0653125
+   }
+  },
+  "s-state ADK|0.7|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 51.986999999999995,
+    "falling_envelope": 50.36240625,
+    "band": 51.487125
+   },
+   "full": {
+    "crossing": 51.986999999999995,
+    "falling_envelope": 50.487375,
+    "band": 51.50497767857142
+   }
+  },
+  "s-state ADK|0.35|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 72.73181249999999,
+    "falling_envelope": 70.85728125,
+    "band": 74.30879910714286
+   },
+   "full": {
+    "crossing": 72.85678125,
+    "falling_envelope": 71.23218750000001,
+    "band": 74.76106696428572
+   }
+  },
+  "s-state ADK|0.35|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 37.365656249999994,
+    "falling_envelope": 36.99074999999999,
+    "band": 37.34780357142857
+   },
+   "full": {
+    "crossing": 37.2406875,
+    "falling_envelope": 36.99074999999999,
+    "band": 37.27639285714286
+   }
+  },
+  "s-state ADK|0.5|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 72.98175,
+    "falling_envelope": 72.23193749999999,
+    "band": 77.7841205357143
+   },
+   "full": {
+    "crossing": 72.98175,
+    "falling_envelope": 72.35690625,
+    "band": 77.59964285714285
+   }
+  },
+  "s-state ADK|0.5|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 43.7390625,
+    "falling_envelope": 42.489374999999995,
+    "band": 43.44151785714286
+   },
+   "full": {
+    "crossing": 43.2391875,
+    "falling_envelope": 42.489374999999995,
+    "band": 43.36415625000001
+   }
+  },
+  "s-state ADK|0.7|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 87.60309375,
+    "falling_envelope": 71.35715624999999,
+    "band": 84.08016517857143
+   },
+   "full": {
+    "crossing": 87.7280625,
+    "falling_envelope": 72.60684375000001,
+    "band": 84.81807589285714
+   }
+  },
+  "s-state ADK|0.7|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 56.610843749999994,
+    "falling_envelope": 55.986,
+    "band": 57.14642410714286
+   },
+   "full": {
+    "crossing": 56.485875,
+    "falling_envelope": 54.61134374999999,
+    "band": 57.01550446428572
+   }
+  },
+  "s-state ADK|0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 70.98225,
+    "falling_envelope": 61.9845,
+    "band": 69.26244196428573
+   },
+   "full": {
+    "crossing": 70.85728125,
+    "falling_envelope": 61.9845,
+    "band": 69.05416071428573
+   }
+  },
+  "s-state ADK|0.35|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 33.2416875,
+    "falling_envelope": 32.86678125,
+    "band": 33.33095089285713
+   },
+   "full": {
+    "crossing": 33.2416875,
+    "falling_envelope": 32.86678125,
+    "band": 33.28334374999999
+   }
+  },
+  "s-state ADK|0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 74.73131249999999,
+    "falling_envelope": 70.98225,
+    "band": 74.88603571428573
+   },
+   "full": {
+    "crossing": 74.35640624999999,
+    "falling_envelope": 70.73231249999999,
+    "band": 74.21358482142857
+   }
+  },
+  "s-state ADK|0.5|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 41.114718749999994,
+    "falling_envelope": 40.489875,
+    "band": 41.25754017857143
+   },
+   "full": {
+    "crossing": 40.98975,
+    "falling_envelope": 40.489875,
+    "band": 41.209933035714286
+   }
+  },
+  "s-state ADK|0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 82.97925,
+    "falling_envelope": 80.85478124999999,
+    "band": 82.81857589285714
+   },
+   "full": {
+    "crossing": 80.97975,
+    "falling_envelope": 76.98074999999999,
+    "band": 81.70575892857141
+   }
+  },
+  "s-state ADK|0.7|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 52.23693749999999,
+    "falling_envelope": 50.487375,
+    "band": 51.92154017857143
+   },
+   "full": {
+    "crossing": 52.23693749999999,
+    "falling_envelope": 50.737312499999994,
+    "band": 51.93344196428571
+   }
+  },
+  "per orbital (ppt_p1)|0.35|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 56.735812499999994,
+    "falling_envelope": 55.986,
+    "band": 59.12212053571428
+   },
+   "full": {
+    "crossing": 57.98550000000001,
+    "falling_envelope": 56.11096875,
+    "band": 58.97334821428571
+   }
+  },
+  "per orbital (ppt_p1)|0.35|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 31.61709375,
+    "falling_envelope": 31.242187499999996,
+    "band": 31.89678571428572
+   },
+   "full": {
+    "crossing": 31.61709375,
+    "falling_envelope": 31.242187499999996,
+    "band": 31.855129464285717
+   }
+  },
+  "per orbital (ppt_p1)|0.5|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 60.234937499999994,
+    "falling_envelope": 58.36040625,
+    "band": 60.56223660714284
+   },
+   "full": {
+    "crossing": 62.23443749999999,
+    "falling_envelope": 59.98499999999999,
+    "band": 60.82407589285714
+   }
+  },
+  "per orbital (ppt_p1)|0.5|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 38.99025,
+    "falling_envelope": 38.2404375,
+    "band": 38.889084821428575
+   },
+   "full": {
+    "crossing": 38.86528125,
+    "falling_envelope": 38.2404375,
+    "band": 38.817674107142864
+   }
+  },
+  "per orbital (ppt_p1)|0.7|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 62.73431249999999,
+    "falling_envelope": 61.9845,
+    "band": 62.43081696428571
+   },
+   "full": {
+    "crossing": 64.2339375,
+    "falling_envelope": 58.11046875,
+    "band": 62.31775000000001
+   }
+  },
+  "per orbital (ppt_p1)|0.7|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 46.36340625,
+    "falling_envelope": 45.7385625,
+    "band": 46.34555357142857
+   },
+   "full": {
+    "crossing": 46.36340625,
+    "falling_envelope": 45.863531249999994,
+    "band": 46.33960267857143
+   }
+  },
+  "per orbital (ppt_p1)|0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 53.86153125,
+    "falling_envelope": 50.612343749999994,
+    "band": 54.30189732142856
+   },
+   "full": {
+    "crossing": 53.98649999999999,
+    "falling_envelope": 49.9875,
+    "band": 53.552084821428565
+   }
+  },
+  "per orbital (ppt_p1)|0.35|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 29.36765625,
+    "falling_envelope": 28.992750000000004,
+    "band": 29.38550892857142
+   },
+   "full": {
+    "crossing": 29.36765625,
+    "falling_envelope": 28.992750000000004,
+    "band": 29.367656249999992
+   }
+  },
+  "per orbital (ppt_p1)|0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 56.2359375,
+    "falling_envelope": 54.361406249999995,
+    "band": 57.24163839285713
+   },
+   "full": {
+    "crossing": 56.2359375,
+    "falling_envelope": 54.11146875,
+    "band": 56.902437499999984
+   }
+  },
+  "per orbital (ppt_p1)|0.5|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 35.11621875,
+    "falling_envelope": 34.241437499999996,
+    "band": 35.07456249999999
+   },
+   "full": {
+    "crossing": 35.11621875,
+    "falling_envelope": 34.241437499999996,
+    "band": 35.01505357142857
+   }
+  },
+  "per orbital (ppt_p1)|0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 62.10946874999999,
+    "falling_envelope": 57.86053125,
+    "band": 60.96689732142857
+   },
+   "full": {
+    "crossing": 60.35990625,
+    "falling_envelope": 59.73506249999999,
+    "band": 61.18708035714285
+   }
+  },
+  "per orbital (ppt_p1)|0.7|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 42.61434375,
+    "falling_envelope": 42.239437499999994,
+    "band": 43.04280803571429
+   },
+   "full": {
+    "crossing": 42.61434375,
+    "falling_envelope": 42.239437499999994,
+    "band": 43.019004464285715
+   }
+  },
+  "per orbital (ppt_p1)|0.35|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 68.60784375,
+    "falling_envelope": 66.10846875,
+    "band": 68.40551339285715
+   },
+   "full": {
+    "crossing": 68.60784375,
+    "falling_envelope": 56.485875,
+    "band": 67.37600892857142
+   }
+  },
+  "per orbital (ppt_p1)|0.35|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 32.7418125,
+    "falling_envelope": 31.492125,
+    "band": 32.43831696428572
+   },
+   "full": {
+    "crossing": 32.7418125,
+    "falling_envelope": 31.492125,
+    "band": 32.42046428571429
+   }
+  },
+  "per orbital (ppt_p1)|0.5|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 68.7328125,
+    "falling_envelope": 65.98349999999999,
+    "band": 68.14962499999999
+   },
+   "full": {
+    "crossing": 68.85778125,
+    "falling_envelope": 66.35840625,
+    "band": 68.54238392857143
+   }
+  },
+  "per orbital (ppt_p1)|0.5|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 39.11521875,
+    "falling_envelope": 38.36540624999999,
+    "band": 39.03190625
+   },
+   "full": {
+    "crossing": 38.99025,
+    "falling_envelope": 38.2404375,
+    "band": 38.91883928571429
+   }
+  },
+  "per orbital (ppt_p1)|0.7|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 70.35740625,
+    "falling_envelope": 66.98325,
+    "band": 69.6373482142857
+   },
+   "full": {
+    "crossing": 70.60734375000001,
+    "falling_envelope": 66.35840625,
+    "band": 69.61354464285712
+   }
+  },
+  "per orbital (ppt_p1)|0.7|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 43.11421874999999,
+    "falling_envelope": 42.364406249999995,
+    "band": 43.54268303571429
+   },
+   "full": {
+    "crossing": 43.11421874999999,
+    "falling_envelope": 42.364406249999995,
+    "band": 43.44151785714286
+   }
+  },
+  "per orbital (ppt_p1)|0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 54.11146875,
+    "falling_envelope": 51.86203125,
+    "band": 56.15857589285714
+   },
+   "full": {
+    "crossing": 56.11096875,
+    "falling_envelope": 50.487375,
+    "band": 57.366607142857134
+   }
+  },
+  "per orbital (ppt_p1)|0.35|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 29.2426875,
+    "falling_envelope": 28.867781249999997,
+    "band": 29.159374999999994
+   },
+   "full": {
+    "crossing": 29.2426875,
+    "falling_envelope": 28.742812499999996,
+    "band": 29.147473214285707
+   }
+  },
+  "per orbital (ppt_p1)|0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 64.483875,
+    "falling_envelope": 56.11096875,
+    "band": 63.86498214285713
+   },
+   "full": {
+    "crossing": 64.483875,
+    "falling_envelope": 59.73506249999999,
+    "band": 64.19228124999998
+   }
+  },
+  "per orbital (ppt_p1)|0.5|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 35.11621875,
+    "falling_envelope": 34.241437499999996,
+    "band": 35.10431696428571
+   },
+   "full": {
+    "crossing": 35.11621875,
+    "falling_envelope": 34.241437499999996,
+    "band": 35.07456249999999
+   }
+  },
+  "per orbital (ppt_p1)|0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 68.85778125,
+    "falling_envelope": 66.35840625,
+    "band": 68.54238392857141
+   },
+   "full": {
+    "crossing": 68.7328125,
+    "falling_envelope": 66.35840625,
+    "band": 68.61379464285713
+   }
+  },
+  "per orbital (ppt_p1)|0.7|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 42.86428125,
+    "falling_envelope": 42.239437499999994,
+    "band": 43.22728571428571
+   },
+   "full": {
+    "crossing": 42.739312500000004,
+    "falling_envelope": 42.364406249999995,
+    "band": 43.149924107142866
+   }
+  },
+  "closed shell calibrated to 3D|0.35|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 64.35890624999999,
+    "falling_envelope": 61.9845,
+    "band": 64.31129910714286
+   },
+   "full": {
+    "crossing": 64.35890624999999,
+    "falling_envelope": 57.98550000000001,
+    "band": 63.12112053571427
+   }
+  },
+  "closed shell calibrated to 3D|0.35|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 33.86653125,
+    "falling_envelope": 33.491625,
+    "band": 34.06291071428572
+   },
+   "full": {
+    "crossing": 33.86653125,
+    "falling_envelope": 33.36665625,
+    "band": 33.967696428571436
+   }
+  },
+  "closed shell calibrated to 3D|0.5|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 66.10846875,
+    "falling_envelope": 60.35990625,
+    "band": 65.28724553571429
+   },
+   "full": {
+    "crossing": 64.35890624999999,
+    "falling_envelope": 62.48437499999999,
+    "band": 65.44196874999999
+   }
+  },
+  "closed shell calibrated to 3D|0.5|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 39.490125,
+    "falling_envelope": 38.86528125,
+    "band": 39.50797767857142
+   },
+   "full": {
+    "crossing": 39.61509375,
+    "falling_envelope": 38.86528125,
+    "band": 39.549633928571424
+   }
+  },
+  "closed shell calibrated to 3D|0.7|10 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 70.73231249999999,
+    "falling_envelope": 64.2339375,
+    "band": 68.82207589285714
+   },
+   "full": {
+    "crossing": 66.60834374999999,
+    "falling_envelope": 66.10846875,
+    "band": 68.47692410714286
+   }
+  },
+  "closed shell calibrated to 3D|0.7|10 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 49.9875,
+    "falling_envelope": 47.988,
+    "band": 49.142473214285715
+   },
+   "full": {
+    "crossing": 49.862531249999996,
+    "falling_envelope": 46.36340625,
+    "band": 48.95204464285715
+   }
+  },
+  "closed shell calibrated to 3D|0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 58.11046875,
+    "falling_envelope": 52.36190625,
+    "band": 57.46777232142856
+   },
+   "full": {
+    "crossing": 58.11046875,
+    "falling_envelope": 55.986,
+    "band": 58.81267410714285
+   }
+  },
+  "closed shell calibrated to 3D|0.35|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 30.99225,
+    "falling_envelope": 29.617593749999997,
+    "band": 30.73636160714285
+   },
+   "full": {
+    "crossing": 30.99225,
+    "falling_envelope": 29.617593749999997,
+    "band": 30.71255803571428
+   }
+  },
+  "closed shell calibrated to 3D|0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 62.35940624999999,
+    "falling_envelope": 61.9845,
+    "band": 62.06186160714285
+   },
+   "full": {
+    "crossing": 62.35940624999999,
+    "falling_envelope": 61.9845,
+    "band": 62.63909821428571
+   }
+  },
+  "closed shell calibrated to 3D|0.5|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 36.99074999999999,
+    "falling_envelope": 36.11596874999999,
+    "band": 36.87173214285714
+   },
+   "full": {
+    "crossing": 36.86578125,
+    "falling_envelope": 36.11596874999999,
+    "band": 36.80032142857143
+   }
+  },
+  "closed shell calibrated to 3D|0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 66.10846875,
+    "falling_envelope": 64.2339375,
+    "band": 66.14417410714285
+   },
+   "full": {
+    "crossing": 65.98349999999999,
+    "falling_envelope": 62.35940624999999,
+    "band": 65.96564732142858
+   }
+  },
+  "closed shell calibrated to 3D|0.7|10 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 46.11346874999999,
+    "falling_envelope": 45.61359375,
+    "band": 45.83377678571429
+   },
+   "full": {
+    "crossing": 46.11346874999999,
+    "falling_envelope": 45.7385625,
+    "band": 45.833776785714285
+   }
+  },
+  "closed shell calibrated to 3D|0.35|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 70.98225,
+    "falling_envelope": 68.60784375,
+    "band": 70.80967410714285
+   },
+   "full": {
+    "crossing": 70.98225,
+    "falling_envelope": 68.60784375,
+    "band": 70.95844642857142
+   }
+  },
+  "closed shell calibrated to 3D|0.35|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 34.241437499999996,
+    "falling_envelope": 33.86653125,
+    "band": 34.300946428571436
+   },
+   "full": {
+    "crossing": 34.11646875,
+    "falling_envelope": 33.74156249999999,
+    "band": 34.211683035714294
+   }
+  },
+  "closed shell calibrated to 3D|0.5|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 71.10721875,
+    "falling_envelope": 70.73231249999999,
+    "band": 71.57733928571427
+   },
+   "full": {
+    "crossing": 71.10721875,
+    "falling_envelope": 70.35740625,
+    "band": 71.18458035714285
+   }
+  },
+  "closed shell calibrated to 3D|0.5|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 40.364906250000004,
+    "falling_envelope": 39.989999999999995,
+    "band": 40.466071428571425
+   },
+   "full": {
+    "crossing": 40.364906250000004,
+    "falling_envelope": 39.989999999999995,
+    "band": 40.45416964285714
+   }
+  },
+  "closed shell calibrated to 3D|0.7|1 mbar, 1 mm, focus|BSV": {
+   "half": {
+    "crossing": 72.73181249999999,
+    "falling_envelope": 70.85728125,
+    "band": 74.57658928571429
+   },
+   "full": {
+    "crossing": 72.73181249999999,
+    "falling_envelope": 70.85728125,
+    "band": 74.91579017857143
+   }
+  },
+  "closed shell calibrated to 3D|0.7|1 mbar, 1 mm, focus|coh": {
+   "half": {
+    "crossing": 50.2374375,
+    "falling_envelope": 48.11296875,
+    "band": 49.94584375000001
+   },
+   "full": {
+    "crossing": 50.11246875,
+    "falling_envelope": 47.988,
+    "band": 49.75541517857143
+   }
+  },
+  "closed shell calibrated to 3D|0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 64.2339375,
+    "falling_envelope": 52.486875,
+    "band": 62.52603125
+   },
+   "full": {
+    "crossing": 64.2339375,
+    "falling_envelope": 53.98649999999999,
+    "band": 62.746214285714274
+   }
+  },
+  "closed shell calibrated to 3D|0.35|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 30.867281249999998,
+    "falling_envelope": 29.492624999999997,
+    "band": 30.45666964285714
+   },
+   "full": {
+    "crossing": 30.867281249999998,
+    "falling_envelope": 29.492624999999997,
+    "band": 30.426915178571427
+   }
+  },
+  "closed shell calibrated to 3D|0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 68.7328125,
+    "falling_envelope": 64.483875,
+    "band": 69.01845535714286
+   },
+   "full": {
+    "crossing": 68.7328125,
+    "falling_envelope": 65.98349999999999,
+    "band": 69.1374732142857
+   }
+  },
+  "closed shell calibrated to 3D|0.5|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 36.99074999999999,
+    "falling_envelope": 36.240937499999994,
+    "band": 37.00265178571428
+   },
+   "full": {
+    "crossing": 36.99074999999999,
+    "falling_envelope": 36.240937499999994,
+    "band": 36.92529017857142
+   }
+  },
+  "closed shell calibrated to 3D|0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+   "half": {
+    "crossing": 74.73131249999999,
+    "falling_envelope": 72.85678125,
+    "band": 74.70155803571429
+   },
+   "full": {
+    "crossing": 74.35640624999999,
+    "falling_envelope": 72.73181249999999,
+    "band": 74.54683482142855
+   }
+  },
+  "closed shell calibrated to 3D|0.7|1 mbar, 1 mm, zR/2 after|coh": {
+   "half": {
+    "crossing": 46.238437499999996,
+    "falling_envelope": 45.863531249999994,
+    "band": 45.940892857142856
+   },
+   "full": {
+    "crossing": 46.238437499999996,
+    "falling_envelope": 45.863531249999994,
+    "band": 45.91113839285714
+   }
+  }
+ },
+ "1600nm": {
+  "0.35|focus|BSV": {
+   "half": {
+    "crossing": 227.06721893491124,
+    "falling_envelope": 174.22332347140036,
+    "band": 231.26484173945713
+   },
+   "full": {
+    "crossing": 225.06730440499666,
+    "falling_envelope": 162.1469165023011,
+    "band": 215.8698952756645
+   }
+  },
+  "0.35|focus|coh": {
+   "half": {
+    "crossing": 112.30289283366207,
+    "falling_envelope": 110.37989809335963,
+    "band": 112.35417269340347
+   },
+   "full": {
+    "crossing": 110.22605851413543,
+    "falling_envelope": 108.0723044049967,
+    "band": 110.01727622804546
+   }
+  },
+  "0.35|focus|BSV Ks=3": {
+   "half": {
+    "crossing": 164.3006706114398,
+    "falling_envelope": 68.76629191321499,
+    "band": 160.4656696722081
+   },
+   "full": {
+    "crossing": 121.99478632478632,
+    "falling_envelope": 68.84321170282708,
+    "band": 121.42704502050654
+   }
+  },
+  "0.35|focus|BSV Ks=10": {
+   "half": {
+    "crossing": 69.22781065088758,
+    "falling_envelope": 57.15140368178829,
+    "band": 69.12525093140476
+   },
+   "full": {
+    "crossing": 68.99705128205127,
+    "falling_envelope": 60.15127547666008,
+    "band": 68.50989261450798
+   }
+  },
+  "0.35|focus|coh Ks=3": {
+   "half": {
+    "crossing": 55.305328731097966,
+    "falling_envelope": 53.07465483234713,
+    "band": 55.433528380451456
+   },
+   "full": {
+    "crossing": 55.22840894148587,
+    "falling_envelope": 52.92081525312294,
+    "band": 55.312654425346736
+   }
+  },
+  "0.35|focus|coh Ks=10": {
+   "half": null,
+   "full": null
+  },
+  "0.5|focus|BSV": {
+   "half": {
+    "crossing": 263.1426002629849,
+    "falling_envelope": 257.06593688362915,
+    "band": 262.7982926332926
+   },
+   "full": {
+    "crossing": 261.29652531229453,
+    "falling_envelope": 227.22105851413542,
+    "band": 254.3590928587082
+   }
+  },
+  "0.5|focus|coh": {
+   "half": {
+    "crossing": 154.22417817225508,
+    "falling_envelope": 151.91658448389214,
+    "band": 153.68940249209479
+   },
+   "full": {
+    "crossing": 144.07076594345824,
+    "falling_envelope": 138.07102235371465,
+    "band": 143.4920360978053
+   }
+  },
+  "0.5|focus|BSV Ks=3": {
+   "half": {
+    "crossing": 142.07085141354372,
+    "falling_envelope": 80.99653846153845,
+    "band": 155.92740208509437
+   },
+   "full": {
+    "crossing": 140.14785667324128,
+    "falling_envelope": 80.99653846153845,
+    "band": 135.31289846905233
+   }
+  },
+  "0.5|focus|BSV Ks=10": {
+   "half": {
+    "crossing": 86.07324457593687,
+    "falling_envelope": 73.07380013149243,
+    "band": 84.09530712876865
+   },
+   "full": {
+    "crossing": 84.84252794214332,
+    "falling_envelope": 73.68915844838921,
+    "band": 84.67769982154597
+   }
+  },
+  "0.5|focus|coh Ks=3": {
+   "half": {
+    "crossing": 69.07397107166338,
+    "falling_envelope": 66.76637738330045,
+    "band": 68.62344087536393
+   },
+   "full": {
+    "crossing": 68.92013149243917,
+    "falling_envelope": 66.68945759368836,
+    "band": 68.40733289502519
+   }
+  },
+  "0.5|focus|coh Ks=10": {
+   "half": {
+    "crossing": 40.84440828402367,
+    "falling_envelope": 38.84449375410914,
+    "band": 122.0497290316521
+   },
+   "full": {
+    "crossing": 39.45985207100591,
+    "falling_envelope": 37.536857330703484,
+    "band": 80.74380200995583
+   }
+  },
+  "0.7|focus|BSV": {
+   "half": {
+    "crossing": 301.0640565417488,
+    "falling_envelope": 279.14191650230106,
+    "band": 292.33549184433804
+   },
+   "full": {
+    "crossing": 300.29485864562787,
+    "falling_envelope": 267.6039480604865,
+    "band": 290.2183662064431
+   }
+  },
+  "0.7|focus|coh": {
+   "half": {
+    "crossing": 198.8376561472715,
+    "falling_envelope": 196.76082182774488,
+    "band": 198.25160060736982
+   },
+   "full": {
+    "crossing": 191.22259697567387,
+    "falling_envelope": 170.2234944115713,
+    "band": 186.4682214082214
+   }
+  },
+  "0.7|focus|BSV Ks=3": {
+   "half": {
+    "crossing": 187.14584812623272,
+    "falling_envelope": 120.84098948060486,
+    "band": 186.31804467612156
+   },
+   "full": {
+    "crossing": 166.22366535174226,
+    "falling_envelope": 109.53378040762655,
+    "band": 165.17609107416797
+   }
+  },
+  "0.7|focus|BSV Ks=10": {
+   "half": {
+    "crossing": 105.99547008547007,
+    "falling_envelope": 69.92008875739644,
+    "band": 101.32167715475407
+   },
+   "full": {
+    "crossing": 96.14973701512162,
+    "falling_envelope": 69.99700854700853,
+    "band": 99.77595566826334
+   }
+  },
+  "0.7|focus|coh Ks=3": {
+   "half": {
+    "crossing": 79.3812228796844,
+    "falling_envelope": 77.0736291913215,
+    "band": 79.04790379136531
+   },
+   "full": {
+    "crossing": 78.91970414201182,
+    "falling_envelope": 77.2274687705457,
+    "band": 78.67795623180238
+   }
+  },
+  "0.7|focus|coh Ks=10": {
+   "half": {
+    "crossing": 43.38276134122288,
+    "falling_envelope": 41.38284681130834,
+    "band": 44.151959237343846
+   },
+   "full": {
+    "crossing": 43.38276134122288,
+    "falling_envelope": 41.22900723208415,
+    "band": 43.95782833975141
+   }
+  },
+  "0.35|zR/2 after|BSV": {
+   "half": {
+    "crossing": 189.06884286653516,
+    "falling_envelope": 149.91666995397762,
+    "band": 186.98102000563534
+   },
+   "full": {
+    "crossing": 187.06892833662062,
+    "falling_envelope": 149.91666995397762,
+    "band": 178.77257959988728
+   }
+  },
+  "0.35|zR/2 after|coh": {
+   "half": {
+    "crossing": 110.30297830374754,
+    "falling_envelope": 108.37998356344511,
+    "band": 110.79013697129082
+   },
+   "full": {
+    "crossing": 108.2261439842209,
+    "falling_envelope": 102.14948060486522,
+    "band": 107.42398046398048
+   }
+  },
+  "0.35|zR/2 after|BSV Ks=3": {
+   "half": {
+    "crossing": 164.3006706114398,
+    "falling_envelope": 68.99705128205127,
+    "band": 158.9675651983344
+   },
+   "full": {
+    "crossing": 138.14794214332676,
+    "falling_envelope": 68.99705128205127,
+    "band": 133.21042421965498
+   }
+  },
+  "0.35|zR/2 after|BSV Ks=10": {
+   "half": {
+    "crossing": 69.22781065088758,
+    "falling_envelope": 63.074227481919785,
+    "band": 69.15089086127547
+   },
+   "full": {
+    "crossing": 69.38165023011176,
+    "falling_envelope": 63.15114727153188,
+    "band": 69.48420994959456
+   }
+  },
+  "0.35|zR/2 after|coh Ks=3": {
+   "half": {
+    "crossing": 55.22840894148587,
+    "falling_envelope": 53.30541420118343,
+    "band": 55.23573463573464
+   },
+   "full": {
+    "crossing": 54.92072978303747,
+    "falling_envelope": 53.151574621959234,
+    "band": 54.3786284086284
+   }
+  },
+  "0.35|zR/2 after|coh Ks=10": {
+   "half": null,
+   "full": null
+  },
+  "0.5|zR/2 after|BSV": {
+   "half": {
+    "crossing": 227.14413872452332,
+    "falling_envelope": 192.14563445101905,
+    "band": 231.20623618546693
+   },
+   "full": {
+    "crossing": 225.14422419460877,
+    "falling_envelope": 190.2995595003287,
+    "band": 219.99792398484706
+   }
+  },
+  "0.5|zR/2 after|coh": {
+   "half": {
+    "crossing": 152.53194280078895,
+    "falling_envelope": 152.22426364234056,
+    "band": 153.23887229579535
+   },
+   "full": {
+    "crossing": 143.99384615384616,
+    "falling_envelope": 140.3016962524655,
+    "band": 143.02319166588396
+   }
+  },
+  "0.5|zR/2 after|BSV Ks=3": {
+   "half": {
+    "crossing": 139.99401709401707,
+    "falling_envelope": 88.84235700197239,
+    "band": 138.14061644907795
+   },
+   "full": {
+    "crossing": 122.2255456936226,
+    "falling_envelope": 88.91927679158448,
+    "band": 127.47074277574276
+   }
+  },
+  "0.5|zR/2 after|BSV Ks=10": {
+   "half": {
+    "crossing": 85.99632478632478,
+    "falling_envelope": 77.84282708744247,
+    "band": 85.52015466015466
+   },
+   "full": {
+    "crossing": 85.99632478632478,
+    "falling_envelope": 78.84278435239973,
+    "band": 85.43590917629378
+   }
+  },
+  "0.5|zR/2 after|coh Ks=3": {
+   "half": {
+    "crossing": 67.07405654174885,
+    "falling_envelope": 64.99722222222222,
+    "band": 66.58689787420556
+   },
+   "full": {
+    "crossing": 67.22789612097304,
+    "falling_envelope": 65.3049013806706,
+    "band": 67.35609577032653
+   }
+  },
+  "0.5|zR/2 after|coh Ks=10": {
+   "half": {
+    "crossing": 40.998247863247855,
+    "falling_envelope": 38.84449375410914,
+    "band": 244.82470179393252
+   },
+   "full": {
+    "crossing": 40.84440828402367,
+    "falling_envelope": 37.45993754109138,
+    "band": 122.03507764315455
+   }
+  },
+  "0.7|zR/2 after|BSV": {
+   "half": {
+    "crossing": 265.2963543721236,
+    "falling_envelope": 242.37425706771862,
+    "band": 267.0655095332018
+   },
+   "full": {
+    "crossing": 259.3735305719921,
+    "falling_envelope": 227.22105851413542,
+    "band": 254.42868695407154
+   }
+  },
+  "0.7|zR/2 after|coh": {
+   "half": {
+    "crossing": 198.8376561472715,
+    "falling_envelope": 196.9915811965812,
+    "band": 198.15636658213575
+   },
+   "full": {
+    "crossing": 191.22259697567387,
+    "falling_envelope": 172.14648915187374,
+    "band": 185.97739989355372
+   }
+  },
+  "0.7|zR/2 after|BSV Ks=3": {
+   "half": {
+    "crossing": 142.1477712031558,
+    "falling_envelope": 120.07179158448388,
+    "band": 154.81389655928112
+   },
+   "full": {
+    "crossing": 142.2246909927679,
+    "falling_envelope": 120.07179158448388,
+    "band": 149.5467223944147
+   }
+  },
+  "0.7|zR/2 after|BSV Ks=10": {
+   "half": {
+    "crossing": 106.14930966469426,
+    "falling_envelope": 90.07307363576594,
+    "band": 106.04674994521147
+   },
+   "full": {
+    "crossing": 105.91855029585797,
+    "falling_envelope": 89.91923405654173,
+    "band": 102.91501565386181
+   }
+  },
+  "0.7|zR/2 after|coh Ks=3": {
+   "half": {
+    "crossing": 80.0735009861933,
+    "falling_envelope": 78.84278435239973,
+    "band": 80.03320966782505
+   },
+   "full": {
+    "crossing": 79.30430309007231,
+    "falling_envelope": 78.07358645627876,
+    "band": 79.29697739582355
+   }
+  },
+  "0.7|zR/2 after|coh Ks=10": {
+   "half": {
+    "crossing": 45.074996712689014,
+    "falling_envelope": 42.99816239316239,
+    "band": 44.64278075201152
+   },
+   "full": {
+    "crossing": 44.99807692307692,
+    "falling_envelope": 42.99816239316239,
+    "band": 44.52923249115557
+   }
+  }
+ },
+ "runtime_s": 2656.9,
+ "summary": {
+  "800nm": {
+   "crossing": {
+    "converged": 79,
+    "of": 96,
+    "largest_change": 7.623093749999995,
+    "worst": "closed shell (ppt_p)|0.7|1 mbar, 1 mm, focus|BSV"
+   },
+   "falling_envelope": {
+    "converged": 67,
+    "of": 96,
+    "largest_change": 9.62259375,
+    "worst": "per orbital (ppt_p1)|0.35|1 mbar, 1 mm, focus|BSV"
+   },
+   "band": {
+    "converged": 77,
+    "of": 96,
+    "largest_change": 1.350852678571421,
+    "worst": "closed shell (ppt_p)|0.35|10 mbar, 1 mm, zR/2 after|BSV"
+   },
+   "crossing_or_band_converged": 89,
+   "falling_envelope_minus_crossing": [
+    -16.24593750000001,
+    -0.24993750000000858
+   ],
+   "band_minus_crossing": [
+    -3.522928571428565,
+    5.022553571428574
+   ]
+  },
+  "1600nm": {
+   "crossing": {
+    "converged": 13,
+    "of": 34,
+    "largest_change": 42.305884286653495,
+    "worst": "0.35|focus|BSV Ks=3"
+   },
+   "falling_envelope": {
+    "converged": 16,
+    "of": 34,
+    "largest_change": 29.844878369493728,
+    "worst": "0.5|focus|BSV"
+   },
+   "band": {
+    "converged": 7,
+    "of": 34,
+    "largest_change": 122.78962415077797,
+    "worst": "0.5|zR/2 after|coh Ks=10"
+   },
+   "crossing_or_band_converged": 13,
+   "falling_envelope_minus_crossing": [
+    -95.53437869822483,
+    -0.3076791584483942
+   ],
+   "band_minus_crossing": [
+    -10.07649243918479,
+    203.82645393068466
+   ]
+  }
+ }
+}

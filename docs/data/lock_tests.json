@@ -1,0 +1,178 @@
+{
+ "locks": {
+  "cuda": {
+   "lock": "requirements/cuda.txt",
+   "mode": "index",
+   "packages": 50,
+   "hashes": 726,
+   "problems": [],
+   "passed": true
+  },
+  "core": {
+   "lock": "requirements/core.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024"
+   ],
+   "seconds": 100.1,
+   "environment_mb": 249,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 28,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "test": {
+   "lock": "requirements/test.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024"
+   ],
+   "seconds": 172.3,
+   "environment_mb": 268,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 28,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "validation": {
+   "lock": "requirements/validation.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024",
+    "molecules",
+    "tdse3d_round4",
+    "native_tdse3d_runs",
+    "bunching_photoelectrons_runs",
+    "independent_codes"
+   ],
+   "seconds": 446.6,
+   "environment_mb": 900,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 107,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "paper": {
+   "lock": "requirements/paper.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024",
+    "molecules",
+    "tdse3d_round4",
+    "native_tdse3d_runs",
+    "bunching_photoelectrons_runs",
+    "independent_codes"
+   ],
+   "seconds": 463.0,
+   "environment_mb": 990,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 107,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "docs": {
+   "lock": "requirements/docs.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024",
+    "molecules",
+    "tdse3d_round4",
+    "native_tdse3d_runs",
+    "bunching_photoelectrons_runs",
+    "independent_codes"
+   ],
+   "seconds": 419.8,
+   "environment_mb": 1114,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 107,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "dev": {
+   "lock": "requirements/dev.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024"
+   ],
+   "seconds": 126.2,
+   "environment_mb": 461,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 28,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  },
+  "workflows": {
+   "lock": "requirements/workflows.txt",
+   "mode": "install",
+   "python": "3.12",
+   "records": [
+    "spasibko2017",
+    "heimerl2024"
+   ],
+   "seconds": 149.9,
+   "environment_mb": 412,
+   "command": [
+    "ultrafastq 2.16.0"
+   ],
+   "imports_failed": [],
+   "checks": 28,
+   "failed_checks": [],
+   "problems": [],
+   "passed": true
+  }
+ },
+ "source": "docs/lock_tests.py",
+ "version": "2.16.0",
+ "summary": {
+  "tested": 8,
+  "passed": 8,
+  "installed": [
+   "core",
+   "dev",
+   "docs",
+   "paper",
+   "test",
+   "validation",
+   "workflows"
+  ],
+  "index_only": [
+   "cuda"
+  ]
+ }
+}

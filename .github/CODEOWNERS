@@ -1,0 +1,61 @@
+# Area owners (GOVERNANCE.md). The teams are created with the GitHub organisation at publication.
+# A later line takes precedence over an earlier one.
+
+*                                    @ultrafastq/maintainers
+
+# the cores: two maintainer approvals (GOVERNANCE.md)
+/src/ultrafastq/conventions.py       @ultrafastq/cores
+/src/ultrafastq/states/              @ultrafastq/cores
+/src/ultrafastq/fields/              @ultrafastq/cores
+/src/ultrafastq/gaussian_multimode/  @ultrafastq/cores
+/src/ultrafastq/nongaussian/         @ultrafastq/cores
+/src/ultrafastq/qo_core/             @ultrafastq/cores
+/src/ultrafastq/results.py           @ultrafastq/cores
+/src/ultrafastq/uq/                  @ultrafastq/cores
+/src/ultrafastq/units.py             @ultrafastq/cores
+
+# the solvers
+/src/ultrafastq/semiclassical/       @ultrafastq/solvers
+/src/ultrafastq/strong_field/        @ultrafastq/solvers
+/src/ultrafastq/tdse3d/              @ultrafastq/solvers
+/src/ultrafastq/media/               @ultrafastq/solvers
+/src/ultrafastq/solids/              @ultrafastq/solvers
+/src/ultrafastq/qedhhg/              @ultrafastq/solvers
+/src/ultrafastq/propagation/         @ultrafastq/solvers
+/src/ultrafastq/numerics/            @ultrafastq/solvers
+/src/ultrafastq/tensornet/           @ultrafastq/solvers
+
+# validation and data
+/src/ultrafastq/benchmarks/          @ultrafastq/validation
+/src/ultrafastq/expdata/             @ultrafastq/validation
+/src/ultrafastq/questions/           @ultrafastq/validation
+/tests/                              @ultrafastq/validation
+
+# documentation
+/docs/                               @ultrafastq/docs
+/tutorials/                          @ultrafastq/docs
+/GUIDE.md                            @ultrafastq/docs
+
+# release engineering
+/.github/                            @ultrafastq/release
+/pyproject.toml                      @ultrafastq/release
+/CITATION.cff                        @ultrafastq/release
+/.zenodo.json                        @ultrafastq/release
+/RELEASE.md                          @ultrafastq/release
+/src/ultrafastq/release.py           @ultrafastq/release
+/src/ultrafastq/cli.py               @ultrafastq/release
+/src/ultrafastq/reproduce.py         @ultrafastq/release
+
+# the manifest of the reproduction: what recomputes every stored result
+/reproduce.toml                      @ultrafastq/validation
+/src/ultrafastq/workflows/           @ultrafastq/release
+/workflows/                          @ultrafastq/release
+/profiles/                           @ultrafastq/release
+/src/ultrafastq/benchmarks/runner.py   @ultrafastq/release
+/src/ultrafastq/benchmarks/performance.py  @ultrafastq/release
+/docs/data/performance_baselines.json @ultrafastq/release
+/src/ultrafastq/plugins.py                @ultrafastq/release
+/src/ultrafastq/plugin_template/       @ultrafastq/release
+/src/ultrafastq/citation.py           @ultrafastq/docs
+/tools/check_links.py                @ultrafastq/docs
+/.readthedocs.yaml                   @ultrafastq/docs

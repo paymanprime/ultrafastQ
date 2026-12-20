@@ -1,0 +1,369 @@
+{
+ "bsv": {
+  "corrected": {
+   "end": 55.0,
+   "end_16_84": [
+    53.0,
+    55.0
+   ]
+  },
+  "difference_corrected": 12.0,
+  "difference_stored": 8.0,
+  "orders": [
+   11.0,
+   13.0,
+   15.0,
+   17.0,
+   19.0,
+   21.0,
+   23.0,
+   25.0,
+   27.0,
+   29.0,
+   31.0,
+   33.0,
+   35.0,
+   37.0,
+   39.0,
+   41.0,
+   43.0,
+   45.0,
+   47.0,
+   49.0,
+   51.0,
+   53.0,
+   55.0,
+   57.0,
+   59.0,
+   61.0,
+   63.0,
+   65.0,
+   67.0,
+   69.0,
+   71.0,
+   73.0,
+   75.0,
+   77.0,
+   79.0,
+   81.0,
+   83.0,
+   85.0,
+   87.0,
+   89.0,
+   91.0,
+   93.0,
+   95.0,
+   97.0,
+   99.0
+  ],
+  "peak_model_end": 43.0,
+  "stored": {
+   "end": 51.0,
+   "end_16_84": [
+    51.0,
+    53.0
+   ]
+  },
+  "yield_corrected": [
+   2.529864074431532e+23,
+   2.8145977811460357e+23,
+   3.4766073299419124e+23,
+   3.753741682920722e+23,
+   3.500011785068905e+23,
+   3.6315150808873465e+23,
+   3.4019596334477286e+23,
+   3.519887899986535e+23,
+   5.820971077593794e+23,
+   3.79322267959935e+23,
+   2.4642353562628567e+23,
+   3.0259440091297857e+23,
+   1.763918926727667e+23,
+   1.1230372347425737e+23,
+   8.210125843473248e+22,
+   5.691024709330622e+22,
+   3.933605009151075e+22,
+   2.4572433892697927e+22,
+   1.791574761001481e+22,
+   1.0043488035832896e+22,
+   5.696294691333401e+21,
+   3.226395364678928e+21,
+   7.222808964384871e+20,
+   6.243083806792096e+20,
+   2.5975049281501813e+20,
+   1.1874347862714596e+20,
+   4.9663423854649e+19,
+   2.297565984268213e+19,
+   1.0968330970715343e+19,
+   4.5598375010117745e+18,
+   1.7915466412706708e+18,
+   7.132084631941743e+17,
+   2.7620948575136022e+17,
+   1.1797563005030589e+17,
+   7.1301658319393416e+16,
+   3.59666572260222e+17,
+   3.3680047309333037e+17,
+   3.659011641728878e+16,
+   2800851413279903.0,
+   1606564029818635.8,
+   2915800915578823.0,
+   9292612660109102.0,
+   5.494534675109633e+16,
+   5.631986961507731e+16,
+   1.4636541741229244e+16
+  ],
+  "yield_stored": [
+   1.2370481958617387e+21,
+   2.175366699949244e+22,
+   5.953057340804832e+22,
+   1.3061164319286035e+23,
+   2.194424213937851e+23,
+   3.424062724513628e+23,
+   2.4780312226009547e+23,
+   1.3819132239503273e+23,
+   7.601740736722194e+22,
+   2.5934416452122944e+22,
+   3.7474109084679044e+21,
+   5.689142180049492e+21,
+   1.2307325909531235e+22,
+   2.361711338845094e+22,
+   3.443642849511824e+22,
+   3.7448225103339013e+22,
+   3.6147512498348257e+22,
+   1.8382013909144797e+22,
+   8.218994241550779e+21,
+   2.807894729200583e+21,
+   6.460038723662793e+20,
+   1.1921126762299323e+20,
+   2.9079704608955388e+19,
+   4.231685859747453e+19,
+   4.369989615026929e+19,
+   3.654635283921874e+19,
+   2.6179111047460712e+19,
+   1.8144798579734807e+19,
+   9.903342844027892e+18,
+   2.8031690913164534e+18,
+   7.191528082721628e+17,
+   1.821197223905057e+17,
+   4.083965057817877e+16,
+   1.0105328647452214e+16,
+   1.1408646909188624e+16,
+   1.2873587570545186e+17,
+   2.1099150621485552e+17,
+   2.7772744263137764e+16,
+   2018885256949077.0,
+   852195044765929.2,
+   624893225214895.6,
+   1180801285370668.5,
+   6224361181715791.0,
+   3561282973890823.5,
+   871676432259773.9
+  ]
+ },
+ "caveat": "one point per shot stands for the jet: the factor depends on the emission time of each point (the phase turned between two FFT samples), so the corrected yields are an estimate; the xenon, RMT and absorber runs rerun the shots",
+ "coherent": [
+  {
+   "end_corrected": 25.0,
+   "end_peak_model": 25.0,
+   "end_stored": 25.0,
+   "intensity": 156900000000000.0,
+   "position": -1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 35.0,
+   "end_peak_model": 35.0,
+   "end_stored": 37.0,
+   "intensity": 313800000000000.0,
+   "position": -1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 45.0,
+   "end_peak_model": 45.0,
+   "end_stored": 45.0,
+   "intensity": 470700000000000.0,
+   "position": -1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 99.0,
+   "end_peak_model": 53.0,
+   "end_stored": 99.0,
+   "intensity": 627600000000000.0,
+   "position": -1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 33.0,
+   "end_peak_model": 33.0,
+   "end_stored": 33.0,
+   "intensity": 156900000000000.0,
+   "position": 0.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 45.0,
+   "end_peak_model": 45.0,
+   "end_stored": 47.0,
+   "intensity": 313800000000000.0,
+   "position": 0.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 57.0,
+   "end_peak_model": 59.0,
+   "end_stored": 61.0,
+   "intensity": 470700000000000.0,
+   "position": 0.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 65.0,
+   "end_peak_model": 77.0,
+   "end_stored": 67.0,
+   "intensity": 627600000000000.0,
+   "position": 0.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 25.0,
+   "end_peak_model": 25.0,
+   "end_stored": 25.0,
+   "intensity": 156900000000000.0,
+   "position": 1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 35.0,
+   "end_peak_model": 35.0,
+   "end_stored": 37.0,
+   "intensity": 313800000000000.0,
+   "position": 1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 45.0,
+   "end_peak_model": 45.0,
+   "end_stored": 45.0,
+   "intensity": 470700000000000.0,
+   "position": 1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 55.0,
+   "end_peak_model": 53.0,
+   "end_stored": 53.0,
+   "intensity": 627600000000000.0,
+   "position": 1.0,
+   "pressure": 0.001
+  },
+  {
+   "end_corrected": 25.0,
+   "end_peak_model": 25.0,
+   "end_stored": 25.0,
+   "intensity": 156900000000000.0,
+   "position": -1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 35.0,
+   "end_peak_model": 35.0,
+   "end_stored": 35.0,
+   "intensity": 313800000000000.0,
+   "position": -1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 99.0,
+   "end_peak_model": 43.0,
+   "end_stored": 45.0,
+   "intensity": 470700000000000.0,
+   "position": -1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 99.0,
+   "end_peak_model": 51.0,
+   "end_stored": 99.0,
+   "intensity": 627600000000000.0,
+   "position": -1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 33.0,
+   "end_peak_model": 35.0,
+   "end_stored": 33.0,
+   "intensity": 156900000000000.0,
+   "position": 0.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 47.0,
+   "end_peak_model": 45.0,
+   "end_stored": 47.0,
+   "intensity": 313800000000000.0,
+   "position": 0.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 57.0,
+   "end_peak_model": 55.0,
+   "end_stored": 57.0,
+   "intensity": 470700000000000.0,
+   "position": 0.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 65.0,
+   "end_peak_model": 77.0,
+   "end_stored": 65.0,
+   "intensity": 627600000000000.0,
+   "position": 0.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 25.0,
+   "end_peak_model": 25.0,
+   "end_stored": 25.0,
+   "intensity": 156900000000000.0,
+   "position": 1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 35.0,
+   "end_peak_model": 35.0,
+   "end_stored": 37.0,
+   "intensity": 313800000000000.0,
+   "position": 1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 45.0,
+   "end_peak_model": 45.0,
+   "end_stored": 45.0,
+   "intensity": 470700000000000.0,
+   "position": 1.0,
+   "pressure": 0.01
+  },
+  {
+   "end_corrected": 99.0,
+   "end_peak_model": 53.0,
+   "end_stored": 53.0,
+   "intensity": 627600000000000.0,
+   "position": 1.0,
+   "pressure": 0.01
+  }
+ ],
+ "coherent_max_abs_difference": {
+  "corrected": 56.0,
+  "stored": 48.0
+ },
+ "factor_median": 0.27455538492639947,
+ "factor_range": [
+  8.60960754468744e-05,
+  28.766402176239282
+ ],
+ "points": 74,
+ "seconds": 159.40981125831604,
+ "setup": "the headroom and replica runs' shots (docs/long_runs/2026-10-15_headroom_replicas/data/raw/r9_3.json); the factor per order |S_interp/S_exact|^2 of each shot at the on-axis point of the jet's centre (local peak intensity I/(1 + position^2), the Gaussian pulse of the (r, z, t) level, the shot's own samples per cycle), the stored yields divided by it; the ends as docs/long_runs/2026-10-15_headroom_replicas/analysis.py (plateau_ends, -25 dB, the union of the shots' orders, the mean 0.5 I_sat)"
+}

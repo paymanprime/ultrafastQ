@@ -1,0 +1,43 @@
+{
+ "question": "harmonic_statistics",
+ "scenario_label": "argon-bsv",
+ "scenario_fingerprint": "d5adcdd5f1a363dcdda266118b8628a42c050bf18d456357849d7e25c133ab4a",
+ "inputs": {
+  "order": 19,
+  "coupling": 1e-06,
+  "n_samples": 128,
+  "pts_per_cycle": 120
+ },
+ "value": 5.793882209008801,
+ "value_at": {
+  "n_samples": 128
+ },
+ "value_at_inputs": 5.793882209008801,
+ "interval": [
+  4.846146838185955,
+  6.556453095417409
+ ],
+ "units": "",
+ "route": "harmonic-state-W",
+ "model": "atom/sfa",
+ "verdict": "valid",
+ "certificates": [
+  {
+   "parameter": "n_samples",
+   "schedule": [
+    64,
+    128
+   ],
+   "observable": [
+    5.683258476988679,
+    5.793882209008801
+   ],
+   "tolerance": 0.2896941104504401,
+   "converged": true,
+   "note": ""
+  }
+ ],
+ "library_version": "3.1.3",
+ "created_utc": "2026-11-20T03:07:12Z",
+ "runtime_s": 200.7
+}

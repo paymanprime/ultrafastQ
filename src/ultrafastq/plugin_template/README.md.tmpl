@@ -1,0 +1,17 @@
+# {{name}}
+
+A medium for [ultrafastQ](https://github.com/paymanprime/ultrafastQ), made from its plugin template (plugin API {{api}}).
+
+```bash
+python -m pip install -e ".[test,viz]"
+python -m pytest
+ultrafastq plugin check {{package}}:PlateauMedium --manifest pyproject.toml
+```
+
+The manifest (`[tool.ultrafastq.plugin]` of `pyproject.toml`) declares the plugin's kind, its place in the model
+hierarchy, its approximations, capabilities and evidence; `ultrafastq plugin check` validates it, checks the protocol and
+the behaviour of a medium, and runs the evidence. Installed, the plugin registers itself through its entry point.
+
+The plugin also registers its medium's card with the visual layer (`register_drawing()`): `viz.draw(PlateauMedium())`
+draws it, and a setup (`viz.setup(CoherentDriver(), PlateauMedium())`) draws the medium with its own glyph and values.
+Change the glyph, the fields and the roles with your model; the `viz` extra installs matplotlib to draw.

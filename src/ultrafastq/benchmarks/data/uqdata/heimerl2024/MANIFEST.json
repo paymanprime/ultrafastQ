@@ -1,0 +1,17 @@
+{
+ "content_hash": "62d64c6774a594c88ad43898d1bcfc9ca5c94a7a462901c0a885a15001492bb3",
+ "files": {
+  "data/bsv_fano.json": "c770087c69f993ab49c47e16e7a2315a7a4c7737ad10d59a2bd148515b5409fb",
+  "data/bsv_mean_electrons.json": "32fa0d13429c2364ccf9e38b61c90d19d373fa329748b27b3932462052128e4d",
+  "data/bsv_p_ge_30.json": "d62a083e9c0a0861e636d2c3e68242cc180547933f0b2678b0ca7eae0a56692b",
+  "data/coherent_fano.json": "7f580d7ea32c2391728343caf39d2a47ffdd0cb4556fd339651a8c42b64ad788",
+  "data/coherent_mean_electrons.json": "b5e9a8cbbd64136ba8d845330ef7af942c85a9102e03d2699f67af9a21c297c9",
+  "data/coherent_p_ge_30.json": "2499a6679e903cf9eec1a921f676909c1861bf02add31772cbb2557229c476c9",
+  "detector.json": "15e2c9cfa8fa62d9553b21759da8b1765ad8ebed4d58b446eda493723a5b52bd",
+  "experiment.json": "f64e57e44a9cf2c995a7fcbc14f633dd20da889a841720fabe51c34f3b9f2a80",
+  "licence.json": "e56d56835a7abb5e6b21731805163829502cb8e32d17d39a8257d49711f29e61",
+  "provenance.json": "cb5f5b80851525f3e7a2b5f2a23c87deeeb3c2e2236798228dc57346c6b69a1b"
+ },
+ "key": "heimerl2024",
+ "schema_version": "1.0"
+}

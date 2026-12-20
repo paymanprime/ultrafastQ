@@ -1,0 +1,626 @@
+{
+ "800nm 0.35 I_sat BSV, ideal": {
+  "value": 50.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    6.0,
+    8.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat BSV, Al 200 nm": {
+  "value": 47.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    1.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat BSV, Zr 200 nm": {
+  "value": 64.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    8.0,
+    7.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat BSV, C 100 nm": {
+  "value": 56.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    8.0,
+    17.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    2.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat coh, ideal": {
+  "value": 25.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    4.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat coh, Al 200 nm": {
+  "value": 29.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat coh, Zr 200 nm": {
+  "value": 29.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.35 I_sat coh, C 100 nm": {
+  "value": 29.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat BSV, ideal": {
+  "value": 52.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    8.0,
+    7.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat BSV, Al 200 nm": {
+  "value": 47.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    1.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat BSV, Zr 200 nm": {
+  "value": 65.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    7.0,
+    7.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat BSV, C 100 nm": {
+  "value": 58.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    8.0,
+    20.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    13.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat coh, ideal": {
+  "value": 34.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat coh, Al 200 nm": {
+  "value": 36.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    1.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat coh, Zr 200 nm": {
+  "value": 38.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    3.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.5 I_sat coh, C 100 nm": {
+  "value": 36.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    1.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat BSV, ideal": {
+  "value": 50.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    6.0,
+    9.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat BSV, Al 200 nm": {
+  "value": 48.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    0.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat BSV, Zr 200 nm": {
+  "value": 65.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    7.0,
+    8.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat BSV, C 100 nm": {
+  "value": 71.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    21.0,
+    9.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    2.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat coh, ideal": {
+  "value": 40.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    3.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    2.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat coh, Al 200 nm": {
+  "value": 42.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat coh, Zr 200 nm": {
+  "value": 46.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    1.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "800nm 0.7 I_sat coh, C 100 nm": {
+  "value": 42.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat BSV, ideal": {
+  "value": 125.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    52.0,
+    67.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat BSV, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    54.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat BSV, Zr 200 nm": {
+  "value": 236.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    6.0,
+    31.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat BSV, C 100 nm": {
+  "value": 312.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    44.0,
+    30.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    5.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat coh, ideal": {
+  "value": 80.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    31.0,
+    16.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat coh, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    0.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat coh, Zr 200 nm": {
+  "value": 114.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.35 I_sat coh, C 100 nm": {
+  "value": 114.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    6.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat BSV, ideal": {
+  "value": 129.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    55.0,
+    69.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat BSV, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    54.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat BSV, Zr 200 nm": {
+  "value": 236.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    5.0,
+    52.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat BSV, C 100 nm": {
+  "value": 317.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    29.0,
+    47.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    25.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat coh, ideal": {
+  "value": 82.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    31.0,
+    40.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat coh, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    24.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat coh, Zr 200 nm": {
+  "value": 146.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    6.0,
+    4.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.5 I_sat coh, C 100 nm": {
+  "value": 154.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    2.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat BSV, ideal": {
+  "value": 129.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    55.0,
+    69.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat BSV, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    1.0,
+    64.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat BSV, Zr 200 nm": {
+  "value": 237.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    5.0,
+    49.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat BSV, C 100 nm": {
+  "value": 341.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    41.0,
+    25.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    18.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat coh, ideal": {
+  "value": 78.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    24.0,
+    44.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat coh, Al 200 nm": {
+  "value": 96.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    2.0,
+    8.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat coh, Zr 200 nm": {
+  "value": 195.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    27.0,
+    4.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "1600nm 0.7 I_sat coh, C 100 nm": {
+  "value": 197.0,
+  "ranges": {
+   "dynamic range 20-40 dB": [
+    4.0,
+    6.0
+   ],
+   "resolution 0-1 orders": [
+    0.0,
+    2.0
+   ]
+  }
+ }
+}

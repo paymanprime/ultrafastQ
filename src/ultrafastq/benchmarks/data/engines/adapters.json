@@ -1,0 +1,71 @@
+{
+ "checks": {
+  "etraj": {
+   "axis_offset_bins": 1.0000000000000009,
+   "bin_rule": 0.9999198825633383,
+   "files": 2,
+   "formats_ok": true,
+   "probability": 2.220446049250313e-16,
+   "round_trip": 0.0
+  },
+  "h5py": true,
+  "luna": {
+   "dispersion_lengths": 4.0,
+   "energy": 2.879912020664621e-14,
+   "files": 2,
+   "gvd": 6.733988980826972e-15,
+   "library_propagation": 3.2955945084204756e-16,
+   "radial": 7.216821754110477e-16,
+   "radial_energy": 2.9753977059954195e-14,
+   "radial_ok": true,
+   "round_trip": 0.0
+  },
+  "registration": {
+   "change_found": true,
+   "files": 14,
+   "ok": true,
+   "references": 4
+  },
+  "rmt": {
+   "files": 5,
+   "layout_ok": true,
+   "points": 4001,
+   "round_trip": 0.0,
+   "solutions": 2,
+   "spectrum_length": 6.651794283164895e-16,
+   "spectrum_velocity": 1.0117476627191069e-15
+  },
+  "trecx": {
+   "dipole_spectrum": 6.165749348313356e-15,
+   "energy_spectrum": 0.0,
+   "files": 5,
+   "grammar_ok": true,
+   "points": 3001,
+   "round_trip": 0.0
+  }
+ },
+ "codes": {
+  "etraj": {
+   "kind": "stored outputs",
+   "name": "eTraj.jl",
+   "reference": "zhu2025"
+  },
+  "luna": {
+   "kind": "stored outputs",
+   "name": "Luna.jl",
+   "reference": "brahms2026"
+  },
+  "rmt": {
+   "kind": "stored outputs",
+   "name": "RMT",
+   "reference": "brown2020"
+  },
+  "trecx": {
+   "kind": "stored outputs",
+   "name": "tRecX",
+   "reference": "scrinzi2022"
+  }
+ },
+ "figure": {},
+ "tolerance": 1e-12
+}

@@ -1,0 +1,122 @@
+number = 4
+title = "Solids and quantum materials"
+summary = "High-harmonic generation and strong-field response of crystals driven by classical and quantum light: tight-binding bands and dipoles, the semiconductor Bloch equations in two gauges, intraband and interband harmonics, published materials, dephasing and excitons, quantum drivers and breakdown, topological chains and Chern insulators, forbidden harmonics of bicircular quantum light, correlated electrons, and the certified solid clamp."
+
+[[notebooks]]
+file = "01_tight_binding_bands"
+title = "Tight-binding crystals: bands, Berry phases and dipoles"
+summary = "Bloch Hamiltonians from hoppings, the Rice-Mele and SSH chains, Monkhorst-Pack grids, the Zak phase as the Wannier centre, dipoles and velocity matrices along the field, a Wannier90 file round trip."
+budget_s = 30
+figures = ["mechanism:lattice@0", "mechanism:band_transitions@2"]
+
+[[notebooks]]
+file = "02_sbe_two_gauges"
+title = "The semiconductor Bloch equations: one current in three formulations"
+summary = "HHG from the Rice-Mele chain in the velocity gauge, the length gauge and the band basis; trace conservation; the inversion identity j[-E] = -j[E]; step-size control and batched shots."
+budget_s = 60
+figures = ["setup:coherent_driver>rice_mele_chain@1", "mechanism:band_transitions@1"]
+
+[[notebooks]]
+file = "03_intraband_interband_zno"
+title = "Intraband and interband harmonics of ZnO"
+summary = "The ZnO model of Rivera-Dean et al. (2024): effective mass against measurement, the band-basis SBE against the reference solver, the intraband/interband split for a Gaussian and for sin^2 pulses in two conventions, SolidResponse with its perturbative limit and the whole emission of strong shots, and the measured cutoff it does not reproduce."
+budget_s = 60
+figures = [
+    "setup:mid_infrared_pulse>solid_response>spectrometer@0",
+    "mechanism:band_transitions@1",
+    "result:response_batch@4",
+    "result:response_batch@5",
+]
+
+[[notebooks]]
+file = "04_published_materials"
+title = "Published materials: hBN, graphene, MoS2 and silicon, and the CUED comparison"
+summary = "The registry and its references, band structures against closed forms, symmetry-reduced grids, converged three-band harmonics of MoS2, even harmonics of hBN against the inversion identity of graphene, and the velocity-gauge SBE against the independent code CUED."
+budget_s = 90
+figures = [
+    "setup:coherent_driver>crystal@0",
+    "mechanism:band_transitions@2",
+    "mechanism:brillouin_zone@2",
+    "mechanism:selection_rules@5",
+    "mechanism:selection_rules@5",
+]
+
+[[notebooks]]
+file = "05_dephasing"
+title = "Dephasing: from T2 to reduced operators, distance-dependent rates and frozen phonons"
+summary = "How a femtosecond T2 resolves the harmonic comb, the spurious floor of the plain operator at an avoided crossing and the smooth and subspace operators that remove it, agreement with the Houston-gauge solver, the coherent limit, distance-dependent dephasing and the phonon-jitter ensemble against closed forms, and per-site, correlated and global jitter in a real-space supercell."
+budget_s = 60
+figures = ["mechanism:band_transitions@0", "mechanism:lattice@5"]
+
+[[notebooks]]
+file = "06_excitons"
+title = "Excitons in the semiconductor Bloch equations"
+summary = "The Wannier equation and the 2D hydrogen series (4 Ry* and the excited shells), Rytova-Keldysh screening of a monolayer, the excitonic SBE against the plain SBE, the exciton line of a weak probe against the linearized eigenvalue, and the excitonic enhancement of the excitation by a strong field."
+budget_s = 60
+figures = ["mechanism:exciton_levels@1", "mechanism:exciton_levels@4"]
+
+[[notebooks]]
+file = "07_quantum_light_drives_a_solid"
+title = "Quantum light drives a solid: drivers, damage and a measurement"
+summary = "The Bloch-current medium against its Bessel closed form, coherent, thermal and BSV drivers through run_experiment with its validity flag, the damage threshold (clip or exclude), the Floquet theory of intraband harmonics under quantum light (Gothelf, Lange and Madsen 2025), and the BSV-driven harmonics of Mg:LN (Rasputnyi et al. 2024)."
+budget_s = 60
+figures = [
+    "setup:bsv_driver>bloch_solid>spectrometer@1",
+    "mechanism:band_transitions@1",
+    "mechanism:intensity_law@2",
+    "result:experiment@2",
+    "mechanism:intensity_law@4",
+    "result:experiment@4",
+    "scenario:rasputnyi2024-LN@6",
+]
+
+[[notebooks]]
+file = "08_topological_chains"
+title = "Topological SSH chains: edge states and the quantum state of their harmonics"
+summary = "Winding number, edge states and their splitting; the registry of topology flags and the swap test; the Gaussian (Wick) squeezing spectrum of the emitted harmonics, squeezed near the gap in both phases; phase discrimination by harmonics and by squeezing falls with the length and vanishes on a ring (Lange and Madsen 2026, preprint)."
+budget_s = 90
+figures = [
+    "setup:coherent_driver>ssh_chain@1",
+    "mechanism:lattice@1",
+    "mechanism:lattice@1",
+    "result:chain_response@3",
+]
+
+[[notebooks]]
+file = "09_chern_insulators"
+title = "Chern insulators: Haldane, Kane-Mele, ribbons and the quantized Hall response"
+summary = "Chern numbers from link variables and the phase diagram of the Haldane model, the Qi-Wu-Zhang model, the spin Chern number of Kane-Mele, zigzag ribbons and the bulk-boundary correspondence, and the TKNN Hall response recovered from the time-dependent SBE."
+budget_s = 60
+figures = ["mechanism:lattice@1", "mechanism:brillouin_zone@1"]
+
+[[notebooks]]
+file = "10_forbidden_harmonics"
+title = "Forbidden harmonics: quantum materials under structured quantum light"
+summary = "Gapped graphene in the vector SBE under a counter-rotating bicircular field: the 3n selection rule and the helicity of the allowed orders, a 2-omega component with another polarization that opens H6, photon-counting against mean-field spectra over Husimi samples of a squeezed mode, and the chi-square statistics g2 = 3 of a fluctuation-activated yield, and the perturbative route with its validity flag (Prabhu and Dixit 2026)."
+budget_s = 150
+figures = [
+    "setup:bicircular_driver>gapped_graphene_m_0_03>4_plate>polarizer>spectrometer@1",
+    "mechanism:bicircular_rosette@1",
+    "mechanism:selection_rules@2",
+    "result:helicity_spectrum@2",
+]
+
+[[notebooks]]
+file = "11_correlated_electrons"
+title = "Correlated electrons: Mott insulators and the Hubbard chain"
+summary = "The compact Mott medium and its threshold under BSV, exact harmonics of driven Hubbard rings and the free-band identity, dielectric breakdown in the doublon number, the exactly coherent light of a closed shell, and the squeezing a bound Mott exciton produces (Lange, Hansen and Madsen 2024, 2025)."
+budget_s = 120
+figures = ["setup:bsv_driver>mott_insulator>spectrometer@1", "result:experiment@1", "mechanism:hubbard_doublon@2"]
+
+[[notebooks]]
+file = "12_showcase_solid_clamp"
+title = "Showcase: the solid clamp under bright squeezed vacuum"
+summary = "From the Lemieux et al. (2025) preset to the certified share of ZnO's above-gap interband yield carried by BSV shots beyond breakdown: the sources of the scenario's fields, the single-shot breakdown verdict, the certificate against the stored one, and the few shots that carry most of the yield."
+budget_s = 240
+showcase = "solids"
+figures = [
+    "scenario:lemieux2025@1",
+    "scenario:lemieux2025, driver and target changed@2",
+    "mechanism:band_transitions@3",
+    "explain:lemieux2025, driver and target changed@4",
+]

@@ -1,0 +1,29 @@
+# syntax=docker/dockerfile:1
+# The TeX image: the locked environment of the documents (requirements/paper.txt), TeX Live with revtex and
+# the packages of the documents, pandoc and poppler; it builds the documents of a checkout mounted at /work.
+#   docker build -f docker/Dockerfile.tex -t ultrafastq-tex:local .
+#   docker run --rm -v "$PWD":/work ultrafastq-tex:local paper check
+ARG PYTHON_IMAGE=python:3.12-slim-bookworm
+
+FROM ${PYTHON_IMAGE} AS wheel
+WORKDIR /src
+COPY . .
+RUN python -m pip install --no-cache-dir "build>=1.2" && python -m build --wheel --outdir /dist .
+
+FROM ${PYTHON_IMAGE}
+LABEL org.opencontainers.image.source="https://github.com/paymanprime/ultrafastQ" \
+      org.opencontainers.image.description="ultrafastQ: the build of the documents (TeX Live, pandoc)" \
+      org.opencontainers.image.licenses="MIT"
+ENV PIP_NO_CACHE_DIR=1 PYTHONDONTWRITEBYTECODE=1 DEBIAN_FRONTEND=noninteractive \
+    OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        texlive-latex-extra texlive-publishers texlive-science texlive-fonts-recommended texlive-fonts-extra \
+        cm-super poppler-utils pandoc \
+    && rm -rf /var/lib/apt/lists/*
+COPY requirements/paper.txt /tmp/requirements.txt
+RUN python -m pip install --require-hashes --no-deps -r /tmp/requirements.txt && rm /tmp/requirements.txt
+COPY --from=wheel /dist/*.whl /tmp/
+RUN python -m pip install --no-deps /tmp/*.whl && rm /tmp/*.whl && ultrafastq version
+WORKDIR /work
+ENTRYPOINT ["ultrafastq"]
+CMD ["paper", "check"]

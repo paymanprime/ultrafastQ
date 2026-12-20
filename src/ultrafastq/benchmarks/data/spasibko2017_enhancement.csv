@@ -1,0 +1,8 @@
+# Spasibko et al., Phys. Rev. Lett. 119, 223603 (2017), Table I, second column: statistical
+# enhancement A_BSV^(n)/A_ps^(n) of the n-th harmonic yield from BSV relative to the post-selected
+# pseudo-coherent source (transcribed). The fourth harmonic was generated with a reduced
+# g^(4)_BSV = 69 +- 2 (Methods); pseudo-coherent g^(n): 1.01, 1.02, 1.1.
+# columns: n, enhancement, enhancement_err
+2,2.86,0.08
+3,13.6,0.8
+4,71,6

@@ -1,0 +1,80 @@
+{
+ "id": "2a28efc943a5cb7e",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.9309099999999972,
+     "kind": "model",
+     "low": 0.9309100000000008,
+     "name": "ends over the field window (the ceiling's model range)",
+     "note": "single-shot ends between H17.39 and H19.25 at 9 fields from 0.151 to 0.449 V/A"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "numerical",
+     "low": 0.0,
+     "name": "field grid of the round",
+     "note": "the ends are read on the round's fields (15 % apart), not interpolated between them"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.17.0",
+  "model": null,
+  "notes": "cluster round 8 (R8-4), docs/round8_analysis.py: the maximum-gap order along Gamma-A is 15.70; the end reaches it from 0.151 V/A and leaves the window beyond breakdown at 10 n_c (H25-H26 at 0.59-0.67 V/A); along Gamma-M the maximum-gap order (H31) is reached only beyond breakdown, so no ceiling is predicted there",
+  "quantity": "interband end of single shots with peak fields of 0.15-0.45 V/A (Gamma-A)",
+  "question": "solid_harmonic_yield",
+  "registered_utc": "2026-10-11T23:19:21+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "breakdown": "carrier density at 10 n_c",
+    "field_window_vpa": [
+     0.1513615,
+     0.4487676
+    ],
+    "quantity": "end of the interband harmonic spectrum (harmonic order)",
+    "spectra": "zone average over 25 transverse k.p lines"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "coherent",
+    "mean_intensity_wcm2": 1194488660317.5618,
+    "n_cycles": 8.0,
+    "omega_au": 0.014019507692307693,
+    "params": {}
+   },
+   "label": "ZnO Gamma-A, 3.25 um: the interband ceiling of single shots (cluster round 8)",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "material",
+    "model": "sbe",
+    "params": {},
+    "species": "ZnO:Gamma-A"
+   }
+  },
+  "scenario_fingerprint": "c6dcf793a403b5440fb56474906a165c298f40355129c1a900e80cda45728ef2",
+  "schema": 1,
+  "scoring": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "target_experiment": "shot-resolved harmonic spectra of ZnO cut along Gamma-A (field along the c axis) at 3.25 um, driven by a fluctuating (BSV or thermal) source whose shots span 0.15-0.45 V/A in the material: the interband end of every such shot at H17-H19, independent of the shot energy, above the maximum-gap order 15.7",
+  "uncertified_reason": "a band-structure property read off single shots of the round's zone-averaged spectra (R8-4); no driver ensemble enters, so no quadrature to certify",
+  "units": "harmonic order",
+  "validity": null,
+  "value": 18.318170000000002,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

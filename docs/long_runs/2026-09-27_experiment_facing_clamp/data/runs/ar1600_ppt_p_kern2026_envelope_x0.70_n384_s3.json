@@ -1,0 +1,19 @@
+{
+ "case": "ar1600",
+ "rates": "ppt_p",
+ "weights": "kern2026",
+ "K_eff": 1.5241787349920481,
+ "n_modes": 8,
+ "shapes": "envelope",
+ "x": 0.7,
+ "isat": 263058300000000.0,
+ "seed": 3,
+ "n": 384,
+ "mean_wcm2": 184140810000000.0,
+ "pts_per_cycle": 1800,
+ "n_cycles": 13,
+ "legacy_envelope": false,
+ "end": 396.6753550295858,
+ "ionization": 0.3865717990159031,
+ "secs": 12816.964604616165
+}

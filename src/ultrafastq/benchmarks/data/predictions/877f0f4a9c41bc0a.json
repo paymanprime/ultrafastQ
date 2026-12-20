@@ -1,0 +1,76 @@
+{
+ "id": "877f0f4a9c41bc0a",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0007181516030704605,
+     "kind": "model",
+     "low": 0.0,
+     "name": "single-trajectory gate (0.95 T against 0.90 T)",
+     "note": "3.21e-03 with the gate at 0.90 T"
+    },
+    {
+     "correlated_with": [],
+     "high": 9.976279716744886e-05,
+     "kind": "model",
+     "low": 9.976279716744886e-05,
+     "name": "linear response at 1 % of the field",
+     "note": "second-order terms about eps |B''/B'|, a few per cent"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.11.4",
+  "model": null,
+  "notes": "the even harmonics carry the half-cycle burst's linear response to the mode, the odd ones the burst; a squeezed vacuum of the same intensity steers the ratio by its angle (0.4-200 % of this value, the lower end not robust)",
+  "quantity": "even/odd intensity ratio (H30 against the geometric mean of H29 and H31)",
+  "question": "noise_induced_even_harmonics",
+  "registered_utc": "2026-10-05T05:43:14+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "even/odd harmonic intensity ratio at H30",
+    "second_harmonic_mode": "thermal (phase random)",
+    "second_harmonic_relative_intensity": 0.0001
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "coherent",
+    "mean_intensity_wcm2": 200000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.058414615384615384,
+    "params": {}
+   },
+   "label": "aligned H2+ (R = 2) at 780 nm, 2e14 W/cm^2, with a thermal 2w mode at 1e-4 of the driver: H30",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "molecule",
+    "model": "tdse3d",
+    "params": {
+     "R_bohr": 2.0,
+     "alignment": "parallel",
+     "l_max": 50
+    },
+    "species": "H2+"
+   }
+  },
+  "scenario_fingerprint": "8ba3b6924a5f80a27b298a75267b8e5400ba5d0d87b2b1b03706071f9f586a30",
+  "schema": 1,
+  "target_experiment": "a long-pulse 3D TDSE of aligned H2+ with a weak phase-random 2w field (cluster), or an H2+ ion-target experiment with a seeded thermal 2w mode",
+  "units": "",
+  "validity": null,
+  "value": 0.0024940699291862213,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

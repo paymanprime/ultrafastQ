@@ -1,0 +1,38 @@
+{
+ "prediction": "877f0f4a9c41bc0a",
+ "registration_hash": "877f0f4a9c41bc0a",
+ "score": {
+  "allowed_with_ranges": 0.004868593423237909,
+  "difference": 0.00885943007081378,
+  "evidence_class": "MI",
+  "k": 2.0,
+  "library_version": "2.21.0",
+  "log_score": -4.28414373105718,
+  "measurement": {
+   "definition": "H30 against sqrt(H29 H31) of the 2 omega-induced dipole difference of aligned H2+ (R = 2, 780 nm, 2e14 W/cm^2), averaged over eight phases of the weak 2 omega field, per eps^2 at the relative intensity 1e-4, on the exact harmonic frequencies of the flat top with a Hann window (40 cycles); the uncertainty is the largest of the window change (+1.2 %) and the numerics changes (dt/2 -8.1 %, l_max 60 -17.8 %); measure and checks stated before the runs",
+   "high": 0.0020253395115,
+   "independent_code": false,
+   "kind": "simulation",
+   "low": 0.0020253395115,
+   "range_high": 0.0,
+   "range_low": 0.0,
+   "source": "docs/data/round10/round10_derived.json (cluster round 10, R10-6; ultrafastq 2.16.0)",
+   "value": 0.0113535
+  },
+  "notes": "cluster round 10 (R10-6) at the registered configuration (MI): the 3D TDSE with the measure stated before the runs",
+  "outcome": "inconsistent",
+  "pull": 4.374293801364858,
+  "registration_id": "877f0f4a9c41bc0a",
+  "relative_difference": 3.5521979424628576,
+  "scored_utc": "2026-10-18T01:00:27+00:00",
+  "scoring_rule": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "scoring_rule_source": "library default before 2.13.4 (pull, k = 2)",
+  "sigma": 0.0020253395115,
+  "within_68": false,
+  "within_95": false,
+  "within_systematic_band": false
+ }
+}

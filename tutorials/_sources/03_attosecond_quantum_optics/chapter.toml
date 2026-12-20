@@ -1,0 +1,149 @@
+number = 3
+title = "Attosecond quantum optics"
+summary = "Attosecond measurements made with and about quantum light: pulse trains from fluctuating drivers, RABBITT and two-colour interferometers with quantized fields, electro-optic sampling of vacuum and squeezed fields, quantum-limited timing, quantum streaking and the tomography of photoelectrons entangled with their ions."
+
+[[notebooks]]
+file = "01_attosecond_trains"
+title = "Attosecond pulse trains from classical and quantum drivers"
+summary = "Short-trajectory emission times and the attochirp, the depleted quantum-orbit train of one shot, and how the shots of a bright-squeezed-vacuum driver scatter in timing."
+budget_s = 45
+figures = [
+    "setup:bsv_driver>gas_jet>band_h13_h25@0",
+    "mechanism:three_step@1",
+    "mechanism:attosecond_train@3",
+    "strip:attosecond_train@3",
+    "mechanism:depletion@4",
+    "mechanism:timing_jitter@5",
+]
+
+[[notebooks]]
+file = "02_quantized_rabbitt"
+title = "Quantized-field RABBITT: the sideband contrast as a coherence meter"
+summary = "The classical RABBITT pipeline, harmonics as quantum modes whose cross-coherence |g1| sets the contrast, and how classical jitter is told apart from a pair-dependent |g1|."
+budget_s = 20
+figures = [
+    "setup:coherent_driver>beam_splitter>gas_jet>al_filter>delay>beam_splitter_2>beam_dump>target_atom>electron_spectrometer@0",
+    "result:rabbitt_trace@1",
+]
+
+[[notebooks]]
+file = "03_quantum_dressing_rabbitt"
+title = "RABBITT with a quantized dressing field"
+summary = "The sideband as a meter of the dressing mode's anomalous moment <a^2>: coherent, thermal and squeezed dressing, a QuTiP cross-check and the registered question."
+budget_s = 20
+figures = [
+    "setup:coherent_driver>gas_jet>al_filter>dressing_mode>delay>beam_splitter>beam_dump>target_atom>electron_spectrometer@0",
+    "mechanism:rabbitt_paths@1",
+    "mechanism:phase_space@1",
+]
+
+[[notebooks]]
+file = "04_xuv_homodyne"
+title = "XUV homodyne detection of harmonic modes"
+summary = "Quadrature variance against the local-oscillator phase with loss, mode mismatch and LO noise, a heralded harmonic photon against an ideal one, Wigner negativity by displaced parity, and photon-correlation witnesses."
+budget_s = 20
+figures = [
+    "setup:harmonic_r_1>xuv_local_oscillator>homodyne_0_rad@0",
+    "mechanism:povm_elements@1",
+    "mechanism:phase_space@3",
+    "result:schmidt_weights@4",
+    "result:schmidt_weights@4",
+]
+
+[[notebooks]]
+file = "05_two_colour_interferometers"
+title = "Two-colour attosecond interferometers with a quantum field"
+summary = "The omega/2omega action ensemble (squeezing-like but classical), the omega-omega/2 four-family g2 laws and their effective mode numbers, and internal-homodyne tomography with its flags."
+budget_s = 30
+figures = [
+    "setup:coherent_driver>bsv_driver>gas_jet>al_filter>spectrometer@0",
+    "mechanism:phase_space@1",
+    "mechanism:intensity_law@2",
+]
+
+[[notebooks]]
+file = "06_correlation_interferometry"
+title = "Attosecond correlation interferometry with two-mode bright squeezed vacuum"
+summary = "Harmonic families perturbed by TMBSV: g2 laws, the even harmonics as the phase-sensitive probe, signal-idler correlations and the joint suppression of the fluctuations."
+budget_s = 45
+figures = [
+    "card:CorrelationSetup@0",
+    "mechanism:comb_graph@1",
+    "result:schmidt_weights@4",
+    "result:schmidt_weights@4",
+]
+
+[[notebooks]]
+file = "07_electro_optic_sampling"
+title = "Sub-cycle vacuum fluctuations and electro-optic sampling"
+summary = "The EOS variance of vacuum and squeezed THz fields (the 0.36 anchor), thermal and vacuum field correlations, sub-cycle squeezing after Kizmann et al., and certification through a balanced detector."
+budget_s = 20
+figures = [
+    "setup:squeezed_40_thz_field_m_2>gate_pulse>eo_crystal>4_plate>wollaston_prism>balanced_detector@0",
+    "mechanism:field_object@1",
+    "result:certification@4",
+]
+
+[[notebooks]]
+file = "08_quantum_timing"
+title = "Quantum-limited timing and transient quantum fluctuations"
+summary = "The timing jitter of an attosecond comb at the number-phase limit and below it with phase squeezing, attosecond Hong-Ou-Mandel timing, and the retrieval of stochastic transient absorption."
+budget_s = 30
+figures = [
+    "mechanism:phase_space@1",
+    "mechanism:phase_space@3",
+    "setup:source_a>source_b>delay>beam_splitter>click_detector>click_detector_2>coincidences@4",
+]
+
+[[notebooks]]
+file = "09_quantum_streaking"
+title = "Quantum streaking: spectrograms, moments and the g2 blind spot"
+summary = "Photoelectron spectrograms of quantum IR states, the split between first and second moments, single-trace retrieval and certification, classical confounders, the g2 blind spot, finite wavepackets and the SFA-level spectrogram."
+budget_s = 60
+figures = [
+    "setup:xuv_pulse>squeezed_coherent_ir>target_atom>electron_spectrometer@1",
+    "mechanism:phase_space@1",
+    "mechanism:streaking_map@1",
+]
+
+[[notebooks]]
+file = "10_streaking_certification"
+title = "Certifying squeezing from counted photoelectrons"
+summary = "A calibration-based certification from finite electron numbers, the electron budget, the coupling regime it needs, finite wavepackets and an SFA-level spectrogram."
+budget_s = 60
+figures = [
+    "setup:xuv_pulse>ir_field>target_atom>electron_spectrometer@0",
+    "mechanism:streaking_map@3",
+    "result:certification@3",
+    "mechanism:inference_chain@3",
+]
+
+[[notebooks]]
+file = "11_kraken_tomography"
+title = "Photoelectron quantum-state tomography with KRAKEN"
+summary = "The argon spin-orbit density matrix, its purity against the XUV bandwidth, the KRAKEN delay scans and their inversion, with resolution, shot noise and the single-scan rainbow variant."
+budget_s = 60
+figures = ["setup:xuv_pulse>ir_pair>argon>electron_spectrometer@0"]
+
+[[notebooks]]
+file = "12_photoelectron_ion_entanglement"
+title = "Photoelectron-ion entanglement: dressed ions and vibronic channels"
+summary = "The Autler-Townes doublet and entanglement with a light-dressed ion, the parity of the dressing pulse, and the complete retrieval of vibronic entanglement dynamics from the electron's density matrix."
+budget_s = 30
+figures = [
+    "setup:seeded_fel>helium_he_1s_2p_dressed>electron_spectrometer@0",
+    "setup:two_xuv_pulses>h_h_v>electron_spectrometer@4",
+]
+
+[[notebooks]]
+file = "13_showcase_attosecond_metrology"
+title = "Showcase: the timing jitter of attosecond bursts from a quantum driver"
+summary = "From the preset argon scenario with a bright-squeezed-vacuum driver to the certified timing jitter of the attosecond bursts, compared with the stored certificate, and its fall with the driver's mode number."
+showcase = "metrology"
+budget_s = 30
+figures = [
+    "scenario:argon-bsv@1",
+    "mechanism:attosecond_train@1",
+    "explain:argon-bsv@3",
+    "mechanism:intensity_law@4",
+]

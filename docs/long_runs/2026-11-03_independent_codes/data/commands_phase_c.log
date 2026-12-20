@@ -1,0 +1,70 @@
+# ultrafastQ Phase C commands log (operator: Claude Code), started 2026-10-24T17:24:37-04:00
+$ cat ~/UQ_cluster_bundle_phase_c_v2.zip.part0{0..3} > cluster_bundle_phase_c_v2.zip (sha256 392d841a... = ~/UQ_cluster_bundle_phase_c_v2.zip.sha256); unzip -n; sha256sum -c ultrafastq_v2_174.tar.xz.sha256: OK; ~/UQ_cluster_bundle_phase_c_code.zip identical to the bundle's files
+2026-10-24 17:24:37 $ module load anaconda3/2024.10; python3 -m venv venvPC; source venvPC/bin/activate; tar xf ultrafastq_v2_174.tar.xz; pip install -e "./ultrafastq[perf,chemistry,io]"
+2026-10-24 17:48:05 PC-2/TDDFT: downloaded octopus-15.1.tar.gz (octopus-code.org/download/15.1), SALMON2 v.2.2.2 (github SALMON-TDDFT/SALMON2 tag), libxc 6.2.2 (gitlab libxc) into external_build/; sha256 in external_build/SOURCES.sha256: 
+2026-10-24 17:48:07 PC-8/RMT: $ python phase_c_workers.py pc8_field --out results_phase_c/pc8/fields.json
+2.25.0 2.5.4 0.68.0 1.18.1 2.14.0
+2026-10-24 17:48:14 PC-2/TDDFT: source sha256: octopus/octopus-15.1.tar.gz=6c4deb535ddfcdcdf6f26764b38fb1ad05faa9b418ec18d5d93f8d1040165bda salmon/SALMON2-v.2.2.2.tar.gz=1205969e0d92acb11004e17e076d501296488a123f187b0aac1d310d9f3de828 libxc/libxc-6.2.2.tar.bz2=f72ed08af7b9dff5f57482c5f97bff22c7dc49da9564bc93871997cbda6dacf3 
+2026-10-24 17:48:16 $ sbatch ops/ops_check_env.sbatch (python common/check_env_phase_c.py) -> 16158904
+2026-10-24 17:48:25 $ python make_tasks_phase_c.py
+573 tasks, about 434 core-h with the margin 1.3 (priority 1: 219, priority 2: 215)
+by family and priority: pc1 p1 8 (143 core-h), pc2 p1 4 (18 core-h), pc3 p1 9 (42 core-h), pc4 p2 5 (96 core-h), pc5 p2 496 (64 core-h), pc6 p2 9 (33 core-h), pc7 p2 24 (21 core-h), pc9 p1 18 (16 core-h)
+by class: p1 big 6, p1 long 1, p1 medium 10, p1 short 22, p2 long 5, p2 medium 3, p2 short 526
+2026-10-24 17:48:27 PC-8/RMT: semi-relativistic inner region needs R-matrix I (RMT inputs.html); connorb.freeshell.org codes/* and dev/ -> HTTP 401 (password from authors); no public mirror (GitLab Uk-amor: rmt, rmatrixII, rmii-inputs only; amdpp UK_RmaX 404). PC-8 STOPPED before inner-region set-up; 0 core-h; results_phase_c/pc8/STATUS_PC8.md
+2026-10-24 17:48:50 calibration pc9_hessian (mem 8G, -t 02:00:00, run 0s ): python phase_c_workers.py pc9_hessian --basis aug-cc-pvdz --out results_phase_c/pc9/hessian.json -> 16158910
+2026-10-24 17:48:50 calibration cal_pc1 (mem 16G, -t 01:20:00, run 3600s ): python phase_c_workers.py pc1_channels --system N2 --l_max 12 --r_max 60 --e_cut 8 --basis_cut 60 --out results_phase_c/pc1/library_N2_l12.npz -> 16158911
+2026-10-24 17:48:50 calibration cal_pc3 (mem 8G, -t 04:00:00, run 0s ): python phase_c_workers.py pc3_nondipole --intensity 1.0000e+14 --wavelength 800 --cycles 4 --l_max 40 --m_max 1 --box 1000 --post 450 --out results_phase_c/pc3/nd_800nm_1.00e+14_l40_m1.json -> 16158912
+2026-10-24 17:48:50 calibration cal_pc4 (mem 8G, -t 01:20:00, run 3600s ): python phase_c_workers.py pc4_casscf --orbitals 5 --l_max 12 --r_max 80 --steps 10 --out results_phase_c/pc4/casscf_n5_s10.npz -> 16158913
+2026-10-24 17:48:50 calibration cal_pc5 (mem 8G, -t 02:00:00, run 0s ): python phase_c_workers.py pc5_tdse3d --intensity 1.05261432e+14 --cep 1.8541241354 --out results_phase_c/pc5/design16_k0.json -> 16158914
+2026-10-24 17:48:51 calibration cal_pc9 (mem 8G, -t 04:00:00, run 0s --dependency=afterok:16158910): python phase_c_workers.py pc9_eom --hessian results_phase_c/pc9/hessian.json --mode 5 --q 0 --nroots 40 --out results_phase_c/pc9/eom_q0.json -> 16158915
+2026-10-24 17:48:56 PC-2/TDDFT: setsid nohup external_build/build_octopus.sh > external_build/octopus/build_octopus.log on the login node (toolchain.sh: GCC 11.5.0, openmpi/gcc/4.1.8, intel-mkl/2024.2 gf_lp64 sequential, fftw/gcc/3.3.10, system GSL 2.6; libxc 6.2.2 cmake shared+Fortran -> libxc/install; octopus 15.1 configure --enable-mpi -> octopus/install)
+2026-10-24 17:49:44 PC-2/TDDFT: setsid nohup external_build/build_salmon.sh > external_build/salmon/build_salmon.log (SALMON2 v.2.2.2: configure.py --enable-mpi --disable-scalapack --disable-libxc -r, FC=mpif90 CC=mpicc, same toolchain.sh)
+2026-10-24 17:50:13 PC-1/tRecX: developer host gitlab.physik.uni-muenchen.de (141.84.136.10) unreachable from Della (curl -4 connect timeout 20 s, github.com reachable); using the public repository github.com/tRecX-project/tRecX (GitHub API: 'Public repository', updated 2026-10-08)
+2026-10-24 17:51:02 PC-2/TDDFT: SALMON build try 1 failed (gfortran: macro-expanded lines > 132 columns, -Werror=line-truncation in src/misc/timer.f90; log build_salmon_try1.log) -> rebuild with FFLAGS='-O3 -ffree-line-length-none -fallow-argument-mismatch' (build flags only, no source change)
+2026-10-24 17:52:38 PC-1/tRecX: git clone https://github.com/tRecX-project/tRecX.git external_build/trecx/src; commit fd6da402331a9fbe4e705c5c87068f2c987622d1 (2025-06-30 'fixed problem with PotentialTruncate'); source sha256 (git archive HEAD | sha256sum) 8941bee21b176c0353bffcc1273ca6ceb9d7f72c13b8b4ae8e7f9616563362d0; modules cmake/3.30.8 openmpi/gcc/4.1.8 fftw/gcc/3.3.10, gcc 11.5.0, system arpack/cblas/lapack/blas/boost 1.75; cmake . && make -j8 (log external_build/trecx/build.log)
+2026-10-24 17:53:07 PC-1/tRecX: rerun cmake . -DCMAKE_FFTW_INCDIR=/usr/local/fftw/gcc/3.3.10/include (fftw3.h not on the default path)
+2026-10-24 17:54:59 PC-2/TDDFT: wrappers external_build/wrappers/{octopus_run.sh,salmon_run.sh} (srun --mpi=pmix -n ${OCTOPUS_NP|SALMON_NP:-8}; SALMON reads stdin passed through); pseudos external_build/pseudo/{Ne,Ar}.psp8 = PseudoDojo ONCVPSP-LDA-PDv0.4 (standard; zion 8; sha256 Ne 5d2c087d..., Ar bcc3ffc8...). SALMON smoke (worker --smoke, Ne kick, 4 ranks, out external_build/tests/smoke) -> 16159011
+2026-10-24 17:55:47 PC-2/TDDFT: SALMON smoke 16159011: SALMON 2.2.2 REJECTS the runner's input at the dft stage: 'STOP error: abs((rsize/dl)-dble(lg%num)) is too large' (al = 2 x box_radius = 40 bohr is not a multiple of dl = 0.3 bohr: 133.33 points); salmon exits 0, runner status 'failed' (output Ne_kick_rt.data missing). Second inconsistency: the runner writes nelec = Z (Ne 10, Ar 18) and nstate = ceil(Z/2), while every NC LDA pseudopotential available (PseudoDojo LDA v0.4 Ne/Ne-high/Ar, noCC Ne/Ar) has zion = 8 -> even with a valid grid SALMON would compute Ne2-/Ar10- not the neutral atoms. Library runner issue (benchmarks.independent.runners.salmon_input); not patched. Both SALMON cases stopped per prompt 4.2 (production lines run once to record the rejection).
+2026-10-24 17:55:50 PC-1/tRecX: make -j8 MAKE_RC=0 (2026-10-24 17:55; binaries external_build/trecx/src/tRecX, Harmonics; mpicxx = openmpi/gcc/4.1.8, gcc 11.5.0)
+2026-10-24 17:57:35 PC-1/tRecX: pulse check (1D hydrogen tutorial system, login node, 1 core): external_build/trecx/src/tRecX pulse_He.inp
+2026-10-24 17:58:19 PC-2/TDDFT: octopus configure try 1 failed: libxc installed to install/lib64, configure searched install/lib (log build_octopus_try1.log) -> symlink libxc/install/lib -> lib64, rerun build_octopus.sh (libxc step skipped when installed)
+2026-10-24 17:59:03 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=3 (salmon --atom Ne --kind kick) -> 16159106
+2026-10-24 17:59:03 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=6 (salmon --atom Ar --kind kick) -> 16159107
+2026-10-24 17:59:35 PC-1/tRecX: pulse check done (tRecX writes the field in <run>/Laser: time, Apot[0], Field[0] = z)
+2026-10-24 18:00:44 PC-2/TDDFT: octopus configure try 2 failed (MKL provides FFTW; configure refuses --with-fftw-prefix; log build_octopus_try2.log) -> FFTW from MKL's fftw3 interface (FCFLAGS_FFTW=-I$MKLROOT/include/fftw), no separate FFTW
+2026-10-24 18:01:17 PC-1/tRecX: haCC inputs (He l20/l25, CO l20/l16, N2 l20/l16; the library's pulse exactly) and run_trecx.sbatch written in external_build/trecx/inputs/; NOT run: COLUMBUS data unavailable (DATA_REQUEST.md)
+2026-10-24 18:01:39 PC-1/tRecX: README_PC1.md written; PC-1 tRecX side stopped (no COLUMBUS data)
+2026-10-24 18:06:38 PC-2/TDDFT: Octopus 15.1 BUILD_OK (try 3; external_build/octopus/install). Octopus smoke (worker --smoke Ne kick+pulse, 4 ranks) -> 16159292
+2026-10-24 18:07:53 PC-2/TDDFT: Octopus smoke 16159292: Octopus 15.1 REJECTS the runner's input at the gs stage: FATAL 'The 'Units' variable is obsolete. Now Octopus always works in atomic units' (runner octopus_inputs writes 'Units = atomic'); exit 231. Same check in Octopus 14.1 source (src/basic/unit_system.F90:161; octopus-14.1.tar.gz sha256 6955f402...) -> every allowed version (>= 14) rejects it. Library runner issue (benchmarks.independent.runners.octopus_inputs); not patched; Octopus cases stopped per prompt 4.2 (production lines run once to record the rejection).
+2026-10-24 18:07:53 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=1 (octopus --atom Ne --kind kick) -> 16159327
+2026-10-24 18:07:53 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=2 (octopus --atom Ne --kind pulse) -> 16159328
+2026-10-24 18:07:53 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=4 (octopus --atom Ar --kind kick) -> 16159329
+2026-10-24 18:07:53 PC-2/TDDFT: sbatch -n 8 -t 01:01:00 external_build/tddft_line.sbatch LINE=5 (octopus --atom Ar --kind pulse) -> 16159330
+2026-10-24 18:10:18 PC-2/TDDFT: all six lines done: status 'failed' (code rejected the runner's input) - Octopus lines 1,2,4,5 jobs 16159327-30 (gs fatal 'Units' obsolete, rc 231), SALMON lines 3,6 jobs 16159106/07 (dft 'rsize/dl' STOP, rc 0, output missing). Check PC-2 (status 'ran', dipole read back) FAILS for all six -> family's TDDFT side stopped and reported (prompt Section 6 rule 4). PC-2/TDDFT core-h 0.127 (8 jobs incl. 2 smoke). Outputs results_phase_c/pc2/tddft/*.json with stage logs in <atom>_<kind>_<code>/.
+PC-9 HESSIAN (16158910, 26 s): RHF/aug-cc-pVDZ, E = -291.24318 Ha, no imaginary frequency. freq_cm = 983.47 x3, 1030.53 x2, 2333.23 x3, 2341.28 x1.
+  The worker labels modes by degeneracy in the order (t2 bend, e bend, a1 stretch, t2 stretch), i.e. it assumes the a1 stretch at index 5.
+  Here the a1 stretch (single) lies ABOVE the t2 stretch: index 5-7 = t2 stretch, index 8 = a1. The task lines' mode 5 ('a1 stretch') displaces
+  a t2-stretch component; mode 0 (t2 bend), 3 (e bend), 6 (t2 stretch) are as labelled. -> HOLD the four mode-5 q != 0 lines (tasks unchanged
+  otherwise; held lines in tasks/held_pc9_mode5.txt; .orig kept) pending the user's decision; q = 0 lines are mode-independent and run.
+2026-10-24 18:51:55 calibrations: pc1 N2 l12 (16158911) and pc4 n5 s10 (16158913) ran 1 h with NO progress output (no HF/build times printed within 1 h) -> no extrapolation; estimates 10.40 h (big) and 14.98 h (long) < 72 h -> submitted. pc5 design16_k0 87 s (0.024 h vs 0.13); pc9 eom q0 217 s (0.06 h vs 0.65; 40 roots written, no convergence flag in the output). pc3 still running.
+2026-10-24 18:51:55 $ (venvPC) PRIORITY=1 bash submit_phase_c.sh  (p1_short without the 4 held PC-9 mode-5 lines; .orig kept)
+priority 1 short: 18 tasks, job 16160629
+priority 1 medium: 10 tasks, job 16160630
+priority 1 long: 1 tasks, job 16160631
+priority 1 big: 6 tasks, job 16160632
+Submitted batch job 16160633
+2026-10-24 18:51:55 $ (venvPC) PRIORITY=2 bash submit_phase_c.sh
+priority 2 short: 526 tasks, job 16160634
+priority 2 medium: 3 tasks, job 16160635
+priority 2 long: 5 tasks, job 16160636
+Submitted batch job 16160637
+2026-10-26 17:30:45 USER: PC-2 runner bugs (benchmarks.independent.runners: Octopus 'Units = atomic', SALMON box/grid multiple, nelec vs zion) -> REPORT ONLY, no library fix; the 6 TDDFT lines stay FAILED, listed under Open issues in the Phase C report.
+2026-10-27 21:42:22 RERUN: pc4 casscf_n9_s10 (16160636_1 TIMEOUT at 72 h, no checkpoint in the worker; n5 s10 took 33 h vs estimate 15 -> n9 ~107 h) -> sbatch --array=0 --time=6-00:00:00 (Della cap) TASKS=tasks/tasks_phase_c_rerun_casscf_n9.txt -> 16355359; merge to be rerun after (slurm_phase_c_merge.sh)
+2026-10-27 21:42:30 merge after rerun -> 16355368
+2026-10-29 22:01:53 USER (2026-10-29): go with the recommended solutions for pending decisions.
+  PC-9: the 4 held 'a1 stretch' lines run with --mode 8 (the a1 stretch in this Hessian: 2341.28 cm-1, single; index 5 is a t2-stretch component). Task lines only (held_pc9_mode5.txt kept as .orig record), outputs keep the a1_stretch names -> tasks/tasks_phase_c_pc9_mode8.txt -> 16458912 (01:01:00); merge 16355368 (after casscf n9) will include them. Report states the relabel.
+  PC-1 (COLUMBUS data) and PC-8 (R-matrix I password): not obtainable from the cluster -> stay BLOCKED; listed under Open issues with DATA_REQUEST.md / STATUS_PC8.md (user/authors can provide later).
+2026-10-31 22:57:13 provisional merge for drafting the report (casscf n9 s10 16355359 still running): merge_phase_c.py results_phase_c summary_phase_c_provisional.json (1 core) -> 16562922
+2026-10-31 23:06:43 report draft report/cluster_results_phase_c.md (placeholders __N9_*__/__LADDER_*__/__TOTAL__/__COREH_TABLE__/__RUNTIME_TABLE__/__FAILED_CHECKS__/__TASKS_DONE__ to fill after merge 16355368); ops/make_measured_pc.py -> task_costs_phase_c_measured.tsv; ops/sacct_phase_c_jobs.txt; ops/package_pc.sh (trial zip 13.5 MB); scontrol NumCPUs=1 on 16355368 (cpus-per-task stays 4)
+2026-11-02 21:04:56 final sacct refresh ops/sacct_phase_c_jobs.txt after merge 16355368 (n9 16355359 TIMEOUT)
+2026-11-02 21:05:22 ops/fill_report_pc.py filled report placeholders (total 415.4 core-h; n9 TIMEOUT -> ladder not evaluated, open issue); package_pc.sh

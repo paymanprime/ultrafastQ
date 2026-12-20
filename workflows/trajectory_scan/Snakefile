@@ -1,0 +1,51 @@
+"""The trajectory-level scan as a workflow: the multimode clamp with stochastic BSV waveforms,
+the campaign of the trajectory-level runs, one job per number of modes, rate model, mean and seed.
+
+    snakemake -s workflows/trajectory_scan/Snakefile --profile profiles/della --directory RUN accept_all
+
+Every job runs a step of ultrafastq.workflows.trajectory; runs go to runs_traj/, the scan to traj_summary.json, each
+with its provenance (<file>.prov.json).  accept_all reruns the acceptance run of the configuration and compares it,
+value for value, with the stored run (docs/long_runs/2026-09-26_trajectory_level/data/runs_traj: the scan of the trajectory-level runs, rerun with ultrafastq
+2.24.0 in the xenon, RMT and absorber runs and ingested)."""
+from pathlib import Path
+
+ROOT = Path(workflow.basedir).resolve().parents[1]
+configfile: str(Path(workflow.basedir) / "config.yaml")
+PY = "python -m ultrafastq.workflows.trajectory"
+REF = ROOT / "docs" / "long_runs" / "2026-09-26_trajectory_level" / "data" / "runs_traj"
+RUNS = [f"M{m}_{r}_x{x:.2f}_n{config['n']}_s{s}" for m in config["modes"] for r in config["rates"] for x in config["means"]
+        for s in config["seeds"]]
+
+wildcard_constraints:
+    m=r"\d+",
+    r="adk|ppt_exact",
+    x=r"[0-9.]+",
+    n=r"\d+",
+    s=r"\d+",
+
+
+rule all:
+    input: "traj_summary.json"
+
+
+rule accept_all:
+    input: [f"runs_traj/{a}.accepted.json" for a in config["accept"]]
+
+
+rule run:
+    output: "runs_traj/M{m}_{r}_x{x}_n{n}_s{s}.json"
+    resources: runtime=lambda w: int(w.n) // 2 + 30
+    shell: PY + " run --modes {wildcards.m} --rates {wildcards.r} --x {wildcards.x} --seed {wildcards.s} --n {wildcards.n} --out {output}"
+
+
+rule collect:
+    input: [f"runs_traj/{a}.json" for a in RUNS]
+    output: "traj_summary.json"
+    shell: PY + " collect --runs {input} --reference-dir " + str(ROOT / "docs" / "data" / "clamp_universality") + " --out {output}"
+
+
+rule accept:
+    input: "runs_traj/{run}.json"
+    output: "runs_traj/{run}.accepted.json"
+    params: reference=lambda w: str(REF / f"{w.run}.json")
+    shell: PY + " accept --result {input} --reference {params.reference} --out {output}"

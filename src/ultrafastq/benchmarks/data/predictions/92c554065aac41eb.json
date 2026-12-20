@@ -1,0 +1,87 @@
+{
+ "id": "92c554065aac41eb",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 0.24040467885574657,
+     "name": "Fermi energy (9 against 11 eV)",
+     "note": "g2 = 29.16 at E_F = 11 eV"
+    },
+    {
+     "correlated_with": [],
+     "high": 2.183285457604125,
+     "kind": "model",
+     "low": 0.0,
+     "name": "bandwidth (9 % against a single frequency)",
+     "note": "g2 = 31.58 at a single frequency"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.0008829495518405395,
+     "kind": "numerical",
+     "low": 0.0008829495518405395,
+     "name": "shot quadrature (4000 against 8000 nodes)",
+     "note": "29.3985 at 8000 nodes"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.12.4",
+  "model": null,
+  "notes": "first-principles yield (Yalunin-Gulde-Ropers with surface reflection), envelope-integrated, 9 % bandwidth; effective order 5.34 at the mean field; a pure N = 4 power law would give 183.9. Stated detector: g2 is unchanged by any binomial efficiency",
+  "quantity": "electron-number g2",
+  "question": "tip_electron_g2",
+  "registered_utc": "2026-10-05T15:13:58+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "detector": "binomial efficiency (any), no multi-hit loss, no dark counts",
+    "photons_per_pulse": 100000000000.0,
+    "quantity": "electron-number g2 of the tip"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 100000000000.0,
+    "n_cycles": 4.7,
+    "omega_au": 0.028477125000000002,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "tungsten tip, 1600 nm, single-mode BSV, local field 8 V/nm at the mean intensity: electron g2",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "tip",
+    "model": "metal_emission",
+    "params": {
+     "fermi_energy_ev": 9.0,
+     "local_field_vnm": 8.0,
+     "rel_bandwidth_fwhm": 0.09,
+     "work_function_ev": 4.5
+    },
+    "species": "tungsten"
+   }
+  },
+  "scenario_fingerprint": "158da473088ad0a58e6284dd194dde693fb5f7c24a13c1cb39b2ea5aee27996e",
+  "schema": 1,
+  "target_experiment": "electron-number-resolved emission from a tungsten needle tip driven by single-mode BSV at 1600 nm (the platform of Heimerl et al., Nat. Phys. 21, 1899 (2025)), with the local field at the mean intensity known from the coherent-drive yield or the cutoff of the spectrum",
+  "units": "",
+  "validity": null,
+  "value": 29.39937880429168,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

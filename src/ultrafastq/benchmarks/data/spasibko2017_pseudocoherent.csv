@@ -1,0 +1,7 @@
+# Spasibko et al. (2017), Methods: correlation functions of the post-selected pseudo-coherent
+# source, g^(2) = 1.01 +- 0.002, g^(3) = 1.02 +- 0.003, g^(4) = 1.1 +- 0.007; and the reduced
+# BSV g^(4) = 69 +- 2 used for fourth-harmonic generation (row n = 4, third column).
+# columns: n, g_ps, g_ps_err, g_bsv_used, g_bsv_used_err
+2,1.01,0.002,2.97,0.06
+3,1.02,0.003,14.8,0.6
+4,1.1,0.007,69,2

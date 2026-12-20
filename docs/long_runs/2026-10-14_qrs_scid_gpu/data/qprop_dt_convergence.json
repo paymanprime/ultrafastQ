@@ -1,0 +1,33 @@
+{
+ "Ar1600_1.20e+14": {
+  "_dt_meta_dt": null,
+  "dt0.05_meta_dt": null,
+  "dt0.05_vs__dt_db": 0.28683088597201034,
+  "native_vs__dt_db": 0.7849376077854052,
+  "native_vs_dt0.05_db": 0.7449160599169726
+ },
+ "Ar1600_8.00e+13": {
+  "_dt_meta_dt": null,
+  "dt0.05_meta_dt": null,
+  "dt0.05_vs__dt_db": 0.09907310465657854,
+  "native_vs__dt_db": 1.0985468319345204,
+  "native_vs_dt0.05_db": 1.084588903202054
+ },
+ "He1600_2.00e+14": {
+  "_dt4_meta_dt": null,
+  "_dt_meta_dt": null,
+  "_dt_vs__dt4_db": 0.270044906402469,
+  "dt0.05_meta_dt": null,
+  "dt0.05_vs__dt_db": 1.0492756641629084,
+  "native_vs__dt4_db": 0.8765988401299906,
+  "native_vs__dt_db": 0.7574066621354377,
+  "native_vs_dt0.05_db": 1.053511887051737
+ },
+ "He1600_3.00e+14": {
+  "_dt_meta_dt": null,
+  "dt0.05_meta_dt": null,
+  "dt0.05_vs__dt_db": 1.1593864085460859,
+  "native_vs__dt_db": 0.9620438508862245,
+  "native_vs_dt0.05_db": 1.460789802660444
+ }
+}

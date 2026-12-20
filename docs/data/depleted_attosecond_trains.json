@@ -1,0 +1,479 @@
+{
+ "setup": {
+  "omega": 0.057,
+  "Ip": 0.5792,
+  "mean_wcm2": 150000000000000.0,
+  "orders": [
+   13,
+   25
+  ],
+  "n_modes": 1,
+  "n_cycles": 8,
+  "rate_model": "adk",
+  "model": "quantum orbits, short branch (semiclassical.quantum_orbit_sfa), Gaussian bound state"
+ },
+ "statistics": {
+  "depleted_192": {
+   "mean_wcm2": 150000000000000.0,
+   "n_modes": 1.0,
+   "orders": [
+    13,
+    25
+   ],
+   "depletion": true,
+   "phi_ref": 3.366074991101739,
+   "n_shots": 192,
+   "train_delay_mean": -5.286006995742515,
+   "train_delay_std": 2.7206416099032396,
+   "dominant_delay_mean": -5.932835536901921,
+   "dominant_delay_std": 2.3269737978782326,
+   "dominant_fwhm_mean": 9.539439020427828,
+   "dominant_fwhm_std": 0.7372995320985347,
+   "centroid_mean": 439.6751013894618,
+   "centroid_std": 46.32193328356128,
+   "rms_width_mean": 58.45663954294339,
+   "rms_width_std": 9.093236407463513,
+   "n_bursts_mean": 4.547805382650179,
+   "n_bursts_std": 0.7578916499982997,
+   "I_sat_wcm2": 489650355024686.3,
+   "energy_share_above_saturation": 0.18688089373389194,
+   "probability_above_saturation": 0.06806633610698398,
+   "probability_empty": 0.2701054564045546,
+   "mean_energy": 2.1639558135469324e-10,
+   "runtime_s": 262.8
+  },
+  "undepleted_192": {
+   "mean_wcm2": 150000000000000.0,
+   "n_modes": 1.0,
+   "orders": [
+    13,
+    25
+   ],
+   "depletion": false,
+   "phi_ref": 3.366074991101739,
+   "n_shots": 192,
+   "train_delay_mean": -7.583381057742326,
+   "train_delay_std": 1.798091774949719,
+   "dominant_delay_mean": -8.323901063959037,
+   "dominant_delay_std": 1.645907496505152,
+   "dominant_fwhm_mean": 9.269400619861607,
+   "dominant_fwhm_std": 0.35861717723849973,
+   "centroid_mean": 479.3350874268194,
+   "centroid_std": 2.8289050106157103,
+   "rms_width_mean": 75.68219609236334,
+   "rms_width_std": 9.385538734625653,
+   "n_bursts_mean": 5.911573175462348,
+   "n_bursts_std": 0.7410192563492458,
+   "I_sat_wcm2": NaN,
+   "energy_share_above_saturation": 0.0,
+   "probability_above_saturation": 0.0,
+   "probability_empty": 0.3116601420052552,
+   "mean_energy": 1.3730658742258649e-09,
+   "runtime_s": 297.6
+  },
+  "depleted_384": {
+   "mean_wcm2": 150000000000000.0,
+   "n_modes": 1.0,
+   "orders": [
+    13,
+    25
+   ],
+   "depletion": true,
+   "phi_ref": 3.366074991101739,
+   "n_shots": 384,
+   "train_delay_mean": -5.285257546081803,
+   "train_delay_std": 2.722078953471339,
+   "dominant_delay_mean": -5.913412535982516,
+   "dominant_delay_std": 2.3124316432259406,
+   "dominant_fwhm_mean": 9.537568624375329,
+   "dominant_fwhm_std": 0.7390748474744311,
+   "centroid_mean": 439.6831029619616,
+   "centroid_std": 46.325725097119886,
+   "rms_width_mean": 58.46211144708707,
+   "rms_width_std": 9.098422232926088,
+   "n_bursts_mean": 4.516289698030049,
+   "n_bursts_std": 0.7794669407542703,
+   "I_sat_wcm2": 489311478341040.1,
+   "energy_share_above_saturation": 0.19944963767978663,
+   "probability_above_saturation": 0.07076205285551798,
+   "probability_empty": 0.26785620561141504,
+   "mean_energy": 2.1633869675634006e-10,
+   "runtime_s": 538.7
+  }
+ },
+ "flat_plateau": {
+  "timing_std_as": 137.08264560295626,
+  "fwhm_mean_as": 220.99708150184,
+  "probability_empty": 0.39268239851770526
+ },
+ "shots": [
+  {
+   "intensity_over_mean": 0.05,
+   "depleted": {
+    "energy": 1.6940213282751388e-22,
+    "train_delay": 5.923998009777073,
+    "dominant_delay": 5.431479788195588,
+    "dominant_fwhm": 28.849603589708977,
+    "centroid": 487.59432517160536,
+    "rms_width": 41.27982031925393,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   },
+   "undepleted": {
+    "energy": 1.6940213282751388e-22,
+    "train_delay": 5.923998009777073,
+    "dominant_delay": 5.431479788195588,
+    "dominant_fwhm": 28.849603589708977,
+    "centroid": 487.59432517160536,
+    "rms_width": 41.27982031925393,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.0701312107274013,
+   "depleted": {
+    "energy": 6.039280662509524e-21,
+    "train_delay": 6.510970248390534,
+    "dominant_delay": 6.125082775235285,
+    "dominant_fwhm": 25.189579253701083,
+    "centroid": 486.4352104678634,
+    "rms_width": 41.38211060688911,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   },
+   "undepleted": {
+    "energy": 6.039280662509524e-21,
+    "train_delay": 6.510970248390534,
+    "dominant_delay": 6.125082775235285,
+    "dominant_fwhm": 25.189579253701083,
+    "centroid": 486.4352104678634,
+    "rms_width": 41.38211060688911,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.09836773436182339,
+   "depleted": {
+    "energy": 2.07635441655063e-19,
+    "train_delay": 6.969705494979491,
+    "dominant_delay": 6.480227404024902,
+    "dominant_fwhm": 19.37659942592387,
+    "centroid": 485.9590359204473,
+    "rms_width": 41.87178015962995,
+    "n_bursts": 4,
+    "ionization_fraction": 6.8833827526759706e-15
+   },
+   "undepleted": {
+    "energy": 2.07635441655065e-19,
+    "train_delay": 6.969705494979538,
+    "dominant_delay": 6.480227404024959,
+    "dominant_fwhm": 19.37659942592387,
+    "centroid": 485.9590359204474,
+    "rms_width": 41.87178015962993,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.1379729661461215,
+   "depleted": {
+    "energy": 6.5349451756094025e-18,
+    "train_delay": 7.206918352905621,
+    "dominant_delay": 7.132441430589836,
+    "dominant_fwhm": 18.730712778393013,
+    "centroid": 486.1862016105361,
+    "rms_width": 41.9929351107666,
+    "n_bursts": 4,
+    "ionization_fraction": 3.728350961296201e-12
+   },
+   "undepleted": {
+    "energy": 6.534945175642773e-18,
+    "train_delay": 7.20691835290586,
+    "dominant_delay": 7.132441430591541,
+    "dominant_fwhm": 18.730712778393013,
+    "centroid": 486.18620161061085,
+    "rms_width": 41.992935110753514,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.19352422326956512,
+   "depleted": {
+    "energy": 1.903275518925435e-16,
+    "train_delay": 7.814451144416245,
+    "dominant_delay": 7.535959401394678,
+    "dominant_fwhm": 14.640097344031346,
+    "centroid": 484.2841447272321,
+    "rms_width": 42.20187881295607,
+    "n_bursts": 4,
+    "ionization_fraction": 7.65692620419145e-10
+   },
+   "undepleted": {
+    "energy": 1.903275520866707e-16,
+    "train_delay": 7.814451144389146,
+    "dominant_delay": 7.5359594016244955,
+    "dominant_fwhm": 14.640097344031346,
+    "centroid": 484.28414474243584,
+    "rms_width": 42.201878811044196,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.2714417616594907,
+   "depleted": {
+    "energy": 4.7097953146353224e-15,
+    "train_delay": 8.312077556705317,
+    "dominant_delay": 8.393697504272495,
+    "dominant_fwhm": 12.702437401438942,
+    "centroid": 484.8107795165595,
+    "rms_width": 43.343335029723455,
+    "n_bursts": 4,
+    "ionization_fraction": 6.86327036314438e-08
+   },
+   "undepleted": {
+    "energy": 4.7097957431461454e-15,
+    "train_delay": 8.312077554846532,
+    "dominant_delay": 8.393697509959622,
+    "dominant_fwhm": 12.702437401438942,
+    "centroid": 484.81078091982897,
+    "rms_width": 43.343334843799006,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.38073078774317576,
+   "depleted": {
+    "energy": 1.0822006339906298e-13,
+    "train_delay": 8.617244155971063,
+    "dominant_delay": 8.72729324729994,
+    "dominant_fwhm": 12.056550753908141,
+    "centroid": 484.1182739998497,
+    "rms_width": 43.85543302541653,
+    "n_bursts": 4,
+    "ionization_fraction": 3.0536049618890004e-06
+   },
+   "undepleted": {
+    "energy": 1.0822049515821414e-13,
+    "train_delay": 8.617244078838148,
+    "dominant_delay": 8.72729361219342,
+    "dominant_fwhm": 12.056550753908141,
+    "centroid": 484.1183371342348,
+    "rms_width": 43.85542437658641,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.5340222221125235,
+   "depleted": {
+    "energy": 2.1657371287627682e-12,
+    "train_delay": 8.696757585909982,
+    "dominant_delay": 8.426997232433223,
+    "dominant_fwhm": 12.271846303085113,
+    "centroid": 482.0356016268943,
+    "rms_width": 44.21521468443161,
+    "n_bursts": 4,
+    "ionization_fraction": 7.519192018512477e-05
+   },
+   "undepleted": {
+    "energy": 2.1659446662963994e-12,
+    "train_delay": 8.696755742884159,
+    "dominant_delay": 8.427017014679848,
+    "dominant_fwhm": 12.271846303085113,
+    "centroid": 482.03714674016817,
+    "rms_width": 44.21505666615995,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 0.7490324998417699,
+   "depleted": {
+    "energy": 2.7068383121652506e-11,
+    "train_delay": 6.6925236271512505,
+    "dominant_delay": 5.6091943883079125,
+    "dominant_fwhm": 15.50127954073912,
+    "centroid": 483.5081713336818,
+    "rms_width": 48.30450550472883,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0011229123263502006
+   },
+   "undepleted": {
+    "energy": 2.7107401815227406e-11,
+    "train_delay": 6.692742593325352,
+    "dominant_delay": 5.6099941369094495,
+    "dominant_fwhm": 15.50127954073912,
+    "centroid": 483.53404124256326,
+    "rms_width": 48.30136013062467,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 1.0506111217615073,
+   "depleted": {
+    "energy": 1.206624314925446e-10,
+    "train_delay": 1.5032255685851714,
+    "dominant_delay": -0.8462083893645058,
+    "dominant_fwhm": 10.118890811315794,
+    "centroid": 491.01237871172685,
+    "rms_width": 58.93505257506315,
+    "n_bursts": 4,
+    "ionization_fraction": 0.01094797627293953
+   },
+   "undepleted": {
+    "energy": 1.2245887044927239e-10,
+    "train_delay": 1.5138249837405855,
+    "dominant_delay": -0.8378935255785791,
+    "dominant_fwhm": 10.118890811315794,
+    "centroid": 491.3484381342175,
+    "rms_width": 58.87573822446747,
+    "n_bursts": 4,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 1.473612599456155,
+   "depleted": {
+    "energy": 4.193683769113844e-10,
+    "train_delay": -2.393854940360693,
+    "dominant_delay": -3.173237283920173,
+    "dominant_fwhm": 10.118890811315794,
+    "centroid": 483.10673459359646,
+    "rms_width": 63.20891040072797,
+    "n_bursts": 5,
+    "ionization_fraction": 0.07273366259347003
+   },
+   "undepleted": {
+    "energy": 4.6086037601277406e-10,
+    "train_delay": -2.3347610010173745,
+    "dominant_delay": -3.10955283792498,
+    "dominant_fwhm": 10.118890811315794,
+    "centroid": 485.64715220983396,
+    "rms_width": 63.099780411867016,
+    "n_bursts": 5,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 2.066924714860266,
+   "depleted": {
+    "energy": 1.0574570014363483e-09,
+    "train_delay": -5.2067735456765805,
+    "dominant_delay": -5.810907040047027,
+    "dominant_fwhm": 9.473004163784992,
+    "centroid": 467.00052752221677,
+    "rms_width": 64.39047100378006,
+    "n_bursts": 5,
+    "ionization_fraction": 0.3183852204049473
+   },
+   "undepleted": {
+    "energy": 1.6337575922646228e-09,
+    "train_delay": -5.028815614923309,
+    "dominant_delay": -5.754729524963238,
+    "dominant_fwhm": 9.473004163784992,
+    "centroid": 480.64671409102095,
+    "rms_width": 64.58862233738266,
+    "n_bursts": 5,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 2.899118654710784,
+   "depleted": {
+    "energy": 1.1769199929609497e-09,
+    "train_delay": -6.993423441774067,
+    "dominant_delay": -8.03181324512866,
+    "dominant_fwhm": 9.257708614608077,
+    "centroid": 424.88085855127247,
+    "rms_width": 60.311629779613156,
+    "n_bursts": 5,
+    "ionization_fraction": 0.7787114608025283
+   },
+   "undepleted": {
+    "energy": 4.7333971802990395e-09,
+    "train_delay": -6.657428143567724,
+    "dominant_delay": -7.435223884285335,
+    "dominant_fwhm": 9.473004163785049,
+    "centroid": 478.6382604790339,
+    "rms_width": 68.25282160939555,
+    "n_bursts": 5,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 4.066374025945244,
+   "depleted": {
+    "energy": 7.08152428861549e-10,
+    "train_delay": -7.878655962267378,
+    "dominant_delay": -8.728734924905382,
+    "dominant_fwhm": 9.042413065431163,
+    "centroid": 363.6468124231163,
+    "rms_width": 40.98826980355554,
+    "n_bursts": 3,
+    "ionization_fraction": 0.9916565394690298
+   },
+   "undepleted": {
+    "energy": 1.072210790145972e-08,
+    "train_delay": -7.825937241316376,
+    "dominant_delay": -8.642489937238622,
+    "dominant_fwhm": 9.257708614608077,
+    "centroid": 477.80505222628136,
+    "rms_width": 72.8671798450361,
+    "n_bursts": 6,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 5.703594674199947,
+   "depleted": {
+    "energy": 4.128064259461526e-10,
+    "train_delay": -8.410716218174475,
+    "dominant_delay": -8.906709421748758,
+    "dominant_fwhm": 9.042413065431163,
+    "centroid": 321.1723910887252,
+    "rms_width": 33.0747272756373,
+    "n_bursts": 3,
+    "ionization_fraction": 0.9999968303381762
+   },
+   "undepleted": {
+    "energy": 1.888465709885937e-08,
+    "train_delay": -8.648099090687415,
+    "dominant_delay": -9.357865014148615,
+    "dominant_fwhm": 9.042413065431163,
+    "centroid": 478.15610660637367,
+    "rms_width": 79.20031507680126,
+    "n_bursts": 6,
+    "ionization_fraction": 0.0
+   }
+  },
+  {
+   "intensity_over_mean": 8.0,
+   "depleted": {
+    "energy": 2.3057203114596636e-10,
+    "train_delay": -8.777894682714267,
+    "dominant_delay": -8.873406694055802,
+    "dominant_fwhm": 9.042413065431106,
+    "centroid": 287.451619274536,
+    "rms_width": 32.41494628773383,
+    "n_bursts": 2,
+    "ionization_fraction": 0.9999999999996629
+   },
+   "undepleted": {
+    "energy": 2.5498290696124486e-08,
+    "train_delay": -9.184402396033423,
+    "dominant_delay": -9.78851292264278,
+    "dominant_fwhm": 9.042413065431163,
+    "centroid": 481.12162919538406,
+    "rms_width": 89.23185671809938,
+    "n_bursts": 7,
+    "ionization_fraction": 0.0
+   }
+  }
+ ]
+}

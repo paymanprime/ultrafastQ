@@ -1,0 +1,7 @@
+# The points of the run (keys of ultrafastq.workflows.ensemble.POINTS). Override on the command line:
+# --config 'points=["tdse3d_H_800_8c_M1_1.5e14"]'
+points:
+  - tdse3d_small_H_400_1c_M1
+  - undepleted_small_H_800_2c_M1
+store: store
+reference: ""

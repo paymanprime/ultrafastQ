@@ -1,0 +1,63 @@
+{
+ "note": "measured by the release; the CI repeats these steps (.github/workflows/docs.yml)",
+ "site": {
+  "pages": 237,
+  "warnings": 0,
+  "seconds": 193.8,
+  "records": 49,
+  "namespaces": 78,
+  "notebooks": 63,
+  "sphinx": "9.1.0",
+  "command": "sphinx-build -W --keep-going -b html docs docs/_build/html"
+ },
+ "notebooks": {
+  "executed": 63,
+  "passed": 63,
+  "seconds": 1567.4,
+  "max_seconds": 248.5,
+  "cap_seconds": 300,
+  "slowest": [
+   [
+    "30_topological_chains.ipynb",
+    248.5
+   ],
+   [
+    "flagship_c1_harmonic_statistics.ipynb",
+    173.2
+   ],
+   [
+    "topological_phase_discrimination_design.ipynb",
+    156.8
+   ],
+   [
+    "spectral_temporal_design.ipynb",
+    138.8
+   ],
+   [
+    "forbidden_harmonic_sensor_design.ipynb",
+    138.7
+   ]
+  ],
+  "failed": [],
+  "command": "pytest --nbmake --nbmake-timeout=300 --overwrite tutorials examples",
+  "outputs_written": true,
+  "cells_stripped_of_timestamps": 314
+ },
+ "gates": {
+  "numpydoc_namespaces": [
+   "conventions",
+   "units",
+   "citation"
+  ],
+  "numpydoc_symbols": 18,
+  "doctests": 39,
+  "relative_links": 55,
+  "link_files": 90,
+  "dois": 159
+ },
+ "machine": {
+  "cpus": 2,
+  "python": "3.13.16"
+ },
+ "date": "2026-10-12"
+}

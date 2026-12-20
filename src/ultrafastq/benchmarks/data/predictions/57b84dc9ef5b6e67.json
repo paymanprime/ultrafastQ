@@ -1,0 +1,108 @@
+{
+ "id": "57b84dc9ef5b6e67",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "model",
+     "low": 73.95686642526272,
+     "name": "harmonic amplitudes (flat plateau against the single-atom SFA spectrum)",
+     "note": "64.7 as with SFA amplitudes (768 shots)"
+    },
+    {
+     "correlated_with": [],
+     "high": 1.0,
+     "kind": "numerical",
+     "low": 1.5962389084014887,
+     "name": "shot quadrature (768 against 1536 shots)",
+     "note": "138.02 as at 1536 shots"
+    }
+   ]
+  },
+  "certificates": [
+   {
+    "converged": true,
+    "method": "driver_ensemble",
+    "note": "the shot quadrature of the flat-plateau train statistics",
+    "observable": [
+     138.61453709780434,
+     138.01829818940286
+    ],
+    "parameter": "n_shots",
+    "schedule": [
+     768,
+     1536
+    ],
+    "tolerance": 2.0
+   }
+  ],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "3.1.3",
+  "model": null,
+  "notes": "converged shot quadrature (768 shots); classical short-trajectory emission times per shot; each shot weighted by the energy of its train (flat plateau: the number of harmonics below its cutoff); the burst window is one period of the train centred on the burst; four modes give 102 as; 39 % of the shots leave fewer than two harmonics below their cutoff and make no burst (31 % do not reach H13)",
+  "quantity": "std of the burst timing",
+  "question": "attosecond_timing_jitter",
+  "registered_utc": "2026-11-20T02:49:00+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "std of the attosecond burst timing (short trajectories, H13-H25)"
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 150000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "Ar, 800 nm, single-mode BSV, <I> = 1.5e14 W/cm^2: attosecond timing jitter",
+   "medium": {
+    "kind": "gas_jet",
+    "params": {
+     "length_mm": 1.0,
+     "position_zR": 0.0,
+     "pressure_mbar": 10.0,
+     "waist_um": 30.0
+    }
+   },
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "6b758f32dc1e9597133856eb563dd93ca41f3ee7f02d21ed92160426381e0e6c",
+  "schema": 1,
+  "scoring": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "supersedes": {
+   "id": "295646afbb685001",
+   "reason": "atto_interferometry.attosecond_trains.train_statistics weighted each shot by the peak of its burst, max |E(t)|^2 on the window, where the entry's notes say burst energy; a detector integrates the energy of the shot's train, which for the flat plateau is the number of harmonics below the shot's cutoff, and with that weight the jitter lies above the registered numerical range"
+  },
+  "target_experiment": "shot-resolved attosecond streaking or RABBITT of argon harmonics H13-H25 driven by single-mode BSV",
+  "units": "as",
+  "validity": null,
+  "value": 138.61453709780434,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

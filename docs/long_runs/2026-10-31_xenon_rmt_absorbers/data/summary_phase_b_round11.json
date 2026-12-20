@@ -1,0 +1,1334 @@
+{
+ "cells": {
+  "tdcis-argon-channels": {
+   "criterion": "documented (no published reference is scored)",
+   "family": "pb2",
+   "measure": "per x: the 3s share of the photoelectron yield (channel tSURFF), and PA-3's plateau measure (the axis spectrum, theta = 0 plus pi, 4-8 Up over 0-2 Up) of all channels, full over intra; per channel in the rows",
+   "rows": {
+    "x0.35": {
+     "plateau_channels_full": {
+      "3p m=+0": 0.007293177678946833,
+      "3p m=+1": 0.08234121750548198,
+      "3s m=+0": 0.3312944717808864
+     },
+     "plateau_channels_intra": {
+      "3p m=+0": 0.008941716814327262,
+      "3p m=+1": 0.021840381036688294,
+      "3s m=+0": 0.19242495837839615
+     },
+     "plateau_full": 0.007998192112009035,
+     "plateau_full_over_intra": 0.8838966342887844,
+     "plateau_intra": 0.009048786703939283,
+     "share_3s_full": 0.0006035078279295566,
+     "share_3s_intra": 8.813438784225585e-06,
+     "yield_full_over_intra": 1.0139451882431076
+    },
+    "x0.5": {
+     "plateau_channels_full": {
+      "3p m=+0": 0.001617787373436562,
+      "3p m=+1": 0.004138445082440861,
+      "3s m=+0": 0.06919418909808417
+     },
+     "plateau_channels_intra": {
+      "3p m=+0": 0.0025009441179285508,
+      "3p m=+1": 5.362450979211865e-05,
+      "3s m=+0": 0.018616528558243993
+     },
+     "plateau_full": 0.0016618872137593177,
+     "plateau_full_over_intra": 0.6715349684775003,
+     "plateau_intra": 0.0024747590099844503,
+     "share_3s_full": 0.0007427176756561421,
+     "share_3s_intra": 1.0155370342294656e-05,
+     "yield_full_over_intra": 1.0060539274507236
+    },
+    "x0.7": {
+     "plateau_channels_full": {
+      "3p m=+0": 0.0014594498880863582,
+      "3p m=+1": 0.010445636765257279,
+      "3s m=+0": 0.07134876584262528
+     },
+     "plateau_channels_intra": {
+      "3p m=+0": 0.0019180953185374769,
+      "3p m=+1": 0.003468562530678349,
+      "3s m=+0": 0.11249827165493723
+     },
+     "plateau_full": 0.001596541686406708,
+     "plateau_full_over_intra": 0.8231700554582138,
+     "plateau_intra": 0.0019395040864527084,
+     "share_3s_full": 0.0008321024869790585,
+     "share_3s_intra": 1.1188834829708872e-05,
+     "yield_full_over_intra": 1.0056868874590974
+    }
+   },
+   "smoke": false,
+   "verdict": "documented"
+  },
+  "tdcis-argon-sae-plateau": {
+   "criterion": "documented",
+   "family": "pb2",
+   "measure": "per x: PA-3's plateau measure of TDCIS (full, the 3p channels) over that of the 3D SAE with the tail cut at 40 a.u. (m = 0 plus twice m = 1); the yields beside it (TDCIS counts both spins: about twice the SAE sum in the independent-particle limit)",
+   "rows": {
+    "x0.35": {
+     "plateau_sae": 0.007176600783490545,
+     "plateau_tdcis_3p": 0.007949925161576261,
+     "plateau_tdcis_total": 0.007998192112009035,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 1.1077563600673894,
+     "yield_sae": 0.01871262185482912,
+     "yield_tdcis_3p": 0.01247667632728919
+    },
+    "x0.5": {
+     "plateau_sae": 0.0019416297069897316,
+     "plateau_tdcis_3p": 0.00164505358194389,
+     "plateau_tdcis_total": 0.0016618872137593177,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 0.8472540237831199,
+     "yield_sae": 0.09641105909144804,
+     "yield_tdcis_3p": 0.05816769433519285
+    },
+    "x0.7": {
+     "plateau_sae": 0.0012553022330012594,
+     "plateau_tdcis_3p": 0.0015749183556524311,
+     "plateau_tdcis_total": 0.001596541686406708,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 1.2546128846493108,
+     "yield_sae": 0.3049401415687334,
+     "yield_tdcis_3p": 0.21374713049055394
+    }
+   },
+   "rows_other_source": {
+    "x0.35": {
+     "plateau_sae": 0.012103072336094034,
+     "plateau_tdcis_3p": 0.007949925161576261,
+     "plateau_tdcis_total": 0.007998192112009035,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 0.6568518257854106,
+     "yield_sae": 0.018722609078516247,
+     "yield_tdcis_3p": 0.01247667632728919
+    },
+    "x0.5": {
+     "plateau_sae": 0.0019424282772923884,
+     "plateau_tdcis_3p": 0.00164505358194389,
+     "plateau_tdcis_total": 0.0016618872137593177,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 0.8469057010624772,
+     "yield_sae": 0.09641523429913086,
+     "yield_tdcis_3p": 0.05816769433519285
+    },
+    "x0.7": {
+     "plateau_sae": 0.0019331891744118084,
+     "plateau_tdcis_3p": 0.0015749183556524311,
+     "plateau_tdcis_total": 0.001596541686406708,
+     "sae_synthetic": false,
+     "tdcis_3p_over_sae": 0.8146736886893727,
+     "yield_sae": 0.3048951259306746,
+     "yield_tdcis_3p": 0.21374713049055394
+    }
+   },
+   "sae_source": "round 10's supplement, S8 (S2's grid: the absorber at least 2.5 quiver amplitudes beyond the surface, l_max 150)",
+   "smoke": false,
+   "verdict": "documented"
+  },
+  "tdcis-xenon-4d-rmt": {
+   "criterion": "consistent when the peaks agree within 5 eV and the FWHM within 10 eV (model 'cis_equivalent'); documented for another model; incomplete without the run or when its sign check fails",
+   "family": "pb1",
+   "measure": "C2: the peak and the FWHM of the photoabsorption cross-section (60-200 eV) of the independent code's weak-pulse run 'xe_weak_4d' against the shipped TDCIS curve 'full_4d' (length form)",
+   "smoke": false,
+   "verdict": "incomplete"
+  },
+  "tdcis-xenon-giant-resonance-rmt": {
+   "criterion": "consistent when the peaks agree within 5 eV and the FWHM within 10 eV (model 'cis_equivalent'); documented for another model; incomplete without the run or when its sign check fails",
+   "family": "pb1",
+   "measure": "C3: the peak and the FWHM of the photoabsorption cross-section (60-200 eV) of the independent code's weak-pulse run 'xe_weak_3targets' against the shipped TDCIS curve 'full' (length form)",
+   "smoke": false,
+   "verdict": "incomplete"
+  },
+  "tdcis-xenon-hhg-enhancement": {
+   "at_1800nm": {
+    "length": {
+     "bin_ratios": [
+      0.8929514204032027,
+      1.1686418864970456,
+      1.2025515852269466,
+      2.208156112280031,
+      1.1802305514400926,
+      0.7338063965538686,
+      1.9648241790213736,
+      2.9842998743337255,
+      1.7645035752283413,
+      2.3872378965743235,
+      1.7170725419867598,
+      1.1031884089524202,
+      0.6631257487853878
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 2.9842998743337255,
+     "ps_range_ratio": 1.273275851296156,
+     "window_ratio": 2.249067975626222
+    },
+    "velocity": {
+     "bin_ratios": [
+      0.9016957242327541,
+      1.175372520421787,
+      1.2266664348378673,
+      2.2106642667989296,
+      1.1443256083582851,
+      0.761352342305305,
+      1.94574194637256,
+      3.0648269586714014,
+      1.857020516215414,
+      2.4053179118943353,
+      1.7900919603051613,
+      1.1682658589078778,
+      0.7150044165538656
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 3.0648269586714014,
+     "ps_range_ratio": 1.3093062963204278,
+     "window_ratio": 2.303814097196658
+    }
+   },
+   "criterion": "consistent when the largest bin ratio lies within a factor 3.16 of 10 (Pabst and Santra: 'a strong enhancement of up to one order of magnitude in the HHG yield') and the window ratio exceeds 1; documented when a partner moves the yields by more than 1 dB",
+   "family": "pb1",
+   "length_form": {
+    "bin_ratios": [
+     1.0014328919582347,
+     1.2056036706509472,
+     1.0066025846480686,
+     0.9796873691542409,
+     0.9705093558151422,
+     1.6861276371768892,
+     2.6633574908656663,
+     4.373593776991924,
+     2.5829658543175955,
+     1.9679447406667538,
+     2.8119682423559826,
+     3.2617243887538705,
+     2.4010984116797833
+    ],
+    "max_bin_ev": 97.5,
+    "max_bin_ratio": 4.373593776991924,
+    "ps_range_ratio": 1.6338702119837212,
+    "window_ratio": 2.7760861094446208
+   },
+   "max_bin_ev": 97.5,
+   "max_bin_ratio": 4.368186336904046,
+   "measure": "the largest ratio full over intra of the velocity-form harmonic yields in 5 eV bins over 60-125 eV, and the ratio of the yields over 90-110 eV, at 1.69 um and 1.7e14 W/cm^2 (Pabst and Santra's pulse)",
+   "published": "Pabst and Santra, Phys. Rev. Lett. 111, 233005 (2013): up to one order of magnitude, 60-125 eV",
+   "reason": "a run check failed (stop and report)",
+   "smoke": false,
+   "verdict": "incomplete",
+   "window_ratio": 2.7753498398663976
+  },
+  "tdcis-xenon-hhg-rmt": {
+   "criterion": "consistent within 3.0 dB (model 'cis_equivalent'); documented for another model; incomplete without the run, the TDCIS run or a sign fixed by the weak-field check",
+   "family": "pb1",
+   "measure": "rms over 5 eV bins in 30-150 eV of the dB difference of the length-form harmonic yields of the independent code and of TDCIS 'full' (the same pulse), after the mean difference",
+   "smoke": false,
+   "verdict": "incomplete"
+  }
+ },
+ "checks": {
+  "pb1/partner_ecut_1690": {
+   "change_ps_range_db": 1.510765126826411,
+   "criterion": "the ecut partner changes the velocity-form yields over 90-110 eV and 60-125 eV by at most 1.0 dB",
+   "pass": false,
+   "value": 2.5622556642653516
+  },
+  "pb1/partner_lmax_1690": {
+   "change_ps_range_db": 0.005802306574281712,
+   "criterion": "the lmax partner changes the velocity-form yields over 90-110 eV and 60-125 eV by at most 1.0 dB",
+   "pass": true,
+   "value": 0.35645067074196074
+  },
+  "pb1/rmt_xe_hhg_1690nm_3targets_field": {
+   "criterion": "the code's field equals the library's pulse within 1e-3 of E0",
+   "pass": true,
+   "value": 9.267615826214559e-09
+  },
+  "pb1/run_1690_full_base": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 1.06492204477414e-07,
+   "norm_final": 0.5330974569197446,
+   "pass": false,
+   "value": 0.4397101347194747
+  },
+  "pb1/run_1690_full_ecut": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 1.1272098768518426e-07,
+   "norm_final": 0.5338304534947651,
+   "pass": false,
+   "value": 0.4395248140650825
+  },
+  "pb1/run_1690_full_lmax": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 9.73831952946681e-08,
+   "norm_final": 0.5457367766351819,
+   "pass": false,
+   "value": 0.4393281769039825
+  },
+  "pb1/run_1690_intra_base": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 1.0663379855669972e-07,
+   "norm_final": 0.5508863519977841,
+   "pass": false,
+   "value": 0.45963386182671656
+  },
+  "pb1/run_1800_full_base": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 1.0430068814476984e-07,
+   "norm_final": 0.5114281459360134,
+   "pass": false,
+   "value": 0.4222743818113778
+  },
+  "pb1/run_1800_intra_base": {
+   "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+   "krylov": 1.0749005962102025e-07,
+   "norm_final": 0.5287206054256004,
+   "pass": false,
+   "value": 0.44459113403360523
+  },
+  "pb1/weak_route_full": {
+   "criterion": "the weak-pulse cross-section of TDCIS peaks within 1 eV and is as wide within 2 eV as the shipped linear-response curve",
+   "fwhm_change": 0.12188902392068712,
+   "pass": true,
+   "value": 0.003522116200585401
+  },
+  "pb1/weak_route_full_4d": {
+   "criterion": "the weak-pulse cross-section of TDCIS peaks within 1 eV and is as wide within 2 eV as the shipped linear-response curve",
+   "fwhm_change": 0.11581836886934127,
+   "pass": true,
+   "value": 0.062381005537730516
+  },
+  "pb2/partner_lmax_x0.5": {
+   "criterion": "the lmax partner at x = 0.5 (full): the plateau measure (total) within 15%",
+   "pass": true,
+   "value": -0.0012096618167416473,
+   "yield_change": 4.0167560152015724e-05
+  },
+  "pb2/partner_post_x0.5": {
+   "criterion": "the post partner at x = 0.5 (full): the plateau measure within 15% and the yield within 5%",
+   "pass": true,
+   "value": 0.005974571286440522,
+   "yield_change": 0.010213376237292682
+  },
+  "pb2/run_x0.35_full_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.014847739034226759,
+   "pass": true,
+   "value": 0.012484210646139656
+  },
+  "pb2/run_x0.35_intra_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.014732772824347595,
+   "pass": true,
+   "value": 0.012312510371267122
+  },
+  "pb2/run_x0.5_full_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.06598159209213683,
+   "pass": true,
+   "value": 0.058210928620795875
+  },
+  "pb2/run_x0.5_full_lmax": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.06598170810424142,
+   "pass": true,
+   "value": 0.05821326681177275
+  },
+  "pb2/run_x0.5_full_post": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.06598159209185062,
+   "pass": true,
+   "value": 0.05880545873592225
+  },
+  "pb2/run_x0.5_intra_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.06558728090691424,
+   "pass": true,
+   "value": 0.05786064447688073
+  },
+  "pb2/run_x0.7_full_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.22817783664901947,
+   "pass": true,
+   "value": 0.21392513813001926
+  },
+  "pb2/run_x0.7_intra_base": {
+   "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+   "excitation": 0.22451970184038372,
+   "pass": true,
+   "value": 0.2127154493089877
+  }
+ },
+ "library": "2.24.0",
+ "pb1": {
+  "cells": {
+   "tdcis-xenon-4d-rmt": {
+    "criterion": "consistent when the peaks agree within 5 eV and the FWHM within 10 eV (model 'cis_equivalent'); documented for another model; incomplete without the run or when its sign check fails",
+    "measure": "C2: the peak and the FWHM of the photoabsorption cross-section (60-200 eV) of the independent code's weak-pulse run 'xe_weak_4d' against the shipped TDCIS curve 'full_4d' (length form)",
+    "smoke": false,
+    "verdict": "incomplete"
+   },
+   "tdcis-xenon-giant-resonance-rmt": {
+    "criterion": "consistent when the peaks agree within 5 eV and the FWHM within 10 eV (model 'cis_equivalent'); documented for another model; incomplete without the run or when its sign check fails",
+    "measure": "C3: the peak and the FWHM of the photoabsorption cross-section (60-200 eV) of the independent code's weak-pulse run 'xe_weak_3targets' against the shipped TDCIS curve 'full' (length form)",
+    "smoke": false,
+    "verdict": "incomplete"
+   },
+   "tdcis-xenon-hhg-enhancement": {
+    "at_1800nm": {
+     "length": {
+      "bin_ratios": [
+       0.8929514204032027,
+       1.1686418864970456,
+       1.2025515852269466,
+       2.208156112280031,
+       1.1802305514400926,
+       0.7338063965538686,
+       1.9648241790213736,
+       2.9842998743337255,
+       1.7645035752283413,
+       2.3872378965743235,
+       1.7170725419867598,
+       1.1031884089524202,
+       0.6631257487853878
+      ],
+      "max_bin_ev": 97.5,
+      "max_bin_ratio": 2.9842998743337255,
+      "ps_range_ratio": 1.273275851296156,
+      "window_ratio": 2.249067975626222
+     },
+     "velocity": {
+      "bin_ratios": [
+       0.9016957242327541,
+       1.175372520421787,
+       1.2266664348378673,
+       2.2106642667989296,
+       1.1443256083582851,
+       0.761352342305305,
+       1.94574194637256,
+       3.0648269586714014,
+       1.857020516215414,
+       2.4053179118943353,
+       1.7900919603051613,
+       1.1682658589078778,
+       0.7150044165538656
+      ],
+      "max_bin_ev": 97.5,
+      "max_bin_ratio": 3.0648269586714014,
+      "ps_range_ratio": 1.3093062963204278,
+      "window_ratio": 2.303814097196658
+     }
+    },
+    "criterion": "consistent when the largest bin ratio lies within a factor 3.16 of 10 (Pabst and Santra: 'a strong enhancement of up to one order of magnitude in the HHG yield') and the window ratio exceeds 1; documented when a partner moves the yields by more than 1 dB",
+    "length_form": {
+     "bin_ratios": [
+      1.0014328919582347,
+      1.2056036706509472,
+      1.0066025846480686,
+      0.9796873691542409,
+      0.9705093558151422,
+      1.6861276371768892,
+      2.6633574908656663,
+      4.373593776991924,
+      2.5829658543175955,
+      1.9679447406667538,
+      2.8119682423559826,
+      3.2617243887538705,
+      2.4010984116797833
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 4.373593776991924,
+     "ps_range_ratio": 1.6338702119837212,
+     "window_ratio": 2.7760861094446208
+    },
+    "max_bin_ev": 97.5,
+    "max_bin_ratio": 4.368186336904046,
+    "measure": "the largest ratio full over intra of the velocity-form harmonic yields in 5 eV bins over 60-125 eV, and the ratio of the yields over 90-110 eV, at 1.69 um and 1.7e14 W/cm^2 (Pabst and Santra's pulse)",
+    "published": "Pabst and Santra, Phys. Rev. Lett. 111, 233005 (2013): up to one order of magnitude, 60-125 eV",
+    "reason": "a run check failed (stop and report)",
+    "smoke": false,
+    "verdict": "incomplete",
+    "window_ratio": 2.7753498398663976
+   },
+   "tdcis-xenon-hhg-rmt": {
+    "criterion": "consistent within 3.0 dB (model 'cis_equivalent'); documented for another model; incomplete without the run, the TDCIS run or a sign fixed by the weak-field check",
+    "measure": "rms over 5 eV bins in 30-150 eV of the dB difference of the length-form harmonic yields of the independent code and of TDCIS 'full' (the same pulse), after the mean difference",
+    "smoke": false,
+    "verdict": "incomplete"
+   }
+  },
+  "checks": {
+   "partner_ecut_1690": {
+    "change_ps_range_db": 1.510765126826411,
+    "criterion": "the ecut partner changes the velocity-form yields over 90-110 eV and 60-125 eV by at most 1.0 dB",
+    "pass": false,
+    "value": 2.5622556642653516
+   },
+   "partner_lmax_1690": {
+    "change_ps_range_db": 0.005802306574281712,
+    "criterion": "the lmax partner changes the velocity-form yields over 90-110 eV and 60-125 eV by at most 1.0 dB",
+    "pass": true,
+    "value": 0.35645067074196074
+   },
+   "rmt_xe_hhg_1690nm_3targets_field": {
+    "criterion": "the code's field equals the library's pulse within 1e-3 of E0",
+    "pass": true,
+    "value": 9.267615826214559e-09
+   },
+   "run_1690_full_base": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 1.06492204477414e-07,
+    "norm_final": 0.5330974569197446,
+    "pass": false,
+    "value": 0.4397101347194747
+   },
+   "run_1690_full_ecut": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 1.1272098768518426e-07,
+    "norm_final": 0.5338304534947651,
+    "pass": false,
+    "value": 0.4395248140650825
+   },
+   "run_1690_full_lmax": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 9.73831952946681e-08,
+    "norm_final": 0.5457367766351819,
+    "pass": false,
+    "value": 0.4393281769039825
+   },
+   "run_1690_intra_base": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 1.0663379855669972e-07,
+    "norm_final": 0.5508863519977841,
+    "pass": false,
+    "value": 0.45963386182671656
+   },
+   "run_1800_full_base": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 1.0430068814476984e-07,
+    "norm_final": 0.5114281459360134,
+    "pass": false,
+    "value": 0.4222743818113778
+   },
+   "run_1800_intra_base": {
+    "criterion": "norm at the end <= 1, |alpha_0|^2 at the end >= 0.5 (below saturation), summed Krylov error bound <= 1e-6",
+    "krylov": 1.0749005962102025e-07,
+    "norm_final": 0.5287206054256004,
+    "pass": false,
+    "value": 0.44459113403360523
+   },
+   "weak_route_full": {
+    "criterion": "the weak-pulse cross-section of TDCIS peaks within 1 eV and is as wide within 2 eV as the shipped linear-response curve",
+    "fwhm_change": 0.12188902392068712,
+    "pass": true,
+    "value": 0.003522116200585401
+   },
+   "weak_route_full_4d": {
+    "criterion": "the weak-pulse cross-section of TDCIS peaks within 1 eV and is as wide within 2 eV as the shipped linear-response curve",
+    "fwhm_change": 0.11581836886934127,
+    "pass": true,
+    "value": 0.062381005537730516
+   }
+  },
+  "enhancement": {
+   "1690": {
+    "length": {
+     "bin_ratios": [
+      1.0014328919582347,
+      1.2056036706509472,
+      1.0066025846480686,
+      0.9796873691542409,
+      0.9705093558151422,
+      1.6861276371768892,
+      2.6633574908656663,
+      4.373593776991924,
+      2.5829658543175955,
+      1.9679447406667538,
+      2.8119682423559826,
+      3.2617243887538705,
+      2.4010984116797833
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 4.373593776991924,
+     "ps_range_ratio": 1.6338702119837212,
+     "window_ratio": 2.7760861094446208
+    },
+    "velocity": {
+     "bin_ratios": [
+      1.001404375868914,
+      1.2056501003453626,
+      1.0065223511999637,
+      0.9796772317993391,
+      0.9696482680492928,
+      1.6857311401157298,
+      2.6648893867826002,
+      4.368186336904046,
+      2.582995331358474,
+      1.9680026566511826,
+      2.8085800571831467,
+      3.282837000722953,
+      2.40002380159017
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 4.368186336904046,
+     "ps_range_ratio": 1.6339829321215675,
+     "window_ratio": 2.7753498398663976
+    }
+   },
+   "1800": {
+    "length": {
+     "bin_ratios": [
+      0.8929514204032027,
+      1.1686418864970456,
+      1.2025515852269466,
+      2.208156112280031,
+      1.1802305514400926,
+      0.7338063965538686,
+      1.9648241790213736,
+      2.9842998743337255,
+      1.7645035752283413,
+      2.3872378965743235,
+      1.7170725419867598,
+      1.1031884089524202,
+      0.6631257487853878
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 2.9842998743337255,
+     "ps_range_ratio": 1.273275851296156,
+     "window_ratio": 2.249067975626222
+    },
+    "velocity": {
+     "bin_ratios": [
+      0.9016957242327541,
+      1.175372520421787,
+      1.2266664348378673,
+      2.2106642667989296,
+      1.1443256083582851,
+      0.761352342305305,
+      1.94574194637256,
+      3.0648269586714014,
+      1.857020516215414,
+      2.4053179118943353,
+      1.7900919603051613,
+      1.1682658589078778,
+      0.7150044165538656
+     ],
+     "max_bin_ev": 97.5,
+     "max_bin_ratio": 3.0648269586714014,
+     "ps_range_ratio": 1.3093062963204278,
+     "window_ratio": 2.303814097196658
+    }
+   }
+  },
+  "external": {
+   "rmt/xe_hhg_1690nm_3targets": {
+    "directory": "results_phase_b/external/rmt/xe_hhg_1690nm_3targets",
+    "field_deviation": 9.267615826214559e-09,
+    "field_ok": true,
+    "model": "cis_equivalent",
+    "omega": 0.026960563626674282,
+    "synthetic": false,
+    "version": "b8090be41d456b15032e7fe297555dc7dc6e4a50 (gitlab.com/Uk-amor/RMT/rmt, 2026-09-29)"
+   }
+  },
+  "fields": [
+   "pb1/fields/rmt_hhg_1690nm/EField.inp",
+   "pb1/fields/rmt_hhg_1800nm/EField.inp",
+   "pb1/fields/rmt_weak/EField.inp"
+  ],
+  "missing": [],
+  "runs": {
+   "1690_full_base": {
+    "bins_length": [
+     1.0948571101003004,
+     0.3514413844214294,
+     0.12041539500064843,
+     0.2294329131269149,
+     0.15966077470303144,
+     0.25188138777003327,
+     0.3066559299341162,
+     0.4828991107813858,
+     0.4756288452814352,
+     0.311319156148722,
+     0.6548113895979479,
+     0.24890440508691006,
+     0.3086830590517548
+    ],
+    "bins_velocity": [
+     1.0947288247168965,
+     0.351429521294814,
+     0.12037255684473912,
+     0.2294451476278116,
+     0.15938538225527865,
+     0.25174244757188696,
+     0.30700013148452415,
+     0.4831544081401454,
+     0.47558986506596157,
+     0.3121063914767192,
+     0.6537069855077204,
+     0.25012231856489087,
+     0.3077367072344764
+    ],
+    "ground_final": 0.4397101347194747,
+    "hole_populations_final": {
+     "4d m=+0": 1.3456349297554907e-07,
+     "4d m=+1": 2.2642635301113915e-07,
+     "4d m=+2": 1.244869920764381e-07,
+     "5p m=+0": 0.08855472689816578,
+     "5p m=+1": 0.004795681406336724,
+     "5s m=+0": 3.6428418966304335e-05
+    },
+    "matvecs": 314240,
+    "norm_final": 0.5330974569197446,
+    "seconds": 341122.3577685356,
+    "yield_ps_range_length": 4.996590861004631,
+    "yield_ps_range_velocity": 4.996520687785865,
+    "yield_window_length": 1.5765030421456594,
+    "yield_window_velocity": 1.5778507961673502
+   },
+   "1690_full_ecut": {
+    "bins_length": [
+     1.1823038039065301,
+     0.17257491215665258,
+     0.22478350852605147,
+     0.10076054124272243,
+     0.3566866989522055,
+     0.4874873088536939,
+     0.7037383586344925,
+     1.109364429325492,
+     0.21736578540732132,
+     0.81625431277546,
+     0.6333216243592446,
+     0.4376314979935755,
+     0.6335077980596572
+    ],
+    "bins_velocity": [
+     1.182217568885296,
+     0.17243173503737044,
+     0.22466100306848016,
+     0.10023917361180536,
+     0.35664925157227995,
+     0.48858629543506155,
+     0.7033761554019217,
+     1.1084258924124812,
+     0.21920013413568873,
+     0.8153687770318279,
+     0.6335385093585474,
+     0.4375732013382757,
+     0.6330216070872376
+    ],
+    "ground_final": 0.4395248140650825,
+    "hole_populations_final": {
+     "4d m=+0": 1.5212204776684352e-07,
+     "4d m=+1": 2.409331484950617e-07,
+     "4d m=+2": 1.3144809302745953e-07,
+     "5p m=+0": 0.08917982460083662,
+     "5p m=+1": 0.005087671454965468,
+     "5s m=+0": 3.761887062503738e-05
+    },
+    "matvecs": 320346,
+    "norm_final": 0.5338304534947651,
+    "seconds": 362489.3100953102,
+    "yield_ps_range_length": 7.075780580193099,
+    "yield_ps_range_velocity": 7.075289304376273,
+    "yield_window_length": 2.846722886142766,
+    "yield_window_velocity": 2.84637095898192
+   },
+   "1690_full_lmax": {
+    "bins_length": [
+     1.0582270983954192,
+     0.3527296499035956,
+     0.09930334064104883,
+     0.16163941078748661,
+     0.20822353466684068,
+     0.39019533442855486,
+     0.4291076307199103,
+     0.472283788575928,
+     0.5795063916494704,
+     0.23048515474678904,
+     0.49601033346191264,
+     0.23024522606716552,
+     0.297692574037045
+    ],
+    "bins_velocity": [
+     1.0582413145407452,
+     0.3529184817026325,
+     0.09911932189191205,
+     0.16147353223389996,
+     0.20762192289247436,
+     0.3903292304000317,
+     0.42835831231529253,
+     0.4720608832569789,
+     0.5804907605082523,
+     0.23190718442581706,
+     0.4937863491139419,
+     0.2309438000591014,
+     0.2959495596139849
+    ],
+    "ground_final": 0.4393281769039825,
+    "hole_populations_final": {
+     "4d m=+0": 1.5976604349641507e-07,
+     "4d m=+1": 2.45831762070155e-07,
+     "4d m=+2": 1.3431115326758686e-07,
+     "5p m=+0": 0.10033346799464607,
+     "5p m=+1": 0.006038519668346484,
+     "5s m=+0": 3.607215929248737e-05
+    },
+    "matvecs": 318020,
+    "norm_final": 0.5457367766351819,
+    "seconds": 458358.904102087,
+    "yield_ps_range_length": 5.005649468081167,
+    "yield_ps_range_velocity": 5.003200652955065,
+    "yield_window_length": 1.7113829656920978,
+    "yield_window_velocity": 1.712817140506341
+   },
+   "1690_intra_base": {
+    "bins_length": [
+     1.093290542873403,
+     0.29150656470021696,
+     0.11962555713360146,
+     0.23418992665485028,
+     0.16451234987727706,
+     0.1493845318802569,
+     0.11513885424162282,
+     0.11041242863517947,
+     0.1841405857094048,
+     0.15819507007256964,
+     0.23286585521652975,
+     0.07631067969602516,
+     0.12855910342958554
+    ],
+    "bins_velocity": [
+     1.0931935700470705,
+     0.29148549914618327,
+     0.11959253234787327,
+     0.2342048382673931,
+     0.16437443092217865,
+     0.14933724695540962,
+     0.1152018290166912,
+     0.11060755445761988,
+     0.18412339321412352,
+     0.1585904319904779,
+     0.23275355239948298,
+     0.07619090393760287,
+     0.12822235639104124
+    ],
+    "ground_final": 0.45963386182671656,
+    "hole_populations_final": {
+     "4d m=+0": 3.385181043442357e-11,
+     "4d m=+1": 8.264622637802333e-13,
+     "4d m=+2": 2.1471880049314748e-13,
+     "5p m=+0": 0.08777596192041864,
+     "5p m=+1": 0.0034763728149336793,
+     "5s m=+0": 1.5540085349661253e-07
+    },
+    "matvecs": 313792,
+    "norm_final": 0.5508863519977841,
+    "seconds": 274167.44243717194,
+    "yield_ps_range_length": 3.058132050120523,
+    "yield_ps_range_velocity": 3.057878139093148,
+    "yield_window_length": 0.5678869386587767,
+    "yield_window_velocity": 0.5685232086789125
+   },
+   "1800_full_base": {
+    "bins_length": [
+     2.1392421122064094,
+     1.8122002282354035,
+     0.6844609347798818,
+     0.54406143084976,
+     0.537839996841003,
+     0.9291225937945832,
+     0.8230357864113029,
+     1.5798380339996665,
+     1.15658281150679,
+     0.8200717616944786,
+     1.6825830188833941,
+     1.2374789535948552,
+     0.5819345375621824
+    ],
+    "bins_velocity": [
+     2.156451659749702,
+     1.8235710395947855,
+     0.7092183471190783,
+     0.5478480296002196,
+     0.5281975699610088,
+     0.9633286653201003,
+     0.8452432134796692,
+     1.655726732071508,
+     1.209453567438872,
+     0.8392007153723975,
+     1.7600924433303011,
+     1.2809979967918192,
+     0.6082415199652359
+    ],
+    "ground_final": 0.4222743818113778,
+    "hole_populations_final": {
+     "4d m=+0": 1.4777555287009422e-07,
+     "4d m=+1": 3.1144498320569333e-07,
+     "4d m=+2": 1.4510209199675e-07,
+     "5p m=+0": 0.08428169788876898,
+     "5p m=+1": 0.004829825414115294,
+     "5s m=+0": 4.163649915028118e-05
+    },
+    "matvecs": 342146,
+    "norm_final": 0.5114281459360134,
+    "seconds": 349362.8100063801,
+    "yield_ps_range_length": 14.52845220035971,
+    "yield_ps_range_velocity": 14.927571499794698,
+    "yield_window_length": 4.3795283936122384,
+    "yield_window_velocity": 4.549624228362446
+   },
+   "1800_intra_base": {
+    "bins_length": [
+     2.3956982018578987,
+     1.5506890940452225,
+     0.5691738659599452,
+     0.24638721321564058,
+     0.4557075701732529,
+     1.2661685672923628,
+     0.4188852087626665,
+     0.5293831386004334,
+     0.6554720703000665,
+     0.3435232671495699,
+     0.9799137647012518,
+     1.1217294739073231,
+     0.8775628734490871
+    ],
+    "bins_velocity": [
+     2.3915513867880542,
+     1.55148347261036,
+     0.5781672400719255,
+     0.2478205478001011,
+     0.46157978647248066,
+     1.265286269959096,
+     0.4344066360163809,
+     0.5402349804405477,
+     0.651287132736543,
+     0.348893886842374,
+     0.9832413542767121,
+     1.0964952771874426,
+     0.8506821858483071
+    ],
+    "ground_final": 0.44459113403360523,
+    "hole_populations_final": {
+     "4d m=+0": 3.8334664788766057e-11,
+     "4d m=+1": 2.0949752320704952e-12,
+     "4d m=+2": 5.390174885728103e-13,
+     "5p m=+0": 0.08063484314501225,
+     "5p m=+1": 0.003494388773152189,
+     "5s m=+0": 2.3943289191445865e-07
+    },
+    "matvecs": 339964,
+    "norm_final": 0.5287206054256004,
+    "seconds": 336454.1058769226,
+    "yield_ps_range_length": 11.41029430941472,
+    "yield_ps_range_velocity": 11.401130157050325,
+    "yield_window_length": 1.947263684812736,
+    "yield_window_velocity": 1.9748226360358458
+   }
+  },
+  "smoke": false,
+  "weak": {
+   "full": {
+    "peak": {
+     "fwhm_ev": 44.227357547343274,
+     "height_mb": 43.90156726863015,
+     "hi_ev": 131.65297363022373,
+     "lo_ev": 87.42561608288045,
+     "peak_ev": 108.62883010743667
+    },
+    "shipped": {
+     "fwhm_ev": 44.10546852342259,
+     "height_mb": 44.12572506602857,
+     "hi_ev": 131.54759564284134,
+     "lo_ev": 87.44212711941876,
+     "peak_ev": 108.62530799123608
+    }
+   },
+   "full_4d": {
+    "peak": {
+     "fwhm_ev": 41.129472725908954,
+     "height_mb": 35.23520940445665,
+     "hi_ev": 128.55115893938736,
+     "lo_ev": 87.42168621347841,
+     "peak_ev": 105.55560994903435
+    },
+    "shipped": {
+     "fwhm_ev": 41.01365435703961,
+     "height_mb": 35.44798871841061,
+     "hi_ev": 128.44066547025082,
+     "lo_ev": 87.42701111321121,
+     "peak_ev": 105.49322894349662
+    }
+   }
+  }
+ },
+ "pb2": {
+  "cells": {
+   "tdcis-argon-channels": {
+    "criterion": "documented (no published reference is scored)",
+    "measure": "per x: the 3s share of the photoelectron yield (channel tSURFF), and PA-3's plateau measure (the axis spectrum, theta = 0 plus pi, 4-8 Up over 0-2 Up) of all channels, full over intra; per channel in the rows",
+    "rows": {
+     "x0.35": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.007293177678946833,
+       "3p m=+1": 0.08234121750548198,
+       "3s m=+0": 0.3312944717808864
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.008941716814327262,
+       "3p m=+1": 0.021840381036688294,
+       "3s m=+0": 0.19242495837839615
+      },
+      "plateau_full": 0.007998192112009035,
+      "plateau_full_over_intra": 0.8838966342887844,
+      "plateau_intra": 0.009048786703939283,
+      "share_3s_full": 0.0006035078279295566,
+      "share_3s_intra": 8.813438784225585e-06,
+      "yield_full_over_intra": 1.0139451882431076
+     },
+     "x0.5": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.001617787373436562,
+       "3p m=+1": 0.004138445082440861,
+       "3s m=+0": 0.06919418909808417
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.0025009441179285508,
+       "3p m=+1": 5.362450979211865e-05,
+       "3s m=+0": 0.018616528558243993
+      },
+      "plateau_full": 0.0016618872137593177,
+      "plateau_full_over_intra": 0.6715349684775003,
+      "plateau_intra": 0.0024747590099844503,
+      "share_3s_full": 0.0007427176756561421,
+      "share_3s_intra": 1.0155370342294656e-05,
+      "yield_full_over_intra": 1.0060539274507236
+     },
+     "x0.7": {
+      "plateau_channels_full": {
+       "3p m=+0": 0.0014594498880863582,
+       "3p m=+1": 0.010445636765257279,
+       "3s m=+0": 0.07134876584262528
+      },
+      "plateau_channels_intra": {
+       "3p m=+0": 0.0019180953185374769,
+       "3p m=+1": 0.003468562530678349,
+       "3s m=+0": 0.11249827165493723
+      },
+      "plateau_full": 0.001596541686406708,
+      "plateau_full_over_intra": 0.8231700554582138,
+      "plateau_intra": 0.0019395040864527084,
+      "share_3s_full": 0.0008321024869790585,
+      "share_3s_intra": 1.1188834829708872e-05,
+      "yield_full_over_intra": 1.0056868874590974
+     }
+    },
+    "smoke": false,
+    "verdict": "documented"
+   },
+   "tdcis-argon-sae-plateau": {
+    "criterion": "documented",
+    "measure": "per x: PA-3's plateau measure of TDCIS (full, the 3p channels) over that of the 3D SAE with the tail cut at 40 a.u. (m = 0 plus twice m = 1); the yields beside it (TDCIS counts both spins: about twice the SAE sum in the independent-particle limit)",
+    "rows": {
+     "x0.35": {
+      "plateau_sae": 0.007176600783490545,
+      "plateau_tdcis_3p": 0.007949925161576261,
+      "plateau_tdcis_total": 0.007998192112009035,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 1.1077563600673894,
+      "yield_sae": 0.01871262185482912,
+      "yield_tdcis_3p": 0.01247667632728919
+     },
+     "x0.5": {
+      "plateau_sae": 0.0019416297069897316,
+      "plateau_tdcis_3p": 0.00164505358194389,
+      "plateau_tdcis_total": 0.0016618872137593177,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 0.8472540237831199,
+      "yield_sae": 0.09641105909144804,
+      "yield_tdcis_3p": 0.05816769433519285
+     },
+     "x0.7": {
+      "plateau_sae": 0.0012553022330012594,
+      "plateau_tdcis_3p": 0.0015749183556524311,
+      "plateau_tdcis_total": 0.001596541686406708,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 1.2546128846493108,
+      "yield_sae": 0.3049401415687334,
+      "yield_tdcis_3p": 0.21374713049055394
+     }
+    },
+    "rows_other_source": {
+     "x0.35": {
+      "plateau_sae": 0.012103072336094034,
+      "plateau_tdcis_3p": 0.007949925161576261,
+      "plateau_tdcis_total": 0.007998192112009035,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 0.6568518257854106,
+      "yield_sae": 0.018722609078516247,
+      "yield_tdcis_3p": 0.01247667632728919
+     },
+     "x0.5": {
+      "plateau_sae": 0.0019424282772923884,
+      "plateau_tdcis_3p": 0.00164505358194389,
+      "plateau_tdcis_total": 0.0016618872137593177,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 0.8469057010624772,
+      "yield_sae": 0.09641523429913086,
+      "yield_tdcis_3p": 0.05816769433519285
+     },
+     "x0.7": {
+      "plateau_sae": 0.0019331891744118084,
+      "plateau_tdcis_3p": 0.0015749183556524311,
+      "plateau_tdcis_total": 0.001596541686406708,
+      "sae_synthetic": false,
+      "tdcis_3p_over_sae": 0.8146736886893727,
+      "yield_sae": 0.3048951259306746,
+      "yield_tdcis_3p": 0.21374713049055394
+     }
+    },
+    "sae_source": "round 10's supplement, S8 (S2's grid: the absorber at least 2.5 quiver amplitudes beyond the surface, l_max 150)",
+    "smoke": false,
+    "verdict": "documented"
+   }
+  },
+  "checks": {
+   "partner_lmax_x0.5": {
+    "criterion": "the lmax partner at x = 0.5 (full): the plateau measure (total) within 15%",
+    "pass": true,
+    "value": -0.0012096618167416473,
+    "yield_change": 4.0167560152015724e-05
+   },
+   "partner_post_x0.5": {
+    "criterion": "the post partner at x = 0.5 (full): the plateau measure within 15% and the yield within 5%",
+    "pass": true,
+    "value": 0.005974571286440522,
+    "yield_change": 0.010213376237292682
+   },
+   "run_x0.35_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.014847739034226759,
+    "pass": true,
+    "value": 0.012484210646139656
+   },
+   "run_x0.35_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.014732772824347595,
+    "pass": true,
+    "value": 0.012312510371267122
+   },
+   "run_x0.5_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.06598159209213683,
+    "pass": true,
+    "value": 0.058210928620795875
+   },
+   "run_x0.5_full_lmax": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.06598170810424142,
+    "pass": true,
+    "value": 0.05821326681177275
+   },
+   "run_x0.5_full_post": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.06598159209185062,
+    "pass": true,
+    "value": 0.05880545873592225
+   },
+   "run_x0.5_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.06558728090691424,
+    "pass": true,
+    "value": 0.05786064447688073
+   },
+   "run_x0.7_full_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.22817783664901947,
+    "pass": true,
+    "value": 0.21392513813001926
+   },
+   "run_x0.7_intra_base": {
+    "criterion": "norm at the end <= 1; the tSURFF yield (all channels) at most 1.05 (1 - |alpha_0|^2) + 1e-6; summed Krylov bound <= 1e-6",
+    "excitation": 0.22451970184038372,
+    "pass": true,
+    "value": 0.2127154493089877
+   }
+  },
+  "missing": [],
+  "runs": {
+   "x0.35_full_base": {
+    "ground_final": 0.9851522609657732,
+    "krylov": 1.1206146408508876e-07,
+    "norm_final": 0.9880672563319919,
+    "plateau_3p": 0.007949925161576261,
+    "plateau_channels": {
+     "3p m=+0": 0.007293177678946833,
+     "3p m=+1": 0.08234121750548198,
+     "3s m=+0": 0.3312944717808864
+    },
+    "plateau_total": 0.007998192112009035,
+    "seconds": 52109.32007288933,
+    "share_3s": 0.0006035078279295566,
+    "yield_3p": 0.01247667632728919,
+    "yield_total": 0.012484210646139656,
+    "yields": {
+     "3p m=+0": 0.011501705428183993,
+     "3p m=+1": 0.0009749708991051967,
+     "3s m=+0": 7.53431885046679e-06
+    }
+   },
+   "x0.35_intra_base": {
+    "ground_final": 0.9852672271756524,
+    "krylov": 1.0434519044005311e-07,
+    "norm_final": 0.9882368781086821,
+    "plateau_3p": 0.009048043129915704,
+    "plateau_channels": {
+     "3p m=+0": 0.008941716814327262,
+     "3p m=+1": 0.021840381036688294,
+     "3s m=+0": 0.19242495837839615
+    },
+    "plateau_total": 0.009048786703939283,
+    "seconds": 50496.87298679352,
+    "share_3s": 8.813438784225585e-06,
+    "yield_3p": 0.012312401855710685,
+    "yield_total": 0.012312510371267122,
+    "yields": {
+     "3p m=+0": 0.011705730807052903,
+     "3p m=+1": 0.0006066710486577815,
+     "3s m=+0": 1.085155564373054e-07
+    }
+   },
+   "x0.5_full_base": {
+    "ground_final": 0.9340184079078632,
+    "krylov": 1.5585010441491585e-07,
+    "norm_final": 0.9423773967656555,
+    "plateau_3p": 0.00164505358194389,
+    "plateau_channels": {
+     "3p m=+0": 0.001617787373436562,
+     "3p m=+1": 0.004138445082440861,
+     "3s m=+0": 0.06919418909808417
+    },
+    "plateau_total": 0.0016618872137593177,
+    "seconds": 106125.00136947632,
+    "share_3s": 0.0007427176756561421,
+    "yield_3p": 0.05816769433519285,
+    "yield_total": 0.058210928620795875,
+    "yields": {
+     "3p m=+0": 0.05368274814600726,
+     "3p m=+1": 0.004484946189185597,
+     "3s m=+0": 4.323428560302311e-05
+    }
+   },
+   "x0.5_full_lmax": {
+    "ground_final": 0.9340182918957586,
+    "krylov": 1.557870466166401e-07,
+    "norm_final": 0.9423775534564793,
+    "plateau_3p": 0.0016429540811956508,
+    "plateau_channels": {
+     "3p m=+0": 0.0016158243467594164,
+     "3p m=+1": 0.004130029496743874,
+     "3s m=+0": 0.0699262559491425
+    },
+    "plateau_total": 0.001659876892253102,
+    "seconds": 205681.05661273003,
+    "share_3s": 0.000741862653500373,
+    "yield_3p": 0.05817008056318684,
+    "yield_total": 0.05821326681177275,
+    "yields": {
+     "3p m=+0": 0.05368319979809052,
+     "3p m=+1": 0.004486880765096328,
+     "3s m=+0": 4.3186248585906935e-05
+    }
+   },
+   "x0.5_full_post": {
+    "ground_final": 0.9340184079081494,
+    "krylov": 1.9276615432371135e-07,
+    "norm_final": 0.9415194906895599,
+    "plateau_3p": 0.0016548896075924734,
+    "plateau_channels": {
+     "3p m=+0": 0.0016276126372793264,
+     "3p m=+1": 0.0041262880945258235,
+     "3s m=+0": 0.06798271522253131
+    },
+    "plateau_total": 0.0016718162773879466,
+    "seconds": 140406.14346933365,
+    "share_3s": 0.0007455165542903185,
+    "yield_3p": 0.058761618292951984,
+    "yield_total": 0.05880545873592225,
+    "yields": {
+     "3p m=+0": 0.05419776039632708,
+     "3p m=+1": 0.004563857896624903,
+     "3s m=+0": 4.384044297026626e-05
+    }
+   },
+   "x0.5_intra_base": {
+    "ground_final": 0.9344127190930858,
+    "krylov": 1.3785383809190136e-07,
+    "norm_final": 0.9426484813361901,
+    "plateau_3p": 0.0024746482928234997,
+    "plateau_channels": {
+     "3p m=+0": 0.0025009441179285508,
+     "3p m=+1": 5.362450979211865e-05,
+     "3s m=+0": 0.018616528558243993
+    },
+    "plateau_total": 0.0024747590099844503,
+    "seconds": 120479.90444135666,
+    "share_3s": 1.0155370342294656e-05,
+    "yield_3p": 0.05786005688060782,
+    "yield_total": 0.05786064447688073,
+    "yields": {
+     "3p m=+0": 0.054383629902108356,
+     "3p m=+1": 0.0034764269784994667,
+     "3s m=+0": 5.875962729065696e-07
+    }
+   },
+   "x0.7_full_base": {
+    "ground_final": 0.7718221633509805,
+    "krylov": 1.5974343752353746e-07,
+    "norm_final": 0.7903730086980978,
+    "plateau_3p": 0.0015749183556524311,
+    "plateau_channels": {
+     "3p m=+0": 0.0014594498880863582,
+     "3p m=+1": 0.010445636765257279,
+     "3s m=+0": 0.07134876584262528
+    },
+    "plateau_total": 0.001596541686406708,
+    "seconds": 161486.243571043,
+    "share_3s": 0.0008321024869790585,
+    "yield_3p": 0.21374713049055394,
+    "yield_total": 0.21392513813001926,
+    "yields": {
+     "3p m=+0": 0.19558126994365252,
+     "3p m=+1": 0.018165860546901412,
+     "3s m=+0": 0.00017800763946532763
+    }
+   },
+   "x0.7_intra_base": {
+    "ground_final": 0.7754802981596163,
+    "krylov": 1.6908936715246307e-07,
+    "norm_final": 0.790859372524221,
+    "plateau_3p": 0.0019388380088936246,
+    "plateau_channels": {
+     "3p m=+0": 0.0019180953185374769,
+     "3p m=+1": 0.003468562530678349,
+     "3s m=+0": 0.11249827165493723
+    },
+    "plateau_total": 0.0019395040864527084,
+    "seconds": 155253.99633288383,
+    "share_3s": 1.1188834829708872e-05,
+    "yield_3p": 0.21271306927095965,
+    "yield_total": 0.2127154493089877,
+    "yields": {
+     "3p m=+0": 0.19872531247928482,
+     "3p m=+1": 0.01398775679167483,
+     "3s m=+0": 2.3800380280455737e-06
+    }
+   }
+  },
+  "smoke": false
+ },
+ "written": "2026-10-31 22:44:40"
+}

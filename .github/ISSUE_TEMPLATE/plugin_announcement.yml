@@ -1,0 +1,22 @@
+name: Plugin announcement
+description: A package that extends the library through the entry-point group ultrafastq.plugins.
+labels: ["plugin"]
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package and repository
+    validations:
+      required: true
+  - type: textarea
+    id: kinds
+    attributes:
+      label: What it adds
+      description: The plugin kinds (driver, medium, detector, objective, validator, ...) and the models.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Its evidence
+      description: The validation records the package ships and their evidence classes.

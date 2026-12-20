@@ -1,0 +1,130 @@
+{
+ "id": "0d921416959d9b2b",
+ "registration": {
+  "answer_provenance": {
+   "coupling": 1e-06,
+   "figure": "g2",
+   "inputs": {
+    "coupling": 1e-06,
+    "coverage": 0.68,
+    "include_driver": false,
+    "method": "stratified",
+    "n_boot": 200,
+    "n_samples": 64,
+    "order": 5,
+    "other_order": null,
+    "pts_per_cycle": 120,
+    "seed": 0
+   },
+   "library": "2.8.8",
+   "method": "stratified",
+   "model": "atom/sfa",
+   "n_samples": 64,
+   "pts_per_cycle": 120,
+   "question": "harmonic_statistics",
+   "route": "harmonic-state-W",
+   "route_reason": "a squeezed driver has no positive P function: Wigner samples with the local normal-ordering correction",
+   "scenario": "c889ef07c5376d8837a7d2ef0b9e6114a9cfc8497d569b661c14147773b65f7b",
+   "scenario_label": "argon, 800 nm, 8 cycles, BSV with 4 modes, 0.5 I_sat",
+   "seed": 0,
+   "utc": "2026-10-04T15:52:32+00:00"
+  },
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 1.163671697816226,
+     "kind": "statistical",
+     "low": 1.6441476007905402,
+     "name": "mixture sampling",
+     "note": "central 68 % bootstrap interval over resampled components"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "numerical",
+     "low": 0.0,
+     "name": "finite-difference step of the local Jacobians",
+     "note": "the figure with the step doubled (0.01 to 0.02 relative)"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {
+   "AR": 1,
+   "CF": 20,
+   "IC": 0,
+   "MI": 1,
+   "MP": 2,
+   "RD": 8,
+   "unclassified": 0
+  },
+  "library_version": "2.8.8",
+  "model": "atom/sfa",
+  "notes": "single-emitter SFA with depletion; the macroscopic medium (C6) may change the order's statistics",
+  "quantity": "g2 of H5",
+  "question": "harmonic_statistics",
+  "registered_utc": "2026-10-04T15:52:32+00:00",
+  "retroactive": null,
+  "route": "harmonic-state-W",
+  "scenario": {
+   "conditions": {
+    "photons_per_pulse": 1000000000000.0
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 157265000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 4,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "argon, 800 nm, 8 cycles, BSV with 4 modes, 0.5 I_sat",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "ppt_p"
+    },
+    "species": "Ar"
+   }
+  },
+  "scenario_fingerprint": "c889ef07c5376d8837a7d2ef0b9e6114a9cfc8497d569b661c14147773b65f7b",
+  "schema": 1,
+  "target_experiment": "photon statistics (g2) of the fifth harmonic of an argon jet driven by bright squeezed vacuum at 800 nm, against the BSV mode number (a source of the Rasputnyi et al. type with a mode-number control)",
+  "units": "",
+  "validity": {
+   "diagnostics": {
+    "components": [
+     64,
+     16,
+     true
+    ],
+    "physical_state": [
+     0.0,
+     ">= 0 (V + i Omega/2)",
+     true
+    ],
+    "positive_photon_numbers": [
+     1.790103865615925e-18,
+     "> 0",
+     true
+    ]
+   },
+   "note": "the locally corrected components are not physical states one by one (like a P function), only their mixture is; the total state is physical",
+   "verdict": "valid"
+  },
+  "value": 6.931289960769289,
+  "via_ask": true
+ },
+ "schema": 1,
+ "scores": []
+}

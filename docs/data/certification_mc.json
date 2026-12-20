@@ -1,0 +1,222 @@
+{
+ "setup": {
+  "squeezing_fraction": 0.3,
+  "k_sigma": 2.0,
+  "power": 0.95,
+  "n_trials": 500,
+  "test": "z = (s0^2 - s^2)/SE with SE from the samples' fourth moments; bracket and bisection from the simulation only"
+ },
+ "cases": [
+  {
+   "rho": 0.3,
+   "signal": "gaussian",
+   "noise": "gaussian",
+   "events": 10304.984307625018,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 23.426822965982172,
+   "predicted_general": 23.520507084265475,
+   "predicted_gaussian": 23.520507084265475
+  },
+  {
+   "rho": 1.0,
+   "signal": "gaussian",
+   "noise": "gaussian",
+   "events": 1969.1528357661782,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 4.476571094079405,
+   "predicted_general": 4.624161073825503,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 3.0,
+   "signal": "gaussian",
+   "noise": "gaussian",
+   "events": 861.6609915148005,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 1.9588559188754497,
+   "predicted_general": 1.9097688292319166,
+   "predicted_gaussian": 1.9097688292319166
+  },
+  {
+   "rho": 0.3,
+   "signal": "gaussian",
+   "noise": "uniform",
+   "events": 6198.297343805892,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 14.090891381213929,
+   "predicted_general": 14.571961222967936,
+   "predicted_gaussian": 23.520507084265475
+  },
+  {
+   "rho": 1.0,
+   "signal": "gaussian",
+   "noise": "uniform",
+   "events": 1633.5876226105818,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 3.713714343650252,
+   "predicted_general": 3.8187919463087243,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 3.0,
+   "signal": "gaussian",
+   "noise": "uniform",
+   "events": 771.6468216288899,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 1.7542223202792118,
+   "predicted_general": 1.820283370618941,
+   "predicted_gaussian": 1.9097688292319166
+  },
+  {
+   "rho": 0.3,
+   "signal": "gaussian",
+   "noise": "laplace",
+   "events": 20168.339487388006,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 45.84966891596932,
+   "predicted_general": 45.89187173750933,
+   "predicted_gaussian": 23.520507084265475
+  },
+  {
+   "rho": 1.0,
+   "signal": "gaussian",
+   "noise": "laplace",
+   "events": 2820.849659489011,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 6.412774984781163,
+   "predicted_general": 6.6375838926174495,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 3.0,
+   "signal": "gaussian",
+   "noise": "laplace",
+   "events": 861.0779292198038,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 1.957530414948877,
+   "predicted_general": 2.1334824757643553,
+   "predicted_gaussian": 1.9097688292319166
+  },
+  {
+   "rho": 0.3,
+   "signal": "gaussian",
+   "noise": "exponential",
+   "events": 29684.493469608096,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 67.48320546522346,
+   "predicted_general": 68.26323639075318,
+   "predicted_gaussian": 23.520507084265475
+  },
+  {
+   "rho": 1.0,
+   "signal": "gaussian",
+   "noise": "exponential",
+   "events": 3866.9816082561697,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 8.790997719646676,
+   "predicted_general": 8.651006711409396,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 3.0,
+   "signal": "gaussian",
+   "noise": "exponential",
+   "events": 1013.6553982404098,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 2.3043922100414265,
+   "predicted_general": 2.357196122296793,
+   "predicted_gaussian": 1.9097688292319166
+  },
+  {
+   "rho": 0.3,
+   "signal": "gaussian",
+   "noise": "chi2_1",
+   "events": 49452.29996338129,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 112.42232320970714,
+   "predicted_general": 113.00596569724088,
+   "predicted_gaussian": 23.520507084265475
+  },
+  {
+   "rho": 1.0,
+   "signal": "gaussian",
+   "noise": "chi2_1",
+   "events": 5603.639528186509,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 12.739026792585205,
+   "predicted_general": 12.677852348993289,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 3.0,
+   "signal": "gaussian",
+   "noise": "chi2_1",
+   "events": 1237.6927473936194,
+   "n_trials": 500,
+   "noiseless_events": 439.87971918295415,
+   "ratio": 2.813707232723862,
+   "predicted_general": 2.8046234153616703,
+   "predicted_gaussian": 1.9097688292319166
+  },
+  {
+   "rho": 1.0,
+   "signal": "laplace",
+   "noise": "gaussian",
+   "events": 2643.372566252682,
+   "n_trials": 500,
+   "noiseless_events": 1099.6992979573854,
+   "ratio": 2.403723064261805,
+   "predicted_general": 2.4496644295302015,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 10.0,
+   "signal": "laplace",
+   "noise": "gaussian",
+   "events": 1168.4900124128849,
+   "n_trials": 500,
+   "noiseless_events": 1099.6992979573854,
+   "ratio": 1.0625541132773964,
+   "predicted_general": 1.0966442953020135,
+   "predicted_gaussian": 1.2416107382550337
+  },
+  {
+   "rho": 1.0,
+   "signal": "exponential",
+   "noise": "gaussian",
+   "events": 3300.5175692982352,
+   "n_trials": 500,
+   "noiseless_events": 1759.5188767318166,
+   "ratio": 1.8758068543309498,
+   "predicted_general": 1.906040268456376,
+   "predicted_gaussian": 4.624161073825503
+  },
+  {
+   "rho": 10.0,
+   "signal": "exponential",
+   "noise": "gaussian",
+   "events": 1703.6048182545783,
+   "n_trials": 500,
+   "noiseless_events": 1759.5188767318166,
+   "ratio": 0.9682219615733281,
+   "predicted_general": 1.0604026845637586,
+   "predicted_gaussian": 1.2416107382550337
+  }
+ ],
+ "max_relative_deviation_general": 0.0869299223137604,
+ "max_factor_gaussian_form": 4.779757630519555
+}

@@ -1,0 +1,19 @@
+# Work done with the library, and plugins (the GitHub Discussions category "Show and tell").
+title: "[Show and tell] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a result, a notebook, a paper or a plugin (plugin API 1.0, `docs/plugin_api.md`). A plugin that passes
+        `ultrafastq plugin check` can be announced with the issue form "Plugin announcement" and listed with its authors.
+  - type: textarea
+    id: what
+    attributes:
+      label: What you made
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The repository, the paper or the notebook.

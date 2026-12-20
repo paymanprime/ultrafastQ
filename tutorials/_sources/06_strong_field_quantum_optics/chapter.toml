@@ -1,0 +1,104 @@
+number = 6
+title = "Strong-field quantum optics"
+summary = "Ionization, recollision, photoelectrons and photoemission from metals and plasma surfaces, from the three-step model, the SFA, quantum and Coulomb orbits and the 1D TDSE to what changes when the driver is quantum light: ionization boosts, electron counting, the electron clamp."
+
+[[notebooks]]
+file = "01_three_step_model"
+title = "The three-step model and classical trajectories"
+summary = "Tunnelling, excursion and recollision: return energies, short and long orbits, the 3.17 Up harmonic cutoff and the 2 Up and 10 Up photoelectron cutoffs of a pulse."
+budget_s = 20
+figures = ["mechanism:three_step@1", "result:trajectories@2", "strip:three_step@3"]
+
+[[notebooks]]
+file = "02_sfa_harmonics_and_depletion"
+title = "Lewenstein SFA harmonic spectra and ground-state depletion"
+summary = "The SFA dipole, its cutoff estimators, short and long orbits, ground-state depletion over the pulse, and custom waveforms (two-colour fields and even harmonics)."
+budget_s = 30
+figures = ["setup:coherent_driver>gas_jet@1", "mechanism:depletion@4"]
+
+[[notebooks]]
+file = "03_quantum_orbits_and_caustics"
+title = "Quantum orbits, saddle points and the cutoff caustic"
+summary = "Complex saddle points of the Lewenstein action, the trajectory-phase coefficients, the complex cutoff and the uniform (Airy) sum that stays finite where the stationary-phase pair diverges."
+budget_s = 30
+figures = ["setup:coherent_driver>gas_jet@1", "mechanism:quantum_orbits@2", "mechanism:intensity_law@4"]
+
+[[notebooks]]
+file = "04_sfa_photoelectrons"
+title = "SFA photoelectron spectra: direct and rescattered electrons"
+summary = "The ATI comb and its ponderomotive shift, the 2 Up and 10 Up plateaus, the alias guard of the time grid, and the saddle-point SFA against the numerical SFA."
+budget_s = 90
+figures = ["setup:sin_pulse>hydrogen_atom>electron_spectrometer@0"]
+
+[[notebooks]]
+file = "05_coulomb_orbits"
+title = "Coulomb orbits: the semiclassical two-step model and Coulomb quantum orbits"
+summary = "SCTS ensembles with and without the ionic potential and their classical momentum maps, Coulomb quantum orbits checked against a refined seed grid and against the SFA at zero charge, and the Coulomb factor of the ADK rate."
+budget_s = 90
+figures = ["card:Sin2Pulse@1", "setup:sin_pulse>hydrogen_atom>electron_spectrometer@1", "mechanism:coulomb_orbits@2"]
+
+[[notebooks]]
+file = "06_tdse1d_atom"
+title = "The 1D TDSE atom: harmonics and above-threshold ionization"
+summary = "A soft-core atom on an FFT grid: ground state, harmonic spectrum against the SFA, ionization, and the ATI photoelectron spectrum with its comb and 2 Up end."
+budget_s = 60
+figures = ["setup:coherent_driver>tdse_atom_1d>electron_spectrometer@1", "mechanism:three_step@2"]
+
+[[notebooks]]
+file = "07_ionization_by_quantum_light"
+title = "Ionization by quantum light: multiphoton and tunnelling boosts"
+summary = "Intensity moments of thermal and BSV light, the QADK tunnelling boost (Jiang et al. 2026), PPT ionization with saturation and its validity map, conditioning on ionization, and the spread of the cutoff."
+budget_s = 20
+figures = ["mechanism:intensity_law@1", "card:RateTable@3"]
+
+[[notebooks]]
+file = "08_metal_tips_and_quantum_light"
+title = "Photoemission from metal tips with quantum light"
+summary = "The metal-surface emission model of Yalunin, Gulde and Ropers and its limits, electron-number statistics of a tip under BSV, extreme events, and post-selection that restores the plateau (Heimerl et al. 2025)."
+budget_s = 30
+figures = ["setup:bsv_driver>nanotip>electron_spectrometer@0", "scenario:scenario@2", "mechanism:electron_counting@2"]
+
+[[notebooks]]
+file = "09_photon_and_electron_counting"
+title = "The IR photon-counting spectrometer and electron counting statistics"
+summary = "A depleted coherent driver in the displaced frame read by a photon-number-resolving detector, and compound-Poisson electron counting under fluctuating drivers."
+budget_s = 40
+figures = [
+    "setup:depleted_driver>pnr_detector@1",
+    "mechanism:povm_elements@2",
+    "result:unfolding@2",
+    "mechanism:electron_counting@3",
+]
+
+[[notebooks]]
+file = "10_relativistic_plasma_mirrors"
+title = "Relativistic plasma mirrors, plasma pairs and squeezing"
+summary = "ROM and CWE harmonics from overdense plasma surfaces, a quantum driver on a plasma mirror, entangled pairs from relativistic four-wave mixing and plasma-wave-mediated squeezing."
+budget_s = 20
+figures = [
+    "setup:bsv_driver>plasma_mirror@1",
+    "mechanism:intensity_law@3",
+    "result:experiment@3",
+    "card:PlasmaFWM@4",
+    "card:PlasmaSRSqueezer@5",
+]
+
+[[notebooks]]
+file = "11_electron_light_entanglement"
+title = "Electron-light entanglement and quantum-light signatures of ionization"
+summary = "The entanglement of the photoelectron with the driving light after ATI, the EPR witness and its event budget, and the phase-side signatures of BSV-driven ionization."
+budget_s = 15
+figures = ["setup:coherent_driver>atom>electron_spectrometer>homodyne@0"]
+
+[[notebooks]]
+file = "12_showcase_electron_clamp"
+title = "Showcase: the electron clamp under bright squeezed vacuum"
+summary = "From the argon BSV preset to the certified electron clamp factor c_e, with the orbit model behind it: single shots, the ensemble end and what depletion does to it."
+budget_s = 45
+showcase = "photoelectrons"
+figures = [
+    "scenario:argon-bsv@1",
+    "mechanism:intensity_law@3",
+    "mechanism:depletion@3",
+    "explain:argon-bsv@4",
+]

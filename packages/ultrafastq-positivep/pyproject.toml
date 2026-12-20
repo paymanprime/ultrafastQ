@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrafastq-positivep"
+version = "0.2.0"
+description = "Positive-P phase-space sampler for ultrafastQ, installed as a plugin (plugin API 1.0, archetype A3): a stochastic representation whose capability is flagged no_squeezing_claims"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "ultrafastq>=3.3.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.entry-points."ultrafastq.plugins"]
+positivep = "ultrafastq_positivep:register"
+
+[tool.setuptools.packages.find]
+include = ["ultrafastq_positivep*"]
+
+# The manifest of the plugin (plugin API 1.0; `ultrafastq plugin check ultrafastq_positivep:example --manifest
+# pyproject.toml` and ultrafastq.plugins.contract_check read it).
+[tool.ultrafastq.plugin]
+name = "ultrafastq-positivep"
+api = "1.0"
+kind = "representation"
+level = "states/positive-p-sampling"
+approximations = ["stochastic sampling: moments with standard errors",
+                  "the exact Gaussian positive-P kernel of the two-mode squeezed vacuum"]
+capabilities = ["moments:2", "no_squeezing_claims"]
+evidence = ["records/positivep_moments", "identities/positive_p_thermal_vs_gaussian_core", "tests/test_positivep.py",
+            "tests/test_contract.py"]

@@ -1,0 +1,255 @@
+{
+ "source": "docs/jet_geometry_g2.py",
+ "harmonic": 19,
+ "mean_wcm2": 150000000000000.0,
+ "n_modes": 1,
+ "w0_um": 30.0,
+ "z_R_mm": 3.5371307481258287,
+ "pressure_bar": 0.1,
+ "gas": "Ar",
+ "wavelength_nm": 799.3578947368421,
+ "positions": [
+  {
+   "length_mm": 1.0,
+   "position_zR": -1.0,
+   "g2": 6.818425474818315,
+   "g2_thin_jet": 15.694378116079317,
+   "mean_yield": 4.1799648800380385e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "certificate": {
+    "parameter": "n_r and n_z",
+    "schedule": [
+     [
+      96,
+      32
+     ],
+     [
+      192,
+      64
+     ]
+    ],
+    "observable": [
+     6.818425474818315,
+     6.817451873961852
+    ],
+    "tolerance": 0.02,
+    "converged": true
+   }
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": -0.5,
+   "g2": 4.104459055348824,
+   "g2_thin_jet": 7.814396963005903,
+   "mean_yield": 4.090230221658896e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": -0.25,
+   "g2": 3.594474279859042,
+   "g2_thin_jet": 6.426426168544019,
+   "mean_yield": 3.8741556840191685e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": 0.0,
+   "g2": 3.4985578413688683,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 3.977041831528271e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "certificate": {
+    "parameter": "n_r and n_z",
+    "schedule": [
+     [
+      96,
+      32
+     ],
+     [
+      192,
+      64
+     ]
+    ],
+    "observable": [
+     3.4985578413688683,
+     3.498943906619649
+    ],
+    "tolerance": 0.02,
+    "converged": true
+   }
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": 0.25,
+   "g2": 3.82775762660863,
+   "g2_thin_jet": 6.425593438951963,
+   "mean_yield": 4.486328018125124e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": 0.5,
+   "g2": 4.685753395088607,
+   "g2_thin_jet": 7.813513932253544,
+   "mean_yield": 5.0695682750501246e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": 1.0,
+   "g2": 9.445012338178454,
+   "g2_thin_jet": 15.69641512903389,
+   "mean_yield": 4.5801860615128456e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "certificate": {
+    "parameter": "n_r and n_z",
+    "schedule": [
+     [
+      96,
+      32
+     ],
+     [
+      192,
+      64
+     ]
+    ],
+    "observable": [
+     9.445012338178454,
+     9.445378322469212
+    ],
+    "tolerance": 0.02,
+    "converged": true
+   }
+  }
+ ],
+ "lengths": [
+  {
+   "length_mm": 0.25,
+   "position_zR": 0.0,
+   "g2": 3.9087407677985895,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 4.768419138297017e-10,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "certificate": {
+    "parameter": "n_r and n_z",
+    "schedule": [
+     [
+      96,
+      32
+     ],
+     [
+      192,
+      64
+     ]
+    ],
+    "observable": [
+     3.9087407677985895,
+     3.9083852814815874
+    ],
+    "tolerance": 0.02,
+    "converged": true
+   },
+   "g2_thin_target_model": 4.1563874826616365
+  },
+  {
+   "length_mm": 0.5,
+   "position_zR": 0.0,
+   "g2": 3.6087238915269975,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 1.53249637124544e-10,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "g2_thin_target_model": 3.971320022962829
+  },
+  {
+   "length_mm": 1.0,
+   "position_zR": 0.0,
+   "g2": 3.4985578413688683,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 3.977041831528271e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "g2_thin_target_model": 3.9840016723818574
+  },
+  {
+   "length_mm": 2.0,
+   "position_zR": 0.0,
+   "g2": 3.6101804196607516,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 1.0494443981030954e-11,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "g2_thin_target_model": 3.9956304975836576
+  },
+  {
+   "length_mm": 4.0,
+   "position_zR": 0.0,
+   "g2": 4.319782440200427,
+   "g2_thin_jet": 5.977511774245305,
+   "mean_yield": 3.027040617707449e-12,
+   "peak_ionization": 1.0,
+   "probability_clipped": 0.0,
+   "n_r": 96,
+   "n_z": 32,
+   "certificate": {
+    "parameter": "n_r and n_z",
+    "schedule": [
+     [
+      96,
+      32
+     ],
+     [
+      192,
+      64
+     ]
+    ],
+    "observable": [
+     4.319782440200427,
+     4.325805784894103
+    ],
+    "tolerance": 0.02,
+    "converged": true
+   },
+   "g2_thin_target_model": 3.995619288043782
+  }
+ ],
+ "thin_dilute": {
+  "length_mm": 0.03537130748125829,
+  "pressure_bar": 0.0001,
+  "g2": 5.97751258014187,
+  "g2_thin_jet": 5.977511774245305,
+  "g2_single_atom_exact": 5.962768920374393
+ },
+ "runtime_s": 306.5
+}

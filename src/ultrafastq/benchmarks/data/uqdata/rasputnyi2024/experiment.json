@@ -1,0 +1,23 @@
+{
+ "apparatus": {
+  "harmonics": "H4-H7",
+  "source": "single-mode bright squeezed vacuum and coherent pump",
+  "target": "6 um x-cut Mg:LN"
+ },
+ "conditions": {},
+ "date": "2024",
+ "driver": {
+  "peak_intensity": {
+   "note": "axis; the BSV axis is the mean peak intensity",
+   "unit": "TW/cm^2",
+   "value": null
+  }
+ },
+ "group": "Chekhova and Leuchs (MPI for the Science of Light)",
+ "reference": {
+  "citation": "Rasputnyi et al., Nat. Phys. 20, 1960 (2024)",
+  "doi": "10.1038/s41567-024-02659-x",
+  "key": "rasputnyi2024"
+ },
+ "schema_version": "1.0"
+}

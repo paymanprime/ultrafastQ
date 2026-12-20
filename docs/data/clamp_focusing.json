@@ -1,0 +1,2683 @@
+{
+ "observability_800nm": {
+  "closed shell (ppt_p)": {
+   "I_sat": 313769165309303.1,
+   "ends": {
+    "0.35|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 48.11296875,
+     "25.0": 53.98649999999999,
+     "30.0": 57.98550000000001,
+     "40.0": 64.7338125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       54.11146875,
+       53.98649999999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, focus|coh": {
+     "20.0": 25.11871875,
+     "25.0": 27.243187499999998,
+     "30.0": 29.2426875,
+     "40.0": 31.367156249999994,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       27.243187499999998,
+       27.243187499999998
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 50.36240625,
+     "25.0": 54.2364375,
+     "30.0": 58.485375,
+     "40.0": 65.483625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       52.23693749999999,
+       54.2364375
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|coh": {
+     "20.0": 34.991249999999994,
+     "25.0": 35.616093750000005,
+     "30.0": 36.61584375,
+     "40.0": 37.990500000000004,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       35.7410625,
+       35.616093750000005
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 50.36240625,
+     "25.0": 56.36090625,
+     "30.0": 58.61034375,
+     "40.0": 66.2334375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       55.986,
+       56.36090625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|coh": {
+     "20.0": 40.86478124999999,
+     "25.0": 42.239437499999994,
+     "30.0": 43.614093749999995,
+     "40.0": 45.113718750000004,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       42.364406249999995,
+       42.239437499999994
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 44.2389375,
+     "25.0": 49.9875,
+     "30.0": 52.111968749999996,
+     "40.0": 58.61034375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       48.237937499999994,
+       49.9875
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 26.86828125,
+     "25.0": 27.243187499999998,
+     "30.0": 27.493125,
+     "40.0": 29.36765625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       27.243187499999998,
+       27.243187499999998
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 47.988,
+     "25.0": 52.111968749999996,
+     "30.0": 56.2359375,
+     "40.0": 64.483875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       51.986999999999995,
+       52.111968749999996
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 31.117218749999996,
+     "25.0": 31.61709375,
+     "30.0": 33.11671875,
+     "40.0": 34.7413125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       31.7420625,
+       31.61709375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 50.11246875,
+     "25.0": 53.98649999999999,
+     "30.0": 58.2354375,
+     "40.0": 65.60859375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       56.11096875,
+       53.98649999999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 37.11571875,
+     "25.0": 38.2404375,
+     "30.0": 39.490125,
+     "40.0": 41.489625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       38.36540624999999,
+       38.2404375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 52.36190625,
+     "25.0": 54.361406249999995,
+     "30.0": 62.48437499999999,
+     "40.0": 69.10771874999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       54.361406249999995,
+       54.361406249999995
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|coh": {
+     "20.0": 27.36815625,
+     "25.0": 29.11771875,
+     "30.0": 29.492624999999997,
+     "40.0": 31.492125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       29.2426875,
+       29.11771875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 54.11146875,
+     "25.0": 54.61134374999999,
+     "30.0": 65.10871875,
+     "40.0": 70.73231249999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       54.61134374999999,
+       54.61134374999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|coh": {
+     "20.0": 34.991249999999994,
+     "25.0": 35.616093750000005,
+     "30.0": 36.61584375,
+     "40.0": 37.990500000000004,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       35.7410625,
+       35.616093750000005
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 54.2364375,
+     "25.0": 62.35940624999999,
+     "30.0": 67.10821874999999,
+     "40.0": 71.23218750000001,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       54.7363125,
+       62.35940624999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|coh": {
+     "20.0": 40.364906250000004,
+     "25.0": 41.36465625,
+     "30.0": 42.11446874999999,
+     "40.0": 43.2391875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       41.489625,
+       41.36465625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 48.11296875,
+     "25.0": 50.2374375,
+     "30.0": 53.98649999999999,
+     "40.0": 62.609343749999994,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       49.862531249999996,
+       50.2374375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 25.493624999999998,
+     "25.0": 27.11821875,
+     "30.0": 27.493125,
+     "40.0": 29.2426875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       27.11821875,
+       27.11821875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 50.11246875,
+     "25.0": 52.111968749999996,
+     "30.0": 60.234937499999994,
+     "40.0": 67.7330625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       53.86153125,
+       52.111968749999996
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 30.99225,
+     "25.0": 31.492125,
+     "30.0": 32.991749999999996,
+     "40.0": 34.36640625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       31.492125,
+       31.492125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 53.98649999999999,
+     "25.0": 60.60984375,
+     "30.0": 64.7338125,
+     "40.0": 71.35715624999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       60.60984375,
+       60.60984375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 37.11571875,
+     "25.0": 38.36540624999999,
+     "30.0": 39.74006249999999,
+     "40.0": 41.61459375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       38.36540624999999,
+       38.36540624999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    }
+   }
+  },
+  "s-state ADK": {
+   "I_sat": 489009848001402.56,
+   "ends": {
+    "0.35|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 62.23443749999999,
+     "25.0": 66.35840625,
+     "30.0": 74.481375,
+     "40.0": 88.35290624999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       68.2329375,
+       66.35840625
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, focus|coh": {
+     "20.0": 36.7408125,
+     "25.0": 37.490624999999994,
+     "30.0": 38.36540624999999,
+     "40.0": 39.989999999999995,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       37.61559375,
+       37.490624999999994
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 62.35940624999999,
+     "25.0": 70.98225,
+     "30.0": 78.85528124999999,
+     "40.0": 92.97675,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.2324375,
+       70.98225
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|coh": {
+     "20.0": 42.239437499999994,
+     "25.0": 42.61434375,
+     "30.0": 43.614093749999995,
+     "40.0": 46.238437499999996,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       42.61434375,
+       42.61434375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 66.35840625,
+     "25.0": 74.35640624999999,
+     "30.0": 81.10471874999999,
+     "40.0": 100.97475,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       72.60684375000001,
+       74.35640624999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|coh": {
+     "20.0": 54.361406249999995,
+     "25.0": 56.36090625,
+     "30.0": 57.98550000000001,
+     "40.0": 59.86003124999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       56.36090625,
+       56.36090625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 56.36090625,
+     "25.0": 62.23443749999999,
+     "30.0": 68.10796875,
+     "40.0": 79.10521874999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       62.23443749999999,
+       62.23443749999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 32.49187499999999,
+     "25.0": 33.36665625,
+     "30.0": 34.36640625,
+     "40.0": 35.99099999999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       33.36665625,
+       33.36665625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 62.23443749999999,
+     "25.0": 66.10846875,
+     "30.0": 72.98175,
+     "40.0": 84.72881249999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       66.483375,
+       66.10846875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 39.989999999999995,
+     "25.0": 40.73981249999999,
+     "30.0": 42.239437499999994,
+     "40.0": 44.2389375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       40.73981249999999,
+       40.73981249999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 65.85853125,
+     "25.0": 70.98225,
+     "30.0": 78.2304375,
+     "40.0": 90.97724999999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.2324375,
+       70.98225
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 50.2374375,
+     "25.0": 51.986999999999995,
+     "30.0": 52.486875,
+     "40.0": 54.61134374999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       51.986999999999995,
+       51.986999999999995
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 70.85728125,
+     "25.0": 72.85678125,
+     "30.0": 87.10321874999998,
+     "40.0": 90.97724999999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       72.73181249999999,
+       72.85678125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|coh": {
+     "20.0": 36.365906249999995,
+     "25.0": 37.2406875,
+     "30.0": 38.11546875,
+     "40.0": 39.61509375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       37.365656249999994,
+       37.2406875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 70.98225,
+     "25.0": 72.98175,
+     "30.0": 87.978,
+     "40.0": 101.09971875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       72.98175,
+       72.98175
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|coh": {
+     "20.0": 42.489374999999995,
+     "25.0": 43.2391875,
+     "30.0": 44.2389375,
+     "40.0": 44.98875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       43.7390625,
+       43.2391875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 72.85678125,
+     "25.0": 87.7280625,
+     "30.0": 89.72756249999999,
+     "40.0": 107.59809375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       87.60309375,
+       87.7280625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|coh": {
+     "20.0": 56.11096875,
+     "25.0": 56.485875,
+     "30.0": 58.2354375,
+     "40.0": 60.234937499999994,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       56.610843749999994,
+       56.485875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 56.2359375,
+     "25.0": 70.85728125,
+     "30.0": 76.10596874999999,
+     "40.0": 81.2296875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.98225,
+       70.85728125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 32.11696875,
+     "25.0": 33.2416875,
+     "30.0": 34.241437499999996,
+     "40.0": 35.99099999999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       33.2416875,
+       33.2416875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 70.2324375,
+     "25.0": 74.35640624999999,
+     "30.0": 78.98025,
+     "40.0": 95.476125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       74.73131249999999,
+       74.35640624999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 40.114968749999996,
+     "25.0": 40.98975,
+     "30.0": 42.364406249999995,
+     "40.0": 44.36390625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       41.114718749999994,
+       40.98975
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 72.85678125,
+     "25.0": 80.97975,
+     "30.0": 89.477625,
+     "40.0": 101.7245625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       82.97925,
+       80.97975
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 50.36240625,
+     "25.0": 52.23693749999999,
+     "30.0": 52.61184375,
+     "40.0": 55.86103125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       52.23693749999999,
+       52.23693749999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    }
+   }
+  },
+  "per orbital (ppt_p1)": {
+   "I_sat": 375081620521483.75,
+   "ends": {
+    "0.35|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 55.986,
+     "25.0": 57.98550000000001,
+     "30.0": 64.35890624999999,
+     "40.0": 72.98175,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       56.735812499999994,
+       57.98550000000001
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, focus|coh": {
+     "20.0": 31.117218749999996,
+     "25.0": 31.61709375,
+     "30.0": 33.11671875,
+     "40.0": 34.7413125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       31.61709375,
+       31.61709375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 54.11146875,
+     "25.0": 62.23443749999999,
+     "30.0": 64.483875,
+     "40.0": 73.2316875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       60.234937499999994,
+       62.23443749999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|coh": {
+     "20.0": 37.990500000000004,
+     "25.0": 38.86528125,
+     "30.0": 39.74006249999999,
+     "40.0": 41.114718749999994,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       38.99025,
+       38.86528125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 56.610843749999994,
+     "25.0": 64.2339375,
+     "30.0": 70.85728125,
+     "40.0": 79.73006249999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       62.73431249999999,
+       64.2339375
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|coh": {
+     "20.0": 45.863531249999994,
+     "25.0": 46.36340625,
+     "30.0": 46.86328124999999,
+     "40.0": 48.48787499999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       46.36340625,
+       46.36340625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 48.237937499999994,
+     "25.0": 53.98649999999999,
+     "30.0": 59.98499999999999,
+     "40.0": 66.98325,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       53.86153125,
+       53.98649999999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 28.992750000000004,
+     "25.0": 29.36765625,
+     "30.0": 29.867531249999995,
+     "40.0": 31.61709375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       29.36765625,
+       29.36765625
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 51.986999999999995,
+     "25.0": 56.2359375,
+     "30.0": 62.35940624999999,
+     "40.0": 72.85678125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       56.2359375,
+       56.2359375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 33.86653125,
+     "25.0": 35.11621875,
+     "30.0": 35.99099999999999,
+     "40.0": 37.86553125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       35.11621875,
+       35.11621875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 56.2359375,
+     "25.0": 60.35990625,
+     "30.0": 66.2334375,
+     "40.0": 74.85628124999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       62.10946874999999,
+       60.35990625
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 42.11446874999999,
+     "25.0": 42.61434375,
+     "30.0": 44.2389375,
+     "40.0": 46.238437499999996,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       42.61434375,
+       42.61434375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 56.2359375,
+     "25.0": 68.60784375,
+     "30.0": 70.98225,
+     "40.0": 73.10671875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       68.60784375,
+       68.60784375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|coh": {
+     "20.0": 31.367156249999994,
+     "25.0": 32.7418125,
+     "30.0": 33.36665625,
+     "40.0": 35.11621875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       32.7418125,
+       32.7418125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 64.35890624999999,
+     "25.0": 68.85778125,
+     "30.0": 70.98225,
+     "40.0": 82.85428125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       68.7328125,
+       68.85778125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|coh": {
+     "20.0": 38.11546875,
+     "25.0": 38.99025,
+     "30.0": 39.865031249999994,
+     "40.0": 41.2396875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       39.11521875,
+       38.99025
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 66.10846875,
+     "25.0": 70.60734375000001,
+     "30.0": 71.35715624999999,
+     "40.0": 87.10321874999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.35740625,
+       70.60734375000001
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|coh": {
+     "20.0": 42.489374999999995,
+     "25.0": 43.11421874999999,
+     "30.0": 46.11346874999999,
+     "40.0": 50.2374375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       43.11421874999999,
+       43.11421874999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 50.36240625,
+     "25.0": 56.11096875,
+     "30.0": 64.483875,
+     "40.0": 72.48187499999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       54.11146875,
+       56.11096875
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 27.618093749999993,
+     "25.0": 29.2426875,
+     "30.0": 29.617593749999997,
+     "40.0": 31.492125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       29.2426875,
+       29.2426875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 55.986,
+     "25.0": 64.483875,
+     "30.0": 68.85778125,
+     "40.0": 77.10571875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       64.483875,
+       64.483875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 33.9915,
+     "25.0": 35.11621875,
+     "30.0": 36.11596874999999,
+     "40.0": 37.86553125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       35.11621875,
+       35.11621875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 64.35890624999999,
+     "25.0": 68.7328125,
+     "30.0": 72.73181249999999,
+     "40.0": 81.35465625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       68.85778125,
+       68.7328125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 42.11446874999999,
+     "25.0": 42.739312500000004,
+     "30.0": 44.2389375,
+     "40.0": 46.36340625,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       42.86428125,
+       42.739312500000004
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    }
+   }
+  },
+  "closed shell calibrated to 3D": {
+   "I_sat": 410682226603581.44,
+   "ends": {
+    "0.35|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 56.36090625,
+     "25.0": 64.35890624999999,
+     "30.0": 67.983,
+     "40.0": 80.97975,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       64.35890624999999,
+       64.35890624999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, focus|coh": {
+     "20.0": 33.11671875,
+     "25.0": 33.86653125,
+     "30.0": 35.11621875,
+     "40.0": 36.365906249999995,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       33.86653125,
+       33.86653125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 61.9845,
+     "25.0": 64.35890624999999,
+     "30.0": 72.48187499999999,
+     "40.0": 86.60334375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       66.10846875,
+       64.35890624999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, focus|coh": {
+     "20.0": 38.740312499999995,
+     "25.0": 39.61509375,
+     "30.0": 40.239937499999996,
+     "40.0": 41.2396875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       39.490125,
+       39.61509375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|BSV": {
+     "20.0": 64.2339375,
+     "25.0": 66.60834374999999,
+     "30.0": 72.98175,
+     "40.0": 87.85303125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.73231249999999,
+       66.60834374999999
+      ],
+      "tolerance": 0.5,
+      "converged": false,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, focus|coh": {
+     "20.0": 46.238437499999996,
+     "25.0": 49.862531249999996,
+     "30.0": 50.36240625,
+     "40.0": 52.7368125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       49.9875,
+       49.862531249999996
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 53.98649999999999,
+     "25.0": 58.11046875,
+     "30.0": 64.10896875,
+     "40.0": 72.73181249999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       58.11046875,
+       58.11046875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 29.492624999999997,
+     "25.0": 30.99225,
+     "30.0": 31.492125,
+     "40.0": 33.2416875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       30.99225,
+       30.99225
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 56.11096875,
+     "25.0": 62.35940624999999,
+     "30.0": 66.35840625,
+     "40.0": 81.47962499999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       62.35940624999999,
+       62.35940624999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 35.366156249999996,
+     "25.0": 36.86578125,
+     "30.0": 37.990500000000004,
+     "40.0": 39.865031249999994,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       36.99074999999999,
+       36.86578125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 60.10996874999999,
+     "25.0": 65.98349999999999,
+     "30.0": 72.73181249999999,
+     "40.0": 82.60434375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       66.10846875,
+       65.98349999999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|10 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 44.36390625,
+     "25.0": 46.11346874999999,
+     "30.0": 46.61334375,
+     "40.0": 48.737812500000004,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       46.11346874999999,
+       46.11346874999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 68.2329375,
+     "25.0": 70.98225,
+     "30.0": 72.85678125,
+     "40.0": 88.7278125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       70.98225,
+       70.98225
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, focus|coh": {
+     "20.0": 33.36665625,
+     "25.0": 34.11646875,
+     "30.0": 35.2411875,
+     "40.0": 36.61584375,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       34.241437499999996,
+       34.11646875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 68.48287499999999,
+     "25.0": 71.10721875,
+     "30.0": 72.85678125,
+     "40.0": 89.10271875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       71.10721875,
+       71.10721875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, focus|coh": {
+     "20.0": 39.74006249999999,
+     "25.0": 40.364906250000004,
+     "30.0": 41.2396875,
+     "40.0": 42.489374999999995,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       40.364906250000004,
+       40.364906250000004
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|BSV": {
+     "20.0": 70.85728125,
+     "25.0": 72.73181249999999,
+     "30.0": 86.85328124999998,
+     "40.0": 90.7273125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       72.73181249999999,
+       72.73181249999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, focus|coh": {
+     "20.0": 48.11296875,
+     "25.0": 50.11246875,
+     "30.0": 51.86203125,
+     "40.0": 53.98649999999999,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       50.2374375,
+       50.11246875
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 52.23693749999999,
+     "25.0": 64.2339375,
+     "30.0": 70.85728125,
+     "40.0": 76.73081249999998,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       64.2339375,
+       64.2339375
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.35|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 29.36765625,
+     "25.0": 30.867281249999998,
+     "30.0": 31.367156249999994,
+     "40.0": 33.11671875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       30.867281249999998,
+       30.867281249999998
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 64.2339375,
+     "25.0": 68.7328125,
+     "30.0": 74.60634375,
+     "40.0": 83.2291875,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       68.7328125,
+       68.7328125
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.5|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 35.86603125,
+     "25.0": 36.99074999999999,
+     "30.0": 38.11546875,
+     "40.0": 39.989999999999995,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       36.99074999999999,
+       36.99074999999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|BSV": {
+     "20.0": 68.85778125,
+     "25.0": 74.35640624999999,
+     "30.0": 79.85503125,
+     "40.0": 92.97675,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       74.73131249999999,
+       74.35640624999999
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    },
+    "0.7|1 mbar, 1 mm, zR/2 after|coh": {
+     "20.0": 44.36390625,
+     "25.0": 46.238437499999996,
+     "30.0": 46.61334375,
+     "40.0": 48.86278125,
+     "certificate": {
+      "parameter": "radial_shells",
+      "schedule": [
+       12,
+       24
+      ],
+      "observable": [
+       46.238437499999996,
+       46.238437499999996
+      ],
+      "tolerance": 0.5,
+      "converged": true,
+      "note": "shells and slices doubled together: {'n_r': 12, 'n_z': 16} to {'n_r': 24, 'n_z': 32}"
+     }
+    }
+   }
+  }
+ },
+ "experiment_facing_1600nm": {
+  "I_sat": 255036443502279.0,
+  "waist_um": 4.0,
+  "z_R_um": 31.415926535897935,
+  "length_um": 60.0,
+  "pressure_mbar": 170.0,
+  "ends": {
+   "0.35|focus|BSV": {
+    "20.0": 190.14571992110453,
+    "25.0": 225.06730440499666,
+    "30.0": 242.2973372781065,
+    "40.0": 280.9879914529914,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      227.06721893491124,
+      225.06730440499666
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|focus|coh": {
+    "20.0": 108.0723044049967,
+    "25.0": 110.22605851413543,
+    "30.0": 112.22597304404998,
+    "40.0": 115.84120315581853,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      112.30289283366207,
+      110.22605851413543
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|focus|BSV Ks=3": {
+    "20.0": 96.14973701512162,
+    "25.0": 121.99478632478632,
+    "30.0": 141.99393162393162,
+    "40.0": 164.22375082182774,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      164.3006706114398,
+      121.99478632478632
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|focus|BSV Ks=10": {
+    "20.0": 67.15097633136094,
+    "25.0": 68.99705128205127,
+    "30.0": 69.45857001972387,
+    "40.0": 71.68924391847467,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      69.22781065088758,
+      68.99705128205127
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|focus|coh Ks=3": {
+    "20.0": 54.92072978303747,
+    "25.0": 55.22840894148587,
+    "30.0": 56.84372452333991,
+    "40.0": 57.53600262984878,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      55.305328731097966,
+      55.22840894148587
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|focus|coh Ks=10": {
+    "20.0": null,
+    "25.0": null,
+    "30.0": null,
+    "40.0": null,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      null,
+      null
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|BSV": {
+    "20.0": 223.06738987508217,
+    "25.0": 261.29652531229453,
+    "30.0": 288.1415318869165,
+    "40.0": 317.2941321499013,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      263.1426002629849,
+      261.29652531229453
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|coh": {
+    "20.0": 140.14785667324128,
+    "25.0": 144.07076594345824,
+    "30.0": 146.07068047337276,
+    "40.0": 150.3781886916502,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      154.22417817225508,
+      144.07076594345824
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|BSV Ks=3": {
+    "20.0": 111.91829388560157,
+    "25.0": 140.14785667324128,
+    "30.0": 144.14768573307035,
+    "40.0": 223.14430966469425,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      142.07085141354372,
+      140.14785667324128
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|BSV Ks=10": {
+    "20.0": 82.99645299145298,
+    "25.0": 84.84252794214332,
+    "30.0": 86.22708415516108,
+    "40.0": 88.3808382642998,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      86.07324457593687,
+      84.84252794214332
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|coh Ks=3": {
+    "20.0": 67.15097633136094,
+    "25.0": 68.92013149243917,
+    "30.0": 69.38165023011176,
+    "40.0": 71.45848454963838,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      69.07397107166338,
+      68.92013149243917
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|focus|coh Ks=10": {
+    "20.0": 39.306012491781715,
+    "25.0": 39.45985207100591,
+    "30.0": 899.9615384615383,
+    "40.0": 899.9615384615383,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      40.84440828402367,
+      39.45985207100591
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|BSV": {
+    "20.0": 261.3734451019066,
+    "25.0": 300.29485864562787,
+    "30.0": 310.14059171597626,
+    "40.0": 363.36908612754763,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      301.0640565417488,
+      300.29485864562787
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|coh": {
+    "20.0": 170.30041420118343,
+    "25.0": 191.22259697567387,
+    "30.0": 195.14550624589086,
+    "40.0": 198.99149572649574,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      198.8376561472715,
+      191.22259697567387
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|BSV Ks=3": {
+    "20.0": 149.9935897435897,
+    "25.0": 166.22366535174226,
+    "30.0": 187.06892833662062,
+    "40.0": 263.45027942143327,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      187.14584812623272,
+      166.22366535174226
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|BSV Ks=10": {
+    "20.0": 92.14990795529256,
+    "25.0": 96.14973701512162,
+    "30.0": 108.14922419460879,
+    "40.0": 112.14905325443786,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      105.99547008547007,
+      96.14973701512162
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|coh Ks=3": {
+    "20.0": 77.2274687705457,
+    "25.0": 78.91970414201182,
+    "30.0": 79.5350624589086,
+    "40.0": 81.84265614727153,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      79.3812228796844,
+      78.91970414201182
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|focus|coh Ks=10": {
+    "20.0": 43.15200197238658,
+    "25.0": 43.38276134122288,
+    "30.0": 45.15191650230111,
+    "40.0": 899.9615384615383,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      43.38276134122288,
+      43.38276134122288
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|BSV": {
+    "20.0": 162.1469165023011,
+    "25.0": 187.06892833662062,
+    "30.0": 193.22251150558841,
+    "40.0": 261.3734451019066,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      189.06884286653516,
+      187.06892833662062
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|coh": {
+    "20.0": 100.14956607495068,
+    "25.0": 108.2261439842209,
+    "30.0": 110.30297830374754,
+    "40.0": 114.37972715318867,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      110.30297830374754,
+      108.2261439842209
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|BSV Ks=3": {
+    "20.0": 106.07238987508217,
+    "25.0": 138.14794214332676,
+    "30.0": 144.3015253122945,
+    "40.0": 164.22375082182774,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      164.3006706114398,
+      138.14794214332676
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|BSV Ks=10": {
+    "20.0": 68.84321170282708,
+    "25.0": 69.38165023011176,
+    "30.0": 70.9200460223537,
+    "40.0": 72.84304076265614,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      69.22781065088758,
+      69.38165023011176
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|coh Ks=3": {
+    "20.0": 53.30541420118343,
+    "25.0": 54.92072978303747,
+    "30.0": 55.305328731097966,
+    "40.0": 57.382163050624584,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      55.22840894148587,
+      54.92072978303747
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.35|zR/2 after|coh Ks=10": {
+    "20.0": null,
+    "25.0": null,
+    "30.0": null,
+    "40.0": null,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      null,
+      null
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|BSV": {
+    "20.0": 192.22255424063113,
+    "25.0": 225.14422419460877,
+    "30.0": 229.14405325443784,
+    "40.0": 305.98692307692306,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      227.14413872452332,
+      225.14422419460877
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|coh": {
+    "20.0": 140.0709368836292,
+    "25.0": 143.99384615384616,
+    "30.0": 145.99376068376068,
+    "40.0": 150.224349112426,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      152.53194280078895,
+      143.99384615384616
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|BSV Ks=3": {
+    "20.0": 92.84218606180144,
+    "25.0": 122.2255456936226,
+    "30.0": 162.06999671268898,
+    "40.0": 192.91483234714002,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      139.99401709401707,
+      122.2255456936226
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|BSV Ks=10": {
+    "20.0": 83.99641025641024,
+    "25.0": 85.99632478632478,
+    "30.0": 86.30400394477316,
+    "40.0": 88.84235700197239,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      85.99632478632478,
+      85.99632478632478
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|coh Ks=3": {
+    "20.0": 66.07409927679157,
+    "25.0": 67.22789612097304,
+    "30.0": 68.99705128205127,
+    "40.0": 70.99696581196581,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      67.07405654174885,
+      67.22789612097304
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.5|zR/2 after|coh Ks=10": {
+    "20.0": 39.306012491781715,
+    "25.0": 40.84440828402367,
+    "30.0": 899.9615384615383,
+    "40.0": 899.9615384615383,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      40.998247863247855,
+      40.84440828402367
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|BSV": {
+    "20.0": 225.22114398422084,
+    "25.0": 259.3735305719921,
+    "30.0": 280.9879914529914,
+    "40.0": 345.9082938856015,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      265.2963543721236,
+      259.3735305719921
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|coh": {
+    "20.0": 171.99264957264955,
+    "25.0": 191.22259697567387,
+    "30.0": 195.14550624589086,
+    "40.0": 198.8376561472715,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      198.8376561472715,
+      191.22259697567387
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|BSV Ks=3": {
+    "20.0": 137.99410256410255,
+    "25.0": 142.2246909927679,
+    "30.0": 166.14674556213015,
+    "40.0": 257.21977646285336,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      142.1477712031558,
+      142.2246909927679
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|BSV Ks=10": {
+    "20.0": 97.91889217619986,
+    "25.0": 105.91855029585797,
+    "30.0": 108.2261439842209,
+    "40.0": 112.22597304404998,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      106.14930966469426,
+      105.91855029585797
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|coh Ks=3": {
+    "20.0": 77.99666666666666,
+    "25.0": 79.30430309007231,
+    "30.0": 80.30426035502958,
+    "40.0": 82.22725509533201,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      80.0735009861933,
+      79.30430309007231
+     ],
+     "tolerance": 0.5,
+     "converged": false,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   },
+   "0.7|zR/2 after|coh Ks=10": {
+    "20.0": 43.305841551610776,
+    "25.0": 44.99807692307692,
+    "30.0": 45.30575608152531,
+    "40.0": 899.9615384615383,
+    "certificate": {
+     "parameter": "radial_shells",
+     "schedule": [
+      24,
+      48
+     ],
+     "observable": [
+      45.074996712689014,
+      44.99807692307692
+     ],
+     "tolerance": 0.5,
+     "converged": true,
+     "note": "shells and slices doubled together: {'n_r': 24, 'n_z': 48} to {'n_r': 48, 'n_z': 96}"
+    }
+   }
+  }
+ },
+ "discretization": {
+  "800nm": {
+   "n_r": 24,
+   "n_z": 32
+  },
+  "1600nm": {
+   "n_r": 48,
+   "n_z": 96
+  }
+ }
+}

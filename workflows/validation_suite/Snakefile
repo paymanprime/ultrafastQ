@@ -1,0 +1,37 @@
+"""The validation suite as a workflow: one job per record, then the stored suite.
+
+    snakemake -s workflows/validation_suite/Snakefile --profile profiles/local --directory RUN
+    snakemake -s workflows/validation_suite/Snakefile --profile profiles/della --directory RUN --config tier=full
+
+Every job computes one record in a fresh process, with what it depends on (ultrafastq.benchmarks.runner), into
+records/<key>.json; `pack` writes validation_suite.json: the stored suite of the checkout with the records of the run in
+place of its own.  `ultrafastq workflow ingest validation_suite --run RUN` compares it with the stored suite and, with
+--apply, brings it in.  The heavy tier (the records above HEAVY_SECONDS on one core) is the default."""
+from pathlib import Path
+
+from ultrafastq.benchmarks import runner as R
+
+ROOT = Path(workflow.basedir).resolve().parents[1]           # the checkout
+configfile: str(Path(workflow.basedir) / "config.yaml")
+KEYS = list(config.get("keys") or R.tiers(root=ROOT)[config.get("tier", "heavy")])
+COST = {k: e["seconds"] for k, e in R.load_stored(root=ROOT).items()}
+
+
+def _minutes(w):
+    return int(max(10, 2 * COST.get(w.key, 1800) / 60 + 5))     # twice the stored run time, or an hour unknown
+
+
+rule all:
+    input: "validation_suite.json"
+
+
+rule record:
+    output: "records/{key}.json"
+    resources: runtime=_minutes
+    shell: "python -m ultrafastq.benchmarks.runner record {wildcards.key} --root " + str(ROOT) + " --out {output}"
+
+
+rule pack:
+    input: expand("records/{key}.json", key=KEYS)
+    output: "validation_suite.json"
+    shell: "python -m ultrafastq.benchmarks.runner pack --records {input} --base " + str(ROOT / R.STORED_SUITE) + " --out {output}"

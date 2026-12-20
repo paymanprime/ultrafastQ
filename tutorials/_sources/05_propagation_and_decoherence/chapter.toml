@@ -1,0 +1,135 @@
+number = 5
+title = "Propagation and decoherence"
+summary = "From one emitter to a macroscopic medium: phase matching, the buildup of harmonics and of their quantum state along a medium, collective emission, nonlinear pulse propagation, and how quantum states lose their coherence through loss, plasma and open-system dynamics."
+
+[[notebooks]]
+file = "01_phase_matching"
+title = "Phase matching and the coherence length"
+summary = "The four-term wavevector mismatch, the coherence and absorption lengths, the critical ionization, the phase-matching pressure, the Constant absorption-limited yield and a single-atom spectrum put through it."
+budget_s = 40
+figures = [
+    "setup:coherent_driver>focus>gas_jet>al_filter>spectrometer@0",
+    "mechanism:phase_matching@1",
+    "mechanism:phase_matching@3",
+    "mechanism:buildup@5",
+]
+
+[[notebooks]]
+file = "02_harmonic_buildup"
+title = "Harmonics building up in a medium"
+summary = "The coherent thin-slab sum against the Constant closed form, focused harmonic generation against the Bjorklund integral, and gas jets with diffraction: the thin-jet limit and the jet position for short and long trajectories."
+budget_s = 40
+figures = [
+    "setup:coherent_driver>focus>argon_jet>al_filter>spectrometer@0",
+    "mechanism:buildup@1",
+    "mechanism:phase_matching@3",
+]
+
+[[notebooks]]
+file = "03_covariance_propagator"
+title = "Quantum states through a medium: the covariance propagator"
+summary = "Distributed gain, loss and mismatch on a Gaussian state with their fixed points, the slab-by-slab buildup of a harmonic's quantum state, absorption as a beam splitter, and two-mode entanglement under loss and thermal noise."
+budget_s = 50
+figures = [
+    "setup:two_level>rotation>two_level_2>rotation_2>two_level_3>rotation_3@0",
+    "mechanism:phase_space@1",
+    "result:propagation_result@3",
+    "mechanism:phase_space@4",
+]
+
+[[notebooks]]
+file = "04_uppe_thick_crystals"
+title = "Nonlinear pulse propagation: the UPPE and thick crystals"
+summary = "Gas dispersion from the Sellmeier index, a pulse broadened by dispersion, self-phase modulation, ionization with the energy theorem, intensity clamping in a focus, and second-harmonic Maker fringes in a thick LiNbO3 crystal."
+budget_s = 60
+figures = [
+    "setup:coherent_driver>focus>gas>spectrometer@0",
+    "setup:coherent_driver>linbo_crystal>spectrometer@6",
+    "mechanism:dielectric@6",
+]
+
+[[notebooks]]
+file = "05_collective_emission"
+title = "Collective emission: coherence cells, gain and the 1/N law"
+summary = "The coherence 1/N law exact by convolution, correlated emitters, enhancement against dilution of squeezing, the shared-driver decomposition against the N-emitter Monte Carlo, emitters per coherence cell, the absorption-limited gain, a real jet, and the second-order closure against exact emitters."
+budget_s = 40
+figures = [
+    "setup:bsv_driver>gas_jet>al_filter>pnr_detector@0",
+    "mechanism:photon_ladder@1",
+    "result:propagation_result@3",
+    "mechanism:phase_matching@5",
+    "mechanism:intensity_ensemble@5",
+]
+
+[[notebooks]]
+file = "06_quantized_propagation"
+title = "Quantized propagation and driver decoherence"
+summary = "A bright quantum driver propagated node by node through an ionizing gas (Rivera-Dean et al. 2026): coherence factor, purity and phase spread against length, the harmonics' nonclassicality against length, and the driver's mean-field back-action."
+budget_s = 60
+figures = [
+    "setup:bsv_driver>gas_jet@0",
+    "mechanism:intensity_ensemble@2",
+    "result:propagation_record@2",
+    "mechanism:phase_space@3",
+]
+
+[[notebooks]]
+file = "07_open_systems"
+title = "Open quantum systems: Lindblad dynamics, Markov evidence and the regression theorem"
+summary = "Lindblad generators with their Born-Markov report and its refusal, superoperator against trajectory evolution, resonance fluorescence: antibunching, the Mollow triplet against QuTiP, and dissipative state preparation."
+budget_s = 40
+figures = [
+    "mechanism:lindblad_channels@1",
+    "result:markov_report@1",
+    "result:open_result@2",
+    "result:markov_report@3",
+    "mechanism:lindblad_channels@6",
+    "result:open_result@6",
+]
+
+[[notebooks]]
+file = "08_qutip_decoherence"
+title = "Decoherence of cats and dissipative buildup in QuTiP"
+summary = "A Schrodinger cat under loss in phase space and in QuTiP against the closed form, the 50 % loss threshold of Wigner negativity, the squeezing of a harmonic mode built up with cavity loss (QuTiP and truncated Wigner), and the dephasing of an entangled ion-photoelectron pair."
+budget_s = 60
+figures = ["mechanism:phase_space@1", "strip:wigner_loss@2", "mechanism:squeeze_buildup@3", "result:buildup_result@3"]
+
+[[notebooks]]
+file = "09_leaky_cavities_nla"
+title = "Leaky cavities and undoing loss"
+summary = "A cavity with wanted and unwanted loss: rate-weighted noise against a Lindblad steady state, the resonant beam splitter, the escape-efficiency limit of output squeezing; a noiseless linear amplifier restoring lost entanglement, closed form against Fock space; the loss channel from macroscopic QED and its validity."
+budget_s = 40
+figures = [
+    "setup:coherent_driver>cavity_mirror>2_crystal>cavity_mirror_2>homodyne@0",
+    "mechanism:lindblad_channels@1",
+    "mechanism:phase_space@2",
+    "setup:pdc_pairs>loss>heralded_noiseless_amplifier>signal_end>idler_end@4",
+    "result:mqed_report@5",
+]
+
+[[notebooks]]
+file = "10_maxwell_bloch"
+title = "Stochastic Maxwell-Bloch equations: amplified spontaneous emission"
+summary = "The stochastic Maxwell-Bloch equations in their documented domain: the linear regime against the two-point closure with g2 = 2, one emitter against the exact cascaded master equation, and the superradiant cascade."
+budget_s = 60
+figures = ["setup:maxwell_bloch_medium>pnr_detector@1", "mechanism:field_object@1", "mechanism:maxwell_bloch@2"]
+
+[[notebooks]]
+file = "11_showcase_macroscopic_g2"
+title = "Showcase: the photon statistics of a macroscopic harmonic"
+summary = "The certified answer to macroscopic_harmonic_g2 on the argon BSV preset: phase matching filters the tail of the driver's law, while the shared driver keeps the statistics from diluting over the emitters."
+budget_s = 90
+showcase = "collective"
+figures = [
+    "scenario:argon-bsv@1",
+    "explain:argon-bsv@2",
+    "mechanism:phase_matching@4",
+    "explain:argon-bsv, medium changed@4",
+]
+
+[[notebooks]]
+file = "12_design_squeezing_survival"
+title = "Design: how long can squeezing survive a medium?"
+summary = "Loss and phase diffusion as ionization-gated slabs, the survival length of squeezing against its closed form, the optimal source squeezing, and the longest medium that still delivers 1 dB, with optimize_design."
+budget_s = 60
+figures = ["setup:squeezed_vacuum>ionization_gated>homodyne@0", "result:mixture_moments@1"]

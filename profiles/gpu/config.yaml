@@ -1,0 +1,16 @@
+# One GPU node through SLURM (the native 3D solver): rules that ask for gpu=1 get a GPU; the rest run on the
+# node's cores. Fill in the account and the partition.
+executor: slurm
+jobs: 100
+latency-wait: 60
+keep-going: true
+rerun-incomplete: true
+retries: 1
+printshellcmds: true
+default-resources:
+  - slurm_account=ACCOUNT
+  - slurm_partition=gpu
+  - runtime=120
+  - mem_mb_per_cpu=8000
+  - cpus_per_task=1
+  - gpu=0

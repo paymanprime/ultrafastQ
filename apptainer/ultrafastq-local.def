@@ -1,0 +1,32 @@
+# Apptainer definition of ultrafastq built from the release's wheel, without a registry:
+# the definition apptainer/ultrafastq.def pulls ghcr.io/ultrafastq/ultrafastq, which is published only with the first
+# public release (a pull returns 403 before it).  Build the wheel first (ultrafastq release dist-check, or
+# python -m build --wheel), then
+#   apptainer build --build-arg WHEEL=dist/ultrafastq-2.23.0-py3-none-any.whl ultrafastq.sif apptainer/ultrafastq-local.def
+#   apptainer run ultrafastq.sif version
+Bootstrap: docker
+From: python:3.12-slim
+
+%arguments
+    WHEEL=dist/ultrafastq-latest-py3-none-any.whl
+
+%files
+    {{ WHEEL }} /opt/wheels/
+
+%post
+    # the perf extra (numba, joblib): the records run with the kernels they were stored with (without numba the smoke
+    # records stop at an import of the tilted-molecule solver: S6 of the converged-plateau runs)
+    python -m pip install --no-cache-dir "$(ls /opt/wheels/*.whl)[perf]" pytest
+    rm -rf /opt/wheels
+
+%environment
+    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+
+%runscript
+    exec ultrafastq "$@"
+
+%test
+    ultrafastq version
+
+%labels
+    org.opencontainers.image.source https://github.com/paymanprime/ultrafastQ

@@ -1,0 +1,1318 @@
+# What reproduces every number, table and figure of the documents of the release.
+#
+# A [[rule]] recomputes stored results from the library: level 2 on a workstation (`ultrafastq reproduce paper
+# --level 2` reruns it in a copy of the checkout and compares its outputs with the stored ones), level 3 on a cluster
+# (the campaigns of docs/long_runs/, which become the workflows). A [[stored]] entry names
+# results that no rule of the repository recomputes, with their kind and origin. Every file of the checkout that the
+# documents' generators and figure producers read (docs/data/reproduce_trace.json) must be covered by one entry, and no
+# file may be named by two (`ultrafastq reproduce check`; docs/reproduction.md is the map generated from this file).
+#
+# Rule fields: name, level, what, steps (commands run from the root of the checkout; "python" is the interpreter of
+# the run and {jobs} the number of processes), outputs (files written in full, removed before the rerun), estimate_min
+# (from the stored run or the script's own estimate), after (rules whose outputs it reads), needs (optional packages),
+# compare ("values": JSON and NPZ within rtol and atol, other files byte for byte; "exists"; "suite"), rtol, atol,
+# ignore (keys never compared; for compare = "suite" the ids of checks whose values are not compared, their verdicts
+# still are), cluster (the campaign of a level-3 rule).
+# Stored fields: kind (measured, digitized, external, cluster, registered, record, source, no-producer), paths, origin.
+
+# ------------------------------------------------------------------------------------------------ level 2: workstation
+[[rule]]
+name = "validation_suite"
+level = 2
+what = "the validation suite: every check of every benchmark record"
+steps = ["python -m ultrafastq reproduce suite --all --jobs {jobs}"]
+outputs = ["paper/data/validation_suite.json"]
+after = ["uqdata", "sfa_electron_clamp", "tip_curves", "zno_single_shot_scan", "solid_clamp", "ribbon_edge_bulk_split",
+         "h2plus_hhg", "pyscf_h2plus", "native_tdse3d_analysis", "bunching_photoelectrons_analysis", "headroom_replicas_analysis", "bunching_400_samples_analysis",
+         "engines_pearcey", "engines_qrs_molecular", "engines_irecs", "engines_source3d", "engines_manybody", "engines_orbits_tdse3d", "engines_orbits_argon", "engines_orbits", "engines_nondipole", "engines_sampling", "engines_response_table", "engines_sources_protocol", "engines_uppe", "engines_thick", "engines_dephasing_excitonic", "engines_stochastic", "engines_adapters", "positive_p_gauge", "multimode_wigner_jet", "tdse3d_methods", "coulomb_sfa", "quantum_orbits", "cylindrical_electron", "jet_geometry_g2", "depleted_attosecond_trains", "certificates", "consistency_cells", "engine_numbers_sfa", "converged_plateau_analysis", "tdcis_uppe_orbits_analysis", "engines_full_tail_tdse", "engines_caustics", "engines_rzt_table", "engines_field_object", "engines_emulators", "engines_retrieval", "engines_supermodes", "engines_maxwell_bloch", "engines_tdcasscf", "engines_molecular_channels", "engines_nuclear_motion", "engines_tddft_adapters", "engines_nondipole_3d", "engines_nondipole_3d_box", "engines_scts_qi", "engines_xuv_tdcis_sbe", "engines_kraken_argon", "xenon_rmt_absorbers_analysis", "independent_codes_analysis", "convergence_partners_analysis", "ladder_and_tddft_ground_states_analysis", "tdse3d_kernels_and_fields", "qed_mode_chain", "vector_tdcis", "ionic_coherence_ata", "vibronic_sih4", "maxwell_bloch_gain"]     # the stored results the validators read
+compare = "suite"
+rtol = 1e-4     # the check values that another platform moves (level 2 on the cluster: QuTiP's Floquet and sesolve, the window operator, the holomorphy residual, by up to 6.7e-5, no verdict changed)
+atol = 1e-9     # the Hartree-Fock limit of xenon, a 5e-10 difference that moved by 7e-11 on the cluster
+ignore = ["engines_response_table/exact_coefficient_is_the_sfa_amplitude"]     # a residual in units of its own round-off bound (0.11 here, 0.14 on the cluster)
+estimate_min = 50
+
+[[rule]]
+name = "certificates"
+level = 2
+what = "the certified answers of the flagship questions"
+steps = ["python docs/gen_certificates.py"]
+outputs = ["src/ultrafastq/benchmarks/data/certificates/*.json"]
+after = ["sfa_electron_clamp"]
+ignore = ["schedule", "note", "value_at"]     # the adaptive schedule of ensemble_cutoff, its finest setting and the note that lists its values: on the cluster the stopping rule asked for 372 and 558 shots where this workstation asks for 248 and 372
+rtol = 1e-3     # ensemble_cutoff's observable moved by 1.7e-4 (H99.72 against H99.70) with the schedule on the cluster
+estimate_min = 35
+
+[[rule]]
+name = "clamp_theory"
+level = 2
+what = "the orbit-level clamp theory against the stored single-mode points and the native 3D TDSE runs' unbiased c"
+steps = ["python docs/clamp_theory.py"]
+outputs = ["docs/data/clamp_theory.json"]
+after = ["native_tdse3d_analysis"]
+estimate_min = 12
+
+[[rule]]
+name = "clamp_detection"
+level = 2
+what = "the detection model of the recorded end: emitted spectra through filters, grating and detector"
+steps = ["python docs/clamp_detection.py"]
+outputs = ["docs/data/clamp_detection.json"]
+after = ["native_tdse3d_argon_grids"]
+
+[[rule]]
+name = "clamp_detection_uncertainty"
+level = 2
+what = "the recorded ends with their detection uncertainty"
+steps = ["python docs/clamp_detection_uncertainty.py"]
+outputs = ["docs/data/clamp_detection_uncertainty.json", "docs/data/clamp_detection_uncertainty.md"]
+after = ["clamp_detection", "native_tdse3d_argon_grids"]
+
+[[rule]]
+name = "theory_core_numbers"
+level = 2
+what = "the numbers of the documents: the orbit model, the detection, the multi-hit fit"
+steps = ["python docs/theory_core_numbers.py"]
+outputs = ["docs/data/theory_core_numbers.json"]
+after = ["clamp_theory", "clamp_detection_uncertainty"]
+ignore = ["n_theory_core_tests", "positive_p_poly"]     # the tests the environment collects, and the positive-P estimate whose tail index (1.4-1.7) leaves its variance infinite, so the platform's round-off moves it (level 2 on the cluster: S6 of the converged-plateau runs)
+atol = 1e-10     # the holomorphy violation of the SFA, 1.7e-7, moved by 3e-12 (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 5
+
+[[rule]]
+name = "consistency_cells"
+level = 2
+what = "the shipped cells of the consistency matrix: the computed comparisons and the orbit model's re-test"
+steps = ["python docs/consistency_cells.py"]
+outputs = ["src/ultrafastq/benchmarks/data/consistency_cells.json"]
+after = ["clamp_theory"]
+estimate_min = 0.5
+
+[[rule]]
+name = "normal_order_correction_cost"
+level = 2
+what = "the cost of the first normal-order correction against the classical average, SFA and 1D TDSE"
+steps = ["python docs/normal_order_correction_cost.py"]
+outputs = ["docs/data/normal_order_correction_cost.json"]
+compare = "exists"                                   # wall times: machine-dependent
+estimate_min = 10
+
+[[rule]]
+name = "jet_geometry_g2"
+level = 2
+what = "g2 of a macroscopic harmonic against the length and the position of the gas jet, with certificates"
+steps = ["python docs/jet_geometry_g2.py"]
+outputs = ["docs/data/jet_geometry_g2.json", "src/ultrafastq/benchmarks/data/jet_geometry_g2.json"]
+estimate_min = 5
+
+[[rule]]
+name = "bicircular_fluctuations"
+level = 2
+what = "the forbidden harmonics of a bicircular field on gapped graphene with a squeezed-vacuum mode, converged in the k grid"
+steps = ["python docs/bicircular_fluctuations.py --part squeezed --nk 24", "python docs/bicircular_fluctuations.py --part squeezed --nk 32",
+         "python docs/bicircular_fluctuations.py --part classical", "python docs/bicircular_fluctuations.py --merge"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/bicircular_fluctuations.json"]
+estimate_min = 180
+
+[[rule]]
+name = "focused_end_measures"
+level = 2
+what = "the ends of the focusing tables against their discretization with three end measures (an item of the certificate audit)"
+steps = ["python docs/focused_end_measures.py"]
+outputs = ["docs/data/focused_end_measures.json"]
+after = ["clamp_focusing", "native_tdse3d_argon_grids"]
+estimate_min = 48
+
+[[rule]]
+name = "experiment_facing_clamp"
+level = 2
+what = "the experiment-facing clamp at the intensity level (argon, 1600 nm, 13 cycles, closed 3p shell with PPT)"
+steps = ["python docs/experiment_facing_clamp.py"]
+updates = ["docs/data/experiment_facing_clamp.json"]    # the cases and the brightness table
+outputs = []
+after = ["native_tdse3d_argon_grids"]
+estimate_min = 0.1
+
+[[rule]]
+name = "clamp_source_statistics"
+level = 2
+what = "the source statistics of the clamp: ends, level, c and flatness under seven shot-intensity laws"
+steps = ["python docs/clamp_source_statistics.py grids", "python docs/clamp_source_statistics.py laws"]
+outputs = ["docs/data/clamp_source_grid_h800_adk.npz", "docs/data/clamp_source_grid_h800_ppt_exact.npz", "docs/data/clamp_source_statistics.json"]
+after = ["native_tdse3d_argon_grids"]
+estimate_min = 2
+
+[[rule]]
+name = "clamp_cep"
+level = 2
+what = "the carrier-envelope phase of the clamp: model-case grids and experiment-facing ends"
+steps = ["python docs/clamp_cep.py grids 1e9", "python docs/clamp_cep.py check1600 1e9", "python docs/clamp_cep.py analyse"]
+outputs = ["docs/data/clamp_cep_grid_h800_*_cep*.npz", "docs/data/clamp_cep_check_ar1600.json", "docs/data/clamp_cep.json"]
+after = ["clamp_source_statistics", "native_tdse3d_argon_grids"]
+
+[[rule]]
+name = "clamp_focusing"
+level = 2
+what = "the focusing geometry and spatial modes of the recorded spectrum"
+steps = ["python docs/clamp_focusing.py grids", "python docs/clamp_focusing.py run"]
+outputs = ["docs/data/clamp_focusing_grid_ar800_adk.npz", "docs/data/clamp_focusing_grid_ar800_ppt_p1.npz", "docs/data/clamp_focusing_grid_ar800_calibrated.npz",
+           "docs/data/clamp_focusing.json"]
+after = ["native_tdse3d_argon_grids", "native_tdse3d_analysis"]
+
+[[rule]]
+name = "ensemble_levels"
+level = 2
+what = "the three ensemble levels at 2e14 W/cm2 (SFA with ADK depletion, hydrogen, 800 nm, eight cycles)"
+steps = ["python docs/ensemble_levels.py"]
+outputs = ["docs/data/ensemble_levels.json"]
+
+[[rule]]
+name = "observability_certified"
+level = 2
+what = "the observability tables at certified discretization: 192 focal shells, importance-sampled shots"
+steps = ["python docs/observability_certified.py"]
+outputs = ["docs/data/observability_certified.json"]
+after = ["clamp_focusing", "native_tdse3d_argon_grids"]
+estimate_min = 55
+
+[[rule]]
+name = "audit_observability"
+level = 2
+what = "the reruns of the certificate audit for the observability tables"
+steps = ["python docs/gen_audit_data.py observability"]
+outputs = ["docs/data/audit_observability.json"]
+after = ["clamp_focusing", "native_tdse3d_argon_grids"]
+estimate_min = 16
+
+[[rule]]
+name = "audit_certification_mc"
+level = 2
+what = "the reruns of the certificate audit for the certification Monte Carlo"
+steps = ["python docs/gen_audit_data.py certification_mc"]
+outputs = ["docs/data/audit_certification_mc.json"]
+estimate_min = 86
+
+[[rule]]
+name = "fock_convergence"
+level = 2
+what = "the convergence of the two-mode electron-photon engine in its Fock cutoff and grid spacing (the rows of the SM table)"
+steps = ["python docs/gen_fock_convergence.py --redo"]
+updates = ["docs/data/convergence.json"]
+outputs = []
+estimate_min = 90
+
+[[rule]]
+name = "clamp_universality"
+level = 2
+what = "the clamp-factor scan at 8 to 32 cycles: saturation curve and ensembles per point"
+steps = ["python docs/data/clamp_universality_scan.py H_800_8c_M1_adk H_800_8c_M1_ppt H_800_8c_M2_adk H_800_8c_M4_adk H_800_8c_M10_adk H_800_16c_M1_adk H_800_32c_M1_adk H_1600_8c_M1_adk Ar_800_8c_M1_adk Xe_800_8c_M1_adk"]
+outputs = ["docs/data/clamp_universality/H_800_8c_M1_adk.json", "docs/data/clamp_universality/H_800_8c_M1_ppt.json",
+           "docs/data/clamp_universality/H_800_8c_M2_adk.json", "docs/data/clamp_universality/H_800_8c_M4_adk.json",
+           "docs/data/clamp_universality/H_800_8c_M10_adk.json", "docs/data/clamp_universality/H_800_16c_M1_adk.json",
+           "docs/data/clamp_universality/H_800_32c_M1_adk.json", "docs/data/clamp_universality/H_1600_8c_M1_adk.json",
+           "docs/data/clamp_universality/Ar_800_8c_M1_adk.json", "docs/data/clamp_universality/Xe_800_8c_M1_adk.json"]
+estimate_min = 20
+
+[[rule]]
+name = "node_scan"
+level = 2
+what = "the node-quadrature spread of the clamp-scan ends (12 and 48 nodes; ADK and exact rates with PPT)"
+steps = ["python docs/data/node_scan.py 1e9"]
+outputs = ["docs/data/node_scan.json"]
+
+[[rule]]
+name = "ssh_scan"
+level = 2
+what = "the SSH contrasts against the number of cells: harmonic-3 yield and near-gap squeezing, both phases (Case III)"
+steps = ["python docs/data/ssh_scan.py"]
+outputs = ["docs/data/ssh_scan.json"]
+estimate_min = 41
+
+[[rule]]
+name = "rasputnyi2024_orders"
+level = 2
+what = "the power-law orders of the harmonic yields of Rasputnyi et al. (2024), coherent against BSV pump"
+steps = ["python docs/data/rasputnyi2024_orders.py"]
+outputs = ["docs/data/rasputnyi2024_orders.json"]
+estimate_min = 0.1
+
+[[rule]]
+name = "harmonic_statistics_runs"
+level = 2
+what = "the harmonic-statistics runs: photon statistics of the harmonics of BSV-driven argon (SFA with and without depletion, 1D TDSE)"
+steps = ["python docs/harmonic_statistics_runs.py sfa", "python docs/harmonic_statistics_runs.py tdse1d", "python docs/harmonic_statistics_runs.py tdse1d_own",
+         "python docs/harmonic_statistics_summary.py"]
+outputs = ["docs/data/harmonic_statistics/sfa_*.json", "docs/data/harmonic_statistics/tdse1d_*.json", "docs/data/harmonic_statistics/summary.json",
+           "docs/data/harmonic_statistics/table.md"]
+estimate_min = 25
+
+[[rule]]
+name = "sfa_electron_clamp"
+level = 2
+what = "the electron clamp factor in the SFA at the orbit model's definitions (zero-range core, alias-free): four-mode BSV and the registered configurations of the photoelectron predictions, and their inversion through refined grids of single shots"
+steps = ["python docs/sfa_electron_clamp.py"]
+outputs = ["docs/data/electron_clamp/sfa_*.json", "docs/data/electron_clamp/sfa_*_spectra.npz",
+           "src/ultrafastq/benchmarks/data/electron_clamp/sfa_*.json",
+           "src/ultrafastq/benchmarks/data/electron_clamp/sfa_*_spectra.npz"]
+rtol = 3e-5     # the log10 single-shot spectra moved by up to 6e-6 relative (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 380
+
+[[rule]]
+name = "tip_curves"
+level = 2
+what = "the Fermi-sea current of a tungsten tip at 1600 nm, for the checks and predictions of the electron statistics of a tip"
+steps = ["python docs/tip_curves.py"]
+outputs = ["src/ultrafastq/benchmarks/data/tip/tungsten_1600nm.json"]
+estimate_min = 5
+
+[[rule]]
+name = "zno_single_shot_scan"
+level = 2
+what = "the single-shot scan of ZnO (Gamma-M, 3.25 um) with ends and validity"
+steps = ["python docs/zno_single_shot_scan.py"]
+outputs = ["docs/data/solid_saturation/zno_single_shot.json", "src/ultrafastq/benchmarks/data/solid_saturation/zno_single_shot.json"]
+estimate_min = 2
+
+[[rule]]
+name = "solid_clamp"
+level = 2
+what = "the solid clamp for ZnO: the breakdown field and BSV ensembles"
+steps = ["python docs/solid_clamp.py"]
+outputs = ["docs/data/solid_saturation/zno_solid_clamp.json", "src/ultrafastq/benchmarks/data/solid_saturation/zno_solid_clamp.json"]
+
+[[rule]]
+name = "ribbon_edge_bulk_split"
+level = 2
+what = "the edge and bulk split of the harmonic current of Haldane ribbons"
+steps = ["python docs/ribbon_edge_bulk_split.py"]
+outputs = ["docs/data/topology/haldane_ribbon_split.json", "src/ultrafastq/benchmarks/data/topology/haldane_ribbon_split.json"]
+estimate_min = 2.5
+
+[[rule]]
+name = "h2plus_hhg"
+level = 2
+what = "the harmonics of aligned H2+ and of the one-centre reference with the same ionization potential"
+steps = ["python docs/h2plus_hhg.py molecule", "python docs/h2plus_hhg.py atom", "python docs/h2plus_hhg.py combine",
+         "python docs/h2plus_hhg.py molecule_2p6e14", "python docs/h2plus_hhg.py gated",
+         "python docs/h2plus_hhg.py two_colour", "python docs/h2plus_hhg.py gated_2w_x",
+         "python docs/h2plus_hhg.py gated_2w_y"]
+outputs = ["src/ultrafastq/benchmarks/data/h2plus/h2plus_r2_*.npz"]
+estimate_min = 12
+
+[[rule]]
+name = "pyscf_h2plus"
+level = 2
+what = "PySCF's H2+ energies over a basis sequence: the independent-code reference of the partial-wave solver"
+steps = ["python docs/pyscf_h2plus.py"]
+outputs = ["src/ultrafastq/benchmarks/data/external/pyscf_h2plus_r2.json"]
+needs = ["pyscf"]
+ignore = ["pyscf_version"]     # the version of PySCF that ran, not a result (level 2 on the cluster)
+estimate_min = 2
+
+[[rule]]
+name = "quantum_phase_matching"
+level = 2
+what = "quantum phase matching of BSV-driven argon in a thin jet at focus"
+steps = ["python docs/quantum_phase_matching.py"]
+outputs = ["docs/data/quantum_phase_matching.json"]
+
+[[rule]]
+name = "uqdata"
+level = 2
+what = "the measured datasets of the library converted to uqdata 1.0"
+steps = ["python docs/convert_uqdata.py"]
+outputs = ["src/ultrafastq/benchmarks/data/uqdata/**"]     # the provenance records the date of the conversions (2.14.3)
+estimate_min = 1
+
+[[rule]]
+name = "flagship_notebooks"
+level = 2
+what = "the flagship notebooks, executed: the showcases of the directions among the tutorials (one per direction, from a preset to a certified answer)"
+steps = ["python tools/build_tutorials.py --showcases"]
+outputs = ["tutorials/02_quantum_hhg/14_showcase_harmonic_statistics.ipynb",
+           "tutorials/02_quantum_hhg/15_showcase_conditional_driver.ipynb",
+           "tutorials/06_strong_field_quantum_optics/12_showcase_electron_clamp.ipynb",
+           "tutorials/04_solids_and_quantum_materials/12_showcase_solid_clamp.ipynb",
+           "tutorials/10_atoms_and_molecules/15_showcase_two_centre_minimum.ipynb",
+           "tutorials/05_propagation_and_decoherence/11_showcase_macroscopic_g2.ipynb",
+           "tutorials/03_attosecond_quantum_optics/13_showcase_attosecond_metrology.ipynb"]
+after = ["harmonic_statistics_runs", "sfa_electron_clamp", "tip_curves", "zno_single_shot_scan", "solid_clamp", "ribbon_edge_bulk_split",
+         "h2plus_hhg", "pyscf_h2plus", "jet_geometry_g2", "certificates"]     # the packaged data the notebooks' calls read
+compare = "exists"
+needs = ["nbclient", "nbformat"]
+estimate_min = 30
+
+[[rule]]
+name = "native_tdse3d_argon_grids"
+level = 2
+what = "the argon single-atom grids recomputed with the corrected p-shell rates (the native 3D TDSE runs of 2026-10-09)"
+steps = ["python docs/long_runs/2026-10-09_native_tdse3d/argon_grids.py all"]
+outputs = ["docs/data/argon_grid_800nm.npz", "docs/data/argon_grid_1600nm.npz", "docs/long_runs/2026-10-09_native_tdse3d/data/argon_grids.json"]
+ignore = ["max_rel_difference", "max_rel_difference_above_1e-12_of_peak", "eta_end_difference"]     # the control's round-off, which depends on the CPU and BLAS (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 15
+
+[[rule]]
+name = "native_tdse3d_windows"
+level = 2
+what = "the windowed SFA kernel against the full kernel at 100 and 300 cycles with both end measures"
+steps = ["python docs/long_runs/2026-10-09_native_tdse3d/windows.py"]
+outputs = ["docs/long_runs/2026-10-09_native_tdse3d/data/windows_local.json"]
+estimate_min = 16
+
+[[rule]]
+name = "native_tdse3d_rzt_pairing"
+level = 2
+what = "the (r, z, t) runs of the native 3D TDSE runs paired with the peak-intensity model, and the tests of their BSV difference"
+steps = ["python docs/long_runs/2026-10-09_native_tdse3d/rzt_pairing.py"]
+outputs = ["docs/long_runs/2026-10-09_native_tdse3d/data/rzt_pairing.json"]
+estimate_min = 45
+
+[[rule]]
+name = "bunching_photoelectrons_local"
+level = 2
+what = "the local computations that the re-analysis of the photoelectron and bunching runs compares with the returned runs: the SFA of the argon photoelectron runs' pulses (Yukawa and Tong-Lin cores); the zone-averaged ZnO spectra at the midpoints of the solid clamp's field grid are a stored result"
+steps = ["python docs/long_runs/2026-10-10_bunching_photoelectrons/local.py r8_2"]
+outputs = ["docs/long_runs/2026-10-10_bunching_photoelectrons/data/local/r8_2_sfa.npz"]
+estimate_min = 8
+
+[[rule]]
+name = "bunching_photoelectrons_analysis"
+level = 2
+what = "the photoelectron and bunching runs re-analysed: the record bunching_photoelectrons_runs (the 3D flagship, argon photoelectrons, the clamp designs, the zone-averaged solid clamp, tilted and two-colour H2+)"
+steps = ["python docs/long_runs/2026-10-10_bunching_photoelectrons/analysis.py"]
+outputs = ["docs/long_runs/2026-10-10_bunching_photoelectrons/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-10_bunching_photoelectrons.json"]
+after = ["bunching_photoelectrons_local", "h2plus_hhg", "harmonic_statistics_runs"]
+estimate_min = 6
+
+[[rule]]
+name = "headroom_replicas_local"
+level = 2
+what = "the headroom and replica runs: the local test of the FE-DVR solver's decimated output against its output at every step (argon m = 1 at 1.5e15 W/cm^2)"
+steps = ["python docs/long_runs/2026-10-15_headroom_replicas/local.py"]
+outputs = ["docs/long_runs/2026-10-15_headroom_replicas/data/local/alias_test.json"]
+estimate_min = 20
+
+[[rule]]
+name = "headroom_replicas_analysis"
+level = 2
+what = "the headroom and replica runs re-analysed with the library's end measure: the record headroom_replicas_runs and the 1600 nm calibration map of 3D argon"
+steps = ["python docs/long_runs/2026-10-15_headroom_replicas/analysis.py"]
+outputs = ["docs/long_runs/2026-10-15_headroom_replicas/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-15_headroom_replicas.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/ar_1600nm_13c_ppt_p_3d.json"]
+after = ["native_tdse3d_analysis", "headroom_replicas_local", "native_tdse3d_argon_grids"]
+ignore = ["written"]     # whether this run wrote the 1600 nm map, not a result (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 1
+
+[[rule]]
+name = "bunching_400_samples_local"
+level = 2
+what = "the 400-sample bunching runs: the SFA of the argon photoelectron runs' pulses to 16 U_p with the p-shell depletion (Yukawa and Tong-Lin cores) on the 3D runs' grid"
+steps = ["python docs/long_runs/2026-10-15_bunching_400_samples/local.py"]
+outputs = ["docs/long_runs/2026-10-15_bunching_400_samples/data/local/r10_2_sfa.npz"]
+estimate_min = 15
+
+[[rule]]
+name = "bunching_400_samples_analysis"
+level = 2
+what = "the 400-sample bunching runs re-analysed: the record bunching_400_samples_runs and the score of prediction 877f0f4a"
+steps = ["python docs/long_runs/2026-10-15_bunching_400_samples/analysis.py"]
+outputs = ["docs/long_runs/2026-10-15_bunching_400_samples/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-15_bunching_400_samples.json"]
+after = ["bunching_400_samples_local"]
+estimate_min = 1
+
+[[rule]]
+name = "converged_plateau_analysis"
+level = 2
+what = "the converged-plateau runs and the QRS, SCID and GPU runs re-analysed: the records converged_plateau_runs and qrs_scid_gpu_runs, the re-scored plateau cells"
+steps = ["python docs/long_runs/2026-10-22_converged_plateau/analysis.py"]
+outputs = ["docs/long_runs/2026-10-22_converged_plateau/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-22_converged_plateau.json"]
+after = ["bunching_400_samples_analysis", "bunching_photoelectrons_analysis", "engine_numbers_sfa"]
+estimate_min = 1
+
+[[rule]]
+name = "xenon_rmt_absorbers_analysis"
+level = 2
+what = "the xenon, RMT and absorber runs re-analysed: the record xenon_rmt_absorbers_runs, the cells it re-scores, RMT's strong-field run against TDCIS"
+steps = ["python docs/long_runs/2026-10-31_xenon_rmt_absorbers/analysis.py"]
+outputs = ["docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-31_xenon_rmt_absorbers.json"]
+after = ["converged_plateau_analysis", "tdcis_uppe_orbits_analysis"]
+estimate_min = 1
+
+[[rule]]
+name = "independent_codes_analysis"
+level = 2
+what = "The independent-code runs re-analysed: the record independent_codes_runs and the cells it re-scores"
+steps = ["python docs/long_runs/2026-11-03_independent_codes/analysis.py"]
+outputs = ["docs/long_runs/2026-11-03_independent_codes/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-11-03_independent_codes.json"]
+after = ["engines_nondipole_3d", "engines_molecular_channels", "engines_tddft_adapters"]
+estimate_min = 10
+
+[[rule]]
+name = "convergence_partners_analysis"
+level = 2
+what = "The convergence-partner runs re-analysed: the criteria stated before the runs applied to the returned values"
+steps = ["python docs/long_runs/2026-11-29_convergence_partners/analysis.py"]
+outputs = ["docs/long_runs/2026-11-29_convergence_partners/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-11-29_convergence_partners.json"]
+estimate_min = 1
+
+[[rule]]
+name = "ladder_and_tddft_ground_states_analysis"
+level = 2
+what = "The ladder and ground-state runs analysed: the criteria stated before the runs applied to the returned values and to the radial pseudo-atoms"
+steps = ["python docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/analysis.py"]
+outputs = ["docs/long_runs/2026-12-13_ladder_and_tddft_ground_states/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-12-13_ladder_and_tddft_ground_states.json"]
+estimate_min = 1
+
+[[rule]]
+name = "tdcis_uppe_orbits_analysis"
+level = 2
+what = "The TDCIS, UPPE and orbit runs re-analysed: the record tdcis_uppe_orbits_runs and its cells"
+steps = ["python docs/long_runs/2026-10-22_tdcis_uppe_orbits/analysis.py"]
+outputs = ["docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-22_tdcis_uppe_orbits.json"]
+estimate_min = 1
+
+[[rule]]
+name = "experiment_facing_clamp_3d"
+level = 2
+what = "The experiment-facing clamp (argon, 1600 nm, 13 cycles) on the rate anchored to 3D argon at its own pulse (the headroom and replica runs of 2026-10-15)"
+steps = ["python docs/experiment_facing_clamp_3d.py"]
+outputs = ["docs/data/argon_grid_1600nm_3d.npz", "docs/data/experiment_facing_clamp_3d.json"]
+after = ["native_tdse3d_argon_grids", "experiment_facing_clamp", "headroom_replicas_analysis"]
+estimate_min = 10
+
+[[rule]]
+name = "native_tdse3d_analysis"
+level = 2
+what = "the native 3D TDSE runs re-merged with the end flags: the record native_tdse3d_runs, the six calibration maps, the CEP ensembles at 1600 nm"
+steps = ["python docs/long_runs/2026-10-09_native_tdse3d/analysis.py"]
+outputs = ["docs/long_runs/2026-10-09_native_tdse3d/data/derived.json", "src/ultrafastq/benchmarks/data/long_runs/2026-10-09_native_tdse3d.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_4c_ppt_exact.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_16c_ppt_exact.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_32c_ppt_exact.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_1600nm_8c_ppt_exact.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/ar_800nm_8c_ppt_p_3d.json",
+           "src/ultrafastq/strong_field/data/rate_calibrations/xe_800nm_8c_ppt_p_3d.json",
+           "docs/data/clamp_cep1600_ensembles.json"]
+after = ["native_tdse3d_windows", "native_tdse3d_rzt_pairing", "fock_convergence"]
+estimate_min = 5
+
+# ------------------------------------------------------------------------------- the atom and medium engines
+[[rule]]
+name = "engines_pearcey"
+level = 2
+what = "the Pearcey integral, the thimbles and the uniform three-saddle approximation; cell uniform-sfa-two-colour-cusp, the two-colour cusp"
+steps = ["python docs/engine_numbers_atoms_media.py pearcey"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/pearcey.json"]
+estimate_min = 2
+
+[[rule]]
+name = "engines_qrs_molecular"
+level = 2
+what = "multichannel quantitative rescattering of linear molecules; cell qrs-sfa-identity for molecules, aligned H2+ against its stored 3D run"
+steps = ["python docs/engine_numbers_atoms_media.py qrs_molecular"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/qrs_molecular.json"]
+after = ["h2plus_hhg"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_irecs"
+level = 2
+what = "the Arnoldi exponential of numerics.propagators and the irECS step on it"
+steps = ["python docs/engine_numbers_atoms_media.py irecs"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/irecs.json"]
+estimate_min = 5
+
+[[rule]]
+name = "engines_source3d"
+level = 2
+what = "the 3D atom as an emission source: the kernel's identities, the aliasing floor, the accumulator route"
+steps = ["python docs/engine_numbers_atoms_media.py source3d"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/source3d.json"]
+ignore = ["accumulator_rel"]     # the largest relative deviation over photon numbers near zero; accumulator_abs and accumulator_over_scale are compared (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 3
+
+[[rule]]
+name = "engines_manybody"
+level = 2
+what = "Hartree-Fock, TDCIS and the polarized core; cells sae-polarization-zero, tdcis-single-orbital and tdcis-xenon-giant-resonance, xenon's 4d giant resonance"
+steps = ["python docs/engine_numbers_atoms_media.py manybody"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/manybody.json"]
+ignore = ["iterations"]     # the SCF iterations to the stopping rule (level 2 on the cluster: S6 of the converged-plateau runs)
+atol = 1e-5     # the cross-sections in Mb: below the 4d threshold the 4d partial curve of full coupling is 2-3e-6 Mb of numerical noise, which moved by 2-4 % on the cluster; the Hartree-Fock residuals (1e-10 to 1e-7) are energies, compared within it too
+estimate_min = 4
+
+[[rule]]
+name = "engines_orbits_tdse3d"
+level = 2
+what = "the 3D TDSE photoelectron spectrum of hydrogen at 800 nm, 1e14 W/cm^2, four cycles (tSURFF), the reference of cell coulomb-orbits-sfa-identity"
+steps = ["python docs/engine_numbers_atoms_media.py orbits_tdse3d"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/orbits_tdse3d.json"]
+estimate_min = 95
+
+[[rule]]
+name = "engines_orbits_argon"
+level = 2
+what = "classical (CTMC) ensembles of argon's back-rescattered plateau with and without the Coulomb tail"
+steps = ["python docs/engine_numbers_atoms_media.py orbits_argon"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/orbits_argon.json"]
+estimate_min = 32
+
+[[rule]]
+name = "engines_orbits"
+level = 2
+what = "Coulomb orbits: the SFA identity, the saddle-point SFA, hydrogen's quantum-orbit map against 3D, argon's plateau; cell coulomb-orbits-sfa-identity"
+steps = ["python docs/engine_numbers_atoms_media.py orbits"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/orbits.json"]
+after = ["engines_orbits_tdse3d", "engines_orbits_argon", "bunching_photoelectrons_analysis", "engine_numbers_sfa"]
+estimate_min = 5
+
+[[rule]]
+name = "engines_nondipole"
+level = 2
+what = "the nondipole SFA, its longitudinal offsets and the attoclock backpropagation"
+steps = ["python docs/engine_numbers_atoms_media.py nondipole"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/nondipole.json"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_sampling"
+level = 2
+what = "the driver sampler: orderings, log-intensity strata, control variates, the bootstrap; cell drive-gamma-law"
+steps = ["python docs/engine_numbers_atoms_media.py sampling"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/sampling.json"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_response_table"
+level = 2
+what = "response tables of argon's SFA and their focal averages; cells response-table-thin-target and -sfa-direct"
+steps = ["python docs/engine_numbers_atoms_media.py response_table"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/response_table.json"]
+ignore = ["exact_samples", "exact_orders"]     # the exact-route errors in units of their round-off bound (level 2 on the cluster: S6 of the converged-plateau runs)
+rtol = 1e-3     # SFA-direct ratios and the leave-one-out errors of the cubic table moved by up to 2.4e-4 relative (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 3
+
+[[rule]]
+name = "engines_sources_protocol"
+level = 2
+what = "the sources protocol over the registered sources, the route chooser and the routes on the atomic source"
+steps = ["python docs/engine_numbers_atoms_media.py sources_protocol"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/sources_protocol.json"]
+ignore = ["detail"]     # the checks' texts, which print round-off (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 1
+
+[[rule]]
+name = "engines_uppe"
+level = 2
+what = "the UPPE against closed forms and the envelope driver of (r, z, t); cell uppe-envelope-limit"
+steps = ["python docs/engine_numbers_atoms_media.py uppe"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/uppe.json"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_thick"
+level = 2
+what = "thick crystals: slabs, layers, second and third harmonics, the film limit; cell maxwell-thick-film-limit"
+steps = ["python docs/engine_numbers_atoms_media.py thick"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/thick.json"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_dephasing_excitonic"
+level = 2
+what = "dephasing in subspaces and by distance, phonon ensembles, excitons; cells sbe-dephasing-houston and excitonic-sbe-identity"
+steps = ["python docs/engine_numbers_atoms_media.py dephasing_excitonic"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/dephasing_excitonic.json"]
+estimate_min = 1
+
+[[rule]]
+name = "engines_stochastic"
+level = 2
+what = "Tikhonov and the L-curve, ghost and transfer spectroscopy, ghost transient absorption of helium"
+steps = ["python docs/engine_numbers_atoms_media.py stochastic"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/stochastic.json"]
+estimate_min = 2
+
+[[rule]]
+name = "engines_adapters"
+level = 2
+what = "the readers of RMT, tRecX, eTraj.jl and Luna.jl outputs on synthetic files"
+steps = ["python docs/engine_numbers_atoms_media.py adapters"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/adapters.json"]
+estimate_min = 1
+
+# ------------------------------------------------------------------- the molecular and uncertainty engines
+[[rule]]
+name = "engines_full_tail_tdse"
+level = 2
+what = "the reference of the Coulomb orbits: hydrogen's map from the 3D TDSE with the Coulomb tail kept to 100 a.u. (iSURF on irECS, l_max 60), the partner recomputed (the stored run ingested the same computation from a frozen copy of ultrafastq 2.23.0)"
+steps = ["python docs/engine_numbers_molecules_uq.py full_tail_tdse"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/full_tail_tdse.json"]
+after = ["engines_orbits"]     # it reads engines_orbits' outputs
+ignore = ["seconds", "source"]     # the run's time, and whether it was ingested or computed
+rtol = 1e-9
+estimate_min = 90
+
+[[rule]]
+name = "engines_caustics"
+level = 2
+what = "the quantum orbits of hydrogen with the uniform (Airy) sum at folds and three hard-recollision cuts, against the full-tail reference; cell coulomb-orbits-sfa-identity re-scored"
+steps = ["python docs/engine_numbers_molecules_uq.py caustics"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/caustics.json"]
+after = ["engines_full_tail_tdse", "engines_orbits", "engines_orbits_tdse3d"]     # it reads both rules' outputs
+ignore = ["seconds"]
+estimate_min = 2
+
+[[rule]]
+name = "engines_rzt_table"
+level = 2
+what = "the (r, z, t) level of a thin argon jet with its sources from response tables (33 and 65 intensities x 16 phases, and 65 x 32) against the time-resolved sources, the interpolated reading against the exact one, and the 3D table of hydrogen of the TDCIS, UPPE and orbit runs in a thin target"
+steps = ["python docs/engine_numbers_molecules_uq.py rzt_table"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/rzt_table.json"]
+ignore = ["seconds", "sfa_table_seconds"]
+estimate_min = 60     # the 65 x 32 table: 57 min on two loaded cores
+
+[[rule]]
+name = "engines_rzt_exact_reading"
+level = 2
+what = "the factor of the interpolated reading at the jet's centre for every stored shot of the (r, z, t) runs at the headroom, and the ends recomputed with it (a one-point diagnostic for the runs with the exact reading)"
+steps = ["python docs/engine_numbers_molecules_uq.py rzt_exact_reading"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/rzt_exact_reading.json"]
+after = ["native_tdse3d_analysis"]     # it reads native_tdse3d_analysis' outputs
+ignore = ["seconds"]
+estimate_min = 3
+
+# ------------------------------------------------------------------- the molecular and uncertainty engines
+[[rule]]
+name = "engines_field_object"
+level = 2
+what = "the field object's round trips with the drivers, phase-space and multimode Gaussian states, spectra, SI units and temporal modes; the exact and tangent maps of a dispersive element and of the UPPE in argon"
+steps = ["python docs/engine_numbers_molecules_uq.py field_object"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/field_object.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_emulators"
+level = 2
+what = "polynomial chaos against the Ishigami function's Sobol indices; emulated CEP and intensity averages of the ADK yield against a dense quadrature; co-kriging of the 1D TDSE's ionization on the ADK yield against 12 Gauss-Legendre and 41 equispaced TDSE runs"
+steps = ["python docs/engine_numbers_molecules_uq.py emulators"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/emulators.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 3
+
+[[rule]]
+name = "engines_retrieval"
+level = 2
+what = "synthetic RABBITT, streaking (JAX forward model) and ATA data recovered within their posterior widths, the stochastic spectroscopy as the linear-Gaussian posterior, the amortized posterior's coverage on held-out data"
+steps = ["python docs/engine_numbers_molecules_uq.py retrieval"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/retrieval.json"]
+needs = ["jax"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_supermodes"
+level = 2
+what = "cells supermodes-gaussian-limit and supermodes-fock-core: the supermodes' Gaussian limit against gaussian_multimode, the Gaussian interaction frame against the exact Fock evolution of the degenerate OPA, positive P and truncated Wigner at short times, TDVP on time bins, the frame's compression"
+steps = ["python docs/engine_numbers_molecules_uq.py supermodes"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/supermodes.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_maxwell_bloch"
+level = 2
+what = "cell maxwell-bloch-linear-closure: stochastic Maxwell-Bloch (both noise variants, 16000 trajectories) against the two-point closure, g2, one and three emitters against the exact cascade"
+steps = ["python docs/engine_numbers_molecules_uq.py maxwell_bloch"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/maxwell_bloch.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_tdcasscf"
+level = 2
+what = "cell tdcasscf-singles-tdcis: TD-CASSCF's frozen-orbital singles against TDCIS, one orbital against TDHF, the CAS(2,n) ladder of helium against the exact energy and polarizability"
+steps = ["python docs/engine_numbers_molecules_uq.py tdcasscf"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/tdcasscf.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-08     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 4
+
+[[rule]]
+name = "engines_molecular_channels"
+level = 2
+what = "the molecular channels: an atom's single-centre channels against TDCIS, N2's single-centre Hartree-Fock with PySCF's frozen core against PySCF at two partial-wave cutoffs"
+steps = ["python docs/engine_numbers_molecules_uq.py molecular_channels"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/molecular_channels.json"]
+needs = ["pyscf"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-08     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 13
+
+[[rule]]
+name = "engines_nuclear_motion"
+level = 2
+what = "TDA states of neutral SiH4 (PySCF, aug-cc-pVDZ) along the totally symmetric stretch, their harmonic surfaces and the decoherence and revival of the coherences of the B state"
+steps = ["python docs/engine_numbers_molecules_uq.py nuclear_motion"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/nuclear_motion.json"]
+needs = ["pyscf"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_tddft_adapters"
+level = 2
+what = "the Octopus and SALMON readers on files in their formats, the kicked oscillator's cross-section, the runners' inputs of cell tddft-tdcis"
+steps = ["python docs/engine_numbers_molecules_uq.py tddft_adapters"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/tddft_adapters.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+[[rule]]
+name = "engines_nondipole_3d"
+level = 2
+what = "the photon-momentum identity of the 3D TDSE with the first-order nondipole terms against the partial waves, the 1/c^2 law of the m = +-1 populations, the photoelectron's share of I_p/c at 800 nm (l_max 40 and 60, its time series after the pulse) against the nondipole SFA"
+steps = ["python docs/engine_numbers_molecules_uq.py nondipole_3d"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/nondipole_3d.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 40
+
+[[rule]]
+name = "engines_nondipole_3d_box"
+level = 2
+what = "the photon-momentum share at 800 nm on a box of 600 a.u. that keeps the photoelectrons, from the atom's momentum and from the photoelectrons' own, with the momentum balance, at l_max 30 and 40"
+steps = ["python docs/engine_numbers_molecules_uq.py nondipole_3d_box"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/nondipole_3d_box.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-9     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 55
+
+[[rule]]
+name = "engines_scts_qi"
+level = 2
+what = "SCTS-QI of hydrogen started from the 3D TDSE's surface record against the TDSE's tSURFF spectrum, with the flux bookkeeping of the starts"
+steps = ["python docs/engine_numbers_molecules_uq.py scts_qi"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/scts_qi.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 2
+
+[[rule]]
+name = "engines_xuv_tdcis_sbe"
+level = 2
+what = "the Henke index (Kramers-Kronig), the capillary's EH11 mode, TDCIS in the velocity gauge and with irECS (hydrogen, neon, the Krylov variants), the supercell SBE with jitter, the SBE's Hartree term, ADMM"
+steps = ["python docs/engine_numbers_molecules_uq.py xuv_tdcis_sbe"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/xuv_tdcis_sbe.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 2
+
+[[rule]]
+name = "engines_kraken_argon"
+level = 2
+what = "the spin-orbit TDCIS of argon's 3p at 28-32 eV (the channels' branching) and the two-channel purity model of KRAKEN's measurement"
+steps = ["python docs/engine_numbers_molecules_uq.py kraken_argon"]
+outputs = ["src/ultrafastq/benchmarks/data/engines/kraken_argon.json"]
+ignore = ["seconds", "seconds_tdse", "seconds_orbits"]
+atol = 1e-09     # round-off diagnostics (1e-16 to 1e-9) are compared absolutely
+estimate_min = 1
+
+# ------------------------------------------------------------------------------------------------ level 3: cluster
+[[rule]]
+name = "hydrogen_3d_runs"
+level = 3
+what = "the 3D TDSE of hydrogen with Qprop: convergence, spectra and the 3D clamp at four intensities, the ATI spectrum"
+cluster = "the 3D hydrogen runs (docs/long_runs.md)"
+outputs = ["docs/data/tdse3d/task3_*", "docs/data/tdse3d/task4_*", "docs/data/tdse3d/convergence_task3.csv",
+           "docs/data/tdse3d/ati.csv", "docs/data/tdse3d/ati_meta.json"]
+
+[[rule]]
+name = "hydrogen_ensembles_3d_runs"
+level = 3
+what = "long pulses (100 to 1000 cycles) of the clamp scan, the 3D TDSE ensemble at 24 nodes, the 1D node study"
+cluster = "the 3D hydrogen ensemble runs of 2026-09-26 (docs/long_runs/2026-09-26_hydrogen_ensembles_3d/specification.md)"
+outputs = ["docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/*", "docs/long_runs/2026-09-26_hydrogen_ensembles_3d/data/tdse3d/*", "docs/data/clamp_universality/H_800_100c_*.json",
+           "docs/data/clamp_universality/H_800_300c_*.json", "docs/data/clamp_universality/H_800_1000c_M1_adk.json",
+           "src/ultrafastq/benchmarks/data/clamp_long_pulses.json"]
+
+[[rule]]
+name = "trajectory_level_runs"
+level = 3
+what = "the trajectory-level scans, the 3D TDSE node convergence (16 to 48 nodes), the 1000-cycle point with exact rates; the trajectory scan's 96 runs and summary, rerun with the workflow and library 2.24.0 on 2026-10-31"
+cluster = "the trajectory-level runs of 2026-09-26 (docs/long_runs/2026-09-26_trajectory_level/specification.md)"
+outputs = ["docs/long_runs/2026-09-26_trajectory_level/data/**", "docs/long_runs/2026-09-26_trajectory_level/data/tdse3d/*", "docs/data/clamp_universality/H_800_1000c_M1_ppt.json"]
+
+[[rule]]
+name = "qprop_noble_gases_runs"
+level = 3
+what = "the 3D hydrogen ensemble with importance-sampled nodes and argon in 3D (Qprop 3.2 driven by the library's pulses)"
+cluster = "the Qprop noble-gas runs of 2026-10-03 (docs/long_runs/2026-10-03_qprop_noble_gases/specification.md)"
+outputs = ["docs/long_runs/2026-10-03_qprop_noble_gases/data/*", "src/ultrafastq/benchmarks/data/long_runs/2026-10-03_qprop_noble_gases.json"]
+
+[[rule]]
+name = "experiment_facing_clamp_runs"
+level = 3
+what = "the experiment-facing clamp at the trajectory level with the source's Schmidt modes, and the CEP ensembles at 1600 nm"
+cluster = "the experiment-facing clamp runs of 2026-09-27 (docs/long_runs/2026-09-27_experiment_facing_clamp/specification.md)"
+outputs = ["docs/long_runs/2026-09-27_experiment_facing_clamp/data/**"]
+
+[[rule]]
+name = "normal_order_corrections_runs"
+level = 3
+what = "the normal-order correction to the BSV clamp at production statistics"
+cluster = "the normal-order correction runs of 2026-10-04 (docs/long_runs/2026-10-04_normal_order_corrections/specification.md)"
+outputs = ["docs/long_runs/2026-10-04_normal_order_corrections/data/*"]
+
+[[rule]]
+name = "native_tdse3d_runs"
+level = 3
+what = "native 3D TDSE of hydrogen, argon and xenon, calibrated rates, unbiased clamp factors, QED certificates, propagated driver, (r, z, t) level, expansion routes, CEP at 1600 nm (library 2.8.2)"
+cluster = "the native 3D TDSE runs of 2026-10-09 (docs/long_runs/2026-10-09_native_tdse3d/specification.md)"
+outputs = ["docs/long_runs/2026-10-09_native_tdse3d/data/summary_round7.json", "docs/long_runs/2026-10-09_native_tdse3d/data/cluster_results_round7.md", "docs/long_runs/2026-10-09_native_tdse3d/data/maps/*",
+           "docs/long_runs/2026-10-09_native_tdse3d/data/task_costs_round7_measured.tsv", "docs/long_runs/2026-10-09_native_tdse3d/data/raw/*"]
+
+[[rule]]
+name = "bunching_photoelectrons_runs"
+level = 3
+what = "the harmonic statistics of argon in 3D under BSV, argon photoelectrons in 3D, the electron clamp (SFA and 3D), the zone-averaged solid clamp of ZnO, tilted H2+ and aligned H2+ with a weak 2 omega field (library 2.12.9)"
+cluster = "the photoelectron and bunching runs of 2026-10-10 (docs/long_runs/2026-10-10_bunching_photoelectrons/specification.md)"
+outputs = ["docs/long_runs/2026-10-10_bunching_photoelectrons/data/summary_round8.json", "docs/long_runs/2026-10-10_bunching_photoelectrons/data/cluster_results_round8.md", "docs/long_runs/2026-10-10_bunching_photoelectrons/data/raw/*",
+           "docs/long_runs/2026-10-10_bunching_photoelectrons/data/r8_1_points.json"]
+
+[[rule]]
+name = "headroom_replicas_runs"
+level = 3
+what = "native 3D hydrogen with the output sampled by the headroom, argon and xenon in 3D, the (r, z, t) level, unbiased clamp factors, expansion routes, 3D argon at 1600 nm, the output sampling of the 3D harmonic statistics, the 1600 nm trajectory level, node certificates, Qprop references, containers, level 2 of the reproduction, workflows, batched kernels (library 2.15.1)"
+cluster = "the headroom and replica runs of 2026-10-15 (docs/long_runs/2026-10-15_headroom_replicas/specification.md)"
+outputs = ["docs/long_runs/2026-10-15_headroom_replicas/data/summary_round9.json", "docs/long_runs/2026-10-15_headroom_replicas/data/cluster_results_round9.md", "docs/long_runs/2026-10-15_headroom_replicas/data/ar_1600nm_13c_ppt_p_3d.json",
+           "docs/long_runs/2026-10-15_headroom_replicas/data/task_costs_round9_measured.tsv", "docs/long_runs/2026-10-15_headroom_replicas/data/raw/*"]
+
+[[rule]]
+name = "bunching_400_samples_runs"
+level = 3
+what = "the harmonic statistics of argon in 3D at 400 output samples per cycle, argon photoelectrons in 3D to 16 Up, the depleted 3D single-shot end, tilted H2+ in full pulses, the noise-induced even harmonics of aligned H2+ (library 2.16.0)"
+cluster = "the 400-sample bunching runs of 2026-10-15 (docs/long_runs/2026-10-15_bunching_400_samples/specification.md)"
+outputs = ["docs/long_runs/2026-10-15_bunching_400_samples/data/summary_round10.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/cluster_results_round10.md", "docs/long_runs/2026-10-15_bunching_400_samples/data/ops_r10_3b_axis.json",
+           "docs/long_runs/2026-10-15_bunching_400_samples/data/stage_b_report.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/outputs.json", "docs/long_runs/2026-10-15_bunching_400_samples/data/task_costs_round10_measured.tsv",
+           "docs/long_runs/2026-10-15_bunching_400_samples/data/raw/*"]
+
+[[rule]]
+name = "qrs_scid_gpu_runs"
+level = 3
+what = "the engine harness on a GPU, harmonics of He and Ar in 3D with Qprop 3.2 against QRS, argon's photoelectron plateau with the Coulomb tail kept and cut, SCID-TDSE against the native solver (library 2.20.0)"
+cluster = "the QRS, SCID and GPU runs of 2026-10-14 (docs/long_runs/2026-10-14_qrs_scid_gpu/specification.md)"
+outputs = ["docs/long_runs/2026-10-14_qrs_scid_gpu/data/summary_phase_a.json", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/cluster_results_phase_a.md", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/qprop_dt_convergence.json",
+           "docs/long_runs/2026-10-14_qrs_scid_gpu/data/task_costs_phase_a_measured.tsv", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/outputs.json", "docs/long_runs/2026-10-14_qrs_scid_gpu/data/raw/*"]
+
+[[rule]]
+name = "converged_plateau_runs"
+level = 3
+what = "hydrogen's depleted 3D end at 1.4 and 2.8 I_sat, argon's photoelectron plateau on converged grids, xenon's second 3D replica, the unbiased c of the 1D TDSE and the 1000-cycle points, the expansion routes at fixed field, containers, level 2 of the reproduction and the workflows on the cluster, the remaining tasks of the 400-sample bunching runs, the QRS comparison of argon at 1600 nm (library 2.22.0)"
+cluster = "the converged-plateau runs of 2026-10-22 (docs/long_runs/2026-10-22_converged_plateau/specification.md)"
+outputs = ["docs/long_runs/2026-10-22_converged_plateau/data/summary_round10_supp.json", "docs/long_runs/2026-10-22_converged_plateau/data/summary_round10_supp_without_qprop.json",
+           "docs/long_runs/2026-10-22_converged_plateau/data/s1_records.json", "docs/long_runs/2026-10-22_converged_plateau/data/cluster_results_round10_supp.md",
+           "docs/long_runs/2026-10-22_converged_plateau/data/task_costs_round10_supp_measured.tsv", "docs/long_runs/2026-10-22_converged_plateau/data/outputs.json", "docs/long_runs/2026-10-22_converged_plateau/data/raw/*"]
+
+[[rule]]
+name = "tdcis_uppe_orbits_runs"
+level = 3
+what = "TDCIS of xenon and argon with RMT, the 3D kernel source in production, the UPPE against Luna.jl, Coulomb orbits against eTraj.jl and the full-Coulomb 3D TDSE, the attoclock of hydrogen, 3D response tables, hBN excitons, tilted H2+ (library 2.22.0)"
+cluster = "the TDCIS, UPPE and orbit runs of 2026-10-22 (docs/long_runs/2026-10-22_tdcis_uppe_orbits/specification.md)"
+outputs = ["docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/summary_phase_b.json", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/summary_phase_b_merge15890669.json",
+           "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/cluster_results_phase_b.md", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/task_costs_phase_b_measured.tsv",
+           "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/core_hours_phase_b.tsv", "docs/long_runs/2026-10-22_tdcis_uppe_orbits/data/raw/*"]
+
+[[rule]]
+name = "xenon_rmt_absorbers_runs"
+level = 3
+what = "xenon's strong-field TDCIS and RMT's strong-field run, Luna.jl at rtol 1e-8 to 1e-10, the photoelectron surface question with the absorber beyond both surfaces, xenon's 3D replicas 3 and 4, hydrogen's strong-node pairs with twice the output range, argon at 1600 nm with a wider absorber, the (r, z, t) level with the exact source reading, level 2 of the reproduction, the container and the workflows, the exact electron-photon comparison in a box twice as large (library 2.24.0)"
+cluster = "the xenon, RMT and absorber runs of 2026-10-31 (docs/long_runs/2026-10-31_xenon_rmt_absorbers/specification.md)"
+outputs = ["docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_round11.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_round11_oct25.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/summary_phase_b_round11.json",
+           "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/cluster_results_round11.md", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/task_costs_round11_measured.tsv", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/sacct_round11_jobs.txt",
+           "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/commands_round11.log", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/outputs.json", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/ingest_trajectory_r11.md", "docs/long_runs/2026-10-31_xenon_rmt_absorbers/data/raw/*"]
+
+[[rule]]
+name = "independent_codes_runs"
+level = 3
+what = "the library's molecular channels for cell molecular-channels-trecx (tRecX's haCC not run), TDCIS and the 3D SAE for cell tddft-tdcis (the TDDFT codes rejected the runners' inputs), the nondipole share at l_max 40-100, TD-CASSCF of helium, emulators on the 3D TDSE, time-bin chains by TDVP, stochastic Maxwell-Bloch against the exact cascade and in a pumped X-ray laser, SiH4's EOM-CCSD singlets (library 2.25.0)"
+cluster = "the independent-code runs of 2026-11-03 (docs/long_runs/2026-11-03_independent_codes/specification.md)"
+outputs = ["docs/long_runs/2026-11-03_independent_codes/data/summary_phase_c.json", "docs/long_runs/2026-11-03_independent_codes/data/cluster_results_phase_c.md",
+           "docs/long_runs/2026-11-03_independent_codes/data/task_costs_phase_c_measured.tsv", "docs/long_runs/2026-11-03_independent_codes/data/sacct_phase_c_jobs.txt",
+           "docs/long_runs/2026-11-03_independent_codes/data/commands_phase_c.log", "docs/long_runs/2026-11-03_independent_codes/data/tasks.json", "docs/long_runs/2026-11-03_independent_codes/data/outputs.json",
+           "docs/long_runs/2026-11-03_independent_codes/data/raw/*"]
+
+# ------------------------------------------------------------------------------ stored: what no rule recomputes
+[[stored]]
+kind = "no-producer"
+paths = ["docs/long_runs/2026-10-10_bunching_photoelectrons/data/local/r8_4_midfields.json"]
+origin = "docs/long_runs/2026-10-10_bunching_photoelectrons/local.py r8_4 with the SolidResponse amplitudes of the photoelectron and bunching runs' spectra (ultrafastq 2.12.9): the zone-averaged ZnO spectra at the midpoints of the solid clamp's field grid, against which their re-analysis tests the merge's interpolation in the field. The library's amplitudes do not match those spectra, so the file is kept as computed until a requested long run recomputes it"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/long_runs/2026-10-09_native_tdse3d/data/argon_grids_2149.npz"]
+origin = "the argon grids before the correction of the p-shell factor (argon_grid_800nm.npz and argon_grid_1600nm.npz: intensities, depletion, and the spectra over the bands H11-60 and H11-200 that docs/long_runs/2026-10-09_native_tdse3d/argon_grids.py compares), kept so that the rule native_tdse3d_argon_grids reruns from stored inputs; also the three points of the s-state ADK grid (clamp_focusing_grid_ar800_adk.npz) that its control recomputes, so that the rule reads no output of clamp_focusing"
+
+[[stored]]
+kind = "measured"
+paths = ["src/ultrafastq/benchmarks/data/rasputnyi2024/*.csv", "docs/data/rasputnyi2024/*.csv"]
+origin = "the Source Data of Rasputnyi et al., Nat. Phys. 20, 1960 (2024), Figs. 3 and 4 and Supplementary Fig. S2 (CC BY 4.0, redistributed unmodified)"
+
+[[stored]]
+kind = "measured"
+paths = ["src/ultrafastq/benchmarks/data/heimerl2024_moments.json"]
+origin = "the moments of the Source Data of Heimerl et al., Nat. Phys. 20, 945 (2024), Figs. 2a and 3a (derived; the histograms are not redistributed)"
+
+[[stored]]
+kind = "measured"
+paths = ["docs/data/jiang2026/*.csv"]
+origin = "values stated in the text of Jiang et al., Nature 654, 356 (2026), which deposits no data"
+
+[[stored]]
+kind = "digitized"
+paths = ["src/ultrafastq/benchmarks/data/spasibko2017_*.csv"]
+origin = "digitized from the figures of Spasibko et al., PRL 119, 223603 (2017)"
+
+[[stored]]
+kind = "external"
+paths = ["src/ultrafastq/benchmarks/data/external/qprop_1s_energies.json"]
+origin = "Qprop 3.2, imaginary-time propagation at three grid spacings, the 3D hydrogen runs (docs/long_runs.md)"
+
+[[stored]]
+kind = "record"
+paths = ["src/ultrafastq/benchmarks/data/engines/expansion_routes.json", "src/ultrafastq/benchmarks/data/engines/expansion_exact_partners.json"]
+origin = "releases 2.24.0 and 2.26.0: S5's comparison at fixed field (docs/engine_numbers_molecules_uq.py expansion_routes and expansion_exact_partners) with the exact amplitudes of the headroom and replica runs and 400-sample bunching runs, all from the finite-difference ground state of the two-mode engines (not stationary under their propagator); requested run F4-1 recomputes the exact amplitudes and the routes from the stationary start"
+
+[[stored]]
+kind = "cluster"
+paths = ["src/ultrafastq/benchmarks/data/tdse3d_hydrogen.json"]
+origin = "the 3D TDSE of hydrogen with Qprop 3.2, the 3D hydrogen, hydrogen ensemble and trajectory-level runs, summarized for the library"
+
+[[stored]]
+kind = "no-producer"
+paths = ["src/ultrafastq/strong_field/data/rate_calibrations/hydrogen_800nm_8c_ppt_exact.json"]
+origin = "the calibration map of the exact static rates of hydrogen with the PPT factor, fitted with strong_field.calibrate_rates to the stored 3D depletion curve of Qprop (src/ultrafastq/benchmarks/data/tdse3d_hydrogen.json) by a script that the repository does not keep; read by the record native_tdse3d_runs"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/visual_quality.json"]
+origin = "the quality gates of the visual layer's gallery: every figure drawn and measured by tools/build_gallery.py --images in the baselines' environment (no overlapping label, nothing outside a figure, no type under 7 pt, the file budgets, a description for each), gated by tests/test_viz_docs.py"
+
+[[stored]]
+kind = "registered"
+paths = ["src/ultrafastq/benchmarks/data/predictions/**"]
+origin = "the prediction registry: each prediction registered once (docs/c*_register_predictions.py, docs/register_interband_ceiling.py, docs/register_retroactive_predictions.py), scored by stored simulations (docs/score_electron_clamp.py) and by cluster runs (docs/long_runs/2026-10-15_bunching_400_samples/score_prediction.py), and read by the validation suite"
+
+[[stored]]
+kind = "record"
+paths = ["paper/data/test_run.json"]
+origin = "the test tier of each release, with its environment"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/determinism_repeat.json"]
+origin = "the repeat check (ultrafastq determinism repeat, two runs; ultrafastq 2.14.2)"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/reproduce_trace.json", "docs/data/reproduce_runs.json"]
+origin = "the trace of the last level-1 run and of the validators, and the measured runs of the levels (ultrafastq.reproduce)"
+
+[[stored]]
+kind = "source"
+paths = ["src/ultrafastq/benchmarks/data/external/protocols.json", "src/ultrafastq/benchmarks/data/external/references.json",
+         "src/ultrafastq/benchmarks/data/check_classes.json", "src/ultrafastq/benchmarks/data/protocols/*"]
+origin = "registries written by hand: the protocols of the independent-code checks, the external references with their hashes, the evidence classes of the checks, the statistical protocols"
+
+[[stored]]
+kind = "source"
+paths = ["src/ultrafastq/data/renamed.json"]
+origin = "the table of earlier names, written by hand: the names that rules, records, checks, presets, deposits and stored files carried in ultrafastq 2.x, with their current names (ultrafastq.data.renamed())"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/clamp_universality.json"]
+origin = "the summary of the clamp-factor scan, assembled from the points of docs/data/clamp_universality/; its two experiment-facing points (_exp) are those of release 2.4.51, with the rates before the p-shell correction, and the documents read their current values from docs/data/experiment_facing_clamp.json"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/clamp_universality/H_800_8c_M2_ppt.json", "docs/data/clamp_universality/H_800_8c_M4_ppt.json",
+         "docs/data/clamp_universality/H_800_8c_M10_ppt.json", "docs/data/clamp_universality/H_800_16c_M1_ppt.json",
+         "docs/data/clamp_universality/H_800_32c_M1_ppt.json", "docs/data/clamp_universality/H_1600_8c_M1_ppt.json",
+         "docs/data/clamp_universality/Ar_800_8c_M1_ppt*.json", "docs/data/clamp_universality/Xe_800_8c_M1_ppt*.json",
+         "docs/data/clamp_universality/TDSE1D_800_8c_M1.json"]
+origin = "releases 2.4.20 to 2.4.45: the points of the clamp-factor scan with exact rates and PPT, per-orbital argon and xenon, and the 1D TDSE, computed with a version of docs/data/clamp_universality_scan.py that the repository does not keep"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/clamp_universality_scan.json", "docs/data/clamp_universality_models.json", "docs/data/fluctuation_share.json"]
+origin = "the data of the figures of the three results, computed with releases 2.4.x"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/clamp_factor_points.json", "docs/data/clamp_flatness.json", "docs/data/common_level.json",
+         "docs/data/certification_mc.json"]
+origin = "releases 2.4.23 to 2.4.41: the clamp factor and flatness tables and the certification Monte Carlo"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/observability.json", "docs/data/observability_adk_s.json",
+         "docs/data/observability_pptp_per_orbital.json", "docs/data/cr_coverage.json"]
+origin = "releases 2.4.24 to 2.4.44: the 800 nm argon grid and the observability tables, recomputed at certified discretization by the rule observability_certified"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/argon_grid_1600nm_24pt.npz", "docs/data/experiment_set.json"]
+origin = "releases 2.4.25 to 2.4.51: the 1600 nm argon grid of the experiment-facing case (47 and 24 intensities) and its set of experiments"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/isat_decomposition.json"]
+origin = "the saturation intensities of argon and xenon for each rate model (semiclassical.clamp_theory.saturation_intensity, eight cycles at 800 nm, 90 % depletion)"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/importance_sfa.json", "docs/data/qed_grid.json",
+         "docs/data/node_scan_no_depletion.json", "docs/data/node_scan_uncertainty.json"]
+origin = "releases 2.4.29 to 2.4.51: the CEP ensembles at 1600 nm, the importance-stratified ensembles, the QED grid study and the node uncertainty"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/rasputnyi2024/averaging_test.json"]
+origin = "release 1.30.0 or later: the averaging test on the Source Data of Rasputnyi et al. (2024)"
+
+[[stored]]
+kind = "no-producer"
+paths = ["docs/data/tdse3d_native_rows.json"]
+origin = "the rows of the native 3D TDSE on the converged Qprop grids"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/workflow_acceptance.json"]
+origin = "the acceptance run of the clamp scan as a workflow: its jobs, time and comparison with the stored point"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/suite_runtime.json"]
+origin = "docs/suite_runtime.py on the stored suite of the release: its records, run times, dependencies and tiers, and the timed runs with nothing and with one validator changed"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/lock_tests.json"]
+origin = "the locks installed and tested (ultrafastq 2.17.0; docs/lock_tests.py, which needs the package index)"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/performance_baselines.json"]
+origin = "the baselines of the tracked kernels, measured on two cores by ultrafastq perf update"
+
+# ---------------------------------------------------------------------------------- the plugin catalogue
+[[rule]]
+name = "plugin_catalogue"
+level = 2
+what = "the plugin catalogue: the extension packages and the template's plugin, each checked by the contract harness of plugin API 1.0"
+steps = ["python docs/gen_plugin_catalogue.py"]
+outputs = ["docs/data/plugin_catalogue.json", "docs/plugins.md"]
+updates = ["docs/plugin_api.md"]
+estimate_min = 0.1
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/docs_build.json"]
+origin = "the build of the documentation measured on 2026-10-12: the site with warnings as errors, the 63 notebooks of that date executed with nbmake, the doctests, the numpydoc validation and the links; the documents quote no number of it"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/quality.json", "docs/data/coverage.json", "docs/data/dead_code.json"]
+origin = "the measured gates of the code: strict typing, the import contracts, the coverage of the fast tier by namespace, the dead-code report"
+
+# ---------------------------------------------------------------------------------------- the methods of the theory core
+[[rule]]
+name = "autodiff_reference"
+level = 2
+what = "the checks of exact derivatives from a live JAX run, for environments without JAX (record theory_core)"
+steps = ["python docs/autodiff_reference.py"]
+outputs = ["src/ultrafastq/benchmarks/data/autodiff_reference.json", "docs/data/autodiff_reference.json"]
+needs = ["jax"]
+estimate_min = 1
+
+[[rule]]
+name = "positive_p_gauge"
+level = 2
+what = "the positive-P route with the minimal gauge: closed forms, the domain of the average, the positive-P functional of the normal-order correction runs"
+steps = ["python docs/positive_p_gauge.py all"]
+outputs = ["docs/data/positive_p_gauge.json", "src/ultrafastq/benchmarks/data/positive_p_gauge.json"]
+atol = 1e-6     # the pulls and the split-P truncation, near-zero numbers that moved by up to 1.6e-7 (level 2 on the cluster: S6 of the converged-plateau runs)
+ignore = ["wigner_moyal_n256", "r64_gauss_hermite_full_kernel"]     # results that the script keeps in the file but no part recomputes: a rerun from an empty output lacks them
+estimate_min = 90
+
+[[rule]]
+name = "atom_fluctuation_share"
+level = 2
+what = "the dipole-fluctuation share of the one-dimensional atom (coherent driver at 1e14 and 2e14 W/cm^2, single-mode BSV of mean 5e13 on 8 and 16 branches) with the two-mode engine from its stationary ground state"
+steps = ["python docs/atom_fluctuation_share.py"]
+updates = ["docs/data/dipole_fluctuations.json"]    # atom_1d; the single-emitter and collective scan is kept (ultrafastq 2.4.21)
+outputs = []
+estimate_min = 25
+
+[[rule]]
+name = "tdse3d_kernels_and_fields"
+level = 2
+what = "the 3D TDSE's kernels and fields: the velocity kernel's timing, the array-namespace batch against the numba batch, two-colour vector fields (parallel, orthogonal, a weak second colour), the BSV photoelectron quadrature"
+steps = ["python docs/tdse3d_kernels_and_fields.py all"]
+outputs = ["docs/data/tdse3d_kernels_and_fields.json", "src/ultrafastq/benchmarks/data/tdse3d_kernels_and_fields.json"]
+ignore = ["reference_ms", "fast_ms", "length_ms", "speedup", "seconds", "runtime_s", "cores", "numba_s", "xp_numpy_s", "threads_2"]     # the kernels' timings (the machine's; a rule runs single-threaded, the stored file also has two threads)
+rtol = 1e-8
+estimate_min = 40
+
+[[rule]]
+name = "qed_mode_chain"
+level = 2
+what = "the quantized harmonic modes as a chain of a matrix product state (two-site TDVP) against the dense chain, the star and harmonic_modes; weak coupling against the classical current; sixteen modes in the bond dimension"
+steps = ["python docs/qed_mode_chain.py dense 2 3", "python docs/qed_mode_chain.py harmonic_modes", "python docs/qed_mode_chain.py weak", "python docs/qed_mode_chain.py many"]
+updates = ["docs/data/qed_mode_chain.json", "src/ultrafastq/benchmarks/data/qed_mode_chain.json"]    # the dense chain at the cutoff 4 is a separate run (python docs/qed_mode_chain.py dense-cuts 4), kept
+ignore = ["runtime_s", "err"]     # err = |n / n_ref - 1| of the time steps (1e-6 to 2e-5) multiplies the round-off of n by 1/err; the photon numbers n themselves are compared
+rtol = 1e-8
+estimate_min = 240
+
+[[rule]]
+name = "vector_tdcis"
+level = 2
+what = "TDCIS in a circular field, argon in Ruberti et al.'s pulse at l_max 6 and 8 (reduced; the converged run is a requested long run): the ion-photoelectron spin density matrix, its negativity and CHSH value"
+steps = ["python docs/vector_tdcis.py argon 6", "python docs/vector_tdcis.py argon 8"]
+outputs = ["docs/data/vector_tdcis.json", "src/ultrafastq/benchmarks/data/vector_tdcis.json"]
+ignore = ["runtime_s"]
+rtol = 1e-7
+estimate_min = 120
+
+[[rule]]
+name = "ionic_coherence_ata"
+level = 2
+what = "the ionic coherence of Kr+ from TDCIS (750 nm, 1.5e14 W/cm^2, four cycles) at l_max 6 without and with the Coulomb coupling and at l_max 10 with it, and its retrieval from the 3d -> 4p^-1 absorption beats"
+steps = ["python docs/ionic_coherence_ata.py kr 6:none 6:full 10:full"]
+outputs = ["docs/data/ionic_coherence_ata.json", "src/ultrafastq/benchmarks/data/ionic_coherence_ata.json"]
+ignore = ["runtime_s"]
+rtol = 1e-7
+estimate_min = 60
+
+[[rule]]
+name = "vibronic_sih4"
+level = 2
+what = "SiH4's B-C coherence in the vibronic-coupling model fitted to the EOM-CCSD scans of the independent-code runs: the Jahn-Teller constants, each mode type's coherence (dense) at two basis sizes"
+steps = ["python docs/vibronic_sih4.py parameters groups"]
+outputs = ["docs/data/vibronic_sih4.json", "src/ultrafastq/benchmarks/data/vibronic_sih4.json"]
+ignore = ["runtime_s"]
+rtol = 1e-8
+estimate_min = 5
+
+[[rule]]
+name = "maxwell_bloch_gain"
+level = 2
+what = "the strongest point of the gain scan of the independent-code runs (64 times the coupling of cell maxwell-bloch-linear-closure) at 29-464 steps per interval on one noise path per trajectory, both noise variants"
+steps = ["python docs/maxwell_bloch_gain.py"]
+outputs = ["docs/data/maxwell_bloch_gain.json", "src/ultrafastq/benchmarks/data/maxwell_bloch_gain.json"]
+ignore = ["runtime_s"]
+rtol = 1e-9
+estimate_min = 10
+
+[[rule]]
+name = "multimode_wigner_jet"
+level = 2
+what = "the multimode truncated Wigner, the jet's collective emission and the second-order closure against exact emitters"
+steps = ["python docs/multimode_wigner_jet.py"]
+outputs = ["docs/data/multimode_wigner_jet.json", "src/ultrafastq/benchmarks/data/multimode_wigner_jet.json"]
+needs = ["sympy"]
+estimate_min = 60
+
+[[rule]]
+name = "tdse3d_methods"
+level = 2
+what = "the 3D solver's completions: irECS against a large box, the selection rules of circular and bicircular drivers, the JAX back-end"
+steps = ["python docs/tdse3d_methods.py all"]
+outputs = ["docs/data/tdse3d_methods.json", "src/ultrafastq/benchmarks/data/tdse3d_methods.json"]
+needs = ["jax"]
+estimate_min = 10
+
+[[rule]]
+name = "quantum_orbits"
+level = 2
+what = "quantum orbits for sin^2 pulses with depletion against the grid SFA; the branch-resolved clamp factor"
+steps = ["python docs/quantum_orbits.py all"]
+outputs = ["docs/data/quantum_orbits.json", "src/ultrafastq/benchmarks/data/quantum_orbits.json"]
+estimate_min = 60
+
+[[rule]]
+name = "quantum_xuv"
+level = 2
+what = "weak fields perturbing HHG against the direct periodic SFA; correlation interferometry with two-mode BSV; transient absorption of BSV-driven harmonics in dressed helium"
+steps = ["python docs/quantum_xuv.py all"]
+outputs = ["docs/data/quantum_xuv.json", "src/ultrafastq/benchmarks/data/quantum_xuv.json"]
+ignore = ["kernel_s"]     # the wall time of the dressed kernel (level 2 on the cluster: S6 of the converged-plateau runs)
+estimate_min = 3
+
+[[rule]]
+name = "engine_numbers_sfa"
+level = 2
+what = "The SFA-level engines: cell uniform-sfa-cutoff and the complex cutoff, continuum states and quantitative rescattering (cell qrs-sfa-identity, the re-scored photoelectron plateau), the propagators and iSURF, the atomic kernel source against exact two-mode QED (cell atomic-source-qed-fock), the Fano resonances of helium, the CPU engine harness"
+steps = ["python docs/engine_numbers_sfa.py all"]
+outputs = ["docs/data/engine_numbers_sfa.json", "src/ultrafastq/benchmarks/data/engine_cells_sfa.json", "docs/data/engine_harness_cpu.json"]
+after = ["clamp_theory", "bunching_photoelectrons_analysis"]
+ignore = ["exponent", "asymptotic_exponent", "peak_mb", "machine", "krylov_fixed_jax", "tdse3d_batch_jax", "jax_device"]     # the CPU harness measures the run: the exponents of its timings, its peak memory, the machine, and the JAX engines and device where JAX is absent
+estimate_min = 10
+
+[[rule]]
+name = "coulomb_sfa"
+level = 2
+what = "the Coulomb-corrected SFA against the 3D spectra of hydrogen, and the eikonal trial"
+steps = ["python docs/coulomb_sfa.py"]
+outputs = ["docs/data/coulomb_sfa.json", "src/ultrafastq/benchmarks/data/coulomb_sfa.json"]
+needs = ["numba"]
+estimate_min = 15
+
+[[rule]]
+name = "cylindrical_electron"
+level = 2
+what = "the cylindrical (rho, z) electron against the 3D runs of hydrogen, and its few-mode QED engine"
+steps = ["python docs/cylindrical_electron.py"]
+outputs = ["docs/data/cylindrical_electron.json", "src/ultrafastq/benchmarks/data/cylindrical_electron.json"]
+estimate_min = 28
+
+[[rule]]
+name = "dyson_reference"
+level = 2
+what = "the checks of Dyson orbitals, dipoles and dichroism from a live PySCF run, for environments without PySCF (record molecules)"
+steps = ["python docs/dyson_reference.py"]
+outputs = ["src/ultrafastq/benchmarks/data/dyson_reference.json", "docs/data/dyson_reference.json"]
+needs = ["pyscf"]
+ignore = ["pyscf_version"]     # the version of PySCF that ran, not a result (level 2 on the cluster)
+estimate_min = 2
+
+[[rule]]
+name = "depleted_attosecond_trains"
+level = 2
+what = "attosecond trains shot by shot with depletion from the quantum orbits, over single-mode BSV"
+steps = ["python docs/depleted_attosecond_trains.py"]
+outputs = ["docs/data/depleted_attosecond_trains.json", "src/ultrafastq/benchmarks/data/depleted_attosecond_trains.json"]
+estimate_min = 15
+
+[[stored]]
+kind = "external"
+paths = ["src/ultrafastq/benchmarks/data/external/cued_dirac_velocity.json"]
+origin = "CUED (Wilhelm et al., Phys. Rev. B 103, 125419 (2021); MIT licence): the regression references of its tests 01 and 02 (two-band Dirac model, velocity gauge), decimated by docs/cued_reference.py with their SHA-256"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/ensembles/*.json"]
+origin = "the acceptance runs of the ensemble workflow: the small 3D and undepleted points, run as jobs and ingested"
+
+[[stored]]
+kind = "record"
+paths = ["docs/data/external_references_report.json"]
+origin = "the acceptance run of the external-references workflow: every comparison with an independent code and every stored reference"

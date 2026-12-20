@@ -1,0 +1,12 @@
+{
+ "pa1": 4,
+ "pa1_fullgpu": 4,
+ "pa2": 14,
+ "pa2_qprop": 11,
+ "pa2_qprop_check": 2,
+ "pa2_qprop_dt0.05": 4,
+ "pa3": 20,
+ "pa4": 4,
+ "pa4_scid": 8,
+ "pa4_scid_conv": 4
+}

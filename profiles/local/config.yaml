@@ -1,0 +1,10 @@
+# A workstation or a single node: every core, the jobs in the environment of this process.
+cores: all
+keep-going: true
+rerun-incomplete: true
+printshellcmds: true
+latency-wait: 5
+show-failed-logs: true
+default-resources:
+  - runtime=60
+  - mem_mb=4000

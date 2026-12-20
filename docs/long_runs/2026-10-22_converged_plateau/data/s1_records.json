@@ -1,0 +1,25 @@
+{
+ "S1_propagated": [
+  {
+   "round10_record": "/scratch/user/ufq_r10s/round10_restored/cluster_bundle_round10/results_round10/r10_3b/f2.8_base_R20.npz.split/prop.npz",
+   "run": "f2.8_l200_R20"
+  },
+  {
+   "round10_record": "/scratch/user/ufq_r10s/round10_restored/cluster_bundle_round10/results_round10/r10_3b/f2.8_lmax_R20.npz.split/prop.npz",
+   "run": "f2.8_l300_R20"
+  },
+  {
+   "round10_record": null,
+   "run": "f1.4_l300_R20"
+  },
+  {
+   "round10_record": null,
+   "run": "f1.4_l300_R30"
+  },
+  {
+   "round10_record": null,
+   "run": "f2.8_l400_R20"
+  }
+ ],
+ "S1_reused": []
+}

@@ -1,0 +1,19 @@
+{
+ "case": "h800",
+ "rates": "ppt_exact",
+ "weights": "equal:10",
+ "K_eff": 10.0,
+ "n_modes": 10,
+ "shapes": "envelope",
+ "x": 0.35,
+ "isat": 458300000000000.0,
+ "seed": 3,
+ "n": 384,
+ "mean_wcm2": 160405000000000.0,
+ "pts_per_cycle": 291,
+ "n_cycles": 8,
+ "legacy_envelope": false,
+ "end": 77.46670962199315,
+ "ionization": 0.2645355568032389,
+ "secs": 95.50918054580688
+}

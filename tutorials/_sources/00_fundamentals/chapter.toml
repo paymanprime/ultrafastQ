@@ -1,0 +1,181 @@
+number = 0
+title = "Fundamentals and basics of ultrafastQ"
+summary = "The package, its units and conventions, the quantum states of light, modes, channels and measurements, the field object, drivers and media, scenarios and questions, the model hierarchy, uncertainty and provenance."
+
+[[notebooks]]
+file = "01_getting_started"
+title = "Getting started: the package, atomic units and the strong-field scales"
+summary = "The layers of the package, lab units to atomic units, Up, the Keldysh parameter and the cutoff law, the conventions, cite()."
+budget_s = 30
+figures = ["setup:coherent_driver>focus>gas_jet>al_filter>spectrometer@0", "mechanism:three_step@3"]
+
+[[notebooks]]
+file = "02_photon_statistics"
+title = "Quantum states of light and their photon statistics"
+summary = "Photon-number distributions of Fock, coherent, thermal, squeezed and multimode BSV light; g2, Mandel Q, truncation and the intensity laws P(I)."
+budget_s = 30
+figures = ["mechanism:photon_ladder@1", "mechanism:intensity_law@5"]
+
+[[notebooks]]
+file = "03_phase_space"
+title = "Phase space: Gaussian states, quasi-probabilities and the conversion lattice"
+summary = "Covariance matrices, Wigner functions and cats; the P, Wigner, Husimi and positive-P representations with their orderings; conversions between representations and their refusals."
+budget_s = 40
+figures = [
+    "mechanism:phase_space@1",
+    "mechanism:phase_space@2",
+    "mechanism:phase_space@2",
+    "mechanism:phase_space@3",
+    "mechanism:phase_space@4",
+]
+
+[[notebooks]]
+file = "04_modes"
+title = "Modes: carriers, temporal modes and Schmidt decompositions"
+summary = "The mode registry and its compatibility checks, Hermite-Gauss temporal modes and the quantum pulse gate, one Schmidt routine for every carrier, basis changes and the spatiotemporal carrier."
+budget_s = 30
+figures = [
+    "setup:squeezed_vacuum_in_u0>quantum_pulse_gate>homodyne_0_rad@0",
+    "result:compatibility@1",
+    "mechanism:schmidt_modes@4",
+    "mechanism:mode_shapes@4",
+]
+
+[[notebooks]]
+file = "05_channels"
+title = "Gaussian channels and the one propagator"
+summary = "Loss, amplification, rotation and squeezing as channels; classification, physicality and entanglement breaking; composition; layouts through channels.propagate, with stochastic channels."
+budget_s = 30
+figures = [
+    "setup:gaussian_state>loss>loss_2>squeezer>loss_3@0",
+    "mechanism:phase_space@2",
+    "result:propagation_result@4",
+    "result:mixture_moments@5",
+]
+
+[[notebooks]]
+file = "06_measurements_observables"
+title = "Measurements and observables"
+summary = "POVMs with ordered pre-channels (clicks, photon-number resolution, homodyne), loss and photon statistics, Fisher information, observables that declare what they need, the moment-matrix witness."
+budget_s = 30
+figures = [
+    "setup:coherent_light_n_4>clicks_4@1",
+    "mechanism:povm_elements@1",
+    "card:POVM@3",
+    "card:POVM@3",
+    "mechanism:povm_elements@4",
+    "result:observable_result@6",
+]
+
+[[notebooks]]
+file = "07_field_object"
+title = "The field object: carrier, fluctuations and grids"
+summary = "A driver's field as a carrier plus Gaussian fluctuations on a time grid: variances in P, Wigner and Husimi order, sampled shots, spectra, units, round trips, linear propagation and a non-Gaussian part."
+budget_s = 30
+figures = ["card:FieldObject@1", "mechanism:field_object@2", "mechanism:phase_space@6"]
+
+[[notebooks]]
+file = "08_drivers_media_experiments"
+title = "Drivers, media and experiments"
+summary = "The driver kinds with their photon statistics, amplitude laws and phase-space states; an overview of the media; a driver, a medium and a spectrometer composed in run_experiment."
+budget_s = 60
+figures = [
+    "setup:bsv_driver>gas_jet>xuv_spectrometer@0",
+    "card:CoherentDriver@1",
+    "card:AmplitudeSqueezedDriver@1",
+    "card:PhaseSqueezedDriver@1",
+    "card:BSVDriver@1",
+    "card:BSVDriver@1",
+    "card:ThermalDriver@1",
+    "card:PumpProbeDriver@1",
+    "card:HeavyTailDriver@1",
+    "mechanism:phase_space@1",
+    "mechanism:intensity_law@1",
+    "mechanism:three_step@2",
+    "mechanism:band_transitions@2",
+    "result:experiment@3",
+]
+
+[[notebooks]]
+file = "09_scenarios_questions"
+title = "Scenarios, presets and questions"
+summary = "Scenarios with schemas and fingerprints, presets of published experiments with the source of every field, the question registry, ask() and its answers with validity reports and certificates."
+budget_s = 40
+figures = [
+    "scenario:argon under BSV@1",
+    "result:experiment@2",
+    "scenario:rasputnyi2024-LN@3",
+    "scenario:heimerl2024@3",
+    "scenario:heimerl2024, driver changed@3",
+]
+
+[[notebooks]]
+file = "10_hierarchy_router_capability"
+title = "The model hierarchy, the capability registry and the router"
+summary = "Levels with their approximations and domains, the levels that apply to a scenario, the consistency matrix, the capability planner with its refusals, and the routed entry point."
+budget_s = 40
+figures = ["mechanism:hierarchy_graph@1"]
+
+[[notebooks]]
+file = "11_ensembles_hybrid"
+title = "The cores: the generalized ensemble and the hybrid CV x DV core"
+summary = "Weighted ensembles of parameters, states and channels with node schemes, bias and validity reports and operator ordering; matter-field states with their diagnostics, exact dynamics, entanglement and refusals."
+budget_s = 40
+figures = [
+    "card:JaynesCummingsSource@0",
+    "mechanism:intensity_ensemble@1",
+    "mechanism:intensity_ensemble@1",
+    "mechanism:phase_space@2",
+    "mechanism:level_scheme@4",
+    "mechanism:phase_space@4",
+    "result:hybrid_diagnostics@4",
+    "result:hybrid_diagnostics@5",
+    "mechanism:pinem_ladder@6",
+]
+
+[[notebooks]]
+file = "12_numerics_uncertainty"
+title = "Numerics and uncertainty you can trust"
+summary = "Grids and Nyquist guards, the convergence of an ensemble end and an end with an interval, refinement drivers that return their history, truncation guards, Magnus propagators with their observed order, uncertainty budgets and convergence certificates."
+budget_s = 120
+figures = ["setup:bsv_driver>gas_jet@1", "result:experiment@1", "mechanism:intensity_ensemble@1"]
+
+[[notebooks]]
+file = "13_results_provenance"
+title = "Results, provenance and reproducibility"
+summary = "Typed results with units and scope, NeXus/HDF5 files, recipes with parameter hashes, the preprint registry, cite(), the reproduction levels and the stored validation suite."
+budget_s = 40
+figures = [
+    "setup:bsv_driver>gas_jet@1",
+    "result:spectrum@1",
+    "result:design_estimate@1",
+    "setup:bsv_driver>gas_jet@2",
+]
+
+[[notebooks]]
+file = "14_plugins"
+title = "Extending the library with plugins"
+summary = "Plugin API 1.0: the protocols, the template, manifests, the contract harness and its verdicts, registration and discovery, and a plugin medium in run_experiment and in a recipe."
+budget_s = 40
+figures = ["setup:coherent_driver>plateau_medium@5", "result:experiment@5"]
+
+[[notebooks]]
+file = "15_visualization"
+title = "The visual layer: cards, setups, mechanisms, results and explain"
+summary = "The visual layer of the library: cards and provenance marks, setups with arms and merges, unmodelled optics and modelled elements, scenario drawings and the setup of a run, mechanism views and their badges, result views and the restyled plots, explain in its four modes, small multiples, sliders, animations, themes, drawing into your own figure, export and the named schematics."
+budget_s = 45
+figures = [
+    "setup:bsv_driver>focus>gas_jet>al_filter>spectrometer@0",
+    "card:BSVDriver@1",
+    "card:GasJet@1",
+    "setup:pdc_pairs>delay>beam_splitter>click_detector>click_detector_2>coincidence_events@2",
+    "setup:bsv_driver>kerr_medium>focus>gas_jet@2",
+    "scenario:argon-bsv@2",
+    "setup:bsv_driver>gas_jet@2",
+    "mechanism:phase_space@3",
+    "mechanism:three_step@3",
+    "result:experiment@4",
+    "explain:argon-bsv@5",
+    "small_multiple:photon_ladder@6",
+    "strip:three_step@7",
+]

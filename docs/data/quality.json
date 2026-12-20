@@ -1,0 +1,104 @@
+{
+ "note": "measured by the release; the CI repeats the gates (quality.yml, ci.yml)",
+ "typing": {
+  "strict": [
+   "conventions",
+   "units",
+   "results",
+   "citation",
+   "uq",
+   "qo_core",
+   "gaussian_multimode",
+   "tdse3d",
+   "benchmarks/claims",
+   "benchmarks/bindings",
+   "benchmarks/evidence",
+   "benchmarks/evidence_gates",
+   "benchmarks/protocols",
+   "benchmarks/independent_codes"
+  ],
+  "files": 47,
+  "lines": 8259,
+  "errors": 0,
+  "mypy": "2.4.0"
+ },
+ "contracts": {
+  "kept": 5,
+  "broken": 0,
+  "registered_upward_imports": 27,
+  "files": 466,
+  "dependencies": 1590
+ },
+ "coverage": {
+  "overall": 80.8,
+  "cores": {
+   "conventions": 100.0,
+   "units": 98.9,
+   "results": 100.0,
+   "uq": 93.8,
+   "citation": 100.0,
+   "qo_core": 94.0,
+   "states": 100.0,
+   "gaussian_multimode": 94.8,
+   "nongaussian": 96.9
+  },
+  "floors": {
+   "conventions": 99,
+   "units": 97,
+   "results": 99,
+   "uq": 92,
+   "citation": 99,
+   "qo_core": 93,
+   "states": 99,
+   "gaussian_multimode": 93,
+   "nongaussian": 95
+  },
+  "overall_floor": 79,
+  "seconds": 2802.7,
+  "tests": "23 failed, 2112 passed, 8 skipped, 48 deselected, 142 warnings in 2795.04s (0:46:35)",
+  "release_stage_tests_failed_here": [
+   "test_documents_are_current",
+   "test_the_independent_codes_document_is_current",
+   "test_the_validation_report_is_current",
+   "test_the_report_is_self_contained_and_complete",
+   "test_the_snapshot_of_this_release_is_stored",
+   "test_the_companion_markdown_is_expanded_and_current",
+   "test_the_map_is_current",
+   "test_repository_counts_are_documented",
+   "test_the_catalogue_of_the_checkout_is_current",
+   "test_the_import_contracts_and_the_architecture_document_are_generated_from_the_layering"
+  ],
+  "below_targets": [],
+  "failed_on_the_measured_copy": {
+   "note": "the copy of the release tree measured here was taken before fixes made to the release during the measurement (the determinism registry, the repository paths, the IC protocols, the labels of the CUED comparison); these tests pass on the release",
+   "tests": [
+    "test_counts_by_kind_are_documented",
+    "test_every_path_outside_the_package_is_registered",
+    "test_quantitative_checks_pass_with_chi2_and_pulls",
+    "test_signature_checks_are_reported_as_they_are",
+    "test_stored_suite_is_current_and_gives_the_documented_counts",
+    "test_suite_reports_quantitative_kind",
+    "test_the_check_dashboard_and_its_filters",
+    "test_the_determinism_rules_hold",
+    "test_the_ic_program_is_clean"
+   ]
+  },
+  "defects_found_by_the_measurement": {
+   "note": "defects of the release that the measured run found, fixed before the tier: an extended validator kept the module of its wrapper (records_methods.register), four arXiv identifiers of solids.materials were not in the preprint registry, test_the_apparatus_record counted six checks of apparatus_models (eight since the nuisances of D2), and docs/package_map.md was not in the site's table of contents",
+   "tests": [
+    "test_every_record_depends_on_its_validator",
+    "test_every_source_identifier_is_registered_with_metadata",
+    "test_the_apparatus_record",
+    "test_every_page_of_the_site_is_in_its_table_of_contents"
+   ]
+  }
+ },
+ "dead_code": {
+  "candidates": 233,
+  "public": 146,
+  "internal": 87,
+  "min_confidence": 60
+ },
+ "licence_headers": 466,
+ "date": "2026-10-12"
+}

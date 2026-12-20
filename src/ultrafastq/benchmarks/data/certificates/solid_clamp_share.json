@@ -1,0 +1,45 @@
+{
+ "question": "solid_clamp_share",
+ "scenario_label": "lemieux2025 completed",
+ "scenario_fingerprint": "095009d3ac8418dca6f97c67018fce206ae4787ed20985fb17012aa181053c3a",
+ "inputs": {
+  "x": 0.2,
+  "n_nodes": 24,
+  "n_k": 48,
+  "pts_per_cycle": 200,
+  "max_order": 20,
+  "breakdown_field_vpa": 0.311
+ },
+ "value": 0.7396146820167179,
+ "value_at": {
+  "n_nodes": 48
+ },
+ "value_at_inputs": 0.7406731308468844,
+ "interval": [
+  0.7396146820167179,
+  0.7396146820167179
+ ],
+ "units": "",
+ "route": "line-ensemble",
+ "model": "material/sbe",
+ "verdict": "valid",
+ "certificates": [
+  {
+   "parameter": "n_nodes",
+   "schedule": [
+    24,
+    48
+   ],
+   "observable": [
+    0.7406731308468844,
+    0.7396146820167179
+   ],
+   "tolerance": 0.01,
+   "converged": true,
+   "note": ""
+  }
+ ],
+ "library_version": "3.1.3",
+ "created_utc": "2026-11-20T03:08:29Z",
+ "runtime_s": 57.1
+}

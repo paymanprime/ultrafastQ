@@ -1,0 +1,109 @@
+{
+ "note": "the stored suite of this checkout, its run times on one core and its dependencies; timed runs on this machine",
+ "full": {
+  "records": 265,
+  "checks": 1376,
+  "passed": 1374,
+  "record_seconds": 2072.5,
+  "two_cores_seconds": 1036.2,
+  "longest": "delapena2026entanglement",
+  "longest_seconds": 248.5
+ },
+ "deps": {
+  "def": {
+   "median": 21.0,
+   "max": 250,
+   "distinct": 3145
+  },
+  "entry": {
+   "median": 0.0,
+   "max": 2,
+   "distinct": 21
+  },
+  "data": {
+   "median": 0.0,
+   "max": 43,
+   "distinct": 170
+  },
+  "package": {
+   "median": 2.0,
+   "max": 20,
+   "distinct": 22
+  },
+  "absent": {
+   "median": 0.0,
+   "max": 6,
+   "distinct": 10
+  },
+  "listing": {
+   "median": 0.0,
+   "max": 2,
+   "distinct": 5
+  },
+  "total": {
+   "median": 23.0,
+   "max": 277,
+   "distinct": 3373,
+   "modules": 382
+  }
+ },
+ "tiers": {
+  "quick": {
+   "records": 132,
+   "seconds": 41.8,
+   "two_cores_seconds": 20.9,
+   "eight_cores_seconds": 5.2
+  },
+  "full": {
+   "records": 265,
+   "seconds": 2072.5,
+   "two_cores_seconds": 1036.2,
+   "eight_cores_seconds": 259.1
+  },
+  "heavy": {
+   "records": 0,
+   "seconds": 0,
+   "two_cores_seconds": 0.0,
+   "eight_cores_seconds": 0.0,
+   "keys": []
+  },
+  "all": {
+   "records": 265,
+   "seconds": 2072.5,
+   "two_cores_seconds": 1036.2,
+   "eight_cores_seconds": 259.1
+  }
+ },
+ "thresholds": {
+  "quick_seconds": 2.0,
+  "heavy_seconds": 300.0,
+  "quick_classes": [
+   "AR",
+   "CF",
+   "MI"
+  ]
+ },
+ "status": {
+  "seconds": 6.3,
+  "stale": 0
+ },
+ "nothing_changed": {
+  "seconds": 5.0
+ },
+ "one_validator_changed": {
+  "record": "pizzi2023",
+  "seconds": 6.1,
+  "record_seconds": 0.006
+ },
+ "impact": {
+  "ultrafastq.benchmarks.validation:ValidationResult": 265,
+  "ultrafastq.experiment": 8,
+  "ultrafastq.semiclassical.sfa": 39,
+  "ultrafastq.strong_field.ionization_rates": 34,
+  "ultrafastq.gaussian_multimode": 39,
+  "ultrafastq.tdse3d": 34,
+  "ultrafastq.benchmarks.datasets:get_benchmark": 20,
+  "numpy": 229,
+  "scipy": 137
+ }
+}

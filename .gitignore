@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+# tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+coverage.xml
+# documentation and paper builds
+docs/_build/
+docs/_generated/
+paper/_build/
+# tutorial contact sheets (tools/build_tutorials.py --contact-sheet; built on demand, never committed)
+tutorials/_review/

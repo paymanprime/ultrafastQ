@@ -1,0 +1,101 @@
+{
+ "id": "0c1cf93640311a0c",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 1136000000000.0,
+     "kind": "model",
+     "low": 1136000000000.0,
+     "name": "stated tolerance",
+     "note": "stated in cluster_round3.md M6"
+    }
+   ]
+  },
+  "certificates": [],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.8.2",
+  "model": null,
+  "notes": "The plan file was revised after the results (its modification time is later); its M6 text says the runs were running. The values are reproduced with the current library in 'reproduced_now'. reproduced_now: I_sat 1.1400e+14, c 1.3916",
+  "quantity": "I_sat: 90 % ground-state depletion over the pulse",
+  "question": "saturation_intensity",
+  "registered_utc": "2026-10-04T06:42:35+00:00",
+  "retroactive": {
+   "justification": "the registry did not exist; the Pillar C scope plan names the long-pulse clamp test as the prediction made before its results",
+   "made_on": "2026-09-25, while round-2 tasks B1 and B2 were running, before their results",
+   "source": "cluster_round3.md, section M6 (predictions recorded before the round-2 results); the round-3 operator prompt (1000 cycles, exact + PPT: I_sat about 1.05e14, c about 1.48); CHANGELOG 2.4.37 and 2.4.38"
+  },
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "depletion_threshold": 0.9,
+    "level_definition": "level over 0.35-0.7 I_sat (in use when registered)",
+    "quantity": "I_sat: 90 % ground-state depletion over the pulse",
+    "survival": 0.1
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 113600000000000.0,
+    "n_cycles": 1000.0,
+    "omega_au": 0.057,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "hydrogen, 800 nm, 1000 cycles, one-mode BSV, adk",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "atom",
+    "model": "sfa",
+    "params": {
+     "depletion": true,
+     "rate_model": "adk"
+    },
+    "species": "H"
+   }
+  },
+  "scenario_fingerprint": "bc4e3afe5a98fd0b920ce16882388b60dc69611f1faa2405fcb17f6c62650a73",
+  "schema": 1,
+  "target_experiment": "round-2 cluster task B1",
+  "units": "W/cm^2",
+  "validity": null,
+  "value": 113600000000000.0,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": [
+  {
+   "allowed_with_ranges": 1136000000000.0,
+   "difference": 1023713893285.4531,
+   "evidence_class": "MI",
+   "k": 2.0,
+   "library_version": "2.8.2",
+   "measurement": {
+    "definition": "90 % ground-state depletion over the pulse, from the ensemble scan",
+    "high": 0.0,
+    "independent_code": false,
+    "kind": "simulation",
+    "low": 0.0,
+    "range_high": 0.0,
+    "range_low": 0.0,
+    "source": "clamp_long_pulses.json, H_800_1000c_M1_adk (round-2 cluster task B1)",
+    "value": 114623713893285.45
+   },
+   "notes": "scored with the stored simulation results",
+   "outcome": "consistent within the systematic ranges",
+   "pull": Infinity,
+   "registration_id": "0c1cf93640311a0c",
+   "relative_difference": 0.009011565962019834,
+   "scored_utc": "2026-10-04T06:42:35+00:00",
+   "sigma": 0.0,
+   "within_systematic_band": true
+  }
+ ]
+}

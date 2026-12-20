@@ -1,0 +1,26 @@
+# Questions on using the library (the GitHub Discussions category "Q&A").
+title: "[Q&A] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask how to do something with ultrafastQ, or why it gives what it gives. A bug (the library contradicts its own
+        documentation, or crashes) is an issue instead.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you want to compute or understand.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: What you tried
+      description: A short script, the version (`ultrafastq version`) and what came out.
+      render: python
+  - type: input
+    id: version
+    attributes:
+      label: Library version
+      placeholder: "2.14.8"

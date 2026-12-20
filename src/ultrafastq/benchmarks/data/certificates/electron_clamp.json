@@ -1,0 +1,42 @@
+{
+ "question": "electron_clamp",
+ "scenario_label": "argon-bsv",
+ "scenario_fingerprint": "d5adcdd5f1a363dcdda266118b8628a42c050bf18d456357849d7e25c133ab4a",
+ "inputs": {
+  "x": 0.35
+ },
+ "value": 4.789313713538819,
+ "value_at": {
+  "n_nodes": 800
+ },
+ "value_at_inputs": 4.787110284956531,
+ "interval": [
+  4.789313713538819,
+  4.789313713538819
+ ],
+ "units": "",
+ "route": "orbit-model",
+ "model": "atom/sfa",
+ "verdict": "marginal",
+ "certificates": [
+  {
+   "parameter": "n_nodes",
+   "schedule": [
+    200,
+    400,
+    800
+   ],
+   "observable": [
+    4.782884455024926,
+    4.787110284956531,
+    4.789313713538819
+   ],
+   "tolerance": 0.05,
+   "converged": true,
+   "note": ""
+  }
+ ],
+ "library_version": "3.1.3",
+ "created_utc": "2026-11-20T03:07:32Z",
+ "runtime_s": 3.6
+}

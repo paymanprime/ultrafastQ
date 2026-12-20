@@ -1,0 +1,22 @@
+# syntax=docker/dockerfile:1
+# The CUDA image: the locked validation environment with JAX and CuPy for CUDA 12 (requirements/cuda.txt) on the CUDA
+# runtime, for the GPU kernels of the 3D TDSE and the performance tracking (run with --gpus all).
+#   docker build -f docker/Dockerfile.cuda -t ultrafastq-cuda:local .
+ARG CUDA_IMAGE=nvidia/cuda:12.6.3-cudnn-runtime-ubuntu24.04
+
+FROM ${CUDA_IMAGE}
+LABEL org.opencontainers.image.source="https://github.com/paymanprime/ultrafastQ" \
+      org.opencontainers.image.description="ultrafastQ with JAX and CuPy for CUDA 12" \
+      org.opencontainers.image.licenses="MIT"
+ENV PIP_NO_CACHE_DIR=1 PYTHONDONTWRITEBYTECODE=1 DEBIAN_FRONTEND=noninteractive VIRTUAL_ENV=/opt/venv \
+    PATH=/opt/venv/bin:$PATH OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+RUN apt-get update && apt-get install -y --no-install-recommends python3.12 python3.12-venv \
+    && rm -rf /var/lib/apt/lists/* && python3.12 -m venv /opt/venv
+WORKDIR /src
+COPY . .
+RUN python -m pip install --require-hashes --no-deps -r requirements/cuda.txt \
+    && python -m pip install "build>=1.2" && python -m build --wheel --outdir /dist . \
+    && python -m pip install --no-deps /dist/*.whl && rm -rf /src /dist && ultrafastq version
+WORKDIR /work
+ENTRYPOINT ["ultrafastq"]
+CMD ["version"]

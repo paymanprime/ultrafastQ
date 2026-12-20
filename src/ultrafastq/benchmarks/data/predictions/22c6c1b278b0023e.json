@@ -1,0 +1,98 @@
+{
+ "id": "22c6c1b278b0023e",
+ "registration": {
+  "answer_provenance": {},
+  "budget": {
+   "contributions": [
+    {
+     "correlated_with": [],
+     "high": 0.0,
+     "kind": "definition",
+     "low": 0.652557,
+     "name": "breakdown criterion (definition range)",
+     "note": "the same mean intensity with breakdown at 3 n_c gives 0.431 and at 10 n_c 0.105"
+    },
+    {
+     "correlated_with": [],
+     "high": 0.00961129999999999,
+     "kind": "numerical",
+     "low": 0.00961129999999999,
+     "name": "field grid of the zone-averaged spectra",
+     "note": "the round's 40 fields against the grid refined between 0.28 and 0.62 V/A"
+    }
+   ]
+  },
+  "certificates": [
+   {
+    "converged": true,
+    "method": "driver_ensemble",
+    "note": "the split quadrature at breakdown (cluster round 8, R8-4)",
+    "observable": [
+     0.7579443,
+     0.7577844,
+     0.757779
+    ],
+    "parameter": "n_nodes",
+    "schedule": [
+     102,
+     390,
+     774
+    ],
+    "tolerance": 0.01
+   }
+  ],
+  "deadline": null,
+  "evidence": {},
+  "library_version": "2.16.0",
+  "model": null,
+  "notes": "zone-averaged spectra of cluster round 8 (R8-4; docs/round8_analysis.py); breakdown at n_c 0.2908 V/A; the k_perp = 0 line's certified answer is 0.756; four modes give 0.062. The round's merge used the total spectra (0.322), whose intraband part comes from the shots below breakdown",
+  "quantity": "share of the above-gap interband yield beyond breakdown",
+  "question": "solid_clamp_share",
+  "registered_utc": "2026-10-11T03:17:06+00:00",
+  "retroactive": null,
+  "route": "stated",
+  "scenario": {
+   "conditions": {
+    "breakdown": "carrier density at n_c (zone average, no dephasing)",
+    "photons_per_pulse": 1000000000000.0,
+    "quantity": "share of the above-gap interband yield (H9-H20) beyond breakdown",
+    "spectra": "zone average over 25 transverse k.p lines",
+    "x_over_breakdown_intensity": 0.2
+   },
+   "detector": null,
+   "driver": {
+    "cep": 0.0,
+    "kind": "bsv",
+    "mean_intensity_wcm2": 1000000000000.0,
+    "n_cycles": 8.0,
+    "omega_au": 0.014019507692307693,
+    "params": {
+     "n_modes": 1,
+     "statistics": "degenerate"
+    }
+   },
+   "label": "ZnO Gamma-M, 3.25 um, single-mode BSV at 0.2 I_bd (cluster round 8)",
+   "medium": null,
+   "schema": 1,
+   "target": {
+    "kind": "material",
+    "model": "sbe",
+    "params": {},
+    "species": "ZnO:Gamma-M"
+   }
+  },
+  "scenario_fingerprint": "6b7475085c5bd542a4b78dae0f37981f6332a6fd8d5698fbf3fbe15a7859af24",
+  "schema": 1,
+  "scoring": {
+   "k": 2.0,
+   "rule": "pull"
+  },
+  "target_experiment": "ZnO (Gamma-M) driven by single-mode bright squeezed vacuum at 3.25 um with a mean intensity of 0.2 of the breakdown intensity: the fraction of the above-gap harmonic yield (H9-H20) emitted in shots whose peak field exceeds the breakdown field, from shot-resolved spectra with a damage or plasma monitor",
+  "units": "",
+  "validity": null,
+  "value": 0.7579443,
+  "via_ask": false
+ },
+ "schema": 1,
+ "scores": []
+}

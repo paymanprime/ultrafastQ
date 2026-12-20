@@ -1,0 +1,22 @@
+name: Model request
+description: A physical model, observable or regime the library does not cover.
+labels: ["model request"]
+body:
+  - type: textarea
+    id: physics
+    attributes:
+      label: The physics
+      description: What should be computed, in which regime, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How it could be validated
+      description: Closed forms, limits, independent codes or measured data that a benchmark record could check it against.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References

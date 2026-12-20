@@ -1,0 +1,75 @@
+{
+ "machine": {
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "system": "Linux",
+  "python": "3.13.16",
+  "cpus": 2,
+  "numba_threads": 2
+ },
+ "quick": false,
+ "repeats": 3,
+ "kernels": {
+  "sfa_shot": {
+   "seconds": 0.07095,
+   "what": "one SFA shot with depletion, 8 cycles, 160 points per cycle"
+  },
+  "sfa_ensemble_loop": {
+   "seconds": 1.80937,
+   "what": "24 SFA shots one after the other"
+  },
+  "sfa_ensemble_batch_1": {
+   "seconds": 1.72681,
+   "what": "24 SFA shots batched, one thread"
+  },
+  "sfa_ensemble_batch": {
+   "seconds": 0.94815,
+   "what": "24 SFA shots batched, 2 threads",
+   "threads": 2
+  },
+  "sfa_ensemble_batch_reference": {
+   "seconds": 0.91483,
+   "what": "the 24 nodes of that ensemble and its mean-field shot, batched, 2 threads",
+   "threads": 2
+  },
+  "ensemble_layer": {
+   "seconds": 0.90607,
+   "what": "the 24-node BSV ensemble of the gas jet (run_experiment), batched, 2 threads",
+   "overhead": 0.03310121804770105,
+   "overhead_over_the_nodes": -0.04438733957937335,
+   "pairs": 9
+  },
+  "moyal_classical": {
+   "seconds": 5.2512,
+   "what": "the Wigner average of the H11-H21 intensities of the SFA gas jet over 64 samples of single-mode BSV (8 cycles)"
+  },
+  "moyal_first_correction": {
+   "seconds": 21.68102,
+   "what": "its first Moyal correction: the Laplacian at the same samples, one Richardson level and two on 1/8 of them",
+   "ratio": 4.129,
+   "target": 5.0,
+   "evaluations_per_sample": 4.5
+  },
+  "tdse1d_ensemble_loop": {
+   "seconds": 1.03113,
+   "what": "8 shots of the 1D TDSE atom (512 points) one after the other"
+  },
+  "tdse1d_ensemble_batch": {
+   "seconds": 0.48994,
+   "what": "8 shots of the 1D TDSE atom batched"
+  },
+  "pmap_serial": {
+   "seconds": 0.16986,
+   "what": "4 SFA shots, parallel.map serial"
+  },
+  "pmap_processes": {
+   "seconds": 1.89117,
+   "what": "4 SFA shots, parallel.map on 2 processes",
+   "jobs": 2
+  },
+  "gaussian_core": {
+   "seconds": 0.00083,
+   "what": "symplectic eigenvalues of a 64-mode Gaussian state"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "c8": [
+  {
+   "bloch_messiah_residual": 1.0266856963663523e-14,
+   "bogoliubov": 4.7997876561285447e-14,
+   "modes": 3,
+   "moments_vs_gaussian_multimode": 1.7486012637846216e-15,
+   "symplectic": 6.747593057999179e-15
+  },
+  {
+   "bloch_messiah_residual": 1.3203327438717505e-13,
+   "bogoliubov": 3.959912008905427e-13,
+   "modes": 5,
+   "moments_vs_gaussian_multimode": 2.9753977059954195e-14,
+   "symplectic": 5.950795411990839e-14
+  },
+  {
+   "bloch_messiah_residual": 7.058104101943796e-13,
+   "bogoliubov": 6.069012407440101e-13,
+   "modes": 8,
+   "moments_vs_gaussian_multimode": 6.250555628639631e-14,
+   "symplectic": 1.2523315717771766e-13
+  }
+ ],
+ "c9": {
+  "fock_space": [
+   40,
+   28
+  ],
+  "n2_signal_exact": 2.2982554784465097,
+  "n_pump_exact": 3.6259031351249007,
+  "n_signal_exact": 0.7481937297501694,
+  "pump_amplitude": 2.0,
+  "runs": [
+   {
+    "edge_weight": 1.632738441231021e-08,
+    "n2_signal_rel": 9.252052268289327e-07,
+    "n_max": 12,
+    "n_pump_rel": 6.387761962524325e-10,
+    "n_signal_rel": 9.564361401561539e-08,
+    "supermodes": 2
+   },
+   {
+    "edge_weight": 3.457209609520473e-10,
+    "n2_signal_rel": 1.4594140844165612e-08,
+    "n_max": 16,
+    "n_pump_rel": 6.23353298379447e-10,
+    "n_signal_rel": 1.92136827607993e-08,
+    "supermodes": 2
+   },
+   {
+    "edge_weight": 1.0286911675643646e-11,
+    "n2_signal_rel": 5.186721693271999e-08,
+    "n_max": 20,
+    "n_pump_rel": 6.258668908594731e-10,
+    "n_signal_rel": 2.211968753967252e-08,
+    "supermodes": 2
+   },
+   {
+    "edge_weight": 0.0,
+    "n2_signal_rel": 0.08585249241808919,
+    "n_max": 24,
+    "n_pump_rel": 0.0016966390636110875,
+    "n_signal_rel": 0.016444534765812827,
+    "supermodes": 1
+   }
+  ],
+  "t": 0.4
+ },
+ "compression": [
+  {
+   "compression": 0.3333333333333333,
+   "converged": true,
+   "edge_weight": 2.3225604819790568e-28,
+   "frame_dim": 121,
+   "lab_dim": 363,
+   "pump_amplitude": 10.0,
+   "pump_photons": 99.9797333379228,
+   "signal_photons": 0.04053332415435805
+  },
+  {
+   "compression": 0.04189750692520776,
+   "converged": true,
+   "edge_weight": 4.218713910145331e-22,
+   "frame_dim": 121,
+   "lab_dim": 2888,
+   "pump_amplitude": 30.0,
+   "pump_photons": 899.7973571261023,
+   "signal_photons": 0.40528574779397164
+  },
+  {
+   "compression": 0.0007724225981487392,
+   "converged": true,
+   "edge_weight": 1.2168755152920008e-10,
+   "frame_dim": 121,
+   "lab_dim": 156650,
+   "pump_amplitude": 100.0,
+   "pump_photons": 9993.427871656591,
+   "signal_photons": 13.144256687097755
+  }
+ ],
+ "phase_space": {
+  "exact": 0.7481937297501694,
+  "positive_p": 0.739642581531492,
+  "positive_p_err": 0.009272877154949255,
+  "positive_p_finite": 1.0,
+  "truncated_wigner": 0.8013968189863043
+ },
+ "tdvp": {
+  "bins": 4,
+  "fidelity_defect": 5.81756864903582e-14,
+  "n_signal_max_dev": 1.7507495453372712e-11,
+  "truncated_discarded": 0.000991915062990578,
+  "truncated_max_bond": 3
+ }
+}

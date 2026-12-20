@@ -1,0 +1,11 @@
+{
+ "converted_by": "ultrafastq.expdata.uqdata",
+ "date": "2026-10-11",
+ "script": "ultrafastq.expdata.uqdata.from_heimerl_moments",
+ "source_files": [
+  {
+   "name": "heimerl2024_moments.json",
+   "sha256": "d5955507e7330f92df0d963a7c30eacd5c2eeb40005d4cdbe197fdbbfdd40db8"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "name": "hydrogen_1600nm_8c_ppt_exact",
+ "base_model": "ppt_exact",
+ "ionization_potential": 0.5,
+ "omega": 0.0285,
+ "n_cycles": 8.0,
+ "envelope": "sin2 (field)",
+ "log_knots": [
+  -3.9049159456101648,
+  -3.5569821460249975,
+  -3.2090483464398307,
+  -2.8611145468546635,
+  -2.5131807472694963,
+  -2.1652469476843295
+ ],
+ "log_k": [
+  0.25376747786965886,
+  0.18097537934946936,
+  0.11138456743959403,
+  0.028618458274727532,
+  -0.012292152199098365,
+  -0.07496780864715619
+ ],
+ "domain": {
+  "F_env_au": [
+   0.02014264749808035,
+   0.11472160086527172
+  ],
+  "omega_au": 0.0285,
+  "wavelength_nm": 1598.7157894736843,
+  "n_cycles": 8.0,
+  "pulse": "sin^2 field envelope",
+  "intensity_wcm2": [
+   56955000000000.0,
+   461880000000000.0
+  ]
+ },
+ "parent": "atoms/3d-sae",
+ "metrics": {
+  "rms_lnY": 0.011375900947038615,
+  "n_points": 9,
+  "max_rel_depletion_error_0p5_2_Isat": 0.00781329609912329,
+  "I_sat_model": 370758881801652.6,
+  "I_sat_parent": 367404189077087.2,
+  "I_sat_rel_error": 0.009130796066839642,
+  "I_sat_base": 365422741874590.1,
+  "I_sat_base_rel_error": -0.005393099102855681,
+  "K_range": [
+   0.9277733521271775,
+   1.2888720781413294
+  ],
+  "cv_max_rel_depletion_error_0p5_2_Isat": 0.009690104793272258
+ },
+ "residuals": [
+  {
+   "I": 56955000000000.0,
+   "D_parent": 0.00047498408925328306,
+   "D_model": 0.0004770448592230636
+  },
+  {
+   "I": 73987000000000.0,
+   "D_parent": 0.00271223132928744,
+   "D_model": 0.002678952206766394
+  },
+  {
+   "I": 96112000000000.0,
+   "D_parent": 0.012100409256547318,
+   "D_model": 0.01212972085306907
+  },
+  {
+   "I": 124850000000000.0,
+   "D_parent": 0.045453973689121074,
+   "D_model": 0.045718196785154874
+  },
+  {
+   "I": 162190000000000.0,
+   "D_parent": 0.13974989021326445,
+   "D_model": 0.14015626840070472
+  },
+  {
+   "I": 210690000000000.0,
+   "D_parent": 0.3369561922774922,
+   "D_model": 0.33958893078018937
+  },
+  {
+   "I": 273700000000000.0,
+   "D_parent": 0.6296549245221387,
+   "D_model": 0.6279425689160767
+  },
+  {
+   "I": 355550000000000.0,
+   "D_parent": 0.8793329836822095,
+   "D_model": 0.8730948135670336
+  },
+  {
+   "I": 461880000000000.0,
+   "D_parent": 0.9814532664377247,
+   "D_model": 0.9825855174471038
+  }
+ ],
+ "provenance": {
+  "source": "the native 3D TDSE runs (Princeton Della; ultrafastq 2.8.2; returned 2026-10-09)",
+  "parent": "the native 3D TDSE (ultrafastq.tdse3d, FE-DVR, length gauge), hydrogen",
+  "parent_data": "docs/long_runs/2026-10-09_native_tdse3d/data/summary_round7.json",
+  "sha256": "1d383862d175f87387adcb8e9126fda42009f31c709ca1a1d36fd3be9e7c147e",
+  "fit": "strong_field.calibrate_rates (docs/long_runs/2026-10-09_native_tdse3d/analysis.py); I_sat of the parent curve from strong_field.calibration.saturation_from_curve",
+  "library": "2.15.0",
+  "date": "2026-10-10"
+ }
+}

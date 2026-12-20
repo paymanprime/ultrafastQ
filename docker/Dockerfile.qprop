@@ -1,0 +1,25 @@
+# syntax=docker/dockerfile:1
+# Qprop 3.2 with the library's drivers, for the independent-code workflows. The
+# Qprop tarball is not redistributed: download qprop_v3.2.tar.gz from www.qprop.de into docker/qprop/; the build
+# verifies its SHA-256 (the one recorded in benchmarks/data/external/references.json) and builds the drivers of
+# docs/long_runs/qprop (ati: tSURFF photoelectron spectra; uq: the harmonic runs).
+#   docker build -f docker/Dockerfile.qprop -t ultrafastq-qprop:local .
+ARG BASE_IMAGE=debian:bookworm-slim
+
+FROM ${BASE_IMAGE}
+ARG QPROP_SHA256=441b3f0b8cf0c4160cab0668ca1509f2fd666d0e4b832620bad7d4b5b8e785df
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends g++ make libgsl-dev ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /opt
+COPY docker/qprop/qprop_v3.2.tar.gz /opt/
+# the Qprop library (lib/x86_64/libqprop.a) from the sources of src/base, as the drivers' Makefiles link it; this image is
+# not built in the development environment of the library (no registry access): the photoelectron and bunching runs
+# validated it (docker/README.md)
+RUN echo "${QPROP_SHA256}  qprop_v3.2.tar.gz" | sha256sum -c - && tar xzf qprop_v3.2.tar.gz && rm qprop_v3.2.tar.gz \
+    && mkdir -p qprop_v3.2/lib/x86_64 && cd qprop_v3.2/src/base \
+    && for f in *.cc; do g++ -O3 -std=c++11 -I. -c "$f" -o "${f%.cc}.o"; done \
+    && ar rcs ../../lib/x86_64/libqprop.a *.o
+COPY docs/long_runs/qprop /opt/drivers
+RUN make -C /opt/drivers/ati QP=/opt/qprop_v3.2 && make -C /opt/drivers/uq QP=/opt/qprop_v3.2
+WORKDIR /work

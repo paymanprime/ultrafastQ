@@ -1,0 +1,860 @@
+{
+ "pa1/agreement.json": {
+  "batch_backends": [
+   "jax:gpu",
+   "jax:cpu"
+  ],
+  "batch_relative_difference": 1.155896413459433e-13,
+  "device": "gpu",
+  "device_kind": "NVIDIA A100 80GB PCIe MIG 3g.40gb",
+  "jax": "0.11.2",
+  "krylov_relative_difference": 3.8504815898098505e-14
+ },
+ "pa1/engine_harness_gpu.json": {
+  "backend": "numpy",
+  "engines": {
+   "continuum_solve": {
+    "asymptotic_exponent": 0.774,
+    "exponent": 0.532,
+    "peak_mb": [
+     0.384,
+     0.707,
+     1.354,
+     2.648
+    ],
+    "seconds": [
+     0.001004,
+     0.001195,
+     0.001761,
+     0.003011
+    ],
+    "sizes": [
+     60,
+     120,
+     240,
+     480
+    ],
+    "what": "one scattering state (K6: banded solve and Coulomb matching) against the radius of the grid (a.u.)"
+   },
+   "fano_kernel": {
+    "asymptotic_exponent": 0.062,
+    "exponent": 0.039,
+    "peak_mb": [
+     0.111,
+     0.114,
+     0.118
+    ],
+    "seconds": [
+     0.015952,
+     0.016166,
+     0.016507
+    ],
+    "sizes": [
+     3,
+     5,
+     7
+    ],
+    "what": "the transient-absorption kernel with a resonance (P4), 1 tooth, 1 delay, against n_max"
+   },
+   "kernel_source": {
+    "asymptotic_exponent": 1.989,
+    "exponent": 1.896,
+    "peak_mb": [
+     0.794,
+     1.499,
+     3.289,
+     11.43
+    ],
+    "seconds": [
+     0.017048,
+     0.057489,
+     0.219399,
+     0.871073
+    ],
+    "sizes": [
+     50,
+     100,
+     200,
+     400
+    ],
+    "what": "the connected dipole kernel (P2) of the 1D atom (256 points) against the number of source times"
+   },
+   "krylov_fixed_jax": {
+    "asymptotic_exponent": 1.009,
+    "exponent": 0.486,
+    "peak_mb": [
+     0.001,
+     0.001,
+     0.001,
+     0.001
+    ],
+    "seconds": [
+     0.001047,
+     0.001241,
+     0.003138,
+     0.032029
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one fixed-size Krylov exponential (K2, m = 20) under jax.jit against the dimension"
+   },
+   "lanczos_expm": {
+    "asymptotic_exponent": 1.133,
+    "exponent": 1.017,
+    "peak_mb": [
+     0.935,
+     9.465,
+     96.136,
+     961.309
+    ],
+    "seconds": [
+     0.002203,
+     0.010251,
+     0.159167,
+     2.161838
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one Krylov exponential (K2, tolerance 1e-10) of a random tridiagonal matrix against its dimension"
+   },
+   "tdse1d_cfm4_step": {
+    "asymptotic_exponent": 0.532,
+    "exponent": 0.262,
+    "peak_mb": [
+     0.255,
+     0.487,
+     0.936,
+     1.897
+    ],
+    "seconds": [
+     0.11552,
+     0.117184,
+     0.138469,
+     0.200151
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "what": "the 1D TDSE, CFM4 with Lanczos exponentials (K2), two steps of 0.27 a.u. against the grid points"
+   },
+   "tdse1d_split_step": {
+    "asymptotic_exponent": 0.898,
+    "exponent": 0.687,
+    "peak_mb": [
+     0.029,
+     0.056,
+     0.111,
+     0.22,
+     0.439
+    ],
+    "seconds": [
+     0.004504,
+     0.00623,
+     0.009134,
+     0.016205,
+     0.030197
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048,
+     4096
+    ],
+    "what": "the 1D TDSE, split operator, two field intervals (11 sub-steps of 0.05 a.u.) against the grid points"
+   },
+   "tdse3d_batch_jax": {
+    "asymptotic_exponent": 0.656,
+    "exponent": 0.355,
+    "peak_mb": [
+     0.388,
+     0.493,
+     1.235,
+     4.201
+    ],
+    "seconds": [
+     0.272095,
+     0.307555,
+     0.485986,
+     1.206269
+    ],
+    "sizes": [
+     1,
+     4,
+     16,
+     64
+    ],
+    "what": "the batched 3D TDSE on JAX (l_max 8, 30 a.u.), one cycle at 0.114 a.u., against the pulses in the batch"
+   }
+  },
+  "jax_device": {
+   "jax": "0.11.2",
+   "kind": "NVIDIA A100 80GB PCIe MIG 3g.40gb",
+   "platform": "gpu"
+  },
+  "machine": {
+   "cpus": 48,
+   "machine": "x86_64",
+   "numba_threads": 1,
+   "processor": "x86_64",
+   "python": "3.12.7",
+   "system": "Linux"
+  },
+  "node": {
+   "hostname": "node-1",
+   "platform_flag": "default",
+   "slurm_job": "15513023"
+  },
+  "quick": false,
+  "repeats": 3
+ },
+ "pa1/engine_harness_gpunode_cpu.json": {
+  "backend": "numpy",
+  "engines": {
+   "continuum_solve": {
+    "asymptotic_exponent": 0.679,
+    "exponent": 0.512,
+    "peak_mb": [
+     0.384,
+     0.707,
+     1.354,
+     2.648
+    ],
+    "seconds": [
+     0.000995,
+     0.001211,
+     0.001782,
+     0.002852
+    ],
+    "sizes": [
+     60,
+     120,
+     240,
+     480
+    ],
+    "what": "one scattering state (K6: banded solve and Coulomb matching) against the radius of the grid (a.u.)"
+   },
+   "fano_kernel": {
+    "asymptotic_exponent": 0.051,
+    "exponent": 0.042,
+    "peak_mb": [
+     0.111,
+     0.114,
+     0.118
+    ],
+    "seconds": [
+     0.015831,
+     0.016128,
+     0.016406
+    ],
+    "sizes": [
+     3,
+     5,
+     7
+    ],
+    "what": "the transient-absorption kernel with a resonance (P4), 1 tooth, 1 delay, against n_max"
+   },
+   "kernel_source": {
+    "asymptotic_exponent": 2.002,
+    "exponent": 1.9,
+    "peak_mb": [
+     0.794,
+     1.499,
+     3.289,
+     11.43
+    ],
+    "seconds": [
+     0.017094,
+     0.056682,
+     0.219079,
+     0.877467
+    ],
+    "sizes": [
+     50,
+     100,
+     200,
+     400
+    ],
+    "what": "the connected dipole kernel (P2) of the 1D atom (256 points) against the number of source times"
+   },
+   "krylov_fixed_jax": {
+    "asymptotic_exponent": 1.021,
+    "exponent": 0.983,
+    "peak_mb": [
+     0.001,
+     0.001,
+     0.001,
+     0.001
+    ],
+    "seconds": [
+     0.001427,
+     0.012408,
+     0.120489,
+     1.26404
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one fixed-size Krylov exponential (K2, m = 20) under jax.jit against the dimension"
+   },
+   "lanczos_expm": {
+    "asymptotic_exponent": 1.127,
+    "exponent": 1.019,
+    "peak_mb": [
+     0.935,
+     9.465,
+     96.136,
+     961.309
+    ],
+    "seconds": [
+     0.00218,
+     0.010871,
+     0.164359,
+     2.202958
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one Krylov exponential (K2, tolerance 1e-10) of a random tridiagonal matrix against its dimension"
+   },
+   "tdse1d_cfm4_step": {
+    "asymptotic_exponent": 0.534,
+    "exponent": 0.259,
+    "peak_mb": [
+     0.255,
+     0.487,
+     0.936,
+     1.897
+    ],
+    "seconds": [
+     0.114844,
+     0.115065,
+     0.136291,
+     0.197332
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "what": "the 1D TDSE, CFM4 with Lanczos exponentials (K2), two steps of 0.27 a.u. against the grid points"
+   },
+   "tdse1d_split_step": {
+    "asymptotic_exponent": 0.862,
+    "exponent": 0.692,
+    "peak_mb": [
+     0.029,
+     0.056,
+     0.111,
+     0.22,
+     0.439
+    ],
+    "seconds": [
+     0.004412,
+     0.006183,
+     0.009438,
+     0.016385,
+     0.029782
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048,
+     4096
+    ],
+    "what": "the 1D TDSE, split operator, two field intervals (11 sub-steps of 0.05 a.u.) against the grid points"
+   },
+   "tdse3d_batch_jax": {
+    "asymptotic_exponent": 0.979,
+    "exponent": 0.972,
+    "peak_mb": [
+     0.388,
+     0.493,
+     1.235,
+     4.202
+    ],
+    "seconds": [
+     0.24794,
+     0.986724,
+     3.681603,
+     14.295693
+    ],
+    "sizes": [
+     1,
+     4,
+     16,
+     64
+    ],
+    "what": "the batched 3D TDSE on JAX (l_max 8, 30 a.u.), one cycle at 0.114 a.u., against the pulses in the batch"
+   }
+  },
+  "jax_device": {
+   "jax": "0.11.2",
+   "kind": "cpu",
+   "platform": "cpu"
+  },
+  "machine": {
+   "cpus": 48,
+   "machine": "x86_64",
+   "numba_threads": 1,
+   "processor": "x86_64",
+   "python": "3.12.7",
+   "system": "Linux"
+  },
+  "node": {
+   "hostname": "node-1",
+   "platform_flag": "cpu",
+   "slurm_job": "15513023"
+  },
+  "quick": false,
+  "repeats": 3
+ },
+ "pa1_fullgpu/agreement.json": {
+  "batch_backends": [
+   "jax:gpu",
+   "jax:cpu"
+  ],
+  "batch_relative_difference": 1.155896413459433e-13,
+  "device": "gpu",
+  "device_kind": "NVIDIA A100 80GB PCIe",
+  "jax": "0.11.2",
+  "krylov_relative_difference": 2.887312493473888e-14
+ },
+ "pa1_fullgpu/engine_harness_gpu.json": {
+  "backend": "numpy",
+  "engines": {
+   "continuum_solve": {
+    "asymptotic_exponent": 0.875,
+    "exponent": 0.553,
+    "peak_mb": [
+     0.384,
+     0.707,
+     1.354,
+     2.648
+    ],
+    "seconds": [
+     0.000967,
+     0.001162,
+     0.001674,
+     0.003071
+    ],
+    "sizes": [
+     60,
+     120,
+     240,
+     480
+    ],
+    "what": "one scattering state (K6: banded solve and Coulomb matching) against the radius of the grid (a.u.)"
+   },
+   "fano_kernel": {
+    "asymptotic_exponent": 0.062,
+    "exponent": 0.034,
+    "peak_mb": [
+     0.111,
+     0.114,
+     0.118
+    ],
+    "seconds": [
+     0.015924,
+     0.01607,
+     0.016407
+    ],
+    "sizes": [
+     3,
+     5,
+     7
+    ],
+    "what": "the transient-absorption kernel with a resonance (P4), 1 tooth, 1 delay, against n_max"
+   },
+   "kernel_source": {
+    "asymptotic_exponent": 1.986,
+    "exponent": 1.916,
+    "peak_mb": [
+     0.794,
+     1.499,
+     3.289,
+     11.43
+    ],
+    "seconds": [
+     0.016829,
+     0.057727,
+     0.225602,
+     0.893728
+    ],
+    "sizes": [
+     50,
+     100,
+     200,
+     400
+    ],
+    "what": "the connected dipole kernel (P2) of the 1D atom (256 points) against the number of source times"
+   },
+   "krylov_fixed_jax": {
+    "asymptotic_exponent": 0.853,
+    "exponent": 0.384,
+    "peak_mb": [
+     0.001,
+     0.001,
+     0.001,
+     0.001
+    ],
+    "seconds": [
+     0.001066,
+     0.001184,
+     0.002283,
+     0.016263
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one fixed-size Krylov exponential (K2, m = 20) under jax.jit against the dimension"
+   },
+   "lanczos_expm": {
+    "asymptotic_exponent": 1.135,
+    "exponent": 1.008,
+    "peak_mb": [
+     0.935,
+     9.465,
+     96.136,
+     961.309
+    ],
+    "seconds": [
+     0.002207,
+     0.011,
+     0.15409,
+     2.102381
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one Krylov exponential (K2, tolerance 1e-10) of a random tridiagonal matrix against its dimension"
+   },
+   "tdse1d_cfm4_step": {
+    "asymptotic_exponent": 0.53,
+    "exponent": 0.262,
+    "peak_mb": [
+     0.255,
+     0.487,
+     0.936,
+     1.897
+    ],
+    "seconds": [
+     0.112587,
+     0.117904,
+     0.136106,
+     0.196525
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "what": "the 1D TDSE, CFM4 with Lanczos exponentials (K2), two steps of 0.27 a.u. against the grid points"
+   },
+   "tdse1d_split_step": {
+    "asymptotic_exponent": 0.883,
+    "exponent": 0.696,
+    "peak_mb": [
+     0.029,
+     0.056,
+     0.111,
+     0.22,
+     0.439
+    ],
+    "seconds": [
+     0.004355,
+     0.006126,
+     0.00947,
+     0.016193,
+     0.029854
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048,
+     4096
+    ],
+    "what": "the 1D TDSE, split operator, two field intervals (11 sub-steps of 0.05 a.u.) against the grid points"
+   },
+   "tdse3d_batch_jax": {
+    "asymptotic_exponent": 0.58,
+    "exponent": 0.305,
+    "peak_mb": [
+     0.387,
+     0.493,
+     1.235,
+     4.201
+    ],
+    "seconds": [
+     0.30654,
+     0.340495,
+     0.49606,
+     1.107968
+    ],
+    "sizes": [
+     1,
+     4,
+     16,
+     64
+    ],
+    "what": "the batched 3D TDSE on JAX (l_max 8, 30 a.u.), one cycle at 0.114 a.u., against the pulses in the batch"
+   }
+  },
+  "jax_device": {
+   "jax": "0.11.2",
+   "kind": "NVIDIA A100 80GB PCIe",
+   "platform": "gpu"
+  },
+  "machine": {
+   "cpus": 48,
+   "machine": "x86_64",
+   "numba_threads": 1,
+   "processor": "x86_64",
+   "python": "3.12.7",
+   "system": "Linux"
+  },
+  "node": {
+   "hostname": "node-2",
+   "platform_flag": "default",
+   "slurm_job": "15535864"
+  },
+  "quick": false,
+  "repeats": 3
+ },
+ "pa1_fullgpu/engine_harness_gpunode_cpu.json": {
+  "backend": "numpy",
+  "engines": {
+   "continuum_solve": {
+    "asymptotic_exponent": 0.751,
+    "exponent": 0.53,
+    "peak_mb": [
+     0.384,
+     0.707,
+     1.354,
+     2.648
+    ],
+    "seconds": [
+     0.000973,
+     0.001167,
+     0.001727,
+     0.002908
+    ],
+    "sizes": [
+     60,
+     120,
+     240,
+     480
+    ],
+    "what": "one scattering state (K6: banded solve and Coulomb matching) against the radius of the grid (a.u.)"
+   },
+   "fano_kernel": {
+    "asymptotic_exponent": 0.061,
+    "exponent": 0.038,
+    "peak_mb": [
+     0.111,
+     0.114,
+     0.118
+    ],
+    "seconds": [
+     0.01565,
+     0.015846,
+     0.016175
+    ],
+    "sizes": [
+     3,
+     5,
+     7
+    ],
+    "what": "the transient-absorption kernel with a resonance (P4), 1 tooth, 1 delay, against n_max"
+   },
+   "kernel_source": {
+    "asymptotic_exponent": 1.997,
+    "exponent": 1.916,
+    "peak_mb": [
+     0.794,
+     1.499,
+     3.289,
+     11.43
+    ],
+    "seconds": [
+     0.016828,
+     0.057812,
+     0.224366,
+     0.895788
+    ],
+    "sizes": [
+     50,
+     100,
+     200,
+     400
+    ],
+    "what": "the connected dipole kernel (P2) of the 1D atom (256 points) against the number of source times"
+   },
+   "krylov_fixed_jax": {
+    "asymptotic_exponent": 1.037,
+    "exponent": 0.984,
+    "peak_mb": [
+     0.001,
+     0.001,
+     0.001,
+     0.001
+    ],
+    "seconds": [
+     0.001346,
+     0.011485,
+     0.110573,
+     1.204405
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one fixed-size Krylov exponential (K2, m = 20) under jax.jit against the dimension"
+   },
+   "lanczos_expm": {
+    "asymptotic_exponent": 1.135,
+    "exponent": 1.014,
+    "peak_mb": [
+     0.935,
+     9.465,
+     96.136,
+     961.309
+    ],
+    "seconds": [
+     0.002147,
+     0.010732,
+     0.15467,
+     2.111401
+    ],
+    "sizes": [
+     1000,
+     10000,
+     100000,
+     1000000
+    ],
+    "what": "one Krylov exponential (K2, tolerance 1e-10) of a random tridiagonal matrix against its dimension"
+   },
+   "tdse1d_cfm4_step": {
+    "asymptotic_exponent": 0.538,
+    "exponent": 0.26,
+    "peak_mb": [
+     0.255,
+     0.487,
+     0.936,
+     1.897
+    ],
+    "seconds": [
+     0.113919,
+     0.117427,
+     0.136276,
+     0.197829
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "what": "the 1D TDSE, CFM4 with Lanczos exponentials (K2), two steps of 0.27 a.u. against the grid points"
+   },
+   "tdse1d_split_step": {
+    "asymptotic_exponent": 0.88,
+    "exponent": 0.693,
+    "peak_mb": [
+     0.029,
+     0.056,
+     0.111,
+     0.22,
+     0.439
+    ],
+    "seconds": [
+     0.004433,
+     0.006235,
+     0.009464,
+     0.016391,
+     0.030165
+    ],
+    "sizes": [
+     256,
+     512,
+     1024,
+     2048,
+     4096
+    ],
+    "what": "the 1D TDSE, split operator, two field intervals (11 sub-steps of 0.05 a.u.) against the grid points"
+   },
+   "tdse3d_batch_jax": {
+    "asymptotic_exponent": 0.965,
+    "exponent": 0.966,
+    "peak_mb": [
+     0.388,
+     0.493,
+     1.235,
+     4.202
+    ],
+    "seconds": [
+     0.246187,
+     0.977601,
+     3.622155,
+     13.806358
+    ],
+    "sizes": [
+     1,
+     4,
+     16,
+     64
+    ],
+    "what": "the batched 3D TDSE on JAX (l_max 8, 30 a.u.), one cycle at 0.114 a.u., against the pulses in the batch"
+   }
+  },
+  "jax_device": {
+   "jax": "0.11.2",
+   "kind": "cpu",
+   "platform": "cpu"
+  },
+  "machine": {
+   "cpus": 48,
+   "machine": "x86_64",
+   "numba_threads": 1,
+   "processor": "x86_64",
+   "python": "3.12.7",
+   "system": "Linux"
+  },
+  "node": {
+   "hostname": "node-2",
+   "platform_flag": "cpu",
+   "slurm_job": "15535864"
+  },
+  "quick": false,
+  "repeats": 3
+ }
+}

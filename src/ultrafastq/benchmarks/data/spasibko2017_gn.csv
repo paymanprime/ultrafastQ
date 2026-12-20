@@ -1,0 +1,8 @@
+# Spasibko, Kopylov, Krutyanskiy, Murzina, Leuchs, Chekhova, Phys. Rev. Lett. 119, 223603 (2017);
+# arXiv:1705.07159. Measured normalized correlation functions g^(n) of the bright squeezed vacuum
+# pump under narrowband (2.5-4.5 nm) filtering, transcribed from the Methods section
+# ("g^(2) = 2.97 +- 0.06, g^(3) = 14.8 +- 0.6, g^(4) = 108 +- 9").
+# columns: n, g_n, g_n_err
+2,2.97,0.06
+3,14.8,0.6
+4,108,9

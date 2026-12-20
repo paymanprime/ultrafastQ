@@ -1,0 +1,120 @@
+number = 10
+title = "Atoms and molecules"
+summary = "The ab initio engines for atoms and molecules in strong fields: the native 3D TDSE of one active electron (hydrogen, the Tong-Lin noble gases, gauges, absorbers, batches, nondipole terms) and the many-electron core (Hartree-Fock, TDCIS, circular-field TDCIS, TD-CASSCF, molecular tools, vibronic dynamics), ending with the certified two-centre minimum of H2+."
+
+[[notebooks]]
+file = "01_hydrogen_ground_state"
+title = "The 3D TDSE of hydrogen: partial waves, the ground state and its convergence"
+summary = "The Numerov grid of Qprop and the FE-DVR basis, hydrogen's bound states against -1/(2n^2), the convergence orders, a field-free run that keeps the ground state."
+budget_s = 30
+figures = ["mechanism:orbitals@1"]
+
+[[notebooks]]
+file = "02_hhg_in_3d"
+title = "High-harmonic generation in 3D"
+summary = "Hydrogen at 800 nm and 1e14 W/cm^2 through the medium TDSEAtom3D: the harmonic spectrum, its cutoff against Ip + 3.17 Up, the depletion against the stored Qprop row."
+budget_s = 100
+figures = ["setup:coherent_driver>tdse_atom_3d@1", "mechanism:three_step@1", "result:spectrum@3"]
+
+[[notebooks]]
+file = "03_photoelectrons_in_3d"
+title = "Photoelectrons in 3D: rates, tSURFF and above-threshold ionization"
+summary = "Continuum states and Stobbe's cross-section, the one-photon rate of the TDSE, the tSURFF spectrum (peak, yield, beta = 2) and a 400-nm ATI comb."
+budget_s = 90
+figures = ["setup:flat_top_pulse>tdse_atom_3d>tsurff_sphere_r_32_a_u@0", "mechanism:orbitals@1"]
+
+[[notebooks]]
+file = "04_noble_gases_sae"
+title = "Noble gases in the single-active-electron approximation"
+summary = "Tong-Lin potentials of He, Ne and Ar (and Xe, of that form), their valence levels, why krypton is refused, and the closed 3p shell of argon in a strong field."
+budget_s = 100
+figures = [
+    "setup:coherent_driver>tdse_atom_3d@0",
+    "mechanism:orbitals@2",
+    "mechanism:orbitals@4",
+    "mechanism:hf_orbitals@4",
+    "result:spectrum@5",
+]
+
+[[notebooks]]
+file = "05_gauges_absorbers_batches"
+title = "Gauges, absorbers and the batched solver"
+summary = "Length and velocity gauges and the velocity kernel, irECS against a large box, batches on numba and in the numpy namespace (run_batch_xp), checkpoints and the run store."
+budget_s = 90
+figures = ["card:TDSE3D@1"]
+
+[[notebooks]]
+file = "06_nondipole_photon_momentum"
+title = "Beyond the dipole approximation: the photon's momentum"
+summary = "The first-order magnetic and quadrupole terms of NondipoleAtom: the photon-momentum identity P_e + P_ion = W/c against the partial waves and the 1/c^2 law of the m = +-1 channels."
+budget_s = 45
+figures = ["setup:polarized_pulse>atom_beyond_the_dipole_approximation@1", "mechanism:nondipole_momentum@4"]
+
+[[notebooks]]
+file = "07_atomic_hartree_fock"
+title = "Atomic Hartree-Fock on the FE-DVR grid"
+summary = "Closed-shell Hartree-Fock of He, Ne, Ar, Kr and Xe against the Hartree-Fock limit, the virial theorem, Koopmans' ionization energies, shell structure and the exact Poisson solver."
+budget_s = 30
+figures = ["mechanism:hf_orbitals@1"]
+
+[[notebooks]]
+file = "08_tdcis_giant_resonance"
+title = "TDCIS: channel coupling, gauges and xenon's giant resonance"
+summary = "The one-electron identity, cross-sections in the length and velocity forms, irECS against the CAP for neon, and xenon's 4d giant resonance, which needs the interchannel coupling."
+budget_s = 100
+figures = ["mechanism:tdcis_channels@0"]
+
+[[notebooks]]
+file = "09_circular_fields_bell_test"
+title = "Circular fields and a Bell test in argon"
+summary = "VectorTDCIS in fields of any polarization (against TDCIS and the 3D TDSE) and the ion-photoelectron spin entanglement of argon in a circular pulse: negativity and the CHSH value."
+budget_s = 90
+figures = ["setup:polarized_pulse>tdcis_atom_vector_field>ion_and_spin@0", "mechanism:tdcis_channels@2"]
+
+[[notebooks]]
+file = "10_ionic_coherence_krypton"
+title = "Ionic coherence of Kr+ by attosecond transient absorption"
+summary = "The 3d -> 4p^-1 lines of Kr+ beat with h/Delta E = 6.2 fs; their depths give the degree of coherence g, here from a TDCIS ion against the measured 0.63."
+budget_s = 100
+figures = ["setup:pulse>xuv_probe_delayed>tdcis_atom>xuv_absorption@1", "mechanism:tdcis_channels@3"]
+
+[[notebooks]]
+file = "11_tdcasscf"
+title = "TD-CASSCF: correlation, the norm balance and checkpoints"
+summary = "The CAS ladder of helium toward the exact energy and polarizability, the identities with TDCIS and TDHF (cell tdcasscf-singles-tdcis), the norm balance with an absorber, a run resumed from its checkpoint."
+budget_s = 100
+figures = ["mechanism:hf_orbitals@0"]
+
+[[notebooks]]
+file = "12_h2plus_partial_waves"
+title = "H2+ in the partial-wave TDSE"
+summary = "Two-centre multipoles, H2+ energies against the exact values and PySCF, the split propagator's order, and tilted molecules with every m."
+budget_s = 45
+figures = ["scenario:aligned H2+ at R = 2@1", "mechanism:two_centre@4"]
+
+[[notebooks]]
+file = "13_molecules_pyscf"
+title = "Molecules through PySCF: Dyson orbitals, orientation averaging, dichroism and channels"
+summary = "Dyson orbitals and their sum rule, plane-wave dipoles and two-centre zeros, Lebedev orientation averages, photoelectron and electronic circular dichroism, molecular channels and their limits."
+budget_s = 45
+figures = ["setup:circular_photon>h_o_homo>cdad_and_pecd_analysis@1", "mechanism:two_centre@2"]
+
+[[notebooks]]
+file = "14_vibronic_silane"
+title = "Vibronic dynamics of silane: decoherence and revival of the B-C coherence"
+summary = "The vibronic-coupling model of SiH4's B and C states from EOM-CCSD scans: the a1 stretch decoheres them by 40 fs and the coherence revives near 51 fs."
+budget_s = 45
+figures = ["mechanism:vibronic_surfaces@2"]
+
+[[notebooks]]
+file = "15_showcase_two_centre_minimum"
+title = "Showcase: the two-centre interference minimum of aligned H2+"
+summary = "From the preset h2plus-bsv to the certified answer of two_centre_minimum: the minimum at 1.291 a.u. near the k R = pi end, against the plane-wave prediction."
+budget_s = 300
+showcase = "molecules"
+figures = [
+    "scenario:h2plus-bsv@1",
+    "explain:h2plus-bsv@2",
+    "result:validity_report@2",
+    "mechanism:two_centre@4",
+]

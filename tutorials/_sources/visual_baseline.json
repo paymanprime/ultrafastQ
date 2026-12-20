@@ -1,0 +1,1344 @@
+{
+ "about": "The stored size of the tutorial notebooks before revised them (tools/build_tutorials.py --baseline; written once, never rewritten). The ledger (--ledger) and tests/test_tutorials.py compare the notebooks with it.",
+ "library_version": [
+  "2.34.0"
+ ],
+ "date": "2026-11-13",
+ "notebooks": {
+  "00_fundamentals/01_getting_started": {
+   "bytes": 61234,
+   "png": 1,
+   "png_bytes": 43860,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.4,
+   "viz_ms": 0
+  },
+  "00_fundamentals/02_photon_statistics": {
+   "bytes": 167328,
+   "png": 3,
+   "png_bytes": 146680,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.4,
+   "viz_ms": 0
+  },
+  "00_fundamentals/03_phase_space": {
+   "bytes": 124329,
+   "png": 2,
+   "png_bytes": 95456,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.2,
+   "viz_ms": 0
+  },
+  "00_fundamentals/04_modes": {
+   "bytes": 181376,
+   "png": 3,
+   "png_bytes": 157904,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.2,
+   "viz_ms": 0
+  },
+  "00_fundamentals/05_channels": {
+   "bytes": 130235,
+   "png": 2,
+   "png_bytes": 102480,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.8,
+   "viz_ms": 0
+  },
+  "00_fundamentals/06_measurements_observables": {
+   "bytes": 79626,
+   "png": 1,
+   "png_bytes": 54856,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.4,
+   "viz_ms": 0
+  },
+  "00_fundamentals/07_field_object": {
+   "bytes": 239932,
+   "png": 2,
+   "png_bytes": 215132,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.4,
+   "viz_ms": 0
+  },
+  "00_fundamentals/08_drivers_media_experiments": {
+   "bytes": 243972,
+   "png": 3,
+   "png_bytes": 218164,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 17.4,
+   "viz_ms": 0
+  },
+  "00_fundamentals/09_scenarios_questions": {
+   "bytes": 82616,
+   "png": 1,
+   "png_bytes": 46652,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 8.5,
+   "viz_ms": 0
+  },
+  "00_fundamentals/10_hierarchy_router_capability": {
+   "bytes": 48578,
+   "png": 1,
+   "png_bytes": 19316,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 6.6,
+   "viz_ms": 0
+  },
+  "00_fundamentals/11_ensembles_hybrid": {
+   "bytes": 86358,
+   "png": 1,
+   "png_bytes": 56460,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.2,
+   "viz_ms": 0
+  },
+  "00_fundamentals/12_numerics_uncertainty": {
+   "bytes": 83229,
+   "png": 1,
+   "png_bytes": 46260,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 98.1,
+   "viz_ms": 0
+  },
+  "00_fundamentals/13_results_provenance": {
+   "bytes": 96089,
+   "png": 1,
+   "png_bytes": 61748,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.0,
+   "viz_ms": 0
+  },
+  "00_fundamentals/14_plugins": {
+   "bytes": 63749,
+   "png": 1,
+   "png_bytes": 36824,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.6,
+   "viz_ms": 0
+  },
+  "00_fundamentals/15_visualization": {
+   "bytes": 1165549,
+   "png": 6,
+   "png_bytes": 516244,
+   "viz": 11,
+   "viz_bytes": 592238,
+   "runtime_s": 24.8,
+   "viz_ms": 1484
+  },
+  "01_bright_squeezed_vacuum/01_squeezed_vacuum_statistics": {
+   "bytes": 105770,
+   "png": 3,
+   "png_bytes": 85212,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.7,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/02_schmidt_modes_and_gain_narrowing": {
+   "bytes": 162665,
+   "png": 2,
+   "png_bytes": 140376,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.4,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/03_gain_dependent_modes_and_time_ordering": {
+   "bytes": 191469,
+   "png": 3,
+   "png_bytes": 162260,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 10.3,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/04_g2_conventions": {
+   "bytes": 84454,
+   "png": 2,
+   "png_bytes": 61220,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.9,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/05_single_shot_pulses": {
+   "bytes": 151964,
+   "png": 2,
+   "png_bytes": 127880,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.7,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/06_bsv_driver_phase_space": {
+   "bytes": 234038,
+   "png": 2,
+   "png_bytes": 196456,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.3,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/07_intensity_ensemble": {
+   "bytes": 195231,
+   "png": 3,
+   "png_bytes": 166512,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.3,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/08_kerr_nongaussianity": {
+   "bytes": 147421,
+   "png": 2,
+   "png_bytes": 121976,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.1,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/09_su11_interferometry": {
+   "bytes": 104524,
+   "png": 2,
+   "png_bytes": 81828,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.0,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/10_photonic_time_crystals": {
+   "bytes": 135276,
+   "png": 3,
+   "png_bytes": 111940,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.6,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/11_twin_beams_and_matter_waves": {
+   "bytes": 75575,
+   "png": 1,
+   "png_bytes": 54492,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.2,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/12_source_engineering": {
+   "bytes": 176445,
+   "png": 3,
+   "png_bytes": 149516,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 24.9,
+   "viz_ms": 0
+  },
+  "01_bright_squeezed_vacuum/13_inverse_design": {
+   "bytes": 133521,
+   "png": 2,
+   "png_bytes": 113052,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.1,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/01_quantum_driven_spectra": {
+   "bytes": 194575,
+   "png": 3,
+   "png_bytes": 167944,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 74.8,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/02_bsv_cutoff_and_force": {
+   "bytes": 166772,
+   "png": 3,
+   "png_bytes": 136652,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 23.1,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/03_displacement_and_conditioning": {
+   "bytes": 244758,
+   "png": 5,
+   "png_bytes": 220204,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 13.2,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/04_cats_kittens_negativity": {
+   "bytes": 132311,
+   "png": 3,
+   "png_bytes": 108012,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 16.1,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/05_single_mode_qed": {
+   "bytes": 93347,
+   "png": 2,
+   "png_bytes": 72744,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 66.6,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/06_quantized_harmonic_modes": {
+   "bytes": 59586,
+   "png": 1,
+   "png_bytes": 34908,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 87.4,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/07_mode_chain_mps": {
+   "bytes": 87448,
+   "png": 2,
+   "png_bytes": 69980,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 117.9,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/08_gaussian_comb": {
+   "bytes": 83981,
+   "png": 2,
+   "png_bytes": 61980,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 11.0,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/09_sources_and_cumulants": {
+   "bytes": 57365,
+   "png": 1,
+   "png_bytes": 34528,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 18.4,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/10_click_statistics": {
+   "bytes": 179539,
+   "png": 3,
+   "png_bytes": 156776,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.0,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/11_resonant_entangler": {
+   "bytes": 121119,
+   "png": 3,
+   "png_bytes": 101616,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.8,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/12_sideband_entanglement": {
+   "bytes": 100325,
+   "png": 2,
+   "png_bytes": 82936,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.9,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/13_fluctuation_operator": {
+   "bytes": 42033,
+   "png": 1,
+   "png_bytes": 21488,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.1,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/14_showcase_harmonic_statistics": {
+   "bytes": 16803,
+   "png": 0,
+   "png_bytes": 0,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 212.6,
+   "viz_ms": 0
+  },
+  "02_quantum_hhg/15_showcase_conditional_driver": {
+   "bytes": 16380,
+   "png": 0,
+   "png_bytes": 0,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 15.3,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/01_attosecond_trains": {
+   "bytes": 275526,
+   "png": 5,
+   "png_bytes": 250264,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 19.0,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/02_quantized_rabbitt": {
+   "bytes": 126464,
+   "png": 2,
+   "png_bytes": 105904,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.3,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/03_quantum_dressing_rabbitt": {
+   "bytes": 200950,
+   "png": 3,
+   "png_bytes": 181208,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.1,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/04_xuv_homodyne": {
+   "bytes": 267416,
+   "png": 4,
+   "png_bytes": 240524,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.8,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/05_two_colour_interferometers": {
+   "bytes": 207059,
+   "png": 4,
+   "png_bytes": 183932,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.6,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/06_correlation_interferometry": {
+   "bytes": 134983,
+   "png": 2,
+   "png_bytes": 113652,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 12.0,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/07_electro_optic_sampling": {
+   "bytes": 241529,
+   "png": 4,
+   "png_bytes": 215700,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.9,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/08_quantum_timing": {
+   "bytes": 283005,
+   "png": 4,
+   "png_bytes": 261716,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.3,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/09_quantum_streaking": {
+   "bytes": 359634,
+   "png": 4,
+   "png_bytes": 332312,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.2,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/10_streaking_certification": {
+   "bytes": 57569,
+   "png": 1,
+   "png_bytes": 36316,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 17.9,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/11_kraken_tomography": {
+   "bytes": 190316,
+   "png": 3,
+   "png_bytes": 168512,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 17.8,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/12_photoelectron_ion_entanglement": {
+   "bytes": 322101,
+   "png": 4,
+   "png_bytes": 299216,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.9,
+   "viz_ms": 0
+  },
+  "03_attosecond_quantum_optics/13_showcase_attosecond_metrology": {
+   "bytes": 86293,
+   "png": 1,
+   "png_bytes": 65676,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.5,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/01_tight_binding_bands": {
+   "bytes": 132013,
+   "png": 2,
+   "png_bytes": 108688,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.1,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/02_sbe_two_gauges": {
+   "bytes": 241656,
+   "png": 3,
+   "png_bytes": 219884,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 33.9,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/03_intraband_interband_zno": {
+   "bytes": 223655,
+   "png": 3,
+   "png_bytes": 195312,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 23.0,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/04_published_materials": {
+   "bytes": 162842,
+   "png": 2,
+   "png_bytes": 136468,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 75.8,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/05_dephasing": {
+   "bytes": 234547,
+   "png": 3,
+   "png_bytes": 204352,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 40.5,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/06_excitons": {
+   "bytes": 115183,
+   "png": 2,
+   "png_bytes": 89268,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 21.0,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/07_quantum_light_drives_a_solid": {
+   "bytes": 220875,
+   "png": 3,
+   "png_bytes": 194672,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 14.1,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/08_topological_chains": {
+   "bytes": 150439,
+   "png": 3,
+   "png_bytes": 130520,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 37.0,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/09_chern_insulators": {
+   "bytes": 168509,
+   "png": 3,
+   "png_bytes": 151540,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 47.7,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/10_forbidden_harmonics": {
+   "bytes": 104872,
+   "png": 2,
+   "png_bytes": 80616,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 139.7,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/11_correlated_electrons": {
+   "bytes": 162072,
+   "png": 3,
+   "png_bytes": 138720,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 110.1,
+   "viz_ms": 0
+  },
+  "04_solids_and_quantum_materials/12_showcase_solid_clamp": {
+   "bytes": 72522,
+   "png": 1,
+   "png_bytes": 49780,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 116.8,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/01_phase_matching": {
+   "bytes": 250432,
+   "png": 5,
+   "png_bytes": 223824,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.4,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/02_harmonic_buildup": {
+   "bytes": 209544,
+   "png": 3,
+   "png_bytes": 186668,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 11.9,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/03_covariance_propagator": {
+   "bytes": 266299,
+   "png": 5,
+   "png_bytes": 243756,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 17.4,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/04_uppe_thick_crystals": {
+   "bytes": 276221,
+   "png": 5,
+   "png_bytes": 238688,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 14.3,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/05_collective_emission": {
+   "bytes": 128840,
+   "png": 2,
+   "png_bytes": 96944,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 16.1,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/06_quantized_propagation": {
+   "bytes": 143216,
+   "png": 2,
+   "png_bytes": 117596,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 20.9,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/07_open_systems": {
+   "bytes": 134895,
+   "png": 3,
+   "png_bytes": 114716,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 6.9,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/08_qutip_decoherence": {
+   "bytes": 194999,
+   "png": 4,
+   "png_bytes": 173652,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.1,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/09_leaky_cavities_nla": {
+   "bytes": 191171,
+   "png": 3,
+   "png_bytes": 165628,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.7,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/10_maxwell_bloch": {
+   "bytes": 178578,
+   "png": 3,
+   "png_bytes": 158904,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 22.9,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/11_showcase_macroscopic_g2": {
+   "bytes": 54771,
+   "png": 1,
+   "png_bytes": 32208,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 22.5,
+   "viz_ms": 0
+  },
+  "05_propagation_and_decoherence/12_design_squeezing_survival": {
+   "bytes": 119725,
+   "png": 2,
+   "png_bytes": 97528,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 18.8,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/01_three_step_model": {
+   "bytes": 134709,
+   "png": 2,
+   "png_bytes": 116580,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.4,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/02_sfa_harmonics_and_depletion": {
+   "bytes": 247533,
+   "png": 4,
+   "png_bytes": 221728,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 8.4,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/03_quantum_orbits_and_caustics": {
+   "bytes": 110652,
+   "png": 2,
+   "png_bytes": 84304,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 10.2,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/04_sfa_photoelectrons": {
+   "bytes": 211028,
+   "png": 3,
+   "png_bytes": 191228,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 25.8,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/05_coulomb_orbits": {
+   "bytes": 121142,
+   "png": 2,
+   "png_bytes": 99552,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 42.7,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/06_tdse1d_atom": {
+   "bytes": 230939,
+   "png": 3,
+   "png_bytes": 208120,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 19.7,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/07_ionization_by_quantum_light": {
+   "bytes": 111811,
+   "png": 2,
+   "png_bytes": 85916,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.7,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/08_metal_tips_and_quantum_light": {
+   "bytes": 206111,
+   "png": 3,
+   "png_bytes": 177740,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 12.1,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/09_photon_and_electron_counting": {
+   "bytes": 116270,
+   "png": 2,
+   "png_bytes": 90032,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 12.6,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/10_relativistic_plasma_mirrors": {
+   "bytes": 185236,
+   "png": 3,
+   "png_bytes": 159884,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.3,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/11_electron_light_entanglement": {
+   "bytes": 67555,
+   "png": 1,
+   "png_bytes": 41808,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.6,
+   "viz_ms": 0
+  },
+  "06_strong_field_quantum_optics/12_showcase_electron_clamp": {
+   "bytes": 149866,
+   "png": 3,
+   "png_bytes": 123396,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 10.5,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/01_detectors_as_povms": {
+   "bytes": 148117,
+   "png": 3,
+   "png_bytes": 121120,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.5,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/02_detector_realism": {
+   "bytes": 164254,
+   "png": 3,
+   "png_bytes": 140656,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.0,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/03_spectrometers_and_calibration": {
+   "bytes": 169371,
+   "png": 3,
+   "png_bytes": 140672,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.5,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/04_heralding_and_conditional_states": {
+   "bytes": 102910,
+   "png": 2,
+   "png_bytes": 80816,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.4,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/05_nonclassicality_witnesses": {
+   "bytes": 123305,
+   "png": 2,
+   "png_bytes": 99092,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.1,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/06_homodyne_tomography": {
+   "bytes": 118544,
+   "png": 2,
+   "png_bytes": 99440,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 22.3,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/07_bootstrap_photon_statistics": {
+   "bytes": 51639,
+   "png": 1,
+   "png_bytes": 34324,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 40.8,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/08_bayesian_inference": {
+   "bytes": 82246,
+   "png": 1,
+   "png_bytes": 62524,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 6.8,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/09_lab_data_to_certified_claim": {
+   "bytes": 76568,
+   "png": 1,
+   "png_bytes": 46948,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 105.1,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/10_experiment_design": {
+   "bytes": 61843,
+   "png": 1,
+   "png_bytes": 40760,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 16.3,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/11_uncertainty_and_emulators": {
+   "bytes": 137231,
+   "png": 2,
+   "png_bytes": 111108,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.7,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/12_metrology_and_sensing": {
+   "bytes": 125565,
+   "png": 2,
+   "png_bytes": 104372,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.1,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/13_imaging_spectroscopy_communication": {
+   "bytes": 177686,
+   "png": 3,
+   "png_bytes": 151848,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.0,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/14_validation_suite_and_claims": {
+   "bytes": 65128,
+   "png": 1,
+   "png_bytes": 34492,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 14.2,
+   "viz_ms": 0
+  },
+  "07_detection_inference_evidence/15_evidence_gates_and_reproduction": {
+   "bytes": 75022,
+   "png": 1,
+   "png_bytes": 33968,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.7,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/01_pinem_photon_exchange": {
+   "bytes": 283398,
+   "png": 5,
+   "png_bytes": 259092,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.3,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/02_free_electron_ramsey": {
+   "bytes": 246105,
+   "png": 4,
+   "png_bytes": 226764,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 13.1,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/03_electron_wigner_attosecond_trains": {
+   "bytes": 256747,
+   "png": 4,
+   "png_bytes": 237032,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 7.5,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/04_electron_state_tomography": {
+   "bytes": 249258,
+   "png": 5,
+   "png_bytes": 210528,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.0,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/05_qpinem_photon_statistics": {
+   "bytes": 148408,
+   "png": 3,
+   "png_bytes": 120180,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 22.4,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/06_electron_heralded_photons": {
+   "bytes": 129518,
+   "png": 3,
+   "png_bytes": 101428,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.6,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/07_electron_heralded_cats": {
+   "bytes": 99509,
+   "png": 2,
+   "png_bytes": 77736,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.7,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/08_relativistic_electron_emitters": {
+   "bytes": 121238,
+   "png": 2,
+   "png_bytes": 101556,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.4,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/09_fel_photon_statistics": {
+   "bytes": 181645,
+   "png": 3,
+   "png_bytes": 158012,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.9,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/10_xray_parametric_down_conversion": {
+   "bytes": 129879,
+   "png": 2,
+   "png_bytes": 110520,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 4.5,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/11_xray_pair_imaging": {
+   "bytes": 289450,
+   "png": 3,
+   "png_bytes": 265128,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.9,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/12_nuclear_cavity_qed": {
+   "bytes": 141436,
+   "png": 2,
+   "png_bytes": 119584,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.0,
+   "viz_ms": 0
+  },
+  "08_free_electron_and_xray_optics/13_nuclear_quantum_control": {
+   "bytes": 286991,
+   "png": 4,
+   "png_bytes": 259596,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.6,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/01_dynamical_symmetry": {
+   "bytes": 142672,
+   "png": 2,
+   "png_bytes": 108336,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.2,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/02_bicircular_fields": {
+   "bytes": 199571,
+   "png": 2,
+   "png_bytes": 178480,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 57.5,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/03_two_colour_vector_tdse": {
+   "bytes": 121682,
+   "png": 2,
+   "png_bytes": 103628,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 61.1,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/04_chiral_media": {
+   "bytes": 241403,
+   "png": 4,
+   "png_bytes": 208124,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.5,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/05_vortex_beams_oam": {
+   "bytes": 357266,
+   "png": 3,
+   "png_bytes": 335524,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.7,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/06_vector_beams": {
+   "bytes": 122185,
+   "png": 1,
+   "png_bytes": 101896,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 2.6,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/07_spatiotemporal_modes": {
+   "bytes": 242482,
+   "png": 2,
+   "png_bytes": 225124,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.2,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/08_oam_pairs_chsh": {
+   "bytes": 167399,
+   "png": 3,
+   "png_bytes": 137436,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.0,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/09_hyperentanglement": {
+   "bytes": 106494,
+   "png": 2,
+   "png_bytes": 88044,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 8.6,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/10_squeezed_forbidden_geometry": {
+   "bytes": 121549,
+   "png": 3,
+   "png_bytes": 102536,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 3.7,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/11_bicircular_quantum_leakage": {
+   "bytes": 90738,
+   "png": 2,
+   "png_bytes": 58004,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 97.1,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/12_noise_and_inversion_symmetry": {
+   "bytes": 85988,
+   "png": 1,
+   "png_bytes": 54976,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 24.2,
+   "viz_ms": 0
+  },
+  "09_structured_and_chiral_fields/13_designing_with_selection_rules": {
+   "bytes": 63747,
+   "png": 1,
+   "png_bytes": 36928,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 13.8,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/01_hydrogen_ground_state": {
+   "bytes": 121086,
+   "png": 2,
+   "png_bytes": 101920,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 5.1,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/02_hhg_in_3d": {
+   "bytes": 134610,
+   "png": 2,
+   "png_bytes": 117184,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 74.0,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/03_photoelectrons_in_3d": {
+   "bytes": 185578,
+   "png": 2,
+   "png_bytes": 168232,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 66.7,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/04_noble_gases_sae": {
+   "bytes": 159937,
+   "png": 3,
+   "png_bytes": 140292,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 71.5,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/05_gauges_absorbers_batches": {
+   "bytes": 118159,
+   "png": 2,
+   "png_bytes": 96096,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 51.5,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/06_nondipole_photon_momentum": {
+   "bytes": 60247,
+   "png": 1,
+   "png_bytes": 43568,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 31.2,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/07_atomic_hartree_fock": {
+   "bytes": 71698,
+   "png": 1,
+   "png_bytes": 56436,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 9.4,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/08_tdcis_giant_resonance": {
+   "bytes": 78998,
+   "png": 1,
+   "png_bytes": 55452,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 68.6,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/09_circular_fields_bell_test": {
+   "bytes": 68098,
+   "png": 1,
+   "png_bytes": 48592,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 50.5,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/10_ionic_coherence_krypton": {
+   "bytes": 124910,
+   "png": 2,
+   "png_bytes": 104692,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 62.9,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/11_tdcasscf": {
+   "bytes": 99339,
+   "png": 2,
+   "png_bytes": 76332,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 59.6,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/12_h2plus_partial_waves": {
+   "bytes": 146344,
+   "png": 2,
+   "png_bytes": 124564,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 17.9,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/13_molecules_pyscf": {
+   "bytes": 79329,
+   "png": 1,
+   "png_bytes": 56324,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 10.4,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/14_vibronic_silane": {
+   "bytes": 76011,
+   "png": 1,
+   "png_bytes": 56648,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 16.6,
+   "viz_ms": 0
+  },
+  "10_atoms_and_molecules/15_showcase_two_centre_minimum": {
+   "bytes": 79616,
+   "png": 1,
+   "png_bytes": 57508,
+   "viz": 0,
+   "viz_bytes": 0,
+   "runtime_s": 132.3,
+   "viz_ms": 0
+  }
+ },
+ "total_bytes": 23042615,
+ "png": 351,
+ "png_bytes": 18857848
+}

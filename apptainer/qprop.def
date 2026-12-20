@@ -1,0 +1,27 @@
+# Qprop 3.2 with the library's drivers, built with Apptainer on a cluster (by the photoelectron and bunching
+# runs).
+# From the root of the repository, with qprop_v3.2.tar.gz (from www.qprop.de) in docker/qprop/:
+#   apptainer build qprop.sif apptainer/qprop.def
+# The build checks the tarball's SHA-256 (src/ultrafastq/benchmarks/data/external/references.json).
+Bootstrap: docker
+From: debian:bookworm-slim
+
+%files
+    docker/qprop/qprop_v3.2.tar.gz /opt/qprop_v3.2.tar.gz
+    docs/long_runs/qprop /opt/drivers
+
+%post
+    set -e
+    apt-get update && apt-get install -y --no-install-recommends g++ make libgsl-dev ca-certificates
+    rm -rf /var/lib/apt/lists/*
+    cd /opt
+    echo "441b3f0b8cf0c4160cab0668ca1509f2fd666d0e4b832620bad7d4b5b8e785df  qprop_v3.2.tar.gz" | sha256sum -c -
+    tar xzf qprop_v3.2.tar.gz && rm qprop_v3.2.tar.gz
+    mkdir -p qprop_v3.2/lib/x86_64 && cd qprop_v3.2/src/base
+    for f in *.cc; do g++ -O3 -std=c++11 -I. -c "$f" -o "${f%.cc}.o"; done
+    ar rcs ../../lib/x86_64/libqprop.a *.o
+    make -C /opt/drivers/ati QP=/opt/qprop_v3.2
+    make -C /opt/drivers/uq QP=/opt/qprop_v3.2
+
+%labels
+    org.opencontainers.image.source https://github.com/paymanprime/ultrafastQ
